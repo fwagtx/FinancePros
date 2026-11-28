@@ -1,0 +1,208 @@
+{
+ "series": "ticker",
+ "header": "Black Friday:\nStores vs Online",
+ "cover": {
+  "title": "Stores vs Online",
+  "prop": "bag",
+  "value": "+13.4%"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Online Black Friday sales jumped 13.4%. Stores surprised.",
+   "say": "Online Black Friday sales jumped thirteen point four percent. Stores surprised.",
+   "scene": {
+    "t": "hook",
+    "title": "Online [Wins] Again",
+    "prop": "bag",
+    "value": "+13.4%",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Mastercard's new numbers: store sales rose 3.8%, while online sales rose 13.4%.",
+   "say": "Mastercard's new numbers: store sales rose three point eight percent, while online sales rose thirteen point four percent.",
+   "scene": {
+    "t": "compare",
+    "title": "Black Fri",
+    "left": {
+     "label": "Stores",
+     "value": "+3.8%",
+     "tone": "neutral",
+     "sub": "In-store, YoY"
+    },
+    "right": {
+     "label": "Online",
+     "value": "+13.4%",
+     "tone": "up",
+     "sub": "E-commerce, YoY"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By our math, that's about three and a half times faster.",
+   "say": "By our math, that's about three and a half times faster.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "right",
+    "title": "Black Fri",
+    "left": {
+     "label": "Stores",
+     "value": "+3.8%",
+     "tone": "neutral",
+     "sub": "In-store, YoY"
+    },
+    "right": {
+     "label": "Online",
+     "value": "+13.4%",
+     "tone": "up",
+     "sub": "E-commerce, YoY"
+    },
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Overall, early numbers show retail sales up 5.8%, not counting cars and gas.",
+   "say": "Overall, early numbers show retail sales up five point eight percent, not counting cars and gas.",
+   "scene": {
+    "t": "stat",
+    "label": "Total retail sales",
+    "value": "+5.8%",
+    "tone": "up",
+    "sub": "Ex autos and gas"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's the twist: store growth went from 1.1% in 2023 to 3.8% this year, the best since 2022.",
+   "say": "Here's the twist: store growth went from one point one percent in twenty twenty-three to three point eight percent this year, the best since twenty twenty-two.",
+   "scene": {
+    "t": "chart",
+    "title": "Store sales growth",
+    "points": [
+     [
+      2023,
+      1.1
+     ],
+     [
+      2024,
+      0.7
+     ],
+     [
+      2025,
+      1.7
+     ],
+     [
+      2026,
+      3.8
+     ]
+    ],
+    "suffix": "%",
+    "end": "+3.8%",
+    "color": "up",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The low point: 2024, at just 0.7%.",
+   "say": "The low point: twenty twenty-four, at just zero point seven percent.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "chart_note": {
+     "x": 2024,
+     "text": "0.7%"
+    },
+    "title": "Store sales growth",
+    "points": [
+     [
+      2023,
+      1.1
+     ],
+     [
+      2024,
+      0.7
+     ],
+     [
+      2025,
+      1.7
+     ],
+     [
+      2026,
+      3.8
+     ]
+    ],
+    "suffix": "%",
+    "end": "+3.8%",
+    "color": "up",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "One catch: Mastercard counts dollars, and its numbers aren't adjusted for inflation.",
+   "say": "One catch: Mastercard counts dollars, and its numbers aren't adjusted for inflation.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Counts dollars",
+     "Not inflation-adj."
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Consumer prices rose 3.7% in the year to September, almost the same as store growth.",
+   "say": "Consumer prices rose three point seven percent in the year to September, almost the same as store growth.",
+   "scene": {
+    "t": "stat",
+    "label": "Consumer prices",
+    "value": "+3.7%",
+    "tone": "down",
+    "sub": "12 mo. to Sept.",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Takeaway: more dollars spent doesn't always mean more stuff bought.",
+   "say": "Takeaway: more dollars spent doesn't always mean more stuff bought.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Dollars: up",
+     "Stuff: not always"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "Black Friday: Online Sales Grew 3.5x Faster Than Stores",
+  "ig": "Online Black Friday sales jumped 13.4%. Stores rose 3.8%.\nTotal US retail sales rose 5.8% on Black Friday, excluding autos and gas (Mastercard SpendingPulse, preliminary).\nStores had their best Black Friday growth since 2022, up from just 0.7% growth in 2024.\nThe numbers aren't adjusted for inflation, and consumer prices rose 3.7% in the 12 months to September (BLS CPI).\nSources: Mastercard SpendingPulse (Nov 28, 2026), US Bureau of Labor Statistics.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#blackfriday #shopping #inflation #retail #financeprostv",
+  "tiktok": "Black Friday: online sales +13.4%, stores +3.8% (Mastercard). Not financial advice. #moneytok #personalfinance #blackfriday #inflation #financeprostv",
+  "yt_desc": "Mastercard SpendingPulse says US retail sales rose 5.8% on Black Friday 2026 (excluding autos and gas), with online up 13.4% and in-store up 3.8%, the strongest in-store Black Friday growth since 2022. The figures are preliminary and not adjusted for inflation; BLS says consumer prices rose 3.7% in the 12 months to September. News and education, not financial advice. #Shorts #blackfriday #personalfinance",
+  "tags": [
+   "black friday 2026",
+   "mastercard spendingpulse",
+   "online shopping",
+   "retail sales",
+   "inflation"
+  ]
+ }
+}
