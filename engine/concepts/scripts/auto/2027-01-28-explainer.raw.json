@@ -10,70 +10,189 @@
  "lines": [
   {
    "who": "ticker",
-   "text": "YouTube keeps 45 cents of each long-form ad dollar.",
-   "say": "YouTube keeps forty-five cents of each long-form ad dollar.",
-   "scene": {"t": "hook", "title": "YouTube's [Cut]", "prop": "bill", "label": "$1", "value": "45¢", "mood": "shock"}
+   "text": "YouTube keeps 45¢ per net long-form ad dollar.",
+   "say": "YouTube keeps forty-five cents per net long-form ad dollar.",
+   "scene": {
+    "t": "hook",
+    "title": "YouTube's [Cut]",
+    "prop": "bill",
+    "label": "$1",
+    "value": "45¢",
+    "mood": "shock"
+   }
   },
   {
    "who": "ticker",
-   "text": "So how do creators get paid? Three ways: ads, sponsorships and affiliate links.",
-   "say": "So how do creators actually get paid? Three ways: ads, sponsorships and affiliate links.",
-   "scene": {"t": "list", "title": "Creator income", "items": ["Ads", "Sponsorships", "Affiliate links"], "reveal": 3, "mood": "think"}
+   "text": "How do creators get paid? Ads, sponsorships and affiliate links.",
+   "say": "How do creators get paid? Ads, sponsorships and affiliate links.",
+   "scene": {
+    "t": "list",
+    "title": "Creator income",
+    "items": [
+     "Ads",
+     "Sponsorships",
+     "Affiliate links"
+    ],
+    "reveal": 3,
+    "mood": "think"
+   }
   },
   {
    "who": "ticker",
-   "text": "In YouTube's Partner Program, creators get 55% of net long-form ad revenue and 45% of their share of the Shorts pool.",
-   "say": "In YouTube's Partner Program, creators get fifty-five percent of net long-form ad revenue, and forty-five percent of their share of the Shorts pool.",
-   "scene": {"t": "compare", "title": "Ad split", "left": {"label": "Long-form", "value": "55%", "tone": "up", "sub": "net ad revenue"}, "right": {"label": "Shorts", "value": "45%", "tone": "neutral", "sub": "Shorts pool"}, "mood": "think"}
+   "text": "Creators get 55% of net long-form ad revenue, 45% of their Shorts pool share.",
+   "say": "Creators get fifty-five percent of net long-form ad revenue, forty-five percent of their Shorts pool share.",
+   "scene": {
+    "t": "compare",
+    "title": "Ad split",
+    "left": {
+     "label": "Long-form",
+     "value": "55%",
+     "tone": "up",
+     "sub": "net ad revenue"
+    },
+    "right": {
+     "label": "Shorts",
+     "value": "45%",
+     "tone": "neutral",
+     "sub": "Shorts pool"
+    },
+    "mood": "think"
+   }
   },
   {
    "who": "ticker",
-   "text": "The pie keeps growing: Alphabet reported YouTube ad revenue of $28.8B in 2021 and $40.4B in 2025.",
-   "say": "And the pie keeps growing: Alphabet reported YouTube ad revenue of about twenty-nine billion dollars in twenty twenty-one, and about forty billion in twenty twenty-five.",
-   "scene": {"t": "chart", "title": "YouTube ad revenue", "points": [[2021, 28.8], [2022, 29.2], [2023, 31.5], [2024, 36.1], [2025, 40.4]], "prefix": "$", "suffix": "B", "end": "$40.4B", "color": "up", "mood": "up"}
+   "text": "Alphabet says YouTube ads made $28.8B in 2021, and $40.4B in 2025.",
+   "say": "Alphabet says YouTube ads made twenty-eight point eight billion dollars in twenty twenty-one, and forty point four billion in twenty twenty-five.",
+   "scene": {
+    "t": "chart",
+    "title": "YouTube ad revenue",
+    "points": [
+     [
+      2021,
+      28.8
+     ],
+     [
+      2022,
+      29.2
+     ],
+     [
+      2023,
+      31.5
+     ],
+     [
+      2024,
+      36.1
+     ],
+     [
+      2025,
+      40.4
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$40.4B",
+    "color": "up",
+    "mood": "up"
+   }
   },
   {
    "who": "ticker",
-   "text": "Starting February 1, 2027, new applicants need 8,000 watch hours in a year to join, double the old 4,000.",
-   "say": "Starting February first, twenty twenty-seven, new applicants need eight thousand watch hours in a year to join, double the old four thousand.",
-   "scene": {"t": "stat", "label": "New YPP entry bar", "value": "8,000 hrs", "tone": "down", "sub": "From Feb 1, 2027", "mood": "worried"}
+   "text": "From Feb 1, new Partner Program applicants need 8,000 watch hours, up from 4,000, or 20M Shorts views.",
+   "say": "From February first, new Partner Program applicants need eight thousand watch hours, up from four thousand, or twenty million Shorts views.",
+   "scene": {
+    "t": "stat",
+    "label": "YPP watch hours",
+    "value": "8,000 hrs",
+    "tone": "down",
+    "sub": "Was 4,000; Feb 1",
+    "mood": "worried"
+   }
   },
   {
    "who": "ticker",
-   "text": "Our math, made-up numbers: if ads earn $1,000 on 100,000 views, the creator keeps $550.",
-   "say": "Our math, with made-up numbers: if ads earn a thousand dollars on a hundred thousand views, the creator keeps five hundred fifty.",
-   "scene": {"t": "money", "from": {"label": "100K views", "value": "$1,000"}, "to": {"label": "Creator 55%", "value": "$550"}, "mood": "think"}
+   "text": "Our math, made-up numbers: $1,000 of net ad revenue; the creator keeps $550.",
+   "say": "Our math, made-up numbers: a thousand dollars of net ad revenue; the creator keeps five fifty.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Net ad rev",
+     "value": "$1,000"
+    },
+    "to": {
+     "label": "Creator 55%",
+     "value": "$550"
+    },
+    "mood": "think"
+   }
   },
   {
    "who": "ticker",
-   "text": "A made-up $1,500 sponsorship pays flat. 200 people buying a $50 kitchen item at Amazon's 4.5% pays $450.",
-   "say": "A made-up fifteen hundred dollar sponsorship pays flat, while two hundred people buying a fifty dollar kitchen item at Amazon's four and a half percent pays four hundred fifty.",
-   "scene": {"t": "compare", "title": "Our math", "left": {"label": "Sponsor", "value": "$1,500", "tone": "up", "sub": "flat fee"}, "right": {"label": "Affiliate", "value": "$450", "tone": "neutral", "sub": "200 x $50 x 4.5%"}, "mood": "happy"}
+   "text": "A made-up sponsor pays $1,500 flat. 200 sales of a $50 kitchen item at Amazon's 4.5% earn $450.",
+   "say": "A made-up sponsor pays fifteen hundred dollars flat. Two hundred sales of a fifty-dollar kitchen item at Amazon's four and a half percent earn four hundred fifty.",
+   "scene": {
+    "t": "compare",
+    "title": "Our math",
+    "left": {
+     "label": "Sponsor",
+     "value": "$1,500",
+     "tone": "up",
+     "sub": "flat fee"
+    },
+    "right": {
+     "label": "Affiliate",
+     "value": "$450",
+     "tone": "neutral",
+     "sub": "200 x $50 x 4.5%"
+    },
+    "mood": "happy"
+   }
   },
   {
    "who": "ticker",
-   "text": "Amazon Associates rates run from 0% on gift cards to 10% on luxury beauty, as of 2026.",
-   "say": "And Amazon's Associates rates run from zero percent on gift cards to ten percent on luxury beauty, as of twenty twenty-six.",
-   "scene": {"t": "stat", "label": "Amazon rates", "value": "0%-10%", "tone": "neutral", "sub": "Associates, 2026", "mood": "shock"}
-  },
-  {
-   "who": "ticker",
-   "text": "So ads pay by the view after the platform's cut, sponsors pay per deal, and affiliate links pay per sale.",
-   "say": "So ads pay by the view after the platform's cut, sponsors pay per deal, and affiliate links pay per sale.",
-   "scene": {"t": "split", "title": "Who pays", "left": {"title": "Ads", "items": ["Per view", "Platform cut"], "tone": "neutral"}, "right": {"title": "Deals+links", "items": ["Per deal", "Per sale"], "tone": "neutral"}, "mood": "happy"}
+   "text": "So ads pay per view after a cut, sponsors per deal, links per sale.",
+   "say": "So ads pay per view after a cut, sponsors per deal, links per sale.",
+   "scene": {
+    "t": "split",
+    "title": "Who pays",
+    "left": {
+     "title": "Ads",
+     "items": [
+      "Per view",
+      "After a cut"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Deals+links",
+     "items": [
+      "Per deal",
+      "Per sale"
+     ],
+     "tone": "neutral"
+    },
+    "mood": "happy"
+   }
   },
   {
    "who": "ticker",
    "text": "That's the money. Follow for more.",
    "say": "That's the money. Follow for more.",
-   "scene": {"t": "cta"}
+   "scene": {
+    "t": "cta"
+   }
   }
  ],
  "post": {
   "title": "Ads vs sponsors vs affiliate links: how creators get paid",
-  "ig": "YouTube keeps 45 cents of each net long-form ad dollar.\nYouTube Partner Program creators get 55% of net long-form ad revenue and 45% of their Shorts pool share.\nYouTube ad revenue: $28.8B in 2021, $40.4B in 2025 (Alphabet 10-Ks).\nFrom Feb 1, 2027, new YPP applicants need 8,000 watch hours in 365 days (or 20M Shorts views in 90 days).\nAmazon Associates rates run 0% to 10% by category (2026). Worked example is our math with made-up numbers.\nSources: YouTube Help and YouTube Blog (Aug 2026), Alphabet 10-K filings, Amazon Associates.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#creatoreconomy #youtube #affiliatemarketing #personalfinance #financeprostv",
-  "tiktok": "YouTube keeps 45% of long-form ad revenue. Ads vs sponsors vs affiliate links. Not financial advice. #moneytok #personalfinance #creatoreconomy #financeprostv",
-  "yt_desc": "YouTube Partner Program creators get 55% of net long-form ad revenue and 45% of their Shorts pool share, and from Feb 1, 2027 new applicants need 8,000 watch hours. Alphabet reported YouTube ad revenue of $40.4B in 2025, up from $28.8B in 2021, and Amazon Associates rates run 0% to 10% by category (2026). Sources: YouTube Help, YouTube Blog, Alphabet 10-Ks, Amazon Associates; the worked example is our math. News and education, not financial advice. #Shorts #creatoreconomy #youtube",
-  "tags": ["creator income", "youtube partner program", "affiliate links", "sponsorships", "youtube ad revenue"]
+  "ig": "YouTube keeps 45 cents of each net long-form ad dollar.\nYouTube Partner Program creators get 55% of net long-form ad revenue and 45% of their Shorts pool share.\nYouTube ad revenue: $28.8B in 2021, $40.4B in 2025 (Alphabet 10-Ks).\nFrom Feb 1, 2027, new YPP applicants need 8,000 watch hours in 365 days, up from 4,000 (or 20M Shorts views in 90 days).\nAmazon Associates rates run 0% to 10% by category (US fee table; Kitchen 4.5%). Worked example is our math with made-up numbers.\nSources: YouTube Help and YouTube Blog (Aug 10, 2026), Alphabet 10-K filings, Amazon Associates.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#creatoreconomy #youtube #affiliatemarketing #personalfinance #financeprostv",
+  "tiktok": "YouTube keeps 45% of net long-form ad revenue. Ads vs sponsors vs links. Not financial advice. #moneytok #personalfinance #creatoreconomy #financeprostv",
+  "yt_desc": "YouTube Partner Program creators get 55% of net long-form ad revenue and 45% of their Shorts pool share, and from Feb 1, 2027 new applicants need 8,000 watch hours (up from 4,000) or 20M Shorts views in 90 days. Alphabet reported YouTube ad revenue of $40.4B in 2025, up from $28.8B in 2021, and Amazon Associates rates run 0% to 10% by category (US fee table; Kitchen 4.5%). Sources: YouTube Help, YouTube Blog, Alphabet 10-Ks, Amazon Associates; the worked example is our math. News and education, not financial advice. #Shorts #creatoreconomy #youtube",
+  "tags": [
+   "creator income",
+   "youtube partner program",
+   "affiliate links",
+   "sponsorships",
+   "youtube ad revenue"
+  ]
  }
 }
