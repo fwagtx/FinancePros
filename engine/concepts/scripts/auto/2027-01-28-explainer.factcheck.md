@@ -31,3 +31,7 @@ Renderer check: check.py prints OK (9 lines, 140 spoken words, hook 9 words). Th
 - https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ (Amazon Associates Table 1: Kitchen 4.50%, 0%-10%)
 
 VERDICT: PASS
+
+
+Round 2 (editor): all listed fixes verified applied in raw.json; check.py OK.
+VERDICT: PASS
