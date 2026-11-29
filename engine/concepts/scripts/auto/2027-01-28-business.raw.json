@@ -10,8 +10,8 @@
  "lines": [
   {
    "who": "ticker",
-   "text": "HP's ink and toner outsell its printers 1.9 times over.",
-   "say": "HP's ink and toner outsell its printers one point nine times over.",
+   "text": "HP sells nearly $2 of ink per $1 of printers.",
+   "say": "HP sells nearly two dollars of ink per dollar of printers.",
    "scene": {
     "t": "hook",
     "title": "The [Ink] Trick",
@@ -23,32 +23,32 @@
   },
   {
    "who": "ticker",
-   "text": "HP's fiscal 2025 10-K says ink and toner brought in $10.9 billion.",
-   "say": "HP's fiscal twenty twenty-five ten-K says ink and toner brought in about ten point nine billion dollars.",
+   "text": "In fiscal 2026, HP's supplies, like ink and toner, brought in $10.8 billion.",
+   "say": "In fiscal twenty twenty-six, HP's supplies, like ink and toner, brought in ten point eight billion dollars.",
    "scene": {
     "t": "stat",
-    "label": "Supplies, FY2025",
-    "value": "$10.9B",
+    "label": "Supplies, FY2026",
+    "value": "$10.8B",
     "tone": "up",
-    "sub": "HP 10-K"
+    "sub": "HP FY26 results"
    }
   },
   {
    "who": "ticker",
-   "text": "The printers themselves brought in just $5.8 billion.",
-   "say": "The printers themselves brought in just about five point eight billion.",
+   "text": "The printers themselves brought in just $5.7 billion.",
+   "say": "The printers themselves brought in just five point seven billion dollars.",
    "scene": {
     "t": "compare",
-    "title": "FY2025",
+    "title": "FY2026",
     "left": {
      "label": "Ink",
-     "value": "$10.9B",
+     "value": "$10.8B",
      "tone": "up",
      "sub": "supplies"
     },
     "right": {
      "label": "Printers",
-     "value": "$5.8B",
+     "value": "$5.7B",
      "tone": "neutral",
      "sub": "hardware"
     },
@@ -57,41 +57,41 @@
   },
   {
    "who": "ticker",
-   "text": "Our math: 10.9 divided by 5.8 is about 1.9.",
-   "say": "Our math: ten point nine divided by five point eight is about one point nine.",
+   "text": "Our math: 10.8 divided by 5.7 is about 1.9.",
+   "say": "Our math: ten point eight divided by five point seven is about one point nine.",
    "scene": {
     "t": "board",
     "lines": [
-     "$10.9B / $5.8B",
+     "$10.8B / $5.7B",
      "= about 1.9x"
     ]
    }
   },
   {
    "who": "ticker",
-   "text": "And printing earned an 18.7% operating margin that year, versus 5.3% for PCs.",
-   "say": "And printing earned an eighteen point seven percent operating margin that year, versus five point three percent for PCs.",
+   "text": "And printing earned an 18.6% operating margin that year, versus 4.4% for PCs.",
+   "say": "And printing earned an eighteen point six percent operating margin that year, versus four point four percent for PCs.",
    "scene": {
     "t": "compare",
     "title": "Margin",
     "left": {
      "label": "Printing",
-     "value": "18.7%",
+     "value": "18.6%",
      "tone": "up",
-     "sub": "FY2025"
+     "sub": "FY2026"
     },
     "right": {
      "label": "PCs",
-     "value": "5.3%",
+     "value": "4.4%",
      "tone": "down",
-     "sub": "FY2025"
+     "sub": "FY2026"
     }
    }
   },
   {
    "who": "ticker",
-   "text": "HP's 10-K calls traditional ink cartridges high margin. Sell the printer, then the refills.",
-   "say": "HP's ten-K calls traditional ink cartridges high margin. Sell the printer, then the refills.",
+   "text": "That's the trick: sell the printer once, then sell the refills for years.",
+   "say": "That's the trick: sell the printer once, then sell the refills for years.",
    "scene": {
     "t": "compare",
     "keep": true,
@@ -100,22 +100,22 @@
     "title": "Margin",
     "left": {
      "label": "Printing",
-     "value": "18.7%",
+     "value": "18.6%",
      "tone": "up",
-     "sub": "FY2025"
+     "sub": "FY2026"
     },
     "right": {
      "label": "PCs",
-     "value": "5.3%",
+     "value": "4.4%",
      "tone": "down",
-     "sub": "FY2025"
+     "sub": "FY2026"
     }
    }
   },
   {
    "who": "ticker",
-   "text": "But supplies slid from $12.6 billion in fiscal 2021 to $10.9 billion in 2025.",
-   "say": "But supplies slid from about twelve point six billion in fiscal twenty twenty-one to ten point nine billion in twenty twenty-five.",
+   "text": "But supplies slid from $12.6 billion in fiscal 2021 to $10.8 billion in fiscal 2026.",
+   "say": "But supplies slid from twelve point six billion in fiscal twenty twenty-one to ten point eight billion in fiscal twenty twenty-six.",
    "scene": {
     "t": "chart",
     "title": "HP supplies revenue",
@@ -138,40 +138,44 @@
      ],
      [
       2025,
-      10.92
+      10.93
+     ],
+     [
+      2026,
+      10.81
      ]
     ],
     "prefix": "$",
     "suffix": "B",
-    "end": "$10.9B",
+    "end": "$10.8B",
     "color": "down",
     "mood": "worried"
    }
   },
   {
    "who": "ticker",
-   "text": "The 10-K blames more digital life, cheaper generic cartridges, and refillable tank printers.",
-   "say": "The ten-K blames more digital life, cheaper generic cartridges, and refillable tank printers.",
+   "text": "HP's filings point to fewer printers in use, less printing, and cheaper knockoff cartridges.",
+   "say": "HP's filings point to fewer printers in use, less printing, and cheaper knockoff cartridges.",
    "scene": {
     "t": "list",
     "title": "Why ink shrinks",
     "items": [
-     "More digital life",
-     "Cheaper generic cartridges",
-     "Refillable tank printers"
+     "Fewer printers in use",
+     "Less printing",
+     "Cheaper knockoff cartridges"
     ],
     "reveal": 3
    }
   },
   {
    "who": "ticker",
-   "text": "So HP also sells Instant Ink, a subscription that mails you cartridges.",
-   "say": "So HP also sells Instant Ink, a subscription that mails you cartridges.",
+   "text": "So HP also sells subscriptions like Instant Ink, which mails you cartridges.",
+   "say": "So HP also sells subscriptions like Instant Ink, which mails you cartridges.",
    "scene": {
     "t": "board",
     "lines": [
      "Instant Ink",
-     "subscription ink"
+     "ink by mail"
     ],
     "mood": "think"
    }
@@ -187,9 +191,9 @@
  ],
  "post": {
   "title": "How HP Makes Its Money: Ink Outsells Printers 1.9 to 1",
-  "ig": "HP's ink and toner outsell its printers 1.9 times over.\nIn fiscal 2025, HP Supplies brought in $10.9B vs $5.8B for printer hardware (our math: about 1.9x).\nPrinting's operating margin was 18.7% vs 5.3% for PCs (FY2025).\nSupplies revenue slid from $12.6B in FY2021 to $10.9B in FY2025, and HP also sells Instant Ink subscriptions.\nSources: HP Inc. Form 10-K for fiscal 2025, 2023 and 2022.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#hp #printers #businessmodel #howtheymakemoney #financeprostv",
-  "tiktok": "HP's ink outsold its printers 1.9 to 1 in fiscal 2025 (10-K). Not financial advice. #moneytok #personalfinance #hp #businessmodel #financeprostv",
-  "yt_desc": "In fiscal 2025, HP's supplies like ink and toner brought in $10.9 billion versus $5.8 billion for printer hardware, and the Printing segment earned an 18.7% operating margin versus 5.3% for PCs (HP Form 10-K). Supplies revenue fell from $12.6 billion in fiscal 2021 to $10.9 billion in fiscal 2025. News and education, not financial advice. #Shorts #hp #business",
+  "ig": "HP sells nearly $2 of ink per $1 of printers.\nIn fiscal 2026 (year ended Oct 31, 2026), HP Supplies brought in $10.8B vs $5.7B for printer hardware (our math: about 1.9x).\nPrinting's operating margin was 18.6% vs 4.4% for Personal Systems (PCs) in FY2026.\nSupplies revenue slid from $12.6B in FY2021 to $10.8B in FY2026, and HP also sells subscriptions like Instant Ink.\nSources: HP Inc. fiscal 2026 results release (Nov 24, 2026) and HP Form 10-Ks for fiscal 2021-2025.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#hp #printers #businessmodel #howtheymakemoney #financeprostv",
+  "tiktok": "HP's ink outsold its printers about 1.9 to 1 in fiscal 2026 (HP results). Not financial advice. #moneytok #personalfinance #hp #businessmodel #financeprostv",
+  "yt_desc": "In fiscal 2026 (year ended Oct 31, 2026), HP's supplies like ink and toner brought in $10.8 billion versus $5.7 billion for printer hardware, and the Printing segment earned an 18.6% operating margin versus 4.4% for Personal Systems (HP fiscal 2026 results). Supplies revenue fell from $12.6 billion in fiscal 2021 to $10.8 billion in fiscal 2026 (HP Form 10-Ks and results). News and education, not financial advice. #Shorts #hp #business",
   "tags": [
    "how hp makes money",
    "hp ink",
