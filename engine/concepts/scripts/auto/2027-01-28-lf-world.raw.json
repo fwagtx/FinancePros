@@ -1,0 +1,1490 @@
+{
+ "series": "ticker",
+ "header": "WORLD MONEY",
+ "cover": {
+  "title": "Giving Away 5%?",
+  "countries": [
+   "us",
+   "uk",
+   "germany"
+  ],
+  "value": "$13.3B"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "America gave Europe about 5% of a year's economy.",
+   "say": "America gave Europe about five percent of a year's economy.",
+   "scene": {
+    "t": "hook",
+    "title": "Giving away [5%]?",
+    "prop": "bill",
+    "value": "~5%",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Back then that was about $13.3 billion. Sized to today's economy, the same share is about $1.5 trillion.",
+   "say": "Back then, that was about thirteen point three billion dollars. Sized to today's economy, the same share would be about one and a half trillion dollars.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Aid, 1948-1951",
+     "value": "$13.3B"
+    },
+    "to": {
+     "label": "Same share, 2025",
+     "value": "$1.5T"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And most of it was never paid back. About 91% came as grants, not loans.",
+   "say": "And most of it was never paid back. About ninety-one percent came as grants, not loans.",
+   "scene": {
+    "t": "stat",
+    "label": "Grants, not loans",
+    "value": "~91%",
+    "tone": "up",
+    "sub": "CRS data, our math"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So why would a country hand out that much money, and how did so much of it end up back in American pockets?",
+   "say": "So why would a country hand out that much money, and how did so much of it end up right back in American pockets?",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Why give it?",
+     "Who got paid?"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "This is the Marshall Plan: America and 16 European countries after World War II.",
+   "say": "This is the Marshall Plan, a deal between America and sixteen European countries after World War Two.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "Here's the plan."
+     },
+     {
+      "name": "uk",
+      "mood": "worried",
+      "says": "We're broke."
+     },
+     {
+      "name": "germany",
+      "mood": "sad",
+      "says": "Help us rebuild?"
+     }
+    ],
+    "caption": "16 countries"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The road map: a speech in 1947, a law in 1948, the money winding down in 1951, and a new club in 1961.",
+   "say": "Here's the road map: a speech in nineteen forty-seven, a law in nineteen forty-eight, the money winding down in nineteen fifty-one, and a brand new club in nineteen sixty-one.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "1947",
+      "what": "Speech at Harvard"
+     },
+     {
+      "when": "1948",
+      "what": "Aid law signed"
+     },
+     {
+      "when": "1951",
+      "what": "Money winds down"
+     },
+     {
+      "when": "1961",
+      "what": "OECD is born"
+     }
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 1: A broken continent",
+   "say": "Chapter one. A broken continent.",
+   "scene": {
+    "t": "chapter",
+    "n": 1,
+    "title": "A broken continent"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Picture Europe in 1947. The war is over, but cities, railways and factories are badly damaged.",
+   "say": "Picture Europe in nineteen forty-seven. The war is over, but cities, railways and factories are badly damaged.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "uk",
+      "mood": "sad",
+      "says": "Bombed out."
+     },
+     {
+      "name": "germany",
+      "mood": "sad",
+      "says": "Rubble here."
+     }
+    ],
+    "caption": "Europe, 1947"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "One measure: on an index where 1950 = 100, industry in the future OEEC countries scored 80 in 1948, versus 82 in 1938.",
+   "say": "One measure: on an index where nineteen fifty equals one hundred, industry in the countries that later formed the O E E C scored eighty in nineteen forty-eight, versus eighty-two back in nineteen thirty-eight.",
+   "scene": {
+    "t": "stat",
+    "label": "1948 vs 1938",
+    "value": "80 vs 82",
+    "tone": "down",
+    "sub": "Index, 1950=100"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So three years after the war, factories were still making less than before it started.",
+   "say": "So three years after the war ended, those factories were still making less than they did before it started.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Still below",
+     "prewar output"
+    ],
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And Europe had a second problem that sounds boring but was serious: a dollar shortage.",
+   "say": "And Europe had a second problem, one that sounds boring but was deadly serious: a dollar shortage.",
+   "scene": {
+    "t": "hook",
+    "title": "No [dollars]",
+    "prop": "coins",
+    "value": "$?",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Europe needed food, fuel, raw materials and machines from America, and American sellers wanted dollars.",
+   "say": "Europe needed food, fuel, raw materials and machines from America, and American sellers wanted to be paid in dollars.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "Dollars, please."
+     },
+     {
+      "name": "uk",
+      "mood": "worried",
+      "says": "We're out."
+     }
+    ],
+    "caption": "Pay in dollars"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "America, meanwhile, had farms and factories that came through the war intact, without being bombed.",
+   "say": "America, meanwhile, had farms and factories that came through the war intact, without being bombed at all.",
+   "scene": {
+    "t": "building",
+    "kind": "store",
+    "name": "MADE IN USA",
+    "label": "Intact",
+    "caption": "Farms and factories intact"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "To earn dollars, Europe had to sell to America, but its damaged factories had little to sell.",
+   "say": "The only way to earn dollars was to sell things to America, but Europe's damaged factories didn't have much to sell.",
+   "scene": {
+    "t": "split",
+    "title": "The trap",
+    "left": {
+     "title": "Needs",
+     "items": [
+      "US food",
+      "US fuel",
+      "US machines"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Can pay",
+     "items": [
+      "Few dollars",
+      "Weak exports"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "No dollars meant no imports, and no imports meant factories stayed stuck. Economists called it the dollar gap.",
+   "say": "No dollars meant no imports, and no imports meant the factories stayed stuck. Economists called it the dollar gap.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "The dollar gap"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 2: The speech and the deal",
+   "say": "Chapter two. The speech and the deal.",
+   "scene": {
+    "t": "chapter",
+    "n": 2,
+    "title": "The speech and the deal"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "On June 5, 1947, Secretary of State George Marshall gave a short speech at Harvard.",
+   "say": "On June fifth, nineteen forty-seven, Secretary of State George Marshall gave a short, plain speech at Harvard's graduation.",
+   "scene": {
+    "t": "news",
+    "headline": "Marshall at Harvard",
+    "source": "Harvard, June 5, 1947"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Marshall wasn't a typical politician. During World War II, he was the US Army's top general.",
+   "say": "Marshall wasn't a typical politician. During World War Two, he had been the US Army's top general.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Army chief",
+     "turned diplomat"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "His key line: \"Our policy is directed not against any country or doctrine but against hunger, poverty, desperation and chaos.\"",
+   "say": "His key line was this: our policy is directed not against any country or doctrine, but against hunger, poverty, desperation and chaos.",
+   "scene": {
+    "t": "quote",
+    "text": "Our policy is directed not against any country or doctrine but against hunger, poverty, desperation and chaos.",
+    "source": "George C. Marshall, June 5, 1947"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Years later, in 1953, Marshall won the Nobel Peace Prize, largely for this plan.",
+   "say": "Years later, in nineteen fifty-three, Marshall won the Nobel Peace Prize, largely because of this plan.",
+   "scene": {
+    "t": "stat",
+    "label": "Nobel Peace Prize",
+    "value": "1953",
+    "tone": "up",
+    "sub": "George C. Marshall"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The twist: Marshall said the plan had to come from Europe itself, written together, not country by country.",
+   "say": "Here's the twist: Marshall said the plan had to come from Europe itself, written together, not country by country.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Europe writes",
+     "the plan"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The invitation included the Soviet Union. On July 2, 1947, its foreign minister, Molotov, left the Paris talks.",
+   "say": "The invitation even included the Soviet Union. But on July second, nineteen forty-seven, its foreign minister, Molotov, walked out of the talks in Paris.",
+   "scene": {
+    "t": "news",
+    "headline": "Molotov leaves Paris",
+    "source": "Paris talks, July 2, 1947"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Moscow steered its Eastern European neighbors toward their own trade deals, so this became a Western Europe story.",
+   "say": "Moscow steered its Eastern European neighbors toward their own trade deals instead, so this became a Western Europe story.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "East says no"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "16 countries met in Paris starting July 12, 1947, to add up what they needed.",
+   "say": "Sixteen countries met in Paris starting July twelfth, nineteen forty-seven, to add up what they needed.",
+   "scene": {
+    "t": "stat",
+    "label": "Countries in Paris",
+    "value": "16",
+    "tone": "neutral",
+    "sub": "From July 12, 1947"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then Congress had to approve the money. President Truman signed the aid law on April 3, 1948.",
+   "say": "Then it was Congress's turn to approve the money, and it did. President Truman signed the aid law on April third, nineteen forty-eight.",
+   "scene": {
+    "t": "building",
+    "kind": "fed",
+    "name": "US CONGRESS",
+    "label": "Aid law",
+    "caption": "Signed April 3, 1948"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Its official name was the European Recovery Program, or ERP. Almost everyone just called it the Marshall Plan.",
+   "say": "Its official name was the European Recovery Program, or E R P, but almost everyone just called it the Marshall Plan.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "European Recovery",
+     "Program (ERP)"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Washington set up an agency to run the aid: the Economic Cooperation Administration, or ECA.",
+   "say": "Washington set up an agency to run the aid, called the Economic Cooperation Administration, or E C A.",
+   "scene": {
+    "t": "building",
+    "kind": "fed",
+    "name": "ECA, WASHINGTON",
+    "label": "Runs aid",
+    "caption": "US aid agency"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And on April 16, 1948, the Europeans formed their own group in Paris to split the aid: the OEEC.",
+   "say": "And on April sixteenth, nineteen forty-eight, the Europeans formed their own group in Paris to split the aid, called the O E E C.",
+   "scene": {
+    "t": "building",
+    "kind": "fed",
+    "name": "OEEC, PARIS",
+    "label": "Splits aid",
+    "caption": "Founded Apr 16, 1948"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "OEEC stands for the Organisation for European Economic Co-operation. Remember that name, it comes back later.",
+   "say": "O E E C stands for the Organisation for European Economic Co-operation. Remember that name, because it comes back later.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "OEEC = Europe's",
+     "aid committee"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 3: Where the money went",
+   "say": "Chapter three. Where the money went.",
+   "scene": {
+    "t": "chapter",
+    "n": 3,
+    "title": "Where the money went"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In total, about $13.3 billion went to 16 countries from 1948 into 1951, according to the Congressional Research Service.",
+   "say": "In total, about thirteen point three billion dollars went to sixteen countries from nineteen forty-eight into nineteen fifty-one, according to the Congressional Research Service.",
+   "scene": {
+    "t": "stat",
+    "label": "Total Marshall aid",
+    "value": "$13.3B",
+    "tone": "neutral",
+    "sub": "CRS, 1948-1951"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Split evenly, that's about $830 million per country, but it wasn't split evenly at all. Our math.",
+   "say": "If you split that evenly, it's about eight hundred thirty million dollars per country, but it wasn't split evenly at all. That's our math.",
+   "scene": {
+    "t": "stat",
+    "label": "Avg per country",
+    "value": "$830M",
+    "tone": "neutral",
+    "sub": "Our math"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Adjusted for inflation, CRS put that at about $143 billion in 2017 dollars.",
+   "say": "Adjusted for inflation, the same report put that at about one hundred forty-three billion dollars in twenty seventeen dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "In 2017 dollars",
+    "value": "$143B",
+    "tone": "neutral",
+    "sub": "CRS estimate"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Other estimates run higher or lower depending on the method, so treat any \"today's dollars\" figure as a ballpark.",
+   "say": "Other estimates run higher or lower depending on the method, so treat any today's dollars figure as a ballpark, not a receipt.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Today's $ =",
+     "a ballpark"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The money arrived in waves. CRS counts about $6.2 billion from April 1948 to June 1949.",
+   "say": "The money arrived in waves. The Congressional Research Service counts about six point two billion dollars made available from April nineteen forty-eight to June nineteen forty-nine.",
+   "scene": {
+    "t": "stat",
+    "label": "Apr 1948-Jun 1949",
+    "value": "$6.2B",
+    "tone": "up",
+    "sub": "Funds to ECA, CRS"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then about $4.1 billion in the year to June 1950, and about $2.5 billion in the year to June 1951.",
+   "say": "Then about four point one billion in the year to June nineteen fifty, and about two point five billion in the year to June nineteen fifty-one.",
+   "scene": {
+    "t": "compare",
+    "title": "Next years",
+    "left": {
+     "label": "FY1950",
+     "value": "$4.1B",
+     "tone": "neutral",
+     "sub": "To June 1950"
+    },
+    "right": {
+     "label": "FY1951",
+     "value": "$2.5B",
+     "tone": "down",
+     "sub": "To June 1951"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The biggest single recipient was the United Kingdom, at about $3.2 billion through mid-1952.",
+   "say": "The biggest single recipient was the United Kingdom, at about three point two billion dollars through the middle of nineteen fifty-two.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "uk",
+      "mood": "happy",
+      "says": "I got the most."
+     }
+    ],
+    "caption": "UK: $3.19B"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "France came next at about $2.7 billion.",
+   "say": "France came next, at about two point seven billion dollars.",
+   "scene": {
+    "t": "compare",
+    "title": "Top two",
+    "left": {
+     "label": "UK",
+     "value": "$3.19B",
+     "tone": "up",
+     "sub": "No. 1"
+    },
+    "right": {
+     "label": "France",
+     "value": "$2.71B",
+     "tone": "up",
+     "sub": "No. 2"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then Italy, at about $1.5 billion, just ahead of West Germany at about $1.4 billion.",
+   "say": "Then came Italy, at about one point five billion, just ahead of West Germany at about one point four billion.",
+   "scene": {
+    "t": "compare",
+    "title": "Next two",
+    "left": {
+     "label": "Italy",
+     "value": "$1.51B",
+     "tone": "neutral",
+     "sub": "No. 3"
+    },
+    "right": {
+     "label": "West Germany",
+     "value": "$1.39B",
+     "tone": "neutral",
+     "sub": "No. 4"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "West Germany is the surprising one: a former enemy, getting help to rebuild just a few years after the war.",
+   "say": "West Germany is the surprising one: a former enemy, getting help to rebuild just a few years after the fighting stopped.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "germany",
+      "mood": "happy",
+      "says": "Rebuild time."
+     },
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "Let's trade."
+     }
+    ],
+    "caption": "Former enemy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "As shares, CRS says: UK about 25%, France 21%, Italy 12%, West Germany 11%.",
+   "say": "As shares of the pie, the report says the UK got about twenty-five percent, France twenty-one, Italy twelve, and West Germany eleven.",
+   "scene": {
+    "t": "list",
+    "title": "Share of the aid",
+    "items": [
+     "UK: 25%",
+     "France: 21%",
+     "Italy: 12%",
+     "West Germany: 11%"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The Netherlands got about 8%, and the rest was spread across the other countries, from Austria on down.",
+   "say": "The Netherlands got about eight percent, and the rest was spread across the remaining countries, from Austria on down.",
+   "scene": {
+    "t": "stat",
+    "label": "Netherlands share",
+    "value": "8%",
+    "tone": "neutral",
+    "sub": "CRS"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's the part most people get wrong: Europe mostly didn't get a big pile of cash.",
+   "say": "Here's the part most people get wrong: Europe mostly didn't get handed a big pile of cash.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Not a pile",
+     "of cash"
+    ],
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Instead, a European buyer ordered goods, and the US paid the supplier, which was usually American.",
+   "say": "Instead, a European buyer ordered goods, and Washington paid the supplier, which was usually an American company.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "uk",
+      "mood": "happy",
+      "says": "Order placed."
+     },
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "Paid in dollars."
+     }
+    ],
+    "caption": "Goods, not cash"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The shopping list: food, feed and fertilizer, fuel, raw materials, and machines.",
+   "say": "And the shopping list was long: food, feed and fertilizer, fuel, raw materials, and machines for factories and farms.",
+   "scene": {
+    "t": "list",
+    "title": "What aid bought",
+    "items": [
+     "Food, feed, fertilizer",
+     "Fuel",
+     "Raw materials",
+     "Machines"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then came the clever bit, called counterpart funds.",
+   "say": "Then came the clever bit, something called counterpart funds.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Counterpart funds"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The European buyer still paid for the goods, in local money like francs or pounds, into a special account.",
+   "say": "The European buyer still paid for those goods, but in local money like francs or pounds, and that money went into a special account.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "US aid",
+     "value": "Goods"
+    },
+    "to": {
+     "label": "Local account",
+     "value": "Francs"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Each dollar of grant aid was matched by about a dollar's worth of local money in that account.",
+   "say": "The rule was simple: each dollar of grant aid was matched by about one dollar's worth of local money in that account.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "$1 aid =",
+     "$1 local match"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For example, say a French factory got $1 million of American cotton through the plan.",
+   "say": "For example, say a French factory got one million dollars' worth of American cotton through the plan.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "US cotton",
+     "value": "$1M"
+    },
+    "to": {
+     "label": "French factory",
+     "value": "Cotton"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The factory pays the franc equivalent into the account, and those francs can then help fund, say, a power plant.",
+   "say": "The factory pays the franc equivalent into the account, and those francs can then help pay for something like a new power plant.",
+   "scene": {
+    "t": "building",
+    "kind": "store",
+    "name": "COUNTERPART FUND",
+    "label": "Francs",
+    "caption": "Spent on projects"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That local money was then spent again, on bottleneck projects both governments approved.",
+   "say": "That local money was then spent a second time, on bottleneck projects that both governments signed off on.",
+   "scene": {
+    "t": "split",
+    "title": "Twice",
+    "left": {
+     "title": "Dollars",
+     "items": [
+      "Buy US goods"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Local money",
+     "items": [
+      "Fund projects"
+     ],
+     "tone": "up"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A small slice, commonly cited as 5%, was set aside for US costs, including running the program.",
+   "say": "A small slice, commonly cited as five percent, was set aside for American costs, including running the program.",
+   "scene": {
+    "t": "stat",
+    "label": "Set aside for US",
+    "value": "5%",
+    "tone": "neutral",
+    "sub": "Of counterpart $"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And most aid never had to be repaid. CRS shows about $11.6 billion in grants versus about $1.2 billion in loans.",
+   "say": "And most of the aid never had to be repaid. Using the research service's table, we get about eleven point six billion in grants, versus about one point two billion in loans.",
+   "scene": {
+    "t": "compare",
+    "title": "Aid type",
+    "left": {
+     "label": "Grants",
+     "value": "$11.6B",
+     "tone": "up",
+     "sub": "Our math, CRS"
+    },
+    "right": {
+     "label": "Loans",
+     "value": "$1.2B",
+     "tone": "down",
+     "sub": "Loan authority"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's about 91% grants, which is why it worked more like a gift than a loan program.",
+   "say": "That's about ninety-one percent grants, which is why it worked much more like a gift than a loan program.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "left",
+    "title": "Aid type",
+    "left": {
+     "label": "Grants",
+     "value": "$11.6B",
+     "tone": "up",
+     "sub": "Our math, CRS"
+    },
+    "right": {
+     "label": "Loans",
+     "value": "$1.2B",
+     "tone": "down",
+     "sub": "Loan authority"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Washington also wanted something back: countries working together and opening up trade with each other.",
+   "say": "But Washington did want something back: countries working together and opening up trade with each other.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "Work together."
+     },
+     {
+      "name": "uk",
+      "mood": "happy",
+      "says": "Deal."
+     },
+     {
+      "name": "germany",
+      "mood": "happy",
+      "says": "Deal."
+     }
+    ],
+    "caption": "Cooperate"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 4: Did it actually work?",
+   "say": "Chapter four. Did it actually work?.",
+   "scene": {
+    "t": "chapter",
+    "n": 4,
+    "title": "Did it actually work?"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's industrial output across the OEEC countries, with 1950 = 100: 80 in 1948, 90 in 1949, 100 in 1950, 109 in 1951.",
+   "say": "Here's industrial output across the O E E C countries, with nineteen fifty set at one hundred: eighty in nineteen forty-eight, ninety in forty-nine, one hundred in fifty, and one hundred nine in fifty-one.",
+   "scene": {
+    "t": "chart",
+    "title": "Industry, 1950=100",
+    "points": [
+     [
+      1948,
+      80
+     ],
+     [
+      1949,
+      90
+     ],
+     [
+      1950,
+      100
+     ],
+     [
+      1951,
+      109
+     ],
+     [
+      1952,
+      110
+     ]
+    ],
+    "end": "110",
+    "color": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Remember, that 80 in 1948 was still below the 82 of 1938, so the climb started from a hole.",
+   "say": "And remember, that eighty in nineteen forty-eight was still below the eighty-two of nineteen thirty-eight, so the climb started from a hole.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "Industry, 1950=100",
+    "points": [
+     [
+      1948,
+      80
+     ],
+     [
+      1949,
+      90
+     ],
+     [
+      1950,
+      100
+     ],
+     [
+      1951,
+      109
+     ],
+     [
+      1952,
+      110
+     ]
+    ],
+    "end": "110",
+    "color": "up",
+    "chart_note": {
+     "x": 1948,
+     "text": "80"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By 1952 it reached 110, and growth was slowing to about 1% that year, per the IMF.",
+   "say": "By nineteen fifty-two it reached one hundred ten, though growth slowed to about one percent that year, according to the I M F.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "Industry, 1950=100",
+    "points": [
+     [
+      1948,
+      80
+     ],
+     [
+      1949,
+      90
+     ],
+     [
+      1950,
+      100
+     ],
+     [
+      1951,
+      109
+     ],
+     [
+      1952,
+      110
+     ]
+    ],
+    "end": "110",
+    "color": "up",
+    "chart_note": {
+     "x": 1952,
+     "text": "110"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "From 80 to 110 is a gain of about 37.5% in four years. That's our math.",
+   "say": "Going from eighty to one hundred ten is a gain of about thirty-seven and a half percent in four years. That's our math.",
+   "scene": {
+    "t": "stat",
+    "label": "Growth, 1948-1952",
+    "value": "+37.5%",
+    "tone": "up",
+    "sub": "Our math, OEEC"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A Marshall Foundation analysis says western European industry ended 1951 up about 41% on 1938, while farm output was up only about 10%.",
+   "say": "A Marshall Foundation analysis says western European industry ended nineteen fifty-one about forty-one percent above nineteen thirty-eight, while farm output was up only about ten percent.",
+   "scene": {
+    "t": "compare",
+    "title": "vs 1938",
+    "left": {
+     "label": "Industry",
+     "value": "+41%",
+     "tone": "up",
+     "sub": "End of 1951"
+    },
+    "right": {
+     "label": "Farms",
+     "value": "+10%",
+     "tone": "neutral",
+     "sub": "End of 1951"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Factories bounced back much faster than fields, which is one reason food stayed on the shopping list.",
+   "say": "So factories bounced back much faster than fields, which is one reason food stayed on the shopping list for so long.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "left",
+    "title": "vs 1938",
+    "left": {
+     "label": "Industry",
+     "value": "+41%",
+     "tone": "up",
+     "sub": "End of 1951"
+    },
+    "right": {
+     "label": "Farms",
+     "value": "+10%",
+     "tone": "neutral",
+     "sub": "End of 1951"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But did the Marshall Plan cause that? Here's where historians argue.",
+   "say": "But did the Marshall Plan actually cause that growth? This is where historians start to argue.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "The big debate"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Skeptics like historian Alan Milward argued the aid was too small to drive growth, and recovery was already underway.",
+   "say": "Skeptics like the historian Alan Milward argued the aid was too small to drive growth on its own, and that recovery was already underway.",
+   "scene": {
+    "t": "split",
+    "title": "The debate",
+    "left": {
+     "title": "Skeptics",
+     "items": [
+      "Aid too small",
+      "Already recovering"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Supporters",
+     "items": [
+      "Eased dollar gap",
+      "Pushed cooperation"
+     ],
+     "tone": "up"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Economists Brad DeLong and Barry Eichengreen agreed the aid alone was modest, but argued its rules and cooperation mattered most.",
+   "say": "Economists Brad DeLong and Barry Eichengreen agreed the money alone was modest, but argued its rules and the cooperation it pushed mattered most.",
+   "scene": {
+    "t": "split",
+    "keep": true,
+    "title": "The debate",
+    "left": {
+     "title": "Skeptics",
+     "items": [
+      "Aid too small",
+      "Already recovering"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Supporters",
+     "items": [
+      "Eased dollar gap",
+      "Pushed cooperation"
+     ],
+     "tone": "up"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Their 1991 paper called it \"history's most successful structural adjustment program.\"",
+   "say": "Their nineteen ninety-one paper even called it history's most successful structural adjustment program.",
+   "scene": {
+    "t": "news",
+    "headline": "Most successful?",
+    "source": "NBER paper 3899, 1991"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A fair summary: Europeans did the rebuilding, and the aid supplied dollars and goods at a key moment.",
+   "say": "A fair summary of both sides: Europeans did the rebuilding, and the aid supplied dollars and goods at a key moment.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Europe rebuilt;",
+     "aid helped"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then the Korean War shifted US focus toward defense, and the program wound down about six months early, in late 1951.",
+   "say": "Then the Korean War shifted America's focus toward defense, and the program wound down about six months early, in late nineteen fifty-one.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "worried",
+      "says": "New priorities."
+     }
+    ],
+    "caption": "Ended late 1951"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 5: How it hit American wallets",
+   "say": "Chapter five. How it hit American wallets.",
+   "scene": {
+    "t": "chapter",
+    "n": 5,
+    "title": "How it hit American wallets"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now the wallet part. Remember, the aid dollars mostly paid American sellers.",
+   "say": "Now for the wallet part. Remember, the aid dollars mostly went to pay American sellers.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "Orders coming in"
+     },
+     {
+      "name": "uk",
+      "mood": "happy",
+      "says": "Ship it over!"
+     }
+    ],
+    "caption": "Dollars came home"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That meant orders for US farms, fuel producers, raw material suppliers and factories.",
+   "say": "That meant orders for American farms, fuel producers, raw material suppliers, and factories.",
+   "scene": {
+    "t": "list",
+    "title": "Who got orders",
+    "items": [
+     "US farms",
+     "Fuel producers",
+     "Raw material suppliers",
+     "Factories"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So taxpayers paid for the program, but much of the spending landed with American businesses and their workers.",
+   "say": "So taxpayers paid for the program, but much of that spending landed with American businesses and the people who worked there.",
+   "scene": {
+    "t": "split",
+    "title": "Two sides",
+    "left": {
+     "title": "Taxpayers",
+     "items": [
+      "Paid the bill"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "US sellers",
+     "items": [
+      "Got the orders"
+     ],
+     "tone": "up"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So how big was the bill, really?",
+   "say": "So how big was the bill, really?",
+   "scene": {
+    "t": "hook",
+    "title": "How big a [bill]?",
+    "prop": "tag",
+    "value": "?",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The whole US economy in 1948 was about $274.5 billion, per the BEA.",
+   "say": "The whole US economy in nineteen forty-eight was about two hundred seventy-four and a half billion dollars, according to the Bureau of Economic Analysis.",
+   "scene": {
+    "t": "stat",
+    "label": "US GDP, 1948",
+    "value": "$274.5B",
+    "tone": "neutral",
+    "sub": "BEA via FRED"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: $13.3 billion divided by $274.5 billion is about 4.85% of one year's economy.",
+   "say": "Here's our math: thirteen point three billion divided by two hundred seventy-four and a half billion is about four point eight five percent of one year's economy.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "$13.3B / $274.5B",
+     "= 4.85%"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Spread over about four years, that's about $3.3 billion a year, or about 1.2% of 1948's economy.",
+   "say": "Spread over about four years, that's roughly three point three billion dollars a year, or about one point two percent of the nineteen forty-eight economy.",
+   "scene": {
+    "t": "stat",
+    "label": "Cost per year",
+    "value": "~1.2%",
+    "tone": "neutral",
+    "sub": "Of 1948 US GDP"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now apply 4.85% to 2025's US GDP of about $30.8 trillion, and you get about $1.5 trillion.",
+   "say": "Now apply that four point eight five percent to the twenty twenty-five US economy, about thirty point eight trillion dollars, and you get about one and a half trillion.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "4.85% x $30.8T",
+     "= about $1.5T"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So the same plan is about $143 billion adjusted for prices, or about $1.5 trillion sized to the economy.",
+   "say": "So the very same plan is about one hundred forty-three billion dollars adjusted for prices, or about one and a half trillion sized to the economy.",
+   "scene": {
+    "t": "compare",
+    "title": "Two ways",
+    "left": {
+     "label": "Inflation",
+     "value": "$143B",
+     "tone": "neutral",
+     "sub": "2017 dollars"
+    },
+    "right": {
+     "label": "GDP share",
+     "value": "$1.5T",
+     "tone": "up",
+     "sub": "2025, our math"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Why so different? Because the US economy has grown far faster than prices since 1948.",
+   "say": "Why are those so different? Because the US economy has grown far faster than prices have since nineteen forty-eight.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Economy grew",
+     "faster than $"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Neither $143B nor $1.5T is wrong. They just answer different questions: what it cost in prices, and how big it felt.",
+   "say": "Neither one hundred forty-three billion nor one and a half trillion is wrong. They just answer different questions: what it cost in prices, and how big it felt to the economy.",
+   "scene": {
+    "t": "split",
+    "title": "Which one?",
+    "left": {
+     "title": "$143B",
+     "items": [
+      "Price-adjusted"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "$1.5T",
+     "items": [
+      "Economy-sized"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Backers in Congress also argued a recovered Europe would be a steadier trading partner for American goods.",
+   "say": "Backers in Congress also argued that a recovered Europe would become a steadier trading partner for American goods.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "Future customer?"
+     },
+     {
+      "name": "germany",
+      "mood": "happy",
+      "says": "Future seller?"
+     }
+    ],
+    "caption": "Trade partners"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And the OEEC lived on. On September 30, 1961, it became the OECD, with the US and Canada as members.",
+   "say": "And the O E E C lived on. On September thirtieth, nineteen sixty-one, it became the O E C D, with the US and Canada joining as members.",
+   "scene": {
+    "t": "building",
+    "kind": "fed",
+    "name": "OECD, PARIS",
+    "label": "Since 1961",
+    "caption": "Was the OEEC"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So when you see an OECD chart comparing US paychecks or prices with Europe's, that club traces back to the Marshall Plan.",
+   "say": "So when you see an O E C D chart comparing American paychecks or prices with Europe's, that club traces right back to the Marshall Plan.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "Compare us!"
+     },
+     {
+      "name": "canada",
+      "mood": "happy",
+      "says": "Me too."
+     },
+     {
+      "name": "uk",
+      "mood": "happy",
+      "says": "And me."
+     }
+    ],
+    "caption": "Born from the OEEC"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 6: Recap",
+   "say": "Chapter six. Recap.",
+   "scene": {
+    "t": "chapter",
+    "n": 6,
+    "title": "Recap"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The quick timeline: a speech in 1947, the law and the OEEC in 1948, the wind-down in 1951, the OECD in 1961.",
+   "say": "Let's rewind the timeline: a speech in nineteen forty-seven, the law and the O E E C in nineteen forty-eight, the wind-down in fifty-one, and the O E C D in sixty-one.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "1947",
+      "what": "Harvard speech"
+     },
+     {
+      "when": "1948",
+      "what": "Law signed, OEEC formed"
+     },
+     {
+      "when": "1951",
+      "what": "Aid winds down"
+     },
+     {
+      "when": "1961",
+      "what": "OEEC becomes OECD"
+     }
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "About $13.3 billion, roughly 91% grants, with the UK and France getting the biggest shares.",
+   "say": "About thirteen point three billion dollars, roughly ninety-one percent grants, with the UK and France getting the biggest shares.",
+   "scene": {
+    "t": "stat",
+    "label": "Marshall aid total",
+    "value": "$13.3B",
+    "tone": "neutral",
+    "sub": "~91% grants"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Three things to remember about how it worked.",
+   "say": "And three things to remember about how it actually worked.",
+   "scene": {
+    "t": "list",
+    "title": "Remember",
+    "items": [
+     "Goods, not cash",
+     "Mostly grants",
+     "Paid US sellers"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It sent goods, not cash. Most of it was grants. And the dollars mostly paid American sellers.",
+   "say": "It sent goods, not cash. Most of it was grants, not loans. And the dollars mostly went to American sellers.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Remember",
+    "items": [
+     "Goods, not cash",
+     "Mostly grants",
+     "Paid US sellers"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And it left a lasting club behind: the OEEC, which became today's OECD.",
+   "say": "And it left a lasting club behind: the O E E C, which grew into the O E C D.",
+   "scene": {
+    "t": "building",
+    "kind": "fed",
+    "name": "OECD, PARIS",
+    "label": "OECD",
+    "caption": "Once the OEEC"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Historians still debate how much it caused Europe's boom, but nobody debates its size: about $1.5 trillion, sized to today's economy.",
+   "say": "Historians still debate how much it caused Europe's boom, but nobody debates its size: about one and a half trillion dollars, sized to today's economy.",
+   "scene": {
+    "t": "hook",
+    "title": "Big [bet]",
+    "prop": "chart-up",
+    "value": "$1.5T",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "The Marshall Plan: why America gave Europe about 5% of a year's economy, and who got paid",
+  "ig": "America gave Europe about $13.3 billion after WWII, mostly as grants. Here's where the dollars really went.",
+  "tiktok": "America gave Europe about 5% of a year's economy. Most of it paid American sellers.",
+  "yt_desc": "After World War II, the United States sent about $13.3 billion to 16 European countries through the Marshall Plan, signed into law on April 3, 1948. This video explains the dollar gap that threatened Europe's recovery, who got the money (the UK, France, Italy and West Germany got the most), and how the aid worked: goods instead of cash, about 91% grants, and counterpart funds that let the money be spent twice. We chart industrial output in the OEEC countries from 1948 to 1952, walk through the historians' debate on how much the plan mattered, and do the math on what it would equal against the 2025 US economy.\n\nCHAPTERS\n\nSources: Congressional Research Service, R45079 (Jan 2018) and 97-62 (1997); US State Department Office of the Historian, FRUS 1952-1954 vol. VI; IMF Annual Report (1953); BEA via FRED, GDP 1948 and 2025 (Feb 2026 vintage); National Archives, Marshall Plan (1948); NATO/OECD transcripts of Marshall's Harvard speech (June 5, 1947); CVCE.eu (1947); OECD history (1961); Library of Congress; EH.net; De Long and Eichengreen, NBER WP 3899 (1991); Milward (1984).\n\nNews and education, not financial advice.\n\n#marshallplan #history #economy",
+  "tags": [
+   "Marshall Plan",
+   "European Recovery Program",
+   "OEEC",
+   "OECD",
+   "post-war Europe",
+   "world economy",
+   "economic history"
+  ]
+ }
+}
