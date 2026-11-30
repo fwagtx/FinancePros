@@ -1,0 +1,200 @@
+{
+ "series": "ticker",
+ "header": "Fee-only vs\ncommission advisor",
+ "cover": {
+  "title": "Advisor Face-off",
+  "prop": "bill",
+  "value": "$5,750"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "$5,750 upfront, or $1,000 a year. Which costs more?",
+   "say": "Fifty-seven fifty upfront, or a thousand a year. Which costs more?",
+   "scene": {
+    "t": "hook",
+    "title": "Which [Costs] More?",
+    "prop": "bill",
+    "label": "$1K",
+    "value": "$5,750",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Fee-only advisors are paid by you alone. Commission advisors get paid when you buy.",
+   "say": "Fee-only advisors are paid by you alone. Commission advisors get paid when you buy.",
+   "scene": {
+    "t": "split",
+    "title": "Who pays?",
+    "left": {
+     "title": "Fee-only",
+     "items": [
+      "Paid by you",
+      "Hourly, flat or %"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Commission",
+     "items": [
+      "Paid per sale",
+      "Built into product"
+     ],
+     "tone": "neutral"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Kitces Research found a median fee of about 1% a year in 2024.",
+   "say": "Kitces Research found a median fee of about one percent a year in twenty twenty-four.",
+   "scene": {
+    "t": "stat",
+    "label": "Median AUM fee",
+    "value": "1%/yr",
+    "tone": "neutral",
+    "sub": "Kitces, 2024",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "FINRA caps fund sales loads at 8.5%.",
+   "say": "FINRA caps fund sales loads at eight and a half percent.",
+   "scene": {
+    "t": "stat",
+    "label": "Max sales load",
+    "value": "8.5%",
+    "tone": "down",
+    "sub": "FINRA Rule 2341",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math on $100,000: 1% is $1,000 a year. A 5.75% load is $5,750, once.",
+   "say": "Our math on a hundred thousand: one percent is a thousand a year. A five point seven five percent load is fifty-seven fifty, once.",
+   "scene": {
+    "t": "compare",
+    "title": "On $100K",
+    "left": {
+     "label": "1% fee",
+     "value": "$1,000",
+     "tone": "neutral",
+     "sub": "per year"
+    },
+    "right": {
+     "label": "5.75% load",
+     "value": "$5,750",
+     "tone": "neutral",
+     "sub": "one time"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By year six, at the same balance, the yearly fee passes the load.",
+   "say": "By year six, at the same balance, the yearly fee passes the load.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "By year 6:",
+     "fee > load"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "ICI says stock funds charge fees too: 0.50% in 2020, 0.40% in 2025.",
+   "say": "ICI says stock funds charge fees too: about point five percent in twenty twenty, point four in twenty twenty-five.",
+   "scene": {
+    "t": "chart",
+    "title": "Stock fund fees, %",
+    "points": [
+     [
+      2020,
+      0.5
+     ],
+     [
+      2021,
+      0.47
+     ],
+     [
+      2022,
+      0.44
+     ],
+     [
+      2023,
+      0.43
+     ],
+     [
+      2024,
+      0.4
+     ],
+     [
+      2025,
+      0.4
+     ]
+    ],
+    "suffix": "%",
+    "end": "0.40%",
+    "color": "down",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Careful: fee-based isn't fee-only. Fee-based advisors can still earn commissions.",
+   "say": "Careful: fee-based isn't fee-only. Fee-based advisors can still earn commissions.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Fee-based isn't",
+     "fee-only"
+    ],
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Ask for Form CRS, and check BrokerCheck or the SEC's adviser search.",
+   "say": "Ask for Form C R S, and check BrokerCheck or the SEC's adviser search.",
+   "scene": {
+    "t": "list",
+    "title": "Check before you pay",
+    "items": [
+     "Ask for Form CRS",
+     "BrokerCheck",
+     "SEC adviser search"
+    ],
+    "reveal": 3,
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "Fee-only vs commission advisor: who really pays?",
+  "ig": "$5,750 upfront, or $1,000 a year. Which advisor costs more?\nFee-only advisors are paid only by you; commission-based ones are paid when you buy a product.\nKitces Research (2024): median asset-based fee about 1% a year. FINRA caps fund sales loads at 8.5%.\nOur math on $100,000: 1% = $1,000 a year; a 5.75% load = $5,750 once. Fee-based is not fee-only.\nCheck anyone on FINRA BrokerCheck or the SEC's adviser search, and ask for Form CRS.\nSources: SEC Investor.gov, FINRA Rule 2341, Kitces Research 2024, ICI 2025, NAPFA.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#financialadvisor #investing #personalfinance #moneytips #financeprostv",
+  "tiktok": "Fee-only vs commission advisor: $1,000 a year or $5,750 once? Not financial advice. #moneytok #personalfinance #financialadvisor #financeprostv",
+  "yt_desc": "Fee-only advisors are paid only by you; commission-based advisors are paid when you buy a product. Our math on $100,000: a 1% fee is $1,000 a year (Kitces Research median, 2024), while a 5.75% sales load is $5,750 once (FINRA caps loads at 8.5%). Sources: SEC Investor.gov, FINRA, ICI, NAPFA. News and education, not financial advice. #Shorts #personalfinance #investing",
+  "tags": [
+   "fee-only advisor",
+   "commission advisor",
+   "financial advisor fees",
+   "sales load",
+   "personal finance"
+  ]
+ }
+}
