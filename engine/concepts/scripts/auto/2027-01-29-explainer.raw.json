@@ -9,8 +9,8 @@
  "lines": [
   {
    "who": "ticker",
-   "text": "Your first mortgage payment can be about 88% interest.",
-   "say": "Your first mortgage payment can be about eighty-eight percent interest.",
+   "text": "This first mortgage payment? 88% interest.",
+   "say": "This first mortgage payment? Eighty-eight percent interest.",
    "scene": {
     "t": "hook",
     "title": "Mostly [Interest]",
@@ -21,8 +21,8 @@
   },
   {
    "who": "ticker",
-   "text": "Our math: $400,000, 30 years, 7.21%, Freddie Mac's average on Nov 25, 2026.",
-   "say": "Our math: four hundred thousand dollars, thirty years, seven point two one percent, Freddie Mac's average on November twenty-fifth, twenty twenty-six.",
+   "text": "Our example: $400,000, 30-year fixed, 7.21%, Freddie Mac's average as of Nov 25, 2026.",
+   "say": "Our example: four hundred thousand, thirty-year fixed, seven point two one percent, Freddie Mac's average as of late November twenty twenty-six.",
    "scene": {
     "t": "stat",
     "label": "30-yr fixed avg",
@@ -34,8 +34,8 @@
   },
   {
    "who": "ticker",
-   "text": "Month one: about $2,403 is interest, and only about $315 is principal.",
-   "say": "Month one: about twenty-four hundred dollars is interest, and only about three hundred fifteen is principal.",
+   "text": "At that rate, payment one is about $2,403 interest, and only $315 principal.",
+   "say": "At that rate, payment one is about twenty-four hundred three dollars interest, and only three hundred fifteen principal.",
    "scene": {
     "t": "compare",
     "title": "Payment 1",
@@ -56,13 +56,13 @@
   },
   {
    "who": "ticker",
-   "text": "Why? Interest is the rate times what you still owe, and early on that's nearly everything.",
-   "say": "Why? Interest is the rate times what you still owe, and early on that's nearly everything.",
+   "text": "Why? Interest is the monthly rate times what you still owe, and early on you owe nearly everything.",
+   "say": "Why? Interest is the monthly rate times what you still owe, and early on you owe nearly everything.",
    "scene": {
     "t": "board",
     "lines": [
      "Interest =",
-     "rate x balance"
+     "rate/12 x balance"
     ],
     "mood": "think"
    }
@@ -114,7 +114,7 @@
   {
    "who": "ticker",
    "text": "After 10 years, you'd still owe about $345K.",
-   "say": "After ten years, you'd still owe about three hundred forty-five thousand dollars.",
+   "say": "After ten years, you'd still owe about three hundred forty-five thousand.",
    "scene": {
     "t": "chart",
     "keep": true,
@@ -162,8 +162,8 @@
   },
   {
    "who": "ticker",
-   "text": "Principal only beats interest at payment #246, in year 21.",
-   "say": "Principal only beats interest at payment two hundred forty-six, in year twenty-one.",
+   "text": "Principal doesn't overtake interest until payment #246, in year 21.",
+   "say": "Principal doesn't overtake interest until payment two forty-six, in year twenty-one.",
    "scene": {
     "t": "stat",
     "label": "Principal wins at",
@@ -175,8 +175,8 @@
   },
   {
    "who": "ticker",
-   "text": "Over 30 years, that's about $578K in interest on $400K.",
-   "say": "Over thirty years, that's about five hundred seventy-eight thousand dollars in interest on four hundred thousand.",
+   "text": "Over 30 years: about $578K in interest on $400K borrowed.",
+   "say": "Over thirty years: about five hundred seventy-eight thousand dollars in interest on four hundred thousand borrowed.",
    "scene": {
     "t": "money",
     "from": {
@@ -192,8 +192,8 @@
   },
   {
    "who": "ticker",
-   "text": "That's why extra principal cuts interest: it shrinks the balance interest is charged on.",
-   "say": "That's why extra principal cuts interest: it shrinks the balance interest is charged on.",
+   "text": "It's also why extra principal lowers total interest: it shrinks the balance interest is charged on.",
+   "say": "It's also why extra principal lowers total interest: it shrinks the balance interest is charged on.",
    "scene": {
     "t": "board",
     "lines": [
@@ -213,9 +213,9 @@
   }
  ],
  "post": {
-  "title": "Why your first mortgage payment is 88% interest",
-  "ig": "Your first mortgage payment can be about 88% interest.\nOur math: $400,000, 30-year fixed at 7.21% (Freddie Mac average as of Nov 25, 2026) = $2,717.86 a month.\nPayment 1: $2,403 interest, $315 principal.\nYou'd still owe about $345K after 10 years; principal only beats interest at payment #246.\nTotal interest over 30 years: about $578K.\nSources: Freddie Mac PMMS (Nov 25, 2026), CFPB; amortization math is ours.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#mortgage #amortization #personalfinance #homebuying #financeprostv",
-  "tiktok": "Why your first mortgage payment is ~88% interest. Our math. Not financial advice. #moneytok #personalfinance #mortgage #amortization #financeprostv",
+  "title": "Why a first mortgage payment can be 88% interest",
+  "ig": "At 7.21% on a 30-year fixed, the first payment is about 88% interest.\nOur math: $400,000, 30-year fixed at 7.21% (Freddie Mac average as of Nov 25, 2026) = $2,717.86 a month.\nPayment 1: $2,403.33 interest, $314.53 principal.\nYou'd still owe about $345K after 10 years; principal doesn't overtake interest until payment #246 (year 21).\nTotal interest over 30 years: about $578K.\nSources: Freddie Mac PMMS (Nov 25, 2026), CFPB; amortization math is ours.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#mortgage #amortization #personalfinance #homebuying #financeprostv",
+  "tiktok": "Why a first mortgage payment can be ~88% interest (30-year fixed at 7.21%, Freddie Mac avg as of Nov 25, 2026). Our math. Education, not financial advice. #moneytok #personalfinance #mortgage #amortization #financeprostv",
   "yt_desc": "Why are early loan payments mostly interest? In our math, a $400,000 30-year mortgage at 7.21% (Freddie Mac's average as of Nov 25, 2026) costs $2,717.86 a month, and $2,403 of the first payment is interest; principal doesn't overtake interest until payment 246, and total interest is about $578K. Sources: Freddie Mac PMMS, CFPB. News and education, not financial advice. #Shorts #mortgage #personalfinance",
   "tags": [
    "amortization",
