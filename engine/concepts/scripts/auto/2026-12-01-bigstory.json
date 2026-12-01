@@ -1,0 +1,225 @@
+{
+ "id": "2026-12-01-bigstory",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Cyber Monday\nbeat the forecast",
+ "cover": {
+  "title": "One-Day Record",
+  "prop": "bag",
+  "value": "$15.6B"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Americans spent $15.6 billion online yesterday.",
+   "say": "Americans spent fifteen point six billion online yesterday.",
+   "scene": {
+    "t": "hook",
+    "title": "Biggest [shopping] day",
+    "prop": "bag",
+    "label": "1 DAY",
+    "value": "$15.6B",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In September, Adobe forecast $15.1B for Cyber Monday. Shoppers hit $15.6B.",
+   "say": "Back in September, Adobe forecast fifteen point one billion for Cyber Monday. Shoppers hit fifteen point six.",
+   "scene": {
+    "t": "compare",
+    "title": "Cyber Mon",
+    "left": {
+     "label": "Forecast",
+     "value": "$15.1B",
+     "tone": "neutral",
+     "sub": "Adobe, Sept"
+    },
+    "right": {
+     "label": "Actual",
+     "value": "$15.6B",
+     "tone": "up",
+     "sub": "Nov 30"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the first day Adobe has ever tracked above $15 billion.",
+   "say": "That's the first day Adobe has ever tracked above fifteen billion dollars.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "right",
+    "mood": "up",
+    "title": "Cyber Mon",
+    "left": {
+     "label": "Forecast",
+     "value": "$15.1B",
+     "tone": "neutral",
+     "sub": "Adobe, Sept"
+    },
+    "right": {
+     "label": "Actual",
+     "value": "$15.6B",
+     "tone": "up",
+     "sub": "Nov 30"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And it keeps climbing: about $10.8B in 2020, $14.25B last year, and $15.6B now.",
+   "say": "And it keeps climbing, from about ten point eight billion in twenty twenty to fourteen point two five billion last year, and fifteen point six now.",
+   "scene": {
+    "t": "chart",
+    "title": "Cyber Monday online",
+    "points": [
+     [
+      2020,
+      10.8
+     ],
+     [
+      2021,
+      10.7
+     ],
+     [
+      2022,
+      11.3
+     ],
+     [
+      2023,
+      12.4
+     ],
+     [
+      2024,
+      13.3
+     ],
+     [
+      2025,
+      14.25
+     ],
+     [
+      2026,
+      15.6
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$15.6B",
+    "color": "up",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The only down year was 2021, when it slipped 1.4%, per Adobe.",
+   "say": "The only down year was twenty twenty-one, when it slipped one point four percent, per Adobe.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "mood": "think",
+    "title": "Cyber Monday online",
+    "points": [
+     [
+      2020,
+      10.8
+     ],
+     [
+      2021,
+      10.7
+     ],
+     [
+      2022,
+      11.3
+     ],
+     [
+      2023,
+      12.4
+     ],
+     [
+      2024,
+      13.3
+     ],
+     [
+      2025,
+      14.25
+     ],
+     [
+      2026,
+      15.6
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$15.6B",
+    "color": "up",
+    "note": {
+     "x": 2021,
+     "text": "-1.4%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "All five days from Thanksgiving through Monday: $48.6 billion, up 9.9%.",
+   "say": "All five days from Thanksgiving through Monday added up to forty-eight point six billion dollars, up nine point nine percent.",
+   "scene": {
+    "t": "stat",
+    "label": "Cyber Week online",
+    "value": "$48.6B",
+    "tone": "up",
+    "sub": "up 9.9%, Adobe",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Buy now, pay later hit a record $1.1 billion on Cyber Monday, up 6%.",
+   "say": "Buy now, pay later hit a record one point one billion dollars on Cyber Monday, up six percent.",
+   "scene": {
+    "t": "stat",
+    "label": "Buy now, pay later",
+    "value": "$1.1B",
+    "tone": "down",
+    "sub": "up 6%, a record",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The takeaway: checkout takes seconds, but pay-later bills keep coming for weeks.",
+   "say": "So the takeaway: checkout takes seconds, but those pay-later bills keep coming for weeks.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Checkout: seconds",
+     "Bills: weeks"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "Cyber Monday hit a record $15.6B, beating the forecast",
+  "ig": "Americans spent $15.6 billion online on Cyber Monday, Nov 30.\nCyber Monday 2026 hit a record $15.6B, up 9.5%, beating Adobe's September forecast of $15.1B.\nAdobe says it's the first day ever above $15B. Cyber Week totaled $48.6B, up 9.9%.\nBuy now, pay later hit a record $1.1B on the day, up 6%.\nSource: Adobe Analytics, as reported by CNBC and Chain Store Age, Dec 1, 2026.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#cybermonday #onlineshopping #buynowpaylater #moneytips #financeprostv",
+  "tiktok": "Cyber Monday hit a record $15.6B, beating Adobe's September forecast of $15.1B, per Adobe Analytics. Not financial advice. #moneytok #personalfinance #cybermonday #financeprostv",
+  "yt_desc": "Cyber Monday 2026 set a record with $15.6 billion in US online spending, up 9.5% and above Adobe's September forecast of $15.1 billion, per Adobe Analytics. Cyber Week reached $48.6 billion, up 9.9%, and buy now, pay later hit a record $1.1 billion on the day. News and education, not financial advice. #Shorts #cybermonday #personalfinance",
+  "tags": [
+   "cyber monday 2026",
+   "adobe analytics",
+   "online shopping record",
+   "buy now pay later",
+   "holiday spending"
+  ]
+ }
+}
