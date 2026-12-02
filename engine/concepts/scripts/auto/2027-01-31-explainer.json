@@ -1,0 +1,219 @@
+{
+ "id": "2027-01-31-explainer",
+ "format": "vertical",
+ "series": "acorn",
+ "header": "Acorn Economics\nGuaranteed returns",
+ "cover": {
+  "title": "Guaranteed 20%?",
+  "prop": "acorns",
+  "label": "GUARANTEED",
+  "value": "20%"
+ },
+ "lines": [
+  {
+   "who": "nutty",
+   "text": "A guaranteed 20% a year? Someone's taking your acorns.",
+   "say": "A guaranteed twenty percent a year? Someone's taking your acorns.",
+   "scene": {
+    "t": "hook",
+    "title": "[Guaranteed] 20%",
+    "prop": "acorns",
+    "label": "GUARANTEED",
+    "value": "20%/yr",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "The SEC says promised high returns with little or no risk are a Ponzi red flag.",
+   "say": "The SEC says promised high returns with little or no risk are a Ponzi red flag.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "High pay, no risk",
+     "= SEC red flag"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "For scale: the 10-year US Treasury paid about 5% in November 2026.",
+   "say": "For scale, the ten-year US Treasury paid about five percent in November twenty twenty-six.",
+   "scene": {
+    "t": "stat",
+    "label": "10-yr Treasury",
+    "value": "5.05%",
+    "tone": "neutral",
+    "sub": "Nov 19, 2026",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "So the pitch promises about 4 times what the US government pays to borrow.",
+   "say": "So the pitch promises about four times what the US government pays to borrow.",
+   "scene": {
+    "t": "compare",
+    "title": "Guaranteed",
+    "left": {
+     "label": "Treasury",
+     "value": "5%",
+     "tone": "neutral",
+     "sub": "Nov 2026"
+    },
+    "right": {
+     "label": "The pitch",
+     "value": "20%",
+     "tone": "down",
+     "sub": "\"guaranteed\""
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Where does the extra come from? Usually, the next squirrel's acorns.",
+   "say": "Where does the extra come from? Usually, the next squirrel's acorns.",
+   "scene": {
+    "t": "squirrel",
+    "kind": "basket",
+    "caption": "Next squirrel's",
+    "label": "NEW ACORNS",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Our math: 100 acorns in, 20 paid out each year as fake profit.",
+   "say": "Our math: a hundred acorns in, twenty paid out each year as fake profit.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "100 in, 20 out/yr"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "After 5 years, all 100 are gone. It still owes everyone.",
+   "say": "After five years, all hundred are gone. It still owes everyone.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Put in",
+     "value": "100"
+    },
+    "to": {
+     "label": "After 5 years",
+     "value": "0 left"
+    },
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "FTC data: reported investment scam losses rose from about $3.8 billion in 2022 to $7.9 billion in 2025.",
+   "say": "FTC data: reported investment scam losses rose from about three point eight billion dollars in twenty twenty-two to seven point nine billion in twenty twenty-five.",
+   "scene": {
+    "t": "chart",
+    "title": "Investment scam loss",
+    "points": [
+     [
+      2022,
+      3.8
+     ],
+     [
+      2023,
+      4.6
+     ],
+     [
+      2024,
+      5.7
+     ],
+     [
+      2025,
+      7.9
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$7.9B",
+    "color": "down",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "That's about half of all fraud losses reported that year.",
+   "say": "That's about half of all fraud losses reported that year.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "Investment scam loss",
+    "points": [
+     [
+      2022,
+      3.8
+     ],
+     [
+      2023,
+      4.6
+     ],
+     [
+      2024,
+      5.7
+     ],
+     [
+      2025,
+      7.9
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$7.9B",
+    "color": "down",
+    "mood": "sad",
+    "note": {
+     "x": 2025,
+     "text": "~half"
+    }
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Real returns carry risk. A guarantee is the tell.",
+   "say": "Real returns carry risk. A guarantee is the tell.",
+   "scene": {
+    "t": "squirrel",
+    "kind": "fire",
+    "caption": "Guarantee = tell",
+    "label": "20%",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "No guarantees in nature"
+   }
+  }
+ ],
+ "post": {
+  "title": "Why a 'guaranteed' 20% return is a red flag, in acorns",
+  "ig": "A guaranteed 20% a year? Someone's taking your acorns.\nThe SEC says promises of high returns with little or no risk are a Ponzi red flag.\nFor scale: the 10-year US Treasury yielded about 5% in November 2026 (5.05% on Nov 19). A 'guaranteed' 20% is about 4x that.\nOur math: 100 acorns in, 20 paid out a year as fake profit. After 5 years, all 100 are gone and the scheme still owes everyone.\nFTC: reported investment scam losses rose from $3.8B in 2022 to $7.9B in 2025, about half of all reported fraud losses ($15.9B).\nSources: SEC Investor.gov, FTC Consumer Sentinel, US Treasury yield data via Dow Jones.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#ponzischeme #investmentscams #acorneconomics #personalfinance #financeprostv",
+  "tiktok": "A 'guaranteed' 20% a year is a red flag. Squirrel does the Ponzi math. Not financial advice. #moneytok #personalfinance #scams #ponzischeme #financeprostv",
+  "yt_desc": "The SEC lists promises of high returns with little or no risk as a classic Ponzi red flag. The 10-year US Treasury yielded about 5% in November 2026, so a 'guaranteed' 20% is about four times that, and in our math a 20% payout drains 100 acorns in five years. FTC data show reported investment scam losses rose from $3.8 billion in 2022 to $7.9 billion in 2025, about half of all reported fraud losses. Sources: SEC Investor.gov, FTC. News and education, not financial advice. #Shorts #scams #ponzischeme",
+  "tags": [
+   "guaranteed returns red flag",
+   "ponzi scheme explained",
+   "investment scams",
+   "acorn economics",
+   "how to spot investment fraud"
+  ]
+ }
+}
