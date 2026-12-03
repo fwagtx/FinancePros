@@ -1,191 +1,157 @@
 {
  "series": "ticker",
- "header": "Bitcoin fell 14%\nover one warning",
+ "header": "AI behind 28%\nof November layoffs",
  "cover": {
-  "title": "Bitcoin Scare",
-  "prop": "chart-down",
-  "value": "-14%"
+  "title": "AI Layoffs Jump",
+  "prop": "box",
+  "value": "28%"
  },
  "lines": [
   {
    "who": "ticker",
-   "text": "Bitcoin fell as much as 14% today over one warning.",
-   "say": "Bitcoin fell as much as fourteen percent today over one warning.",
+   "text": "AI got blamed for more than 1 in 4 layoffs last month.",
+   "say": "AI got blamed for more than one in four layoffs last month.",
    "scene": {
     "t": "hook",
-    "title": "Bitcoin [crashed]",
-    "prop": "chart-down",
-    "label": "1 DAY",
-    "value": "-14%",
+    "title": "AI [layoffs]",
+    "prop": "box",
+    "label": "NOV",
+    "value": "28%",
     "mood": "shock"
    }
   },
   {
    "who": "ticker",
-   "text": "Yesterday the NSA told key US systems to upgrade encryption, citing AI and quantum computing.",
-   "say": "Yesterday, the NSA told key US systems to upgrade encryption, citing AI and quantum computing.",
-   "scene": {
-    "t": "news",
-    "headline": "NSA encryption warning",
-    "source": "NSA, Dec 2, 2026",
-    "mood": "worried"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Bitcoin slid from over $59,000 to about $51,000, its lowest since 2024.",
-   "say": "Bitcoin slid from over fifty-nine thousand dollars to about fifty-one thousand, its lowest since twenty twenty-four.",
+   "text": "Employers announced 75,321 job cuts in November, up 71% from October, per Challenger, Gray & Christmas.",
+   "say": "Employers announced about seventy-five thousand job cuts in November, up seventy-one percent from October, per Challenger, Gray and Christmas.",
    "scene": {
     "t": "stat",
-    "label": "Bitcoin low today",
-    "value": "~$51,000",
+    "label": "November job cuts",
+    "value": "75,321",
     "tone": "down",
-    "sub": "was $59K+, CBS",
+    "sub": "up 71% vs October",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the most for any November since 2022, and well above the last three Novembers.",
+   "say": "That's the most for any November since twenty twenty-two, and it's higher than each of the last three Novembers.",
+   "scene": {
+    "t": "chart",
+    "title": "November job cuts",
+    "points": [
+     [
+      2022,
+      76.835
+     ],
+     [
+      2023,
+      45.51
+     ],
+     [
+      2024,
+      57.727
+     ],
+     [
+      2025,
+      71.321
+     ],
+     [
+      2026,
+      75.321
+     ]
+    ],
+    "suffix": "K",
+    "end": "75.3K",
+    "color": "down",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "AI was cited for 20,992 of those cuts, up from 1,265 in October.",
+   "say": "AI was cited for about twenty-one thousand of those cuts, up from about thirteen hundred in October.",
+   "scene": {
+    "t": "compare",
+    "title": "AI cuts",
+    "left": {
+     "label": "October",
+     "value": "1,265",
+     "tone": "neutral",
+     "sub": "cited AI"
+    },
+    "right": {
+     "label": "November",
+     "value": "20,992",
+     "tone": "down",
+     "sub": "cited AI"
+    },
     "mood": "shock"
    }
   },
   {
    "who": "ticker",
-   "text": "Why? Owning bitcoin means holding a secret key, guarded by math future quantum computers might crack.",
-   "say": "Why? Owning bitcoin means holding a secret key, guarded by math future quantum computers might crack.",
+   "text": "And it's not just tech. Insurers cut 5,711 jobs, their biggest month on record.",
+   "say": "And it's not just tech anymore. Insurers announced about fifty-seven hundred cuts, their biggest month on record.",
    "scene": {
-    "t": "board",
-    "lines": [
-     "Your bitcoin = key",
-     "Key = math"
-    ],
-    "mood": "think"
+    "t": "stat",
+    "label": "Insurance cuts",
+    "value": "5,711",
+    "tone": "down",
+    "sub": "record month",
+    "mood": "worried"
    }
   },
   {
    "who": "ticker",
-   "text": "Bitcoin closed 2025 near $87,500, after a record near $126,000 that year.",
-   "say": "Bitcoin ended last year near eighty-seven and a half thousand, after a record near a hundred twenty-six thousand.",
-   "scene": {
-    "t": "chart",
-    "title": "Bitcoin year-end",
-    "points": [
-     [
-      2021,
-      46.31
-     ],
-     [
-      2022,
-      16.55
-     ],
-     [
-      2023,
-      42.27
-     ],
-     [
-      2024,
-      93.43
-     ],
-     [
-      2025,
-      87.51
-     ],
-     [
-      2026,
-      51
-     ]
-    ],
-    "prefix": "$",
-    "suffix": "K",
-    "end": "$51K",
-    "color": "down",
-    "mood": "think"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Today's low is about 60% below that record, our math.",
-   "say": "Today's low is about sixty percent below that record, our math.",
-   "scene": {
-    "t": "chart",
-    "title": "Bitcoin year-end",
-    "points": [
-     [
-      2021,
-      46.31
-     ],
-     [
-      2022,
-      16.55
-     ],
-     [
-      2023,
-      42.27
-     ],
-     [
-      2024,
-      93.43
-     ],
-     [
-      2025,
-      87.51
-     ],
-     [
-      2026,
-      51
-     ]
-    ],
-    "prefix": "$",
-    "suffix": "K",
-    "end": "$51K",
-    "color": "down",
-    "keep": true,
-    "chart_note": {
-     "x": 2026,
-     "text": "-60%"
-    },
-    "mood": "sad"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Crypto stock Strategy sank about 15%, while security firm Cloudflare jumped about 12.5%.",
-   "say": "Crypto stock Strategy sank about fifteen percent, while security firm Cloudflare jumped about twelve and a half.",
+   "text": "Zoom out: cuts so far this year are down 41% from last year.",
+   "say": "Zoom out, though, and cuts so far this year are down forty-one percent from last year.",
    "scene": {
     "t": "compare",
-    "title": "Today",
+    "title": "Cuts YTD",
     "left": {
-     "label": "Strategy",
-     "value": "-14.7%",
+     "label": "2025",
+     "value": "1.17M",
      "tone": "down",
-     "sub": "crypto stock"
+     "sub": "Jan-Nov"
     },
     "right": {
-     "label": "Cloudflare",
-     "value": "+12.5%",
+     "label": "2026",
+     "value": "693K",
      "tone": "up",
-     "sub": "cybersecurity"
+     "sub": "Jan-Nov"
     },
     "mood": "think"
    }
   },
   {
    "who": "ticker",
-   "text": "But the cyber agency CISA says these advances aren't an immediate and widespread threat.",
-   "say": "But the cyber agency, C I S A, says these advances aren't an immediate and widespread threat.",
-   "scene": {
-    "t": "quote",
-    "text": "do not present an immediate and widespread threat to that cryptography",
-    "source": "CISA joint statement, Dec 2, 2026",
-    "mood": "think"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "No wallet was hacked. Fear of a future risk alone did this.",
-   "say": "No wallet was hacked. Fear of a future risk alone did this.",
+   "text": "Hiring plans are up 36%, but 72% of them are seasonal jobs with an end date.",
+   "say": "Hiring plans are up thirty-six percent, but seventy-two percent of them are seasonal jobs with an end date.",
    "scene": {
     "t": "board",
     "lines": [
-     "No hack",
-     "Just fear"
+     "Hiring plans +36%",
+     "72% seasonal"
     ],
-    "mood": "worried"
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The takeaway: AI is now showing up in layoff notices far beyond tech.",
+   "say": "So the takeaway: AI is now showing up in layoff notices far beyond tech companies.",
+   "scene": {
+    "t": "list",
+    "title": "Who cited AI",
+    "items": [
+     "Consumer products makers",
+     "Insurers",
+     "Not just tech"
+    ],
+    "reveal": 3,
+    "mood": "think"
    }
   },
   {
@@ -198,16 +164,16 @@
   }
  ],
  "post": {
-  "title": "Bitcoin fell 14% after an NSA encryption warning",
-  "ig": "Bitcoin fell as much as 14% today over one warning.\nOn Dec 2 the NSA told key US systems to move to post-quantum encryption now, citing AI discoveries plus quantum computing.\nIt slid from over $59,000 to about $51,000 on Dec 3, its lowest since 2024. That's about 60% below its 2025 high of about $126,000 (our math).\nCISA said the advances do not present an immediate and widespread threat. No wallet was hacked.\nSources: NSA, CISA, CBS News, Yahoo Finance, StatMuse, Dec 2-3, 2026.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#bitcoin #crypto #encryption #moneynews #financeprostv",
-  "tiktok": "Bitcoin fell as much as 14% after an NSA encryption warning. No hack, just fear. Not financial advice. #moneytok #personalfinance #bitcoin #crypto #financeprostv",
-  "yt_desc": "Bitcoin fell as much as 14% on Dec 3, 2026, from over $59,000 to about $51,000, after the NSA urged key US systems to move to post-quantum encryption, per CBS News and the NSA. CISA said the advances do not present an immediate and widespread threat. News and education, not financial advice. #Shorts #bitcoin #crypto",
+  "title": "AI was cited in 28% of November layoffs, Challenger says",
+  "ig": "AI got blamed for more than 1 in 4 layoffs last month.\nUS employers announced 75,321 job cuts in November, up 71% from October and the most for a November since 2022.\nAI was cited for 20,992 of them (28%), up from 1,265 in October. Insurers had their biggest month of cuts on record.\nZoom out: cuts this year are down 41%, and hiring plans are up 36%, mostly seasonal.\nSource: Challenger, Gray & Christmas report, Dec 3, 2026.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#layoffs #ai #jobs #careers #financeprostv",
+  "tiktok": "AI was cited in 28% of November job cuts, per Challenger. Cuts hit 75,321. Not financial advice. #moneytok #personalfinance #layoffs #ai #financeprostv",
+  "yt_desc": "US employers announced 75,321 job cuts in November 2026, up 71% from October, and AI was cited for 20,992 of them, or 28%, per Challenger, Gray & Christmas. Year to date, cuts are down 41% and hiring plans are up 36%, mostly seasonal. News and education, not financial advice. #Shorts #layoffs #jobs",
   "tags": [
-   "bitcoin crash",
-   "nsa encryption warning",
-   "quantum computing bitcoin",
-   "post-quantum cryptography",
-   "crypto news"
+   "challenger job cuts",
+   "ai layoffs",
+   "november layoffs 2026",
+   "job market",
+   "layoffs news"
   ]
  }
 }
