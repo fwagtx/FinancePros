@@ -1,0 +1,214 @@
+{
+ "id": "2027-02-01-hot",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Why is a rental car\nso expensive?",
+ "cover": {
+  "title": "Why $40 = $51?",
+  "prop": "car",
+  "label": "$40/day",
+  "value": "$51"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Why does a $40 rental car cost at least $51?",
+   "say": "Why does a forty-dollar rental car cost at least fifty-one?",
+   "scene": {
+    "t": "hook",
+    "title": "The [$51] Rental",
+    "prop": "car",
+    "label": "$40/day",
+    "value": "$51",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "At Orlando's airport, each day (up to a week) adds a $9 facility charge and Florida's $2 rental surcharge.",
+   "say": "At Orlando's airport, each day, for up to a week, adds a nine-dollar facility charge and Florida's two-dollar rental surcharge.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "$40 + $9 + $2",
+     "= $51 a day"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's 27.5% on top, by our math, before sales tax and the airport's cut.",
+   "say": "That's twenty-seven and a half percent on top, by our math, before sales tax and the airport's cut.",
+   "scene": {
+    "t": "stat",
+    "label": "Fees on a $40 day",
+    "value": "+27.5%",
+    "tone": "down",
+    "sub": "Our math, MCO",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The base price jumped too: the BLS rental car index rose 68% from July 2019 to July 2021.",
+   "say": "The base price jumped too: the government's rental car price index rose about sixty-eight percent from July twenty nineteen to July twenty twenty-one.",
+   "scene": {
+    "t": "chart",
+    "title": "Car rental CPI, July",
+    "points": [
+     [
+      2019,
+      141.2
+     ],
+     [
+      2020,
+      136.5
+     ],
+     [
+      2021,
+      236.8
+     ],
+     [
+      2022,
+      208.7
+     ],
+     [
+      2023,
+      193.7
+     ],
+     [
+      2024,
+      181.7
+     ],
+     [
+      2025,
+      182.9
+     ],
+     [
+      2026,
+      175.7
+     ]
+    ],
+    "end": "175.7",
+    "color": "up",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In 2020, companies sold cars to survive. Then a chip shortage limited new ones.",
+   "say": "In twenty twenty, companies sold cars to survive. Then a chip shortage limited new ones.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "Car rental CPI, July",
+    "points": [
+     [
+      2019,
+      141.2
+     ],
+     [
+      2020,
+      136.5
+     ],
+     [
+      2021,
+      236.8
+     ],
+     [
+      2022,
+      208.7
+     ],
+     [
+      2023,
+      193.7
+     ],
+     [
+      2024,
+      181.7
+     ],
+     [
+      2025,
+      182.9
+     ],
+     [
+      2026,
+      175.7
+     ]
+    ],
+    "end": "175.7",
+    "color": "up",
+    "mood": "think",
+    "note": {
+     "x": 2021,
+     "text": "+68%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And cars lose value fast: Hertz says each one lost about $300 a month in 2025.",
+   "say": "And cars lose value fast: Hertz says each one lost about three hundred dollars a month in twenty twenty-five.",
+   "scene": {
+    "t": "stat",
+    "label": "Value lost per car",
+    "value": "$300/mo",
+    "tone": "down",
+    "sub": "Hertz, FY2025",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's about $10 a day, by our math, whether anyone drives it or not.",
+   "say": "That's about ten dollars a day, by our math, whether anyone drives it or not.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "$300 / 30 days",
+     "= $10 a day"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So your bill covers the car, its lost value, idle days and airport fees.",
+   "say": "So your bill covers the car, its lost value, idle days and airport fees.",
+   "scene": {
+    "t": "list",
+    "title": "Your bill pays for",
+    "items": [
+     "The car",
+     "Its lost value",
+     "Idle days",
+     "Airport fees"
+    ],
+    "reveal": 4,
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "Why a $40 rental car costs at least $51 at the airport",
+  "ig": "Why does a $40 rental car cost at least $51?\nAt Orlando International Airport, each day adds a $9 customer facility charge (since Nov 2024, up to 7 days) and Florida's $2 daily rental surcharge: +27.5% before sales tax and the concession fee (our math).\nThe BLS car and truck rental price index rose about 68% from July 2019 to July 2021, after fleets were sold off in 2020 and a chip shortage limited new cars; in July 2026 it was still about 24% above July 2019.\nHertz says each car lost about $300 a month in value on average in 2025 (about $10 a day, our math).\nSources: BLS CPI, Hertz FY2025 results, Greater Orlando Aviation Authority via News 6, Florida Statutes 212.0606.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#rentalcar #travel #airportfees #personalfinance #financeprostv",
+  "tiktok": "A $40 rental car at Orlando's airport costs at least $51 a day for the first week. Here's why. Not financial advice. #moneytok #personalfinance #rentalcar #travel #financeprostv",
+  "yt_desc": "At Orlando International Airport, a $9 daily customer facility charge (since Nov 2024, up to 7 days) and Florida's $2 daily surcharge add 27.5% to a $40-a-day rental before tax (our math). The BLS car and truck rental index rose about 68% from July 2019 to July 2021, and Hertz says each car lost about $300 a month in value in 2025 (BLS, Hertz FY2025 results, Florida Statutes). News and education, not financial advice. #Shorts #rentalcar #personalfinance",
+  "tags": [
+   "rental car prices",
+   "airport fees",
+   "car rental",
+   "travel costs",
+   "personal finance"
+  ]
+ }
+}
