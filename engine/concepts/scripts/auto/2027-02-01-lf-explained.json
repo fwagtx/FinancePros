@@ -1,0 +1,1560 @@
+{
+ "id": "2027-02-01-lf-explained",
+ "format": "landscape",
+ "series": "ticker",
+ "header": "EXPLAINED",
+ "cover": {
+  "title": "Beats Stocks?",
+  "prop": "chart-up",
+  "value": "$161T"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "The world's biggest securities market isn't the stock market.",
+   "say": "The world's biggest securities market isn't the stock market.",
+   "scene": {
+    "t": "hook",
+    "title": "Bigger than [stocks]",
+    "prop": "chart-up",
+    "value": "$160.7T",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It's bonds: $160.7 trillion worldwide in 2025, versus $157.8 trillion in stocks.",
+   "say": "It's bonds. About one hundred sixty-one trillion dollars worldwide in twenty twenty-five, versus about one hundred fifty-eight trillion in stocks.",
+   "scene": {
+    "t": "compare",
+    "title": "World 2025",
+    "left": {
+     "label": "Bonds",
+     "value": "$160.7T",
+     "tone": "up",
+     "sub": "SIFMA"
+    },
+    "right": {
+     "label": "Stocks",
+     "value": "$157.8T",
+     "tone": "neutral",
+     "sub": "SIFMA"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Bonds win, by about $2.9 trillion.",
+   "say": "Bonds win, by about two point nine trillion dollars.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "left",
+    "title": "World 2025",
+    "left": {
+     "label": "Bonds",
+     "value": "$160.7T",
+     "tone": "up",
+     "sub": "SIFMA"
+    },
+    "right": {
+     "label": "Stocks",
+     "value": "$157.8T",
+     "tone": "neutral",
+     "sub": "SIFMA"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And yet in SIFMA's count of US households' liquid financial assets in 2025, bonds were just 7.7%. Stocks were 57.2%.",
+   "say": "And yet in SIFMA's count of what US households held in liquid financial assets in twenty twenty-five, bonds were only about eight percent. Stocks were about fifty-seven percent.",
+   "scene": {
+    "t": "stat",
+    "label": "Household bonds",
+    "value": "7.7%",
+    "tone": "down",
+    "sub": "SIFMA, 2025"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So the biggest securities market in the world is a small slice of what households own, and barely understood.",
+   "say": "So the biggest securities market in the world is a small slice of what households own, and it's barely understood.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Biggest market,",
+     "least understood"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Even though it helps set the rate on your mortgage, your car loan and your savings.",
+   "say": "Even though it quietly helps set the rate on your mortgage, your car loan and your savings account.",
+   "scene": {
+    "t": "list",
+    "title": "Bonds touch",
+    "items": [
+     "Your mortgage",
+     "Your car loan",
+     "Your savings"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By the end, you'll know what a bond is, why its price moves, and how 'safe' bonds lost 13% in one year.",
+   "say": "By the end of this, you'll know what a bond is, why its price moves, and how safe bonds lost about thirteen percent in a single year.",
+   "scene": {
+    "t": "hook",
+    "title": "Safe? [-13%]",
+    "prop": "chart-down",
+    "value": "-13%",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 1: Bigger than stocks",
+   "say": "Chapter one. Bigger than stocks.",
+   "scene": {
+    "t": "chapter",
+    "n": 1,
+    "title": "Bigger than stocks"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Those world numbers come from SIFMA, the securities industry group, in its 2026 Fact Book, covering 2025.",
+   "say": "Those world numbers come from SIFMA, the securities industry group, in its twenty twenty-six Fact Book, which covers twenty twenty-five.",
+   "scene": {
+    "t": "stat",
+    "label": "Global bonds, 2025",
+    "value": "$160.7T",
+    "tone": "up",
+    "sub": "SIFMA Fact Book"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "SIFMA's previous edition showed a wider gap: in 2024, bonds were $145.1 trillion and stocks $126.7 trillion.",
+   "say": "SIFMA's previous edition showed a wider gap. In twenty twenty-four, bonds were about one hundred forty-five trillion dollars and stocks about one hundred twenty-seven trillion.",
+   "scene": {
+    "t": "compare",
+    "title": "World 2024",
+    "left": {
+     "label": "Bonds",
+     "value": "$145.1T",
+     "tone": "up",
+     "sub": "SIFMA"
+    },
+    "right": {
+     "label": "Stocks",
+     "value": "$126.7T",
+     "tone": "neutral",
+     "sub": "SIFMA"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Using SIFMA's newer, revised figures, stocks jumped 18.9% in 2025 and nearly caught up. Bonds still grew 10.6%.",
+   "say": "Using SIFMA's newer, revised figures, stocks jumped about nineteen percent in twenty twenty-five and nearly caught up. Bonds still grew about eleven percent.",
+   "scene": {
+    "t": "compare",
+    "title": "Growth",
+    "left": {
+     "label": "Bonds",
+     "value": "+10.6%",
+     "tone": "up",
+     "sub": "Outstanding"
+    },
+    "right": {
+     "label": "Stocks",
+     "value": "+18.9%",
+     "tone": "up",
+     "sub": "Market value"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's a twist: in the US alone, stocks are bigger. US bonds were $61.2 trillion, US stocks $68.9 trillion.",
+   "say": "Here's a twist. In the US alone, stocks are bigger. US bonds were about sixty-one trillion dollars, and US stocks about sixty-nine trillion.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "Stocks: $68.9T"
+     }
+    ],
+    "caption": "Bonds: $61.2T"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But the US is still the world's biggest bond market: 38.1% of the total, about twice the European Union's.",
+   "say": "But the US is still the world's biggest bond market by far, with about thirty-eight percent of the total, roughly twice the European Union's.",
+   "scene": {
+    "t": "stat",
+    "label": "US share of bonds",
+    "value": "38.1%",
+    "tone": "neutral",
+    "sub": "SIFMA, 2025"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And where bonds really dominate is new money raised. In 2025, US borrowers sold $11.5 trillion of long-term bonds.",
+   "say": "And where bonds really dominate is new money raised. In twenty twenty-five, US borrowers sold about eleven and a half trillion dollars of long-term bonds.",
+   "scene": {
+    "t": "compare",
+    "title": "Raised",
+    "left": {
+     "label": "Bonds",
+     "value": "$11.5T",
+     "tone": "up",
+     "sub": "US long-term"
+    },
+    "right": {
+     "label": "Stocks",
+     "value": "$233B",
+     "tone": "neutral",
+     "sub": "US, ex-SPACs"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "New US stock sales were about $233 billion. By our math, bonds raised about 49 times more.",
+   "say": "New US stock sales were only about two hundred thirty-three billion. By our math, bonds raised about forty-nine times more.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "left",
+    "title": "Raised",
+    "left": {
+     "label": "Bonds",
+     "value": "$11.5T",
+     "tone": "up",
+     "sub": "US long-term"
+    },
+    "right": {
+     "label": "Stocks",
+     "value": "$233B",
+     "tone": "neutral",
+     "sub": "US, ex-SPACs"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "When governments and companies need cash, they mostly borrow it. So what exactly are they selling?",
+   "say": "When governments and companies need cash, they mostly borrow it. So what exactly are they selling?",
+   "scene": {
+    "t": "hook",
+    "title": "Borrowed [money]",
+    "prop": "bag",
+    "label": "IOU",
+    "value": "49x",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 2: What a bond is",
+   "say": "Chapter two. What a bond actually is.",
+   "scene": {
+    "t": "chapter",
+    "n": 2,
+    "title": "What a bond is"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A bond is an IOU. You lend money, and the borrower promises to pay you interest and then pay you back.",
+   "say": "A bond is an IOU. You lend money, and the borrower promises to pay you interest along the way and then pay you back.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Bond = an IOU",
+     "Lend, get repaid"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Every bond has three numbers. First, face value: what you get back at the end, often $1,000.",
+   "say": "Every bond has three key numbers. First, face value, which is what you get back at the end, often one thousand dollars.",
+   "scene": {
+    "t": "list",
+    "title": "Bond basics",
+    "items": [
+     "Face value: $1,000",
+     "Coupon: 4% a year",
+     "Maturity: 10 years"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Second, the coupon: the interest rate. A 4% coupon on $1,000 pays $40 a year.",
+   "say": "Second, the coupon, which is the interest rate. A four percent coupon on a thousand-dollar bond pays forty dollars a year.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Bond basics",
+    "items": [
+     "Face value: $1,000",
+     "Coupon: 4% a year",
+     "Maturity: 10 years"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Third, maturity: the date the loan ends and your $1,000 comes back.",
+   "say": "Third, maturity, which is the date the loan ends and your thousand dollars comes back.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Bond basics",
+    "items": [
+     "Face value: $1,000",
+     "Coupon: 4% a year",
+     "Maturity: 10 years"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Hold that 10-year bond to the end, and if the borrower pays, you collect $400 in interest plus your $1,000.",
+   "say": "Hold that ten-year bond to the end, and if the borrower pays, you collect four hundred dollars in interest plus your thousand back.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "You lend",
+     "value": "$1,000"
+    },
+    "to": {
+     "label": "You get back",
+     "value": "$1,400"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The coupon on most bonds never changes. But bonds trade, and their prices change every day.",
+   "say": "The coupon on most bonds never changes. But bonds get bought and sold every day, and their prices move.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Coupon: fixed",
+     "Price: moves daily"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's where the fourth number comes in: yield, the return you actually get at the price you pay.",
+   "say": "That's where a fourth number comes in. Yield, which is the return you actually get at the price you pay.",
+   "scene": {
+    "t": "stat",
+    "label": "Yield",
+    "value": "Return",
+    "tone": "neutral",
+    "sub": "at today's price"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Buy that $1,000 bond for less than $1,000, and your yield is higher than the coupon. Pay more, and it's lower.",
+   "say": "Buy that bond for less than a thousand dollars, and your yield ends up higher than the coupon. Pay more, and it ends up lower.",
+   "scene": {
+    "t": "split",
+    "title": "Yield",
+    "left": {
+     "title": "Pay less",
+     "items": [
+      "Yield goes up",
+      "Above coupon"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Pay more",
+     "items": [
+      "Yield goes down",
+      "Below coupon"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Which leads to the rule that confuses almost everyone.",
+   "say": "Which leads to the one rule that confuses almost everyone.",
+   "scene": {
+    "t": "hook",
+    "title": "The [seesaw]",
+    "prop": "tag",
+    "value": "4% vs 5%",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 3: The seesaw",
+   "say": "Chapter three. The seesaw.",
+   "scene": {
+    "t": "chapter",
+    "n": 3,
+    "title": "The seesaw"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "When interest rates go up, existing bond prices go down. When rates go down, prices go up.",
+   "say": "When interest rates go up, existing bond prices go down. And when rates go down, those prices go up.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Rates up:",
+     "prices down"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's why, with real math. You own a 1-year bond: $1,000 face, 4% coupon.",
+   "say": "Here's why, with real math. Say you own a one-year bond with a thousand-dollar face value and a four percent coupon.",
+   "scene": {
+    "t": "stat",
+    "label": "1-year bond",
+    "value": "4%",
+    "tone": "neutral",
+    "sub": "$1,000 face"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In one year it pays you $1,040: your $1,000 back, plus $40 of interest.",
+   "say": "In one year, it pays you one thousand forty dollars. That's your thousand back, plus forty dollars of interest.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Today",
+     "value": "$1,000"
+    },
+    "to": {
+     "label": "In 1 year",
+     "value": "$1,040"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now rates rise, and brand-new 1-year bonds pay 5%. Nobody will pay you $1,000 for a 4% bond anymore.",
+   "say": "Now rates rise, and brand-new one-year bonds pay five percent. Nobody will pay you a full thousand dollars for your four percent bond anymore.",
+   "scene": {
+    "t": "compare",
+    "title": "Old vs new",
+    "left": {
+     "label": "Your bond",
+     "value": "4%",
+     "tone": "down",
+     "sub": "Old coupon"
+    },
+    "right": {
+     "label": "New bonds",
+     "value": "5%",
+     "tone": "up",
+     "sub": "Today's rate"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A buyer wants 5% too. So the price drops until $1,040 next year equals a 5% return.",
+   "say": "A buyer wants five percent too. So the price drops until that one thousand forty next year works out to a five percent return.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Price x 1.05",
+     "= $1,040"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The math: $1,040 divided by 1.05 is $990.48. That's the new price, our math.",
+   "say": "The math is one thousand forty divided by one point oh five, which is about nine hundred ninety dollars and forty-eight cents. That's the new price, by our math.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Old price",
+     "value": "$1,000"
+    },
+    "to": {
+     "label": "New price",
+     "value": "$990.48"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So on paper, you're down $9.52, just because rates moved.",
+   "say": "So on paper, you're down about nine dollars and fifty cents, just because rates moved.",
+   "scene": {
+    "t": "stat",
+    "label": "Paper loss",
+    "value": "-$9.52",
+    "tone": "down",
+    "sub": "Our math"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Flip it. If new bonds pay only 3%, your 4% bond is the better deal.",
+   "say": "Now flip it. If new bonds pay only three percent, suddenly your four percent bond is the better deal.",
+   "scene": {
+    "t": "compare",
+    "title": "Old vs new",
+    "left": {
+     "label": "Your bond",
+     "value": "4%",
+     "tone": "up",
+     "sub": "Old coupon"
+    },
+    "right": {
+     "label": "New bonds",
+     "value": "3%",
+     "tone": "down",
+     "sub": "Today's rate"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "$1,040 divided by 1.03 is about $1,009.71. Your bond is now worth more than you paid.",
+   "say": "One thousand forty divided by one point oh three is about one thousand nine dollars and seventy-one cents. Your bond is now worth more than you paid.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Old price",
+     "value": "$1,000"
+    },
+    "to": {
+     "label": "New price",
+     "value": "$1,009.71"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the seesaw. The coupon is locked, so the price does all the adjusting.",
+   "say": "That's the whole seesaw. The coupon is locked in, so the price has to do all the adjusting.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Coupon locked,",
+     "price adjusts"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And the longer the bond, the bigger the swing. A 10-year 4% bond falls to $922.78 if rates hit 5%.",
+   "say": "And the longer the bond, the bigger the swing. A ten-year four percent bond falls to about nine hundred twenty-three dollars if rates hit five percent.",
+   "scene": {
+    "t": "stat",
+    "label": "10-yr, rates 4%>5%",
+    "value": "$922.78",
+    "tone": "down",
+    "sub": "Our math, -7.7%"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "If rates drop to 3%, that same bond rises to about $1,085.30.",
+   "say": "And if rates drop to three percent instead, that same bond rises to about one thousand eighty-five dollars.",
+   "scene": {
+    "t": "compare",
+    "title": "10-yr bond",
+    "left": {
+     "label": "Rates 5%",
+     "value": "$923",
+     "tone": "down",
+     "sub": "-7.7%"
+    },
+    "right": {
+     "label": "Rates 3%",
+     "value": "$1,085",
+     "tone": "up",
+     "sub": "+8.5%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Important: if you hold to maturity and the borrower pays, you still get your full $1,000. The price swings matter if you sell.",
+   "say": "Here's the important part. If you hold to maturity and the borrower pays, you still get your full thousand dollars back. The price swings matter if you sell early.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Hold to the end:",
+     "$1,000 comes back"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So the real question is: will the borrower actually pay? That depends on who you lend to.",
+   "say": "So the real question becomes, will the borrower actually pay? And that depends on who you're lending to.",
+   "scene": {
+    "t": "hook",
+    "title": "Who [borrows]?",
+    "prop": "bag",
+    "value": "?",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 4: Who borrows",
+   "say": "Chapter four. Who's borrowing.",
+   "scene": {
+    "t": "chapter",
+    "n": 4,
+    "title": "Who borrows"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The giant is the US government. Treasuries outstanding hit $31.1 trillion in mid-2026, per SIFMA.",
+   "say": "The giant is the US government. Treasury debt outstanding hit about thirty-one trillion dollars in mid twenty twenty-six, according to SIFMA.",
+   "scene": {
+    "t": "building",
+    "kind": "fed",
+    "name": "US TREASURY",
+    "label": "$31.1T",
+    "caption": "Treasuries, 2Q26"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Treasuries come in three lengths: bills up to a year, notes 2 to 10 years, and bonds 20 or 30 years.",
+   "say": "Treasuries come in three lengths. Bills last up to a year, notes last two to ten years, and bonds last twenty or thirty years.",
+   "scene": {
+    "t": "list",
+    "title": "Treasuries",
+    "items": [
+     "Bills: up to 1 yr",
+     "Notes: 2-10 yrs",
+     "Bonds: 20-30 yrs"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "They're backed by the full faith and credit of the US, which is why they're treated as the lowest-default-risk benchmark.",
+   "say": "They're backed by the full faith and credit of the United States, which is why markets treat them as the benchmark for low default risk.",
+   "scene": {
+    "t": "stat",
+    "label": "Backed by",
+    "value": "The US",
+    "tone": "up",
+    "sub": "Full faith, credit"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Next: companies. US corporate bonds outstanding were $12.1 trillion in mid-2026.",
+   "say": "Next up, companies. US corporate bonds outstanding were about twelve trillion dollars in mid twenty twenty-six.",
+   "scene": {
+    "t": "building",
+    "kind": "store",
+    "name": "CORPORATE BONDS",
+    "label": "$12.1T",
+    "caption": "Corporates, 2Q26"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Companies can go broke, so they usually have to pay more interest than the government.",
+   "say": "Companies can go broke, so they usually have to pay more interest than the government does to borrow the same money.",
+   "scene": {
+    "t": "compare",
+    "title": "Who pays?",
+    "left": {
+     "label": "Treasury",
+     "value": "Lower",
+     "tone": "neutral",
+     "sub": "Less risk"
+    },
+    "right": {
+     "label": "Company",
+     "value": "Higher",
+     "tone": "up",
+     "sub": "More risk"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That extra interest has a name: the credit spread.",
+   "say": "That extra interest has a name. It's called the credit spread.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Extra interest =",
+     "credit spread"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then cities and states. Municipal bonds were about $4.3 trillion in mid-2025, and they build roads, schools and sewers.",
+   "say": "Then there are cities and states. Municipal bonds were about four point three trillion dollars in mid twenty twenty-five, and they pay for roads, schools and sewers.",
+   "scene": {
+    "t": "stat",
+    "label": "Municipal bonds",
+    "value": "$4.3T",
+    "tone": "neutral",
+    "sub": "SIFMA, 2Q25"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The perk of munis: their interest is generally exempt from federal income tax, and often state tax if you live there.",
+   "say": "The perk of munis is that their interest is generally exempt from federal income tax, and often from state tax too if you live in that state.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Munis: often",
+     "federal tax-free"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So how do you judge a borrower? Credit ratings, from agencies like S&P, Moody's and Fitch.",
+   "say": "So how do you judge whether a borrower will pay? With credit ratings, from agencies like S and P, Moody's and Fitch.",
+   "scene": {
+    "t": "list",
+    "title": "Rating ladder",
+    "items": [
+     "AAA: top quality",
+     "BBB-: the line",
+     "BB and below: junk"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "BBB-minus or higher at S&P and Fitch, or Baa3 at Moody's, counts as investment grade.",
+   "say": "Anything rated triple B minus or higher at S and P and Fitch, or B A A three at Moody's, counts as investment grade.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Rating ladder",
+    "items": [
+     "AAA: top quality",
+     "BBB-: the line",
+     "BB and below: junk"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Below that line is high-yield, nicknamed junk. Riskier borrowers have to pay more to get anyone to lend.",
+   "say": "Below that line is high-yield, nicknamed junk. Riskier borrowers have to pay higher interest to get anyone to lend to them at all.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Rating ladder",
+    "items": [
+     "AAA: top quality",
+     "BBB-: the line",
+     "BB and below: junk"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the trade-off in one picture: more yield usually means more risk.",
+   "say": "That's the whole trade-off in one picture. More yield usually means more risk.",
+   "scene": {
+    "t": "split",
+    "title": "Trade-off",
+    "left": {
+     "title": "Investment",
+     "items": [
+      "Lower yield",
+      "Lower default risk"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Junk",
+     "items": [
+      "Higher yield",
+      "Higher default risk"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But default isn't the only risk. In 2022, even the safest bonds got hit hard.",
+   "say": "But default isn't the only risk. In twenty twenty-two, even the safest bonds on the planet got hit hard.",
+   "scene": {
+    "t": "hook",
+    "title": "Even [safe] ones",
+    "prop": "fire",
+    "value": "2022",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 5: Duration and 2022",
+   "say": "Chapter five. Duration, and the crash of twenty twenty-two.",
+   "scene": {
+    "t": "chapter",
+    "n": 5,
+    "title": "Duration and 2022"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Duration is a measure of how sensitive a bond's price is to rate changes, in years.",
+   "say": "Duration is a measure of how sensitive a bond's price is to changes in interest rates, and it's measured in years.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Duration =",
+     "rate sensitivity"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Rule of thumb: price change is about minus duration times the change in yield.",
+   "say": "Here's the rule of thumb. The price change is roughly minus the duration, times the change in yield.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Price change ~",
+     "-duration x yield"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our 10-year 4% bond has a duration of about 8. So a 1-point rate rise means roughly an 8% drop.",
+   "say": "Our ten-year four percent bond has a duration of about eight. So a one-point rise in rates means roughly an eight percent drop.",
+   "scene": {
+    "t": "stat",
+    "label": "Duration ~8",
+    "value": "~-8%",
+    "tone": "down",
+    "sub": "Per +1pt, our math"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The exact answer was 7.7%, so the shortcut is close. Now compare lengths: a 2-year 4% bond drops only about 1.9%.",
+   "say": "The exact answer was about seven point seven percent, so the shortcut lands close. Now compare lengths. A two-year four percent bond drops only about one point nine percent.",
+   "scene": {
+    "t": "list",
+    "title": "+1 pt rise",
+    "items": [
+     "2-year: -1.9%",
+     "10-year: -7.7%",
+     "30-year: -15.4%"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A 10-year bond drops about 7.7%.",
+   "say": "A ten-year bond drops about seven point seven percent.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "+1 pt rise",
+    "items": [
+     "2-year: -1.9%",
+     "10-year: -7.7%",
+     "30-year: -15.4%"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And a 30-year bond drops about 15.4%, to $846.28. Our math, all three.",
+   "say": "And a thirty-year bond drops about fifteen point four percent, to roughly eight hundred forty-six dollars. That's our math for all three.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "+1 pt rise",
+    "items": [
+     "2-year: -1.9%",
+     "10-year: -7.7%",
+     "30-year: -15.4%"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now look at actual rates. This is the average 10-year Treasury yield each year, from Federal Reserve data on FRED.",
+   "say": "Now look at actual rates. This is the average ten-year Treasury yield each year, from Federal Reserve data published on FRED.",
+   "scene": {
+    "t": "chart",
+    "title": "10-yr yield, avg",
+    "points": [
+     [
+      2019,
+      2.14
+     ],
+     [
+      2020,
+      0.89
+     ],
+     [
+      2021,
+      1.45
+     ],
+     [
+      2022,
+      2.95
+     ],
+     [
+      2023,
+      3.96
+     ],
+     [
+      2024,
+      4.21
+     ],
+     [
+      2025,
+      4.29
+     ]
+    ],
+    "suffix": "%",
+    "end": "4.29%",
+    "color": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In 2020 it averaged just 0.89%, the lowest on this chart. Bonds bought then locked in tiny coupons.",
+   "say": "In twenty twenty it averaged just zero point eight nine percent, the lowest on this chart. Bonds bought back then locked in tiny coupons.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "10-yr yield, avg",
+    "points": [
+     [
+      2019,
+      2.14
+     ],
+     [
+      2020,
+      0.89
+     ],
+     [
+      2021,
+      1.45
+     ],
+     [
+      2022,
+      2.95
+     ],
+     [
+      2023,
+      3.96
+     ],
+     [
+      2024,
+      4.21
+     ],
+     [
+      2025,
+      4.29
+     ]
+    ],
+    "suffix": "%",
+    "end": "4.29%",
+    "color": "up",
+    "note": {
+     "x": 2020,
+     "text": "0.89%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then inflation hit. By the end of 2022, the 10-year yield was 3.88%, up from 1.52% a year earlier.",
+   "say": "Then inflation hit. By the end of twenty twenty-two, the ten-year yield was about three point nine percent, up from about one and a half percent a year earlier.",
+   "scene": {
+    "t": "compare",
+    "title": "10-yr rate",
+    "left": {
+     "label": "End 2021",
+     "value": "1.52%",
+     "tone": "neutral",
+     "sub": "Year-end"
+    },
+    "right": {
+     "label": "End 2022",
+     "value": "3.88%",
+     "tone": "up",
+     "sub": "Year-end"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Reuters called it the 10-year yield's biggest annual gain in decades.",
+   "say": "Reuters called it the ten-year yield's biggest annual gain in decades.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "right",
+    "title": "10-yr rate",
+    "left": {
+     "label": "End 2021",
+     "value": "1.52%",
+     "tone": "neutral",
+     "sub": "Year-end"
+    },
+    "right": {
+     "label": "End 2022",
+     "value": "3.88%",
+     "tone": "up",
+     "sub": "Year-end"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The seesaw did the rest. The Bloomberg US Aggregate Bond Index lost 13.01% in 2022, its worst year since it began in 1976.",
+   "say": "And the seesaw did the rest. The Bloomberg US Aggregate Bond Index lost about thirteen percent in twenty twenty-two, its worst year since it began in nineteen seventy-six.",
+   "scene": {
+    "t": "stat",
+    "label": "US bond index 2022",
+    "value": "-13.01%",
+    "tone": "down",
+    "sub": "Bloomberg US Agg"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Its previous worst calendar year was 1994, at about -2.9%. 2022 was more than four times worse.",
+   "say": "Its previous worst calendar year was nineteen ninety-four, at about minus three percent. So twenty twenty-two was more than four times worse.",
+   "scene": {
+    "t": "compare",
+    "title": "Worst year",
+    "left": {
+     "label": "1994",
+     "value": "-2.9%",
+     "tone": "down",
+     "sub": "Old record"
+    },
+    "right": {
+     "label": "2022",
+     "value": "-13.0%",
+     "tone": "down",
+     "sub": "New record"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A timeline of that crash: rates near record lows, inflation surging, the Fed hiking from March 2022, and bond prices sliding.",
+   "say": "Here's that crash as a timeline. Rates near record lows, then inflation surging, then the Fed hiking from March twenty twenty-two, then bond prices sliding all year.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "2020",
+      "10-yr avg 0.89%"
+     ],
+     [
+      "2021",
+      "Inflation starts rising"
+     ],
+     [
+      "Mar 2022",
+      "Fed starts raising rates"
+     ],
+     [
+      "End 2022",
+      "Bond index -13.01%"
+     ]
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The lesson: 'safe' means low default risk, not no price risk.",
+   "say": "So here's the lesson. Safe means low default risk. It does not mean no price risk.",
+   "scene": {
+    "t": "split",
+    "title": "Safe means",
+    "left": {
+     "title": "Low risk",
+     "items": [
+      "Not getting paid"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Still risk",
+     "items": [
+      "Price drops",
+      "Inflation"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "There was a flip side: new buyers got much higher yields. Which brings us to inflation.",
+   "say": "There was a flip side, though. New buyers got much higher yields afterward. Which brings us to inflation.",
+   "scene": {
+    "t": "hook",
+    "title": "The [flip] side",
+    "prop": "chart-up",
+    "value": "Income",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 6: Inflation and the long view",
+   "say": "Chapter six. Inflation, and the long view.",
+   "scene": {
+    "t": "chapter",
+    "n": 6,
+    "title": "Inflation, long view"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Inflation is a bond's quiet enemy. A fixed $40 a year buys less every time prices rise.",
+   "say": "Inflation is a bond's quiet enemy. A fixed forty dollars a year buys a little less every time prices go up.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Coupon, year 1",
+     "value": "$40"
+    },
+    "to": {
+     "label": "Buys less later",
+     "value": "$40"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So the Treasury sells bonds that adjust for inflation. The first: I bonds, sold to individuals.",
+   "say": "So the Treasury sells bonds that adjust for inflation. The first kind is I bonds, sold directly to individuals.",
+   "scene": {
+    "t": "building",
+    "kind": "fed",
+    "name": "US TREASURY",
+    "label": "I bonds",
+    "caption": "Inflation-linked"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "I bonds bought from November 2026 through April 2027 start at 5.51%: a 1.40% fixed rate plus an inflation part.",
+   "say": "I bonds bought from November twenty twenty-six through April twenty twenty-seven start at five point five one percent. That's a one point four percent fixed rate, plus an inflation part.",
+   "scene": {
+    "t": "stat",
+    "label": "I bond rate",
+    "value": "5.51%",
+    "tone": "up",
+    "sub": "Nov 2026-Apr 2027"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That 1.40% fixed rate is the highest since November 2006. The inflation part resets every six months.",
+   "say": "That one point four percent fixed rate is the highest since November two thousand six. And the inflation part resets every six months.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Fixed: 1.40%",
+     "+ inflation part"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The limit is $10,000 per person per calendar year in electronic I bonds.",
+   "say": "There's a limit, though. It's ten thousand dollars per person, per calendar year, in electronic I bonds.",
+   "scene": {
+    "t": "stat",
+    "label": "Yearly I bond cap",
+    "value": "$10,000",
+    "tone": "neutral",
+    "sub": "TreasuryDirect"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The second kind: TIPS, Treasury bonds whose principal rises and falls with the consumer price index.",
+   "say": "The second kind is TIPS, which are Treasury securities whose principal rises and falls with the consumer price index.",
+   "scene": {
+    "t": "split",
+    "title": "Inflation",
+    "left": {
+     "title": "I bonds",
+     "items": [
+      "Bought direct",
+      "$10K yearly cap"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "TIPS",
+     "items": [
+      "Principal tracks CPI",
+      "Trade daily"
+     ],
+     "tone": "up"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The coupon is paid on that adjusted principal, so the interest grows with inflation too.",
+   "say": "And the coupon is paid on that adjusted principal, so the interest grows along with inflation too.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Coupon x",
+     "adjusted principal"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now the long view. Here's the average 10-year yield every five years since 1980.",
+   "say": "Now for the long view. Here's the average ten-year Treasury yield every five years, all the way back to nineteen eighty.",
+   "scene": {
+    "t": "chart",
+    "title": "10-yr yield, 1980-",
+    "points": [
+     [
+      1980,
+      11.43
+     ],
+     [
+      1985,
+      10.62
+     ],
+     [
+      1990,
+      8.55
+     ],
+     [
+      1995,
+      6.57
+     ],
+     [
+      2000,
+      6.03
+     ],
+     [
+      2005,
+      4.29
+     ],
+     [
+      2010,
+      3.22
+     ],
+     [
+      2015,
+      2.14
+     ],
+     [
+      2020,
+      0.89
+     ],
+     [
+      2025,
+      4.29
+     ]
+    ],
+    "suffix": "%",
+    "end": "4.29%",
+    "color": "down"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In 1980 it averaged 11.43%. Rates mostly fell for 40 years, which pushed bond prices up for decades.",
+   "say": "In nineteen eighty it averaged about eleven and a half percent. Rates then mostly fell for forty years, which pushed bond prices up for decades.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "10-yr yield, 1980-",
+    "points": [
+     [
+      1980,
+      11.43
+     ],
+     [
+      1985,
+      10.62
+     ],
+     [
+      1990,
+      8.55
+     ],
+     [
+      1995,
+      6.57
+     ],
+     [
+      2000,
+      6.03
+     ],
+     [
+      2005,
+      4.29
+     ],
+     [
+      2010,
+      3.22
+     ],
+     [
+      2015,
+      2.14
+     ],
+     [
+      2020,
+      0.89
+     ],
+     [
+      2025,
+      4.29
+     ]
+    ],
+    "suffix": "%",
+    "end": "4.29%",
+    "color": "down",
+    "note": {
+     "x": 1980,
+     "text": "11.43%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That long tailwind is a big reason bonds felt so calm, until 2022 reversed it.",
+   "say": "That long tailwind is a big reason bonds felt so calm for so long, until twenty twenty-two reversed it.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "40-year tailwind,",
+     "then 2022"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For a dated reference point: on December 2, 2026, the 10-year Treasury yield was 5.07%, per the Treasury.",
+   "say": "For a dated reference point, on December second, twenty twenty-six, the ten-year Treasury yield was about five point one percent, according to the Treasury.",
+   "scene": {
+    "t": "stat",
+    "label": "10-yr, Dec 2 2026",
+    "value": "5.07%",
+    "tone": "neutral",
+    "sub": "US Treasury"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's a snapshot, not a forecast. Nobody knows where yields go next, and we won't guess.",
+   "say": "That's a snapshot, not a forecast. Nobody knows where yields go next, and we're not going to guess.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Snapshot,",
+     "not a forecast"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "What we can say: a higher starting yield means more income, and still the same seesaw.",
+   "say": "What we can say is this. A higher starting yield means more income, and still the exact same seesaw.",
+   "scene": {
+    "t": "split",
+    "title": "Higher",
+    "left": {
+     "title": "Upside",
+     "items": [
+      "More income"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Same",
+     "items": [
+      "Price seesaw",
+      "Inflation risk"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 7: Recap",
+   "say": "Chapter seven. The recap.",
+   "scene": {
+    "t": "chapter",
+    "n": 7,
+    "title": "Recap"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "One: bonds are the world's biggest securities market, $160.7 trillion in 2025.",
+   "say": "One. Bonds are the biggest securities market in the world, about one hundred sixty-one trillion dollars in twenty twenty-five.",
+   "scene": {
+    "t": "list",
+    "title": "Recap",
+    "items": [
+     "Bigger than stocks",
+     "A bond is an IOU",
+     "Rates up, prices down",
+     "Safe isn't riskless"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Two: a bond is an IOU with a face value, a coupon and a maturity date.",
+   "say": "Two. A bond is an IOU with a face value, a coupon and a maturity date.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Recap",
+    "items": [
+     "Bigger than stocks",
+     "A bond is an IOU",
+     "Rates up, prices down",
+     "Safe isn't riskless"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Three: when rates rise, prices fall, and longer bonds fall more.",
+   "say": "Three. When rates rise, prices fall, and longer bonds fall the most.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Recap",
+    "items": [
+     "Bigger than stocks",
+     "A bond is an IOU",
+     "Rates up, prices down",
+     "Safe isn't riskless"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Four: safe means low default risk, not no price risk. Just ask 2022's -13%.",
+   "say": "And four. Safe means low default risk, not no price risk. Just ask twenty twenty-two, with its loss of about thirteen percent.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Recap",
+    "items": [
+     "Bigger than stocks",
+     "A bond is an IOU",
+     "Rates up, prices down",
+     "Safe isn't riskless"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Next time you see a mortgage rate or a savings rate move, you'll know the bond market had a hand in it.",
+   "say": "So the next time you see a mortgage rate or a savings rate move, you'll know the bond market had a hand in it.",
+   "scene": {
+    "t": "hook",
+    "title": "Now you [know]",
+    "prop": "house",
+    "value": "$160.7T",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "Bonds, explained: the $160 trillion market that's bigger than the stock market",
+  "ig": "Bonds are a $160.7 trillion market, bigger than stocks worldwide. Here's how they actually work.",
+  "tiktok": "The world's biggest securities market isn't the stock market. It's bonds.",
+  "yt_desc": "Worldwide, bonds were a $160.7 trillion market in 2025, slightly bigger than the $157.8 trillion stock market, yet bonds made up just 7.7% of US households' liquid financial assets. This video explains what a bond is (face value, coupon, maturity, yield), why bond prices fall when rates rise with exact worked math, the difference between Treasuries, corporate bonds and munis, and how credit ratings work. We cover duration, the 2022 bond crash when the Bloomberg US Aggregate index lost 13.01%, I bonds and TIPS, and chart the 10-year Treasury yield from 1980 to 2025.\n\nCHAPTERS\n\nSources: SIFMA 2026 Capital Markets Fact Book (2025 data, Aug 2026) and 2025 Fact Book (2024 data); SIFMA Research Quarterly: Fixed Income Outstanding, 2Q26 (Sep 2026) and 2Q25; Federal Reserve H.15 via FRED, 10-year Treasury annual averages (Jan 2026); US Treasury daily par yield curve (Dec 2, 2026; year-end 2021 and 2022 levels); Financial Planning and Yahoo Finance on the Bloomberg US Aggregate Index (Jan 2023); Reuters (Dec 30, 2022); TreasuryDirect and Tipswatch on I bond rates (Oct 2026); Fidelity and Britannica on credit ratings. Bond price examples are our math.\n\nNews and education, not financial advice.\n\n#bonds #investing #personalfinance",
+  "tags": [
+   "bonds",
+   "bond market",
+   "Treasuries",
+   "bond yields",
+   "interest rates",
+   "duration",
+   "I bonds",
+   "TIPS",
+   "personal finance"
+  ]
+ }
+}
