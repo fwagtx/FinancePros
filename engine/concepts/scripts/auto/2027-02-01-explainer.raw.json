@@ -1,0 +1,221 @@
+{
+ "series": "acorn",
+ "header": "Acorn Economics\nInverted yield curve",
+ "cover": {
+  "title": "Backwards Acorns",
+  "prop": "acorns",
+  "label": "2y > 10y",
+  "value": "2y>10y"
+ },
+ "lines": [
+  {
+   "who": "nutty",
+   "text": "Squirrel's 2-year loan paid more than the 10-year. Backwards.",
+   "say": "Squirrel's two-year loan paid more than the ten-year. Backwards.",
+   "scene": {
+    "t": "hook",
+    "title": "Backwards [acorns]",
+    "prop": "acorns",
+    "label": "LOAN",
+    "value": "2y > 10y",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "That's an inverted yield curve: short-term rates above long-term ones.",
+   "say": "That's an inverted yield curve: short-term rates above long-term ones.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Inverted curve:",
+     "short > long"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "On July 3, 2023, 2-year loans paid 4.94 acorns per 100. 10-year loans? 3.86.",
+   "say": "In July twenty twenty-three, two-year loans paid about five acorns per hundred. Ten-year loans? About four.",
+   "scene": {
+    "t": "compare",
+    "title": "100 acorns",
+    "left": {
+     "label": "2-year",
+     "value": "4.94%",
+     "tone": "up",
+     "sub": "Jul 3, 2023"
+    },
+    "right": {
+     "label": "10-year",
+     "value": "3.86%",
+     "tone": "down",
+     "sub": "Jul 3, 2023"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "So the short loan won by 1.08 points.",
+   "say": "So the short loan won by about one point.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "title": "100 acorns",
+    "left": {
+     "label": "2-year",
+     "value": "4.94%",
+     "tone": "up",
+     "sub": "Jul 3, 2023"
+    },
+    "right": {
+     "label": "10-year",
+     "value": "3.86%",
+     "tone": "down",
+     "sub": "Jul 3, 2023"
+    },
+    "winner": "left",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Lenders expected rates to fall, so they locked in long loans.",
+   "say": "Lenders expected rates to fall, so they locked in long loans.",
+   "scene": {
+    "t": "squirrel",
+    "kind": "think",
+    "caption": "Rates fall later?",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "FRED data: the 10-year minus 2-year gap averaged 1.18 points in 2021, then -0.62 in 2023.",
+   "say": "FRED data: the ten-year minus two-year gap averaged about one point two in twenty twenty-one, then minus point six in twenty twenty-three.",
+   "scene": {
+    "t": "chart",
+    "title": "10y minus 2y, avg",
+    "points": [
+     [
+      2019,
+      0.17
+     ],
+     [
+      2020,
+      0.5
+     ],
+     [
+      2021,
+      1.18
+     ],
+     [
+      2022,
+      -0.04
+     ],
+     [
+      2023,
+      -0.62
+     ],
+     [
+      2024,
+      -0.16
+     ],
+     [
+      2025,
+      0.48
+     ]
+    ],
+    "suffix": "",
+    "end": "0.48",
+    "color": "up",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "It stayed inverted from July 2022 to September 2024, a record.",
+   "say": "It stayed inverted from July twenty twenty-two to September twenty twenty-four, a record.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "Jul 2022",
+      "what": "Curve inverts"
+     },
+     {
+      "when": "Jul 2023",
+      "what": "Deepest point"
+     },
+     {
+      "when": "Sep 2024",
+      "what": "Curve flips back"
+     }
+    ],
+    "reveal": 3,
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "The San Francisco Fed found inversions before all 9 recessions from 1955 to 2018.",
+   "say": "The San Francisco Fed found inversions before all nine recessions from nineteen fifty-five to twenty eighteen.",
+   "scene": {
+    "t": "stat",
+    "label": "Recessions flagged",
+    "value": "9 of 9",
+    "tone": "neutral",
+    "sub": "SF Fed, 1955-2018",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "But as of December 2026, no official recession followed the 2022 inversion.",
+   "say": "But as of December twenty twenty-six, no official recession followed the twenty twenty-two inversion.",
+   "scene": {
+    "t": "squirrel",
+    "kind": "wait",
+    "caption": "None followed",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "On December 2, 2026, it sat at about +0.21.",
+   "say": "On December second, twenty twenty-six, it sat at about plus point two.",
+   "scene": {
+    "t": "stat",
+    "label": "10y minus 2y",
+    "value": "+0.21",
+    "tone": "up",
+    "sub": "FRED, Dec 2, 2026",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Short over long = inverted"
+   }
+  }
+ ],
+ "post": {
+  "title": "Inverted yield curve explained with acorns",
+  "ig": "Squirrel's 2-year loan paid more than the 10-year. Backwards.\nThat's an inverted yield curve: short-term Treasury yields above long-term ones. On July 3, 2023, the 2-year yielded 4.94% and the 10-year 3.86%, a gap of -1.08 points.\nThe 10-year minus 2-year spread stayed inverted from July 2022 to September 2024, about 26 months, the longest on record.\nThe SF Fed found inversions came before all 9 US recessions from 1955 to 2018. As of December 2026, no NBER-dated recession has followed the 2022-24 inversion. On Dec 2, 2026 the spread was +0.21.\nSources: FRED (St. Louis Fed) T10Y2Y, DGS2, DGS10; SF Fed Economic Letter 2018-07; NBER; DWS.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#yieldcurve #bonds #acorneconomics #personalfinance #financeprostv",
+  "tiktok": "Why a 2-year loan paid more than a 10-year, explained with acorns. Not financial advice. #moneytok #personalfinance #yieldcurve #bonds #financeprostv",
+  "yt_desc": "An inverted yield curve means short-term Treasury yields are above long-term ones: on July 3, 2023 the 2-year paid 4.94% and the 10-year 3.86% (FRED). The 10-year minus 2-year spread stayed inverted from July 2022 to September 2024, about 26 months, the longest on record, and as of December 2026 no NBER-dated recession has followed it, though the SF Fed found inversions preceded all 9 recessions from 1955 to 2018. Sources: FRED, San Francisco Fed, NBER. News and education, not financial advice. #Shorts #yieldcurve #bonds",
+  "tags": [
+   "inverted yield curve",
+   "yield curve explained",
+   "acorn economics",
+   "treasury yields",
+   "recession indicator"
+  ]
+ }
+}
