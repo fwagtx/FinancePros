@@ -1,0 +1,215 @@
+{
+ "series": "ticker",
+ "header": "Surprise ER bills?\nThe myth vs the law",
+ "cover": {
+  "title": "Surprise ER Bill",
+  "prop": "bill",
+  "label": "ER bill",
+  "value": "MYTH"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Myth: you're stuck paying surprise out-of-network ER bills.",
+   "say": "Myth: you're stuck paying surprise out-of-network E R bills.",
+   "scene": {
+    "t": "hook",
+    "title": "Surprise [ER] Bill",
+    "prop": "bill",
+    "label": "$2,250",
+    "value": "MYTH?",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Since 2022, the federal No Surprises Act bans most surprise bills for emergency care.",
+   "say": "Since twenty twenty-two, the federal No Surprises Act bans most surprise bills for emergency care.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "No Surprises Act",
+     "since 2022"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: an out-of-network ER doctor bills $3,000. Your plan allows $1,000. Your copay is $250.",
+   "say": "Our math: an out-of-network E R doctor bills three thousand dollars. Your plan allows one thousand. Your copay is two hundred fifty.",
+   "scene": {
+    "t": "compare",
+    "title": "ER bill",
+    "left": {
+     "label": "Before",
+     "value": "$2,250",
+     "tone": "down",
+     "sub": "copay + gap"
+    },
+    "right": {
+     "label": "Now",
+     "value": "$250",
+     "tone": "up",
+     "sub": "in-network"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Before, they could bill the $2,000 gap too. Now? Just $250.",
+   "say": "Before, they could bill the two-thousand-dollar gap too. Now? Just two hundred fifty.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "title": "ER bill",
+    "left": {
+     "label": "Before",
+     "value": "$2,250",
+     "tone": "down",
+     "sub": "copay + gap"
+    },
+    "right": {
+     "label": "Now",
+     "value": "$250",
+     "tone": "up",
+     "sub": "in-network"
+    },
+    "winner": "right",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It also covers anesthesiologists at in-network hospitals and air ambulances, but not ground ambulances.",
+   "say": "It also covers anesthesiologists at in-network hospitals and air ambulances, but not ground ambulances.",
+   "scene": {
+    "t": "list",
+    "title": "The law covers",
+    "items": [
+     "Most ER care",
+     "Anesthesia, in-network site",
+     "Air ambulance",
+     "Not ground ambulance"
+    ],
+    "reveal": 4,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now providers and insurers fight it out: about 2.56 million federal payment disputes in 2025.",
+   "say": "Now providers and insurers fight it out: about two point six million federal payment disputes in twenty twenty-five.",
+   "scene": {
+    "t": "chart",
+    "title": "Federal IDR disputes",
+    "points": [
+     [
+      2022,
+      0.2
+     ],
+     [
+      2023,
+      0.68
+     ],
+     [
+      2024,
+      1.46
+     ],
+     [
+      2025,
+      2.56
+     ]
+    ],
+    "suffix": "M",
+    "end": "2.56M",
+    "color": "up",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And you're not stuck in the middle.",
+   "say": "And you're not stuck in the middle.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "Federal IDR disputes",
+    "points": [
+     [
+      2022,
+      0.2
+     ],
+     [
+      2023,
+      0.68
+     ],
+     [
+      2024,
+      1.46
+     ],
+     [
+      2025,
+      2.56
+     ]
+    ],
+    "suffix": "M",
+    "end": "2.56M",
+    "color": "up",
+    "chart_note": {
+     "x": 2025,
+     "text": "2.56M"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Uninsured? A bill $400 or more over your good faith estimate can be disputed.",
+   "say": "Uninsured? A bill four hundred dollars or more over your good faith estimate can be disputed.",
+   "scene": {
+    "t": "stat",
+    "label": "Over your estimate",
+    "value": "$400+",
+    "tone": "neutral",
+    "sub": "uninsured/self-pay",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Still got one? Call the No Surprises Help Desk: 1-800-985-3059.",
+   "say": "Still got one? Call the No Surprises Help Desk: one eight hundred, nine eight five, three oh five nine.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "No Surprises Help",
+     "1-800-985-3059"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "Myth: you're stuck paying surprise out-of-network ER bills",
+  "ig": "Myth: you're stuck paying surprise out-of-network ER bills.\nSince Jan 1, 2022, the federal No Surprises Act bans most surprise bills for emergency care: you owe only in-network cost-sharing.\nOur math: a $3,000 out-of-network ER bill, $1,000 allowed, $250 copay. Before: up to $2,250. Now: $250.\nIt also covers out-of-network anesthesiologists at in-network facilities and air ambulances, not ground ambulances. Uninsured? A bill $400+ over your good faith estimate can be disputed. Help Desk: 1-800-985-3059.\nProviders and insurers started about 2.56 million federal payment disputes in 2025 (CMS).\nSources: CMS No Surprises Act consumer guides, CMS federal IDR reports, CRS.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#nosurprisesact #medicalbills #healthinsurance #personalfinance #financeprostv",
+  "tiktok": "Surprise out-of-network ER bill? Federal law caps you at in-network cost-sharing. Not financial advice. #moneytok #personalfinance #medicalbills #financeprostv",
+  "yt_desc": "Since Jan 1, 2022, the No Surprises Act bans most surprise bills for emergency care: you owe only in-network cost-sharing (our math: $250 instead of up to $2,250 on a $3,000 bill). It also covers air ambulances (not ground), and providers and insurers started about 2.56 million federal payment disputes in 2025 (CMS, CRS). News and education, not financial advice. #Shorts #medicalbills #personalfinance",
+  "tags": [
+   "no surprises act",
+   "surprise medical bill",
+   "out of network",
+   "emergency room bill",
+   "personal finance"
+  ]
+ }
+}
