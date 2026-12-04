@@ -1,44 +1,214 @@
 {
  "series": "ticker",
  "header": "Debt-to-income ratio\nThe lender's number",
- "cover": {"title": "Your DTI Number", "prop": "house", "label": "DEBT/INCOME", "value": "46.7%"},
+ "cover": {
+  "title": "Your DTI Number",
+  "prop": "house",
+  "label": "DTI",
+  "value": "46.7%"
+ },
  "lines": [
-  {"who": "ticker", "text": "Mortgage lenders check this one number before they say yes.",
+  {
+   "who": "ticker",
+   "text": "Mortgage lenders check this one number before they say yes.",
    "say": "Mortgage lenders check this one number before they say yes.",
-   "scene": {"t": "hook", "title": "The [DTI] Test", "prop": "house", "label": "DEBT/INCOME", "value": "46.7%", "mood": "shock"}},
-  {"who": "ticker", "text": "It's your debt-to-income ratio: monthly debt payments divided by gross monthly pay.",
+   "scene": {
+    "t": "hook",
+    "title": "The [DTI] Test",
+    "prop": "house",
+    "label": "DTI",
+    "value": "46.7%",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It's your debt-to-income ratio: monthly debt payments divided by gross monthly pay.",
    "say": "It's your debt-to-income ratio: monthly debt payments divided by gross monthly pay.",
-   "scene": {"t": "board", "lines": ["Debt payments", "÷ gross income"], "mood": "think"}},
-  {"who": "ticker", "text": "Say you earn $6,000 a month and owe $2,800 in payments.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Debt payments",
+     "÷ gross income"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Say you earn $6,000 a month and owe $2,800 in payments.",
    "say": "Say you earn six thousand a month and owe twenty-eight hundred in payments.",
-   "scene": {"t": "list", "title": "$6,000/mo income", "items": ["Housing: $1,800", "Car: $600", "Student loan: $300", "Card minimums: $100"], "reveal": 4, "mood": "think"}},
-  {"who": "ticker", "text": "That's 46.7%, by our math.",
+   "scene": {
+    "t": "list",
+    "title": "$6,000/mo income",
+    "items": [
+     "Housing: $1,800",
+     "Car: $600",
+     "Student loan: $300",
+     "Card minimums: $100"
+    ],
+    "reveal": 4,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's 46.7%, by our math.",
    "say": "That's about forty-seven percent, by our math.",
-   "scene": {"t": "stat", "label": "Your DTI", "value": "46.7%", "tone": "down", "sub": "$2,800 / $6,000", "mood": "worried"}},
-  {"who": "ticker", "text": "Housing alone, the front-end ratio, is 30%. Everything together is the back-end.",
+   "scene": {
+    "t": "stat",
+    "label": "Your DTI",
+    "value": "46.7%",
+    "tone": "down",
+    "sub": "$2,800 / $6,000",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Housing alone, the front-end ratio, is 30%. Everything together is the back-end.",
    "say": "Housing alone, the front-end ratio, is thirty percent. Everything together is the back-end.",
-   "scene": {"t": "compare", "title": "Two ratios", "left": {"label": "Front-end", "value": "30%", "tone": "neutral", "sub": "housing only"}, "right": {"label": "Back-end", "value": "46.7%", "tone": "down", "sub": "all debts"}, "mood": "think"}},
-  {"who": "ticker", "text": "43% was the qualified mortgage cap until a CFPB rule swapped it for a pricing test, required since late 2022.",
+   "scene": {
+    "t": "compare",
+    "title": "Two ratios",
+    "left": {
+     "label": "Front-end",
+     "value": "30%",
+     "tone": "neutral",
+     "sub": "housing only"
+    },
+    "right": {
+     "label": "Back-end",
+     "value": "46.7%",
+     "tone": "down",
+     "sub": "all debts"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "43% was the qualified mortgage cap until a CFPB rule swapped it for a pricing test, required since late 2022.",
    "say": "Forty-three percent was the qualified mortgage cap until a CFPB rule swapped it for a pricing test, required since late twenty twenty-two.",
-   "scene": {"t": "timeline", "events": [{"when": "2014", "what": "43% QM cap starts"}, {"when": "Dec 2020", "what": "CFPB adopts price test"}, {"when": "Oct 2022", "what": "Price test fully replaces 43%"}], "reveal": 3, "mood": "think"}},
-  {"who": "ticker", "text": "Today, Fannie Mae allows up to 50% through its automated system, and FHA's manual baseline is 43%.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "2014",
+      "what": "43% QM cap starts"
+     },
+     {
+      "when": "Dec 2020",
+      "what": "CFPB adopts price test"
+     },
+     {
+      "when": "Oct 2022",
+      "what": "Price test fully replaces 43%"
+     }
+    ],
+    "reveal": 3,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Today, Fannie Mae allows up to 50% through its automated system, and FHA's manual baseline is 43%.",
    "say": "Today, Fannie Mae allows up to fifty percent through its automated system, and FHA's manual baseline is forty-three percent.",
-   "scene": {"t": "compare", "title": "Max DTI", "left": {"label": "Fannie Mae", "value": "50%", "tone": "neutral", "sub": "automated (DU)"}, "right": {"label": "FHA manual", "value": "43%", "tone": "neutral", "sub": "no comp. factors"}, "mood": "think"}},
-  {"who": "ticker", "text": "Nationwide, households spent 15.8% of after-tax income on debt payments in late 2007, and 11.3% in late 2025 (Fed).",
+   "scene": {
+    "t": "compare",
+    "title": "Max DTI",
+    "left": {
+     "label": "Fannie Mae",
+     "value": "50%",
+     "tone": "neutral",
+     "sub": "automated (DU)"
+    },
+    "right": {
+     "label": "FHA manual",
+     "value": "43%",
+     "tone": "neutral",
+     "sub": "no comp. factors"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Nationwide, households spent 15.8% of after-tax income on debt payments in late 2007, and 11.3% in late 2025 (Fed).",
    "say": "Nationwide, households spent about sixteen percent of after-tax income on debt payments in late two thousand seven, and about eleven percent in late twenty twenty-five.",
-   "scene": {"t": "chart", "title": "Debt payments/income", "points": [[2007, 15.8], [2010, 13.6], [2013, 12.0], [2016, 11.9], [2019, 11.7], [2022, 10.7], [2025, 11.3]], "suffix": "%", "end": "11.3%", "color": "down", "mood": "think"}},
-  {"who": "ticker", "text": "So lenders check your monthly payments, not your total balances.",
+   "scene": {
+    "t": "chart",
+    "title": "Debt payments/income",
+    "points": [
+     [
+      2007,
+      15.8
+     ],
+     [
+      2010,
+      13.6
+     ],
+     [
+      2013,
+      12.0
+     ],
+     [
+      2016,
+      11.9
+     ],
+     [
+      2019,
+      11.7
+     ],
+     [
+      2022,
+      10.7
+     ],
+     [
+      2025,
+      11.3
+     ]
+    ],
+    "suffix": "%",
+    "end": "11.3%",
+    "color": "down",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So lenders check your monthly payments, not your total balances.",
    "say": "So lenders check your monthly payments, not your total balances.",
-   "scene": {"t": "board", "lines": ["Payments count,", "not balances"], "mood": "happy"}},
-  {"who": "ticker", "text": "That's the money. Follow for more.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Payments count,",
+     "not balances"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
    "say": "That's the money. Follow for more.",
-   "scene": {"t": "cta", "tagline": "Debt payments ÷ gross pay"}}
+   "scene": {
+    "t": "cta",
+    "tagline": "Debt payments ÷ gross pay"
+   }
+  }
  ],
  "post": {
   "title": "Debt-to-income ratio: the number mortgage lenders check",
   "ig": "Mortgage lenders check this one number before they say yes.\nDebt-to-income ratio (DTI) = monthly debt payments / gross monthly income (CFPB).\nExample, our math: $1,800 housing + $600 car + $300 student loan + $100 card minimums = $2,800 on $6,000 gross = 46.7%. Housing alone (front-end) = 30%.\nThe 43% General QM DTI cap was replaced by a price-based test: CFPB rule finalized Dec 2020, mandatory since Oct 1, 2022. Fannie Mae currently allows up to 50% via Desktop Underwriter; FHA manual underwriting starts at 43%, up to 50% with compensating factors.\nUS households spent 11.3% of disposable income on debt payments in Q4 2025, down from 15.8% in Q4 2007 (Federal Reserve).\nSources: CFPB; Fannie Mae Selling Guide B3-6-02; HUD Handbook 4000.1; Federal Reserve via FRED (TDSP).\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#debttoincome #mortgage #creditbasics #personalfinance #financeprostv",
   "tiktok": "The one number mortgage lenders check: your debt-to-income ratio, with the math. Not financial advice. #moneytok #personalfinance #mortgage #dti #financeprostv",
   "yt_desc": "Debt-to-income ratio is your monthly debt payments divided by your gross monthly income (CFPB). In our example, $2,800 of payments on $6,000 gross is 46.7%; Fannie Mae currently allows up to 50% via Desktop Underwriter and FHA's manual baseline is 43%, while the CFPB replaced the 43% General QM cap with a price test (rule finalized Dec 2020, mandatory since Oct 1, 2022). Sources: CFPB, Fannie Mae Selling Guide, HUD Handbook 4000.1, Federal Reserve (FRED TDSP). News and education, not financial advice. #Shorts #mortgage #personalfinance",
-  "tags": ["debt to income ratio", "DTI explained", "mortgage qualification", "front end back end ratio", "personal finance basics"]
+  "tags": [
+   "debt to income ratio",
+   "DTI explained",
+   "mortgage qualification",
+   "front end back end ratio",
+   "personal finance basics"
+  ]
  }
 }
