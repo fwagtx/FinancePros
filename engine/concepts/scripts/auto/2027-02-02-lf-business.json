@@ -1,0 +1,1526 @@
+{
+ "id": "2027-02-02-lf-business",
+ "format": "landscape",
+ "series": "ticker",
+ "header": "How Hollywood\nmakes money",
+ "cover": {
+  "title": "Ads > Tickets?",
+  "prop": "tag",
+  "label": "ADS",
+  "value": "$1.77B"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Universal spent more on movie ads than theaters paid it.",
+   "say": "Universal spent more on movie ads than theaters paid it.",
+   "scene": {
+    "t": "hook",
+    "title": "Ads beat [tickets]",
+    "prop": "tag",
+    "label": "ADS",
+    "value": "$1.77B",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In 2025, Universal's whole studio segment spent $1.77B on marketing, mostly film ads, and got $1.62B in theatrical revenue worldwide, per Comcast's 10-K.",
+   "say": "In twenty twenty-five, Universal's whole studio segment spent one point seven seven billion dollars on marketing, mostly ads for its films, and got one point six two billion in theatrical revenue worldwide, according to Comcast's annual report.",
+   "scene": {
+    "t": "compare",
+    "title": "Universal",
+    "left": {
+     "label": "Marketing",
+     "value": "$1.77B",
+     "tone": "down",
+     "sub": "2025, 10-K"
+    },
+    "right": {
+     "label": "Theaters",
+     "value": "$1.62B",
+     "tone": "neutral",
+     "sub": "2025, 10-K"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The ad bill beat the ticket money. And no, that doesn't mean the studio is broken.",
+   "say": "So the ad bill beat the ticket money. And no, that doesn't mean the studio is broken.",
+   "scene": {
+    "t": "compare",
+    "title": "Universal",
+    "left": {
+     "label": "Marketing",
+     "value": "$1.77B",
+     "tone": "down",
+     "sub": "2025, 10-K"
+    },
+    "right": {
+     "label": "Theaters",
+     "value": "$1.62B",
+     "tone": "neutral",
+     "sub": "2025, 10-K"
+    },
+    "keep": true,
+    "winner": "left"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That same studio still made $1.10B in adjusted EBITDA in 2025, before interest, taxes and depreciation.",
+   "say": "That same studio segment still earned one point one billion dollars in adjusted EBITDA in twenty twenty-five, before interest, taxes and depreciation.",
+   "scene": {
+    "t": "stat",
+    "label": "Studio EBITDA 2025",
+    "value": "$1.10B",
+    "tone": "up",
+    "sub": "Comcast 10-K",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Because ticket sales are just the first door the money walks through.",
+   "say": "Because ticket sales are just the first door the money walks through.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Tickets are just",
+     "door number one"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "After theaters come home rentals, streaming deals, TV licensing, and then the toys and theme parks.",
+   "say": "After theaters come home rentals, streaming deals, TV licensing, and then the toys and the theme parks.",
+   "scene": {
+    "t": "list",
+    "title": "Money doors",
+    "items": [
+     "Theaters",
+     "Rentals and streaming",
+     "TV licensing",
+     "Toys and theme parks"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By the end, you'll know who gets your ticket money, why a $200M movie needs about $500M, and how a hit can 'lose' money.",
+   "say": "By the end, you'll know who gets your ticket money, why a two hundred million dollar movie needs about half a billion, and how a giant hit can still lose money on paper.",
+   "scene": {
+    "t": "hook",
+    "title": "Follow the [money]",
+    "prop": "bill",
+    "label": "TICKET",
+    "value": "$500M",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 1: Who gets your ticket",
+   "say": "Chapter one. Who gets your ticket money.",
+   "scene": {
+    "t": "chapter",
+    "n": 1,
+    "title": "Who gets your ticket"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Start with the ticket. The theater collects the cash, then pays the studio a cut called film rent.",
+   "say": "Start with the ticket. The theater collects the cash, then pays the studio a cut, which the business calls film rent.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Theater collects,",
+     "studio gets rent"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The common rule of thumb: in the US, the studio gets roughly half.",
+   "say": "The common rule of thumb is that in the US, the studio walks away with roughly half.",
+   "scene": {
+    "t": "stat",
+    "label": "US studio share",
+    "value": "~50%",
+    "tone": "neutral",
+    "sub": "Rule of thumb"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Each deal is negotiated film by film. At Cinemark's US theaters in 2025, film rent and advertising cost 58% of ticket revenue, our math.",
+   "say": "Each deal is negotiated film by film. At Cinemark's US theaters in twenty twenty-five, film rent and advertising came to about fifty-eight percent of ticket revenue, by our math from its results.",
+   "scene": {
+    "t": "stat",
+    "label": "Cinemark US 2025",
+    "value": "58%",
+    "tone": "neutral",
+    "sub": "Our math, results"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "At AMC's US theaters, it was lower: film costs were 51.7% of ticket revenue in the first nine months of 2025, per AMC.",
+   "say": "At AMC's US theaters, it was lower. Film costs were fifty-one point seven percent of ticket revenue in the first nine months of twenty twenty-five, according to AMC.",
+   "scene": {
+    "t": "stat",
+    "label": "AMC US, 9M 2025",
+    "value": "51.7%",
+    "tone": "neutral",
+    "sub": "AMC 10-Q"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Outside the US, studios typically get less: around 40% on average, according to Fortune.",
+   "say": "Outside the US, studios typically get less, around forty percent on average, according to Fortune.",
+   "scene": {
+    "t": "stat",
+    "label": "Abroad, on average",
+    "value": "~40%",
+    "tone": "down",
+    "sub": "Fortune"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In China, under the 2012 deal for imported revenue-sharing films, the foreign studio gets just 25%.",
+   "say": "And in China, under the twenty twelve deal for imported revenue-sharing films, the foreign studio gets just twenty-five percent.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "Studio: ~50%"
+     },
+     {
+      "name": "china",
+      "mood": "worried",
+      "says": "Studio: 25%"
+     }
+    ],
+    "caption": "Imported films"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So per $100 of tickets, our math: about $50 to the studio in the US, but $25 in China.",
+   "say": "So for every hundred dollars of tickets, a studio gets about fifty dollars in the US, but only twenty-five in China, by our math.",
+   "scene": {
+    "t": "compare",
+    "title": "Per $100",
+    "left": {
+     "label": "US",
+     "value": "~$50",
+     "tone": "up",
+     "sub": "To studio"
+    },
+    "right": {
+     "label": "China",
+     "value": "$25",
+     "tone": "down",
+     "sub": "To studio"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So the theater keeps the rest of the ticket, plus every dollar of the popcorn.",
+   "say": "So the theater keeps the rest of the ticket, plus every single dollar of the popcorn.",
+   "scene": {
+    "t": "hook",
+    "title": "Popcorn [power]",
+    "prop": "bag",
+    "label": "POPCORN",
+    "value": "100%",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Cinemark's US theaters sold $998M of snacks and drinks in 2025. Supplies cost about 19% of that, our math.",
+   "say": "In twenty twenty-five, Cinemark's US theaters sold nine hundred ninety-eight million dollars of snacks and drinks, and the supplies cost only about nineteen percent of that, by our math.",
+   "scene": {
+    "t": "compare",
+    "title": "Snacks '25",
+    "left": {
+     "label": "Sales",
+     "value": "$998M",
+     "tone": "up",
+     "sub": "Cinemark US"
+    },
+    "right": {
+     "label": "Supplies",
+     "value": "$188M",
+     "tone": "down",
+     "sub": "Cinemark US"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's why popcorn costs what it costs. For theaters, it's the profit engine.",
+   "say": "That's why popcorn costs what it costs. For a theater, the snack counter is the real profit engine.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Popcorn pays",
+     "the theater"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For the studio, the ticket split is only step one. Now let's build a movie and see if it pays.",
+   "say": "For the studio, though, that split is only step one. So let's build a movie ourselves and see if it pays.",
+   "scene": {
+    "t": "hook",
+    "title": "Build a [movie]",
+    "prop": "box",
+    "label": "FILM",
+    "value": "$200M",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 2: The $200M movie",
+   "say": "Chapter two. The two hundred million dollar movie.",
+   "scene": {
+    "t": "chapter",
+    "n": 2,
+    "title": "The $200M movie"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Picture a made-up blockbuster with a production budget of $200M.",
+   "say": "Picture a made-up blockbuster with a production budget of two hundred million dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "Production budget",
+    "value": "$200M",
+    "tone": "neutral",
+    "sub": "Hypothetical"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That number doesn't include marketing, which Hollywood calls P&A: prints and advertising.",
+   "say": "That number doesn't include marketing, which Hollywood calls P and A, short for prints and advertising.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Budget excludes",
+     "marketing (P&A)"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Studios rarely publish what one movie's marketing costs, so we'll assume $100M.",
+   "say": "Studios rarely publish what a single movie's marketing costs, so we'll assume one hundred million dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "Marketing (P&A)",
+    "value": "$100M",
+    "tone": "down",
+    "sub": "Our assumption"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For scale, Universal's studio marketing bill rose 19.5% in 2025, per Comcast's 10-K.",
+   "say": "For scale, Universal's studio marketing bill jumped nineteen and a half percent in twenty twenty-five, according to Comcast's annual report.",
+   "scene": {
+    "t": "stat",
+    "label": "Universal ads",
+    "value": "+19.5%",
+    "tone": "down",
+    "sub": "2025, Comcast 10-K"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's $300M out the door before a single ticket is sold.",
+   "say": "That's three hundred million dollars out the door before a single ticket is sold.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Budget",
+     "value": "$200M"
+    },
+    "to": {
+     "label": "With marketing",
+     "value": "$300M"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Hollywood's rough rule of thumb, as Variety has put it: a movie needs to gross about 2.5x its production budget to break even.",
+   "say": "Hollywood's rough rule of thumb, as Variety has put it, is that a movie needs to gross about two and a half times its production budget to get out of the red.",
+   "scene": {
+    "t": "stat",
+    "label": "Breakeven rule",
+    "value": "2.5x",
+    "tone": "neutral",
+    "sub": "Variety, 2024"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It's a rough guide, not an accounting formula. It shifts with marketing and where tickets sell.",
+   "say": "It's a rough guide, not an accounting formula. It shifts with marketing and where tickets sell.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Rough guide,",
+     "not a formula"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For our movie, that's $500M at the worldwide box office.",
+   "say": "For our movie, that means about five hundred million dollars at the worldwide box office.",
+   "scene": {
+    "t": "hook",
+    "title": "Target: [$500M]",
+    "prop": "chart-up",
+    "label": "GOAL",
+    "value": "$500M",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our split: $200M in the US, $250M in other countries, and $50M in China.",
+   "say": "Let's say it lands like this. Two hundred million in the US, two hundred fifty million across other countries, and fifty million in China.",
+   "scene": {
+    "t": "list",
+    "title": "Our $500M",
+    "items": [
+     "US: $200M",
+     "Abroad: $250M",
+     "China: $50M"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In the US, the studio keeps about half: $100M.",
+   "say": "In the US, the studio keeps about half, so that's one hundred million dollars.",
+   "scene": {
+    "t": "list",
+    "title": "Studio's cut",
+    "items": [
+     "US 50%: $100M",
+     "Abroad 40%: $100M",
+     "China 25%: $12.5M"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Abroad, 40% of $250M is another $100M.",
+   "say": "Abroad, forty percent of two hundred fifty million is another hundred million.",
+   "scene": {
+    "t": "list",
+    "title": "Studio's cut",
+    "items": [
+     "US 50%: $100M",
+     "Abroad 40%: $100M",
+     "China 25%: $12.5M"
+    ],
+    "reveal": 2,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And in China, 25% of $50M is just $12.5M.",
+   "say": "And in China, twenty-five percent of fifty million is just twelve and a half million.",
+   "scene": {
+    "t": "list",
+    "title": "Studio's cut",
+    "items": [
+     "US 50%: $100M",
+     "Abroad 40%: $100M",
+     "China 25%: $12.5M"
+    ],
+    "reveal": 3,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Total to the studio: $212.5M, or 42.5% of the $500M gross. Our math.",
+   "say": "Add it up and the studio gets two hundred twelve and a half million dollars, or forty-two and a half percent of the gross, by our math.",
+   "scene": {
+    "t": "stat",
+    "label": "Studio's take",
+    "value": "$212.5M",
+    "tone": "up",
+    "sub": "Our math"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Versus $300M spent, the studio is still $87.5M short after theaters. Our math.",
+   "say": "Compare that with the three hundred million it spent, and the studio is still eighty-seven and a half million dollars short after theaters, by our math.",
+   "scene": {
+    "t": "compare",
+    "title": "Our movie",
+    "left": {
+     "label": "Took in",
+     "value": "$212.5M",
+     "tone": "up",
+     "sub": "From theaters"
+    },
+    "right": {
+     "label": "Spent",
+     "value": "$300M",
+     "tone": "down",
+     "sub": "Budget + P&A"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's an $87.5M hole, even at the breakeven rule.",
+   "say": "That's a hole of eighty-seven and a half million, even at the breakeven rule.",
+   "scene": {
+    "t": "stat",
+    "label": "Gap after theaters",
+    "value": "-$87.5M",
+    "tone": "down",
+    "sub": "Our math",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the twist. In our simple math, theaters alone don't cover the bill. The rest has to come later.",
+   "say": "That's the twist. In our simple math, theaters alone don't cover the bill, so the rest has to come after the movie leaves theaters.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Theaters alone:",
+     "not enough"
+    ],
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And we kept it simple. Real deals add star bonuses, residuals and financing costs.",
+   "say": "And we kept this simple. Real deals also add star bonuses, residuals and financing costs.",
+   "scene": {
+    "t": "list",
+    "title": "Left out",
+    "items": [
+     "Star bonuses",
+     "Residuals",
+     "Financing costs"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So where does the missing money come from? From everything after opening weekend.",
+   "say": "So where does the missing money come from? From everything that happens after opening weekend.",
+   "scene": {
+    "t": "hook",
+    "title": "After the [weekend]",
+    "prop": "chart-up",
+    "label": "LATER",
+    "value": "-$87.5M",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 3: Life after theaters",
+   "say": "Chapter three. Life after theaters.",
+   "scene": {
+    "t": "chapter",
+    "n": 3,
+    "title": "Life after theaters"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "First, the theater slice got smaller. US and Canada ticket sales were $11.36B in 2019, per Box Office Mojo.",
+   "say": "First, the theater slice of the pie got smaller. US and Canada ticket sales were eleven point three six billion dollars in twenty nineteen, according to Box Office Mojo.",
+   "scene": {
+    "t": "chart",
+    "title": "US box office ($B)",
+    "points": [
+     [
+      2019,
+      11.36
+     ],
+     [
+      2020,
+      2.11
+     ],
+     [
+      2021,
+      4.48
+     ],
+     [
+      2022,
+      7.37
+     ],
+     [
+      2023,
+      8.91
+     ],
+     [
+      2024,
+      8.57
+     ],
+     [
+      2025,
+      8.66
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$8.66B",
+    "color": "down"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In 2020, with theaters closed, they fell 81% to $2.11B.",
+   "say": "In twenty twenty, with theaters shut down, they fell about eighty-one percent, to two point one one billion.",
+   "scene": {
+    "t": "chart",
+    "title": "US box office ($B)",
+    "points": [
+     [
+      2019,
+      11.36
+     ],
+     [
+      2020,
+      2.11
+     ],
+     [
+      2021,
+      4.48
+     ],
+     [
+      2022,
+      7.37
+     ],
+     [
+      2023,
+      8.91
+     ],
+     [
+      2024,
+      8.57
+     ],
+     [
+      2025,
+      8.66
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$8.66B",
+    "color": "down",
+    "keep": true,
+    "note": {
+     "x": 2020,
+     "text": "-81%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "They climbed back, but in 2025 they were $8.66B, still about 24% below 2019. Our math.",
+   "say": "They've climbed back, but in twenty twenty-five they were eight point six six billion, still about twenty-four percent below twenty nineteen, by our math.",
+   "scene": {
+    "t": "chart",
+    "title": "US box office ($B)",
+    "points": [
+     [
+      2019,
+      11.36
+     ],
+     [
+      2020,
+      2.11
+     ],
+     [
+      2021,
+      4.48
+     ],
+     [
+      2022,
+      7.37
+     ],
+     [
+      2023,
+      8.91
+     ],
+     [
+      2024,
+      8.57
+     ],
+     [
+      2025,
+      8.66
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$8.66B",
+    "color": "down",
+    "keep": true,
+    "note": {
+     "x": 2025,
+     "text": "-24%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "2026 ran ahead of that: $9.15B through December 4, 2026, per Box Office Mojo. Still short of 2019.",
+   "say": "Twenty twenty-six ran ahead of that, with nine point one five billion through December fourth, according to Box Office Mojo. That's still short of twenty nineteen.",
+   "scene": {
+    "t": "stat",
+    "label": "2026, thru Dec 4",
+    "value": "$9.15B",
+    "tone": "up",
+    "sub": "Box Office Mojo"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Fewer tickets than 2019 means studios lean harder on the money that comes later.",
+   "say": "And fewer tickets than in twenty nineteen means studios lean even harder on the money that comes later.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Fewer tickets,",
+     "more licensing"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So where's the rest? In 2025, Universal's studio made $8.20B licensing films and TV shows, versus $1.62B from theaters.",
+   "say": "So where's the rest? In twenty twenty-five, Universal's studio made eight point two billion dollars licensing its films and TV shows, versus one point six two billion from theaters.",
+   "scene": {
+    "t": "compare",
+    "title": "Universal",
+    "left": {
+     "label": "Licensing",
+     "value": "$8.20B",
+     "tone": "up",
+     "sub": "Films and TV"
+    },
+    "right": {
+     "label": "Theaters",
+     "value": "$1.62B",
+     "tone": "down",
+     "sub": "Worldwide"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Licensing was 72.6% of the studio's $11.29B revenue. Theaters were 14.4%. Our math.",
+   "say": "Licensing was seventy-two point six percent of the studio's eleven point two nine billion dollars of revenue, by our math. Theaters were only fourteen point four percent.",
+   "scene": {
+    "t": "compare",
+    "title": "Universal",
+    "left": {
+     "label": "Licensing",
+     "value": "$8.20B",
+     "tone": "up",
+     "sub": "Films and TV"
+    },
+    "right": {
+     "label": "Theaters",
+     "value": "$1.62B",
+     "tone": "down",
+     "sub": "Worldwide"
+    },
+    "keep": true,
+    "winner": "left"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Comcast's 10-K: licensing means selling its films and shows to TV networks and streaming services, in the US and abroad.",
+   "say": "In Comcast's own words, that's mostly licensing its film and television content in the United States and internationally to television networks and streaming services.",
+   "scene": {
+    "t": "quote",
+    "text": "licensing of our owned film and television content in the United States and internationally to television networks and DTC streaming service providers",
+    "source": "Comcast 2025 Form 10-K"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That money arrives in a careful order that Hollywood calls windows.",
+   "say": "That money arrives in a careful order, and Hollywood calls each stage a window.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Windows =",
+     "release order"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "First, theaters get the movie all to themselves.",
+   "say": "First, theaters get the movie all to themselves.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "Day 1",
+      "Theaters only"
+     ],
+     [
+      "Weeks",
+      "Rent or buy at home"
+     ],
+     [
+      "Months",
+      "Streaming service"
+     ],
+     [
+      "Years",
+      "TV, airlines, licensing"
+     ]
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then premium video on demand: renting or buying it at home.",
+   "say": "Then comes premium video on demand, meaning renting or buying it at home.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "Day 1",
+      "Theaters only"
+     ],
+     [
+      "Weeks",
+      "Rent or buy at home"
+     ],
+     [
+      "Months",
+      "Streaming service"
+     ],
+     [
+      "Years",
+      "TV, airlines, licensing"
+     ]
+    ],
+    "reveal": 2,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then streaming: the studio's own service, or one that pays a licensing fee.",
+   "say": "Then streaming, either the studio's own service or one that pays a licensing fee.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "Day 1",
+      "Theaters only"
+     ],
+     [
+      "Weeks",
+      "Rent or buy at home"
+     ],
+     [
+      "Months",
+      "Streaming service"
+     ],
+     [
+      "Years",
+      "TV, airlines, licensing"
+     ]
+    ],
+    "reveal": 3,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then TV channels, airlines and other countries, sometimes for years.",
+   "say": "And then come TV channels, airlines and buyers in other countries, sometimes for years.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "Day 1",
+      "Theaters only"
+     ],
+     [
+      "Weeks",
+      "Rent or buy at home"
+     ],
+     [
+      "Months",
+      "Streaming service"
+     ],
+     [
+      "Years",
+      "TV, airlines, licensing"
+     ]
+    ],
+    "reveal": 4,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Each window has its own price, so the same movie gets sold again and again.",
+   "say": "Each window has its own price tag, so the very same movie gets sold again and again.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Same movie,",
+     "sold again"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In 2020, Universal's deals with AMC and Cinemark let films go to home rental after just 17 days.",
+   "say": "In twenty twenty, during the pandemic, Universal struck deals with AMC and Cinemark that let its films go to home rental after just seventeen days.",
+   "scene": {
+    "t": "stat",
+    "label": "Universal, 2020",
+    "value": "17 days",
+    "tone": "down",
+    "sub": "Min. theater run"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now windows are stretching. Paramount promised a 45-day minimum in April 2026, and Universal's 2027 movies get about 45 days.",
+   "say": "Now windows are stretching again. Paramount promised theaters at least forty-five days in April twenty twenty-six, and Universal's movies get about seven weekends, roughly forty-five days, starting with its twenty twenty-seven slate.",
+   "scene": {
+    "t": "compare",
+    "title": "Windows",
+    "left": {
+     "label": "2020 deal",
+     "value": "17 days",
+     "tone": "down",
+     "sub": "Universal"
+    },
+    "right": {
+     "label": "2027 plan",
+     "value": "45 days",
+     "tone": "up",
+     "sub": "Universal"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Theater owners argued short windows taught audiences to wait for the couch.",
+   "say": "Theater owners had argued that short windows taught audiences to simply wait for the couch.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Short windows =",
+     "wait for couch"
+    ],
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For studios it's a trade-off: more ticket time, but home money arrives later.",
+   "say": "For studios, it's a trade-off. A longer run means more time to sell tickets, but the home rental money shows up later.",
+   "scene": {
+    "t": "split",
+    "title": "Trade-off",
+    "left": {
+     "title": "Longer run",
+     "items": [
+      "More ticket time",
+      "Event feel"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Shorter run",
+     "items": [
+      "Faster home cash",
+      "Ads still fresh"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 4: Toys and theme parks",
+   "say": "Chapter four. Toys and theme parks.",
+   "scene": {
+    "t": "chapter",
+    "n": 4,
+    "title": "Toys and theme parks"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And the biggest money from a hit might not come from movies at all.",
+   "say": "And the biggest money from a hit movie might not come from movies at all.",
+   "scene": {
+    "t": "hook",
+    "title": "Beyond the [screen]",
+    "prop": "store",
+    "label": "PARKS",
+    "value": "$11.19B",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Disney's fiscal 2026 ended October 3, 2026. Its Entertainment segment, with movies, TV and streaming, earned $5.44B in operating income.",
+   "say": "Take Disney's fiscal twenty twenty-six, which ended in October. Its Entertainment segment, with the movies, TV and streaming, earned five point four four billion dollars in segment operating income.",
+   "scene": {
+    "t": "stat",
+    "label": "Disney Ent. FY26",
+    "value": "$5.44B",
+    "tone": "neutral",
+    "sub": "Segment op. income"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Disney's content sales and licensing unit earned just $392M on $8.49B of revenue in fiscal 2025.",
+   "say": "In fiscal twenty twenty-five, Disney's content sales and licensing unit, which includes its movie releases, earned just three hundred ninety-two million dollars on eight point four nine billion in revenue.",
+   "scene": {
+    "t": "compare",
+    "title": "FY2025",
+    "left": {
+     "label": "Revenue",
+     "value": "$8.49B",
+     "tone": "neutral",
+     "sub": "Content sales"
+    },
+    "right": {
+     "label": "Op. income",
+     "value": "$392M",
+     "tone": "down",
+     "sub": "Content sales"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Its Experiences segment, which then included parks, cruises and consumer products, earned $11.19B. More than double.",
+   "say": "Its Experiences segment, which then included the parks, cruises and consumer products, earned eleven point one nine billion. That's more than double.",
+   "scene": {
+    "t": "compare",
+    "title": "FY2026",
+    "left": {
+     "label": "Experiences",
+     "value": "$11.19B",
+     "tone": "up",
+     "sub": "Parks, products"
+    },
+    "right": {
+     "label": "Entertain.",
+     "value": "$5.44B",
+     "tone": "neutral",
+     "sub": "Movies, TV"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And many of those rides, hotels and toys are built on characters born on a movie screen.",
+   "say": "And many of those rides, hotels and toys are built on characters born on a movie screen.",
+   "scene": {
+    "t": "compare",
+    "title": "FY2026",
+    "left": {
+     "label": "Experiences",
+     "value": "$11.19B",
+     "tone": "up",
+     "sub": "Parks, products"
+    },
+    "right": {
+     "label": "Entertain.",
+     "value": "$5.44B",
+     "tone": "neutral",
+     "sub": "Movies, TV"
+    },
+    "keep": true,
+    "winner": "left"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Experiences revenue was $39.57B in fiscal 2026, close to Entertainment's $46.56B.",
+   "say": "Experiences brought in thirty-nine point five seven billion dollars of revenue in fiscal twenty twenty-six, not far behind Entertainment's forty-six point five six billion.",
+   "scene": {
+    "t": "stat",
+    "label": "Experiences rev.",
+    "value": "$39.57B",
+    "tone": "up",
+    "sub": "Disney FY2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Disney says its 38 Marvel Cinematic Universe films have grossed more than $35B worldwide.",
+   "say": "Disney says its thirty-eight Marvel Cinematic Universe films have now grossed more than thirty-five billion dollars worldwide.",
+   "scene": {
+    "t": "stat",
+    "label": "MCU box office",
+    "value": "$35B+",
+    "tone": "up",
+    "sub": "38 films, Disney"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Disney also calls Marvel a top consumer products brand, and is building a Spider-Man coaster for Shanghai Disneyland.",
+   "say": "But Disney also calls Marvel one of its top consumer products brands, and it's building a Spider-Man coaster for a new land at Shanghai Disneyland.",
+   "scene": {
+    "t": "list",
+    "title": "Marvel, off screen",
+    "items": [
+     "Toys and clothes",
+     "Disney+ viewing",
+     "Theme park rides"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In Q4 of fiscal 2026 alone, merchandise licensing, branded retail and publishing brought in $1.29B.",
+   "say": "In just the last quarter of fiscal twenty twenty-six, Disney's merchandise licensing, retail and publishing brought in one point two nine billion dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "Merch, Q4 FY26",
+    "value": "$1.29B",
+    "tone": "up",
+    "sub": "Disney revenue"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Universal tells the same story. In 2025, Comcast's theme parks made $3.08B in adjusted EBITDA, 2.8x its studios.",
+   "say": "Universal tells the same story. In twenty twenty-five, Comcast's theme parks made three point zero eight billion in adjusted EBITDA, two point eight times its studios.",
+   "scene": {
+    "t": "compare",
+    "title": "Comcast 25",
+    "left": {
+     "label": "Parks",
+     "value": "$3.08B",
+     "tone": "up",
+     "sub": "Adj. EBITDA"
+    },
+    "right": {
+     "label": "Studios",
+     "value": "$1.10B",
+     "tone": "neutral",
+     "sub": "Adj. EBITDA"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Epic Universe in Orlando opened in May 2025 and helped lift park revenue 14.2% to $9.84B.",
+   "say": "Its Epic Universe park in Orlando, which opened in May twenty twenty-five, helped lift park revenue fourteen point two percent, to nine point eight four billion dollars.",
+   "scene": {
+    "t": "compare",
+    "title": "Comcast 25",
+    "left": {
+     "label": "Parks",
+     "value": "$3.08B",
+     "tone": "up",
+     "sub": "Adj. EBITDA"
+    },
+    "right": {
+     "label": "Studios",
+     "value": "$1.10B",
+     "tone": "neutral",
+     "sub": "Adj. EBITDA"
+    },
+    "keep": true,
+    "winner": "left"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So for the giants, a movie can work like an ad for everything else they sell.",
+   "say": "So for the giants, a hit movie can work like one giant ad for everything else they sell.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Movie = an ad for",
+     "the whole empire"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Which brings us to the strangest part: hits that officially lose money.",
+   "say": "Which brings us to the strangest part of all. Giant hits that, officially, lose money.",
+   "scene": {
+    "t": "hook",
+    "title": "Hits that [lose]",
+    "prop": "chart-down",
+    "label": "PROFIT",
+    "value": "-$167M",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 5: Hollywood accounting",
+   "say": "Chapter five. Hollywood accounting.",
+   "scene": {
+    "t": "chapter",
+    "n": 5,
+    "title": "Hollywood accounting"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It comes down to how people get paid. Gross points are a cut of revenue. Net points are a cut of profit, after costs.",
+   "say": "It comes down to how people get paid. Gross points are a cut of the revenue. Net points are a cut of the profit, after costs.",
+   "scene": {
+    "t": "split",
+    "title": "Points",
+    "left": {
+     "title": "Gross",
+     "items": [
+      "Cut of revenue",
+      "Paid early"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Net",
+     "items": [
+      "Cut of 'profit'",
+      "Often zero"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And here's the catch: the studio's accountants decide what counts as a cost.",
+   "say": "And here's the catch. The studio's own accountants decide what counts as a cost.",
+   "scene": {
+    "t": "split",
+    "title": "Points",
+    "left": {
+     "title": "Gross",
+     "items": [
+      "Cut of revenue",
+      "Paid early"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Net",
+     "items": [
+      "Cut of 'profit'",
+      "Often zero"
+     ],
+     "tone": "down"
+    },
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That can include distribution fees the studio pays itself, marketing, overhead and interest.",
+   "say": "That can include distribution fees the studio pays to itself, plus marketing, overhead charges and interest.",
+   "scene": {
+    "t": "list",
+    "title": "Costs charged",
+    "items": [
+     "Distribution fees",
+     "Marketing and prints",
+     "Overhead charges",
+     "Interest"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Harry Potter and the Order of the Phoenix grossed over $938M worldwide. A leaked Warner Bros. statement in 2010 showed a $167M loss.",
+   "say": "The famous example is Harry Potter and the Order of the Phoenix. It grossed more than nine hundred thirty-eight million dollars worldwide, yet a leaked Warner Brothers statement in twenty ten showed a loss of about one hundred sixty-seven million.",
+   "scene": {
+    "t": "news",
+    "headline": "Potter 'lost' $167M",
+    "source": "Deadline, July 2010"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Almost a billion in tickets, turned into a loss on paper. That's 'Hollywood accounting.'",
+   "say": "Almost a billion dollars in tickets, turned into a loss on paper. That's what people call Hollywood accounting.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Box office",
+     "value": "$938M+"
+    },
+    "to": {
+     "label": "On paper",
+     "value": "-$167M"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Darth Vader actor David Prowse said Lucasfilm told him Return of the Jedi never made a profit, so his net share paid nothing.",
+   "say": "Even Darth Vader got the treatment. The late actor David Prowse said Lucasfilm kept telling him Return of the Jedi had never made a profit, so his share paid nothing.",
+   "scene": {
+    "t": "news",
+    "headline": "Jedi 'never profited'",
+    "source": "SlashFilm, Techdirt"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Lucasfilm declined to comment, so we only have Prowse's side of it.",
+   "say": "Lucasfilm declined to comment on his claims at the time, so we only have Prowse's side of the story.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Lucasfilm:",
+     "no comment"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Meanwhile, those fees and charges flow back to the studio itself.",
+   "say": "Meanwhile, many of those fees and charges flow right back to the studio itself.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Fees flow back",
+     "to the studio"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's why powerful stars push for gross points, while many writers and crew on net points see little or nothing.",
+   "say": "That's why the most powerful stars push for gross points, while many writers and crew on net points see little or nothing.",
+   "scene": {
+    "t": "compare",
+    "title": "Who's paid",
+    "left": {
+     "label": "Gross pts",
+     "value": "Paid",
+     "tone": "up",
+     "sub": "Star deals"
+    },
+    "right": {
+     "label": "Net pts",
+     "value": "Often 0",
+     "tone": "down",
+     "sub": "Many others"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Marketplace reported in 2023 that people have sued studios over net profits, with mixed results.",
+   "say": "Marketplace reported in twenty twenty-three that people have sued studios over net profits, with mixed results.",
+   "scene": {
+    "t": "stat",
+    "label": "Net-profit fights",
+    "value": "Lawsuits",
+    "tone": "down",
+    "sub": "Marketplace, 2023"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 6: Recap",
+   "say": "Chapter six. Recap.",
+   "scene": {
+    "t": "chapter",
+    "n": 6,
+    "title": "Recap"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "One: studios get roughly half of US ticket money, about 40% abroad, and 25% in China.",
+   "say": "So, one. Studios get roughly half of US ticket money, about forty percent abroad, and twenty-five percent in China.",
+   "scene": {
+    "t": "list",
+    "title": "Recap",
+    "items": [
+     "Theaters keep a big cut",
+     "2.5x isn't theater profit",
+     "Licensing does heavy lifting",
+     "Parks and toys earn most"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Two: at the 2.5x rule, our $200M movie was still $87.5M short after theaters.",
+   "say": "Two. Even at the two and a half times rule, our two hundred million dollar movie was still eighty-seven and a half million short after theaters.",
+   "scene": {
+    "t": "list",
+    "title": "Recap",
+    "items": [
+     "Theaters keep a big cut",
+     "2.5x isn't theater profit",
+     "Licensing does heavy lifting",
+     "Parks and toys earn most"
+    ],
+    "reveal": 2,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Three: licensing is the engine. At Universal's studio, it was 72.6% of 2025 revenue.",
+   "say": "Three. Licensing is the real engine. At Universal's studio, it was seventy-two point six percent of revenue in twenty twenty-five.",
+   "scene": {
+    "t": "list",
+    "title": "Recap",
+    "items": [
+     "Theaters keep a big cut",
+     "2.5x isn't theater profit",
+     "Licensing does heavy lifting",
+     "Parks and toys earn most"
+    ],
+    "reveal": 3,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Four: parks and toys can out-earn the films. As Disney reported fiscal 2026, Experiences made more than double Entertainment.",
+   "say": "Four. Parks and toys can out-earn the films. As Disney reported fiscal twenty twenty-six, Experiences made more than double its Entertainment segment.",
+   "scene": {
+    "t": "list",
+    "title": "Recap",
+    "items": [
+     "Theaters keep a big cut",
+     "2.5x isn't theater profit",
+     "Licensing does heavy lifting",
+     "Parks and toys earn most"
+    ],
+    "reveal": 4,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And five: a movie's 'profit' depends on who's counting, and which points you hold.",
+   "say": "And five. A movie's profit depends on who's doing the counting, and which kind of points you hold.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "'Profit' depends",
+     "on who counts"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For viewers, this explains pricey popcorn, the wait for home release, and familiar characters everywhere.",
+   "say": "And for you in the seat, it explains three things. Pricey popcorn, the wait for the home release, and familiar characters on everything.",
+   "scene": {
+    "t": "list",
+    "title": "For viewers",
+    "items": [
+     "Pricey popcorn",
+     "The wait for home",
+     "Characters everywhere"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So next time a movie 'flops' at the box office, remember: at Universal, theaters were just 14.4% of studio revenue in 2025.",
+   "say": "So the next time a movie flops at the box office, remember that at Universal's studio, theaters were only fourteen point four percent of revenue in twenty twenty-five.",
+   "scene": {
+    "t": "hook",
+    "title": "Door number [one]",
+    "prop": "bill",
+    "label": "TICKETS",
+    "value": "14.4%",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "How Hollywood Really Makes Money From a Movie (Hint: Not the Box Office)",
+  "ig": "In 2025, Universal spent $1.77B on marketing and took in $1.62B from theaters. So how do studios make money?",
+  "tiktok": "Universal spent more on movie ads than theaters paid it. Here's how Hollywood still profits.",
+  "yt_desc": "In 2025, Universal's studio spent $1.77 billion on marketing and promotion but took in $1.62 billion from theaters, according to Comcast's 10-K, and it still earned $1.10 billion in adjusted EBITDA. This video follows the money from a movie ticket: how much theaters keep (roughly half in the US, about 40% abroad on average, 25% in China for imported films), why a hypothetical $200 million movie is still $87.5 million short after a $500 million box office run (our math), how windows, streaming and licensing fill the gap, and why theme parks and merchandise can out-earn the films. We also explain gross versus net points and 'Hollywood accounting', with US box office from 2019 to 2025 charted.\n\nCHAPTERS\n\nSources: Comcast Form 10-K for 2025 (Studios and Theme Parks segments) and Q4 2025 release (Jan 29, 2026); Walt Disney Co. Q4 and full-year fiscal 2026 earnings release (Nov 2026, segments as reported before Disney's fiscal 2027 reporting changes); Disney fiscal 2025 Form 10-K; Box Office Mojo domestic yearly box office (data as of Dec 4, 2026); Cinemark Q4 and full-year 2025 results (Feb 2026); AMC Form 10-Q for Q3 2025; Fortune (2016, 2018) on international and China revenue shares; Variety (2024) on the 2.5x rule of thumb; Hollywood Reporter and Axios (Nov 2020) on Universal's 17-day window; Paramount and Bloomberg (Apr 16, 2026) and TheWrap (Mar 2026) on 45-day windows; Deadline, SlashFilm and The Guardian (July 2010) and Marketplace (Oct 2023) on Order of the Phoenix; SlashFilm and Techdirt (2011) on Return of the Jedi. The $200M movie example is hypothetical; calculations are our math.\n\nNews and education, not financial advice.\n\n#hollywood #boxoffice #howtheymakemoney",
+  "tags": [
+   "Hollywood",
+   "box office",
+   "movie studios",
+   "Hollywood accounting",
+   "Universal",
+   "Disney",
+   "theatrical window",
+   "how they make money",
+   "movie business"
+  ]
+ }
+}
