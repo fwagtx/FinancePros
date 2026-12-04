@@ -1,0 +1,192 @@
+{
+ "series": "ticker",
+ "header": "Mortgage rates stuck\nabove 7%",
+ "cover": {
+  "title": "Same Loan, +$270",
+  "prop": "house",
+  "label": "7.21%",
+  "value": "+$270"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Same loan, $270 more a month than last year.",
+   "say": "Same loan, two hundred seventy dollars more a month than last year.",
+   "scene": {
+    "t": "hook",
+    "title": "Same loan, [more]",
+    "prop": "house",
+    "label": "$400K loan",
+    "value": "+$270",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Yesterday, Freddie Mac said the average 30-year mortgage rate held at 7.21%.",
+   "say": "Yesterday, Freddie Mac said the average thirty-year mortgage rate held at seven point two one percent.",
+   "scene": {
+    "t": "news",
+    "headline": "30-year rate: 7.21%",
+    "source": "Freddie Mac, Dec 3, 2026",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's 11 weeks in a row above 7%.",
+   "say": "That's eleven weeks in a row above seven percent.",
+   "scene": {
+    "t": "stat",
+    "label": "Weeks above 7%",
+    "value": "11",
+    "tone": "down",
+    "sub": "in a row",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A year ago it was 6.19%. On a $400,000 loan, that's about $2,447 a month versus $2,718.",
+   "say": "A year ago, it was six point one nine. On a four hundred thousand dollar loan, that's about twenty-four fifty a month versus twenty-seven twenty.",
+   "scene": {
+    "t": "compare",
+    "title": "$400K loan",
+    "left": {
+     "label": "Dec 2025",
+     "value": "$2,447",
+     "tone": "neutral",
+     "sub": "at 6.19%"
+    },
+    "right": {
+     "label": "Dec 2026",
+     "value": "$2,718",
+     "tone": "down",
+     "sub": "at 7.21%"
+    },
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By our math, that's about $3,250 a year, before taxes and insurance.",
+   "say": "By our math, that's about three thousand two hundred fifty dollars a year, before taxes and insurance.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "left",
+    "title": "$400K loan",
+    "left": {
+     "label": "Dec 2025",
+     "value": "$2,447",
+     "tone": "neutral",
+     "sub": "at 6.19%"
+    },
+    "right": {
+     "label": "Dec 2026",
+     "value": "$2,718",
+     "tone": "down",
+     "sub": "at 7.21%"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Zoom out: in early December 2021, it was about 3%. Now it's back near 2023 levels.",
+   "say": "Zoom out. In early December twenty twenty-one, it was about three percent. Now it's back near twenty twenty-three levels.",
+   "scene": {
+    "t": "chart",
+    "title": "Early-Dec mortgage",
+    "points": [
+     [
+      2021,
+      3.11
+     ],
+     [
+      2022,
+      6.49
+     ],
+     [
+      2023,
+      7.22
+     ],
+     [
+      2024,
+      6.69
+     ],
+     [
+      2025,
+      6.19
+     ],
+     [
+      2026,
+      7.21
+     ]
+    ],
+    "suffix": "%",
+    "end": "7.21%",
+    "color": "up",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "This year, rates bottomed at 5.98% in February and peaked at 7.40% in October.",
+   "say": "This year, rates bottomed at five point nine eight in February and peaked at seven point four in October.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "Feb 2026",
+      "what": "Low: 5.98%"
+     },
+     {
+      "when": "Oct 2026",
+      "what": "Peak: 7.40%"
+     },
+     {
+      "when": "Dec 3",
+      "what": "Holding at 7.21%"
+     }
+    ],
+    "reveal": 3,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The takeaway: the rate can move your payment as much as the price does.",
+   "say": "The takeaway: the rate can move your payment as much as the price does.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Rate matters as",
+     "much as price"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "Same mortgage, $270 more a month than last year",
+  "ig": "Same loan, $270 more a month than last year.\nFreddie Mac: the average 30-year mortgage rate held at 7.21% on Dec 3, 2026.\nThat's 11 straight weeks above 7%. A year ago it was 6.19%.\nOn a $400,000 loan: about $2,447 a month then vs $2,718 now (our math, principal and interest only).\nSources: Freddie Mac Primary Mortgage Market Survey, Dec 3, 2026; Bloomberg.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#mortgagerates #homebuying #personalfinance #housingmarket #financeprostv",
+  "tiktok": "Mortgage rates: 7.21%, 11 weeks above 7%. Same loan, $270 more a month. Not financial advice. #moneytok #personalfinance #mortgage #financeprostv",
+  "yt_desc": "Freddie Mac said the average 30-year mortgage rate held at 7.21% on Dec 3, 2026, the 11th straight week above 7%, versus 6.19% a year ago. On a $400,000 loan, that's about $270 more a month in principal and interest (our math). Source: Freddie Mac PMMS. News and education, not financial advice. #Shorts #mortgagerates #personalfinance",
+  "tags": [
+   "mortgage rates",
+   "freddie mac",
+   "30 year mortgage",
+   "home buying",
+   "personal finance"
+  ]
+ }
+}
