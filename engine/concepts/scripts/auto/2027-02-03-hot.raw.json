@@ -1,0 +1,210 @@
+{
+ "series": "ticker",
+ "header": "Flying with\n$10,000 in cash?",
+ "cover": {
+  "title": "$10K Cash Legal?",
+  "prop": "bag",
+  "label": "$10,000",
+  "value": "MYTH"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Flying with over $10,000 in cash is illegal? Myth.",
+   "say": "Flying with over ten thousand dollars in cash is illegal? Myth.",
+   "scene": {
+    "t": "hook",
+    "title": "Over $10K [illegal]?",
+    "prop": "bag",
+    "label": "$10,000",
+    "value": "MYTH",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Any amount is legal, but crossing the US border with over $10,000 means you report it.",
+   "say": "Any amount is legal, but crossing the US border with over ten thousand dollars means you report it.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Any sum: legal",
+     "> $10K: report"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's FinCEN Form 105, filed with Customs online or at the airport.",
+   "say": "That's FinCEN Form one-oh-five, filed with Customs online or at the airport.",
+   "scene": {
+    "t": "building",
+    "kind": "customs",
+    "name": "CUSTOMS",
+    "label": "FinCEN 105",
+    "caption": "Online or at the airport"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Families count combined: 3 people with $4,000 each is $12,000, so you file.",
+   "say": "Families count combined: three people with four thousand each is twelve thousand, so you file.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Each of 3",
+     "value": "$4,000"
+    },
+    "to": {
+     "label": "Family total",
+     "value": "$12,000"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Flying inside the US? No cash form. The rule kicks in at the border.",
+   "say": "Flying inside the US? No cash form; the rule kicks in at the border.",
+   "scene": {
+    "t": "compare",
+    "title": "Cash form?",
+    "left": {
+     "label": "US flight",
+     "value": "None",
+     "tone": "neutral",
+     "sub": "no cash form"
+    },
+    "right": {
+     "label": "Abroad",
+     "value": "Report",
+     "tone": "up",
+     "sub": "over $10,000"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Skip it and you risk seizure, fines up to $500,000 and up to 10 years in prison.",
+   "say": "Skip it and you risk seizure, fines up to five hundred thousand dollars and up to ten years in prison.",
+   "scene": {
+    "t": "stat",
+    "label": "Max fine",
+    "value": "$500,000",
+    "tone": "down",
+    "sub": "USA.gov, 2025",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Hiding it to dodge the form is bulk cash smuggling. Splitting it up is structuring.",
+   "say": "Hiding it to dodge the form is bulk cash smuggling; splitting it up is structuring.",
+   "scene": {
+    "t": "list",
+    "title": "Separate crimes",
+    "items": [
+     "Hiding it: smuggling",
+     "Splitting it: structuring"
+    ],
+    "reveal": 2,
+    "mood": "angry"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "On a typical day in fiscal 2025, CBP seized about $213,000 in illicit cash.",
+   "say": "On a typical day in fiscal twenty twenty-five, Customs seized about two hundred thirteen thousand dollars in illicit cash.",
+   "scene": {
+    "t": "chart",
+    "title": "CBP cash seized/day",
+    "points": [
+     [
+      2015,
+      356
+     ],
+     [
+      2016,
+      290
+     ],
+     [
+      2017,
+      265
+     ],
+     [
+      2018,
+      290
+     ],
+     [
+      2019,
+      207
+     ],
+     [
+      2020,
+      386
+     ],
+     [
+      2021,
+      342
+     ],
+     [
+      2022,
+      218
+     ],
+     [
+      2023,
+      183
+     ],
+     [
+      2024,
+      152
+     ],
+     [
+      2025,
+      213
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "K",
+    "end": "$213K",
+    "color": "down"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Carrying cash isn't the crime. Hiding it from Customs is.",
+   "say": "Carrying cash isn't the crime. Hiding it from Customs is.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Carrying: legal",
+     "Hiding: crime"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "Is flying with over $10,000 in cash illegal?",
+  "ig": "Flying with over $10,000 in cash is illegal? Myth.\nAny amount is legal, but entering or leaving the US with over $10,000 means filing FinCEN Form 105 with CBP.\nFamilies count combined: 3 people with $4,000 each = $12,000, so you file.\nNot reporting can mean seizure, fines up to $500,000 and up to 10 years in prison.\nOn a typical day in fiscal 2025, CBP seized $213,225 in illicit currency and other monetary instruments.\nSources: USA.gov, CBP, 31 U.S.C. 5332 and 5324.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#moneymyths #travelmoney #cash #personalfinance #financeprostv",
+  "tiktok": "Over $10K cash on a plane is legal. Not reporting it isn't. Not financial advice. #moneytok #personalfinance #travel #cash #financeprostv",
+  "yt_desc": "Carrying more than $10,000 in cash is legal, but entering or leaving the US with it means filing FinCEN Form 105 with CBP, and families count combined. Not reporting can mean seizure, fines up to $500,000 and up to 10 years in prison (USA.gov); CBP seized $213,225 a day on average in illicit currency in fiscal 2025. Sources: USA.gov, CBP. News and education, not financial advice. #Shorts #personalfinance #travel",
+  "tags": [
+   "flying with cash",
+   "10000 cash airport",
+   "FinCEN 105",
+   "money myths",
+   "travel money rules"
+  ]
+ }
+}
