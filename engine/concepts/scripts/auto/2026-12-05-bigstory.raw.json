@@ -1,54 +1,197 @@
 {
-  "series": "ticker",
-  "header": "The Fed Meets Wednesday\nWhat a Hike Hits",
-  "cover": {"title": "Fed Hike Wed.?", "prop": "card", "label": "APR", "value": ">90%"},
-  "lines": [
-    {"who": "ticker",
-     "text": "Wednesday, the Fed could make your credit card cost more.",
-     "say": "Wednesday, the Fed could make your credit card cost more.",
-     "scene": {"t": "hook", "title": "Fed Day: [Wednesday]", "prop": "card", "label": "APR", "value": "+0.25pt", "mood": "shock"}},
-    {"who": "ticker",
-     "text": "Traders put the odds of a quarter-point rate hike at over 90%.",
-     "say": "Traders put the odds of a quarter-point rate hike at over ninety percent.",
-     "scene": {"t": "stat", "label": "Odds of a hike", "value": ">90%", "tone": "down", "sub": "CME FedWatch, 12/4", "mood": "worried"}},
-    {"who": "ticker",
-     "text": "That'd be the second hike this year. September's took the top rate to 4%, the first since 2023.",
-     "say": "That'd be the second hike this year. September's took the top rate to four percent, the first since twenty twenty-three.",
-     "scene": {"t": "chart", "title": "Fed rate, top end", "points": [[2021, 0.25], [2022, 4.5], [2023, 5.5], [2024, 4.5], [2025, 3.75], [2026, 4.0]], "suffix": "%", "end": "4.0%", "color": "up", "mood": "think"}},
-    {"who": "ticker",
-     "text": "Why? Inflation. In September, the Fed projected 3.7% this year, against a 2% goal.",
-     "say": "Why? Inflation. In September, the Fed projected three point seven percent this year, against a two percent goal.",
-     "scene": {"t": "board", "lines": ["Goal: 2%", "Forecast: 3.7%"], "mood": "think"}},
-    {"who": "ticker",
-     "text": "Card rates follow the Fed, so a quarter point lifts the average, 19.77%, to about 20%.",
-     "say": "Card rates follow the Fed, so a quarter point lifts the average, about nineteen point eight percent, to about twenty.",
-     "scene": {"t": "money", "from": {"label": "Avg card APR", "value": "19.77%"}, "to": {"label": "+0.25 pt", "value": "20.02%"}, "mood": "worried"}},
-    {"who": "ticker",
-     "text": "Our math: on a $5,000 balance, that's about $12.50 more a year.",
-     "say": "Our math: on a five thousand dollar balance, that's about twelve fifty more a year.",
-     "scene": {"t": "stat", "label": "$5,000 balance", "value": "+$12.50", "tone": "down", "sub": "a year, our math", "mood": "think"}},
-    {"who": "ticker",
-     "text": "Floating-rate debt tends to cost more, while savings accounts and CDs tend to pay a bit more.",
-     "say": "Floating-rate debt tends to cost more, while savings accounts and CDs tend to pay a bit more.",
-     "scene": {"t": "split", "title": "The ripple", "left": {"title": "Costs more", "items": ["Credit cards", "HELOCs"], "tone": "down"}, "right": {"title": "Pays more", "items": ["Savings", "CDs"], "tone": "up"}, "mood": "think"}},
-    {"who": "ticker",
-     "text": "Fixed-rate loans you already have won't change, but variable rates can go up.",
-     "say": "Fixed-rate loans you already have won't change, but variable rates can go up.",
-     "scene": {"t": "board", "lines": ["Fixed: same", "Variable: up"], "mood": "happy"}},
-    {"who": "ticker",
-     "text": "The decision lands Wednesday afternoon, December 9.",
-     "say": "The decision lands Wednesday afternoon, December ninth.",
-     "scene": {"t": "stat", "label": "Fed decision", "value": "Dec. 9", "tone": "neutral", "sub": "Wed. afternoon", "mood": "think"}},
-    {"who": "ticker",
-     "text": "That's the money. Follow for more.",
-     "say": "That's the money. Follow for more.",
-     "scene": {"t": "cta"}}
-  ],
-  "post": {
-    "title": "The Fed meets Wednesday. What a rate hike does to your card",
-    "ig": "The Fed could make your credit card cost more on Wednesday.\nThe Fed's decision lands Dec. 9; CME FedWatch put the odds of a quarter-point hike above 90% on Dec. 4.\nIt would be the second hike of 2026, after September's took the top rate to 4%, the first since 2023.\nThe average card APR is 19.77% (Bankrate). A quarter point more is about 20%. On a $5,000 balance, that's about $12.50 a year (our math).\nSources: Federal Reserve, CME FedWatch, Bankrate.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#federalreserve #interestrates #creditcards #personalfinance #financeprostv",
-    "tiktok": "Fed decision Wed. Dec. 9: odds of a hike over 90%. What it does to your card APR. Not financial advice. #moneytok #personalfinance #fed #creditcards #financeprostv",
-    "yt_desc": "The Federal Reserve announces its rate decision on Wednesday, December 9, and CME FedWatch put the odds of a quarter-point hike above 90% on December 4. It would be the second hike of 2026 after September's, which lifted the top rate to 4%. With the average card APR at 19.77% (Bankrate), a quarter point adds about $12.50 a year on a $5,000 balance (our math). News and education, not financial advice. #Shorts #federalreserve #creditcards",
-    "tags": ["federal reserve", "rate hike", "credit card APR", "interest rates", "fed meeting december 2026"]
+ "series": "ticker",
+ "header": "The Fed Meets Wednesday\nWhat a Hike Hits",
+ "cover": {
+  "title": "Fed Hike Wed.?",
+  "prop": "card",
+  "label": "Odds",
+  "value": ">90%"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Wednesday, the Fed could make your credit card cost more.",
+   "say": "Wednesday, the Fed could make your credit card cost more.",
+   "scene": {
+    "t": "hook",
+    "title": "Fed Day: [Wednesday]",
+    "prop": "card",
+    "label": "APR",
+    "value": "+0.25pt",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Traders put the odds of a quarter-point hike at over 90%.",
+   "say": "Traders put the odds of a quarter-point hike at over ninety percent.",
+   "scene": {
+    "t": "stat",
+    "label": "Quarter-pt hike",
+    "value": ">90%",
+    "tone": "down",
+    "sub": "CME FedWatch, 12/4",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That'd be the second hike this year. September's, the first since 2023, took the top rate to 4%, today's level.",
+   "say": "That'd be the second hike this year. September's, the first since twenty twenty-three, took the top rate to four percent, today's level.",
+   "scene": {
+    "t": "chart",
+    "title": "Fed rate, top end",
+    "points": [
+     [
+      2021,
+      0.25
+     ],
+     [
+      2022,
+      4.5
+     ],
+     [
+      2023,
+      5.5
+     ],
+     [
+      2024,
+      4.5
+     ],
+     [
+      2025,
+      3.75
+     ],
+     [
+      2026,
+      4.0
+     ]
+    ],
+    "suffix": "%",
+    "end": "4.0%",
+    "color": "up",
+    "mood": "think",
+    "chart_note": {
+     "x": 2026,
+     "text": "now"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The Fed cited inflation. In September, it projected 3.7% this year, against a 2% goal.",
+   "say": "The Fed cited inflation. In September, it projected three point seven percent this year, against a two percent goal.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Goal: 2%",
+     "Forecast: 3.7%"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Most card rates track the Fed, so a quarter point would lift the average, about 19.8%, to about 20%.",
+   "say": "Most card rates track the Fed, so a quarter point would lift the average, about nineteen point eight percent, to about twenty.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Avg card APR",
+     "value": "19.77%"
+    },
+    "to": {
+     "label": "+0.25 pt",
+     "value": "20.02%"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: on a $5,000 balance, that's about $12.50 more a year.",
+   "say": "Our math: on a five thousand dollar balance, that's about twelve fifty more a year.",
+   "scene": {
+    "t": "stat",
+    "label": "$5,000 balance",
+    "value": "+$12.50",
+    "tone": "down",
+    "sub": "a year, our math",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Variable-rate debt tends to cost more, while savings and new CDs may pay a bit more.",
+   "say": "Variable-rate debt tends to cost more, while savings and new CDs may pay a bit more.",
+   "scene": {
+    "t": "split",
+    "title": "The ripple",
+    "left": {
+     "title": "Costs more",
+     "items": [
+      "Credit cards",
+      "HELOCs"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Pays more",
+     "items": [
+      "Savings",
+      "New CDs"
+     ],
+     "tone": "up"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Existing fixed-rate loans won't change, but variable rates can go up.",
+   "say": "Existing fixed-rate loans won't change, but variable rates can go up.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Fixed: same",
+     "Variable: up"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The decision lands Wednesday afternoon, December 9.",
+   "say": "The decision lands Wednesday afternoon, December ninth.",
+   "scene": {
+    "t": "stat",
+    "label": "Fed decision",
+    "value": "Dec. 9",
+    "tone": "neutral",
+    "sub": "Wed. afternoon",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
   }
+ ],
+ "post": {
+  "title": "The Fed meets Wednesday. What a rate hike does to your card",
+  "ig": "The Fed could make your credit card cost more on Wednesday.\nThe Fed's decision lands Dec. 9; CME FedWatch put the odds of a quarter-point hike above 90% on Dec. 4. That's market pricing, not a sure thing.\nIt would be the second hike of 2026, after September's took the top rate to 4%, the first hike since 2023.\nThe average card APR is 19.77% (Bankrate, Dec. 2). A quarter point more is about 20%. On a $5,000 balance, that's about $12.50 a year in simple interest (our math). Variable card APRs usually follow the prime rate within a billing cycle or two.\nSources: Federal Reserve, CME FedWatch, Bankrate.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#federalreserve #interestrates #creditcards #personalfinance #financeprostv",
+  "tiktok": "Fed decision Wed. Dec. 9: markets put odds of a quarter-point hike over 90%. What it could mean for your card APR. Not financial advice. #moneytok #personalfinance #fed #creditcards #financeprostv",
+  "yt_desc": "The Federal Reserve announces its rate decision on Wednesday, December 9, and CME FedWatch put the odds of a quarter-point hike above 90% on December 4 (market pricing, not a certainty). It would be the second hike of 2026 after September's, which lifted the top rate to 4%. With the average card APR at 19.77% (Bankrate, Dec. 2), a quarter point adds about $12.50 a year on a $5,000 balance in simple interest (our math). News and education, not financial advice. #Shorts #federalreserve #creditcards",
+  "tags": [
+   "federal reserve",
+   "rate hike",
+   "credit card APR",
+   "interest rates",
+   "fed meeting december 2026"
+  ]
+ }
 }
