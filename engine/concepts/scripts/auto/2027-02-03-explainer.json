@@ -1,0 +1,245 @@
+{
+ "id": "2027-02-03-explainer",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Open enrollment\nThe once-a-year lock",
+ "cover": {
+  "title": "Locked 12 Months",
+  "prop": "card",
+  "label": "Benefits",
+  "value": "12 mo"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Miss this benefits deadline and you're usually locked in for a year.",
+   "say": "Miss this benefits deadline and you're usually locked in for a year.",
+   "scene": {
+    "t": "hook",
+    "title": "The [Locked] Year",
+    "prop": "card",
+    "label": "Benefits",
+    "value": "12 mo",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It's open enrollment: the once-a-year window to pick your health plan and benefits.",
+   "say": "It's open enrollment: the once-a-year window to pick your health plan and benefits.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Open enrollment",
+     "once a year"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "HealthCare.gov's window for 2027 coverage ran November 1 to January 15.",
+   "say": "HealthCare dot gov's window for twenty twenty-seven coverage ran November first to January fifteenth.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "Nov 1",
+      "Window opens"
+     ],
+     [
+      "Dec 15",
+      "Jan 1 start"
+     ],
+     [
+      "Jan 15",
+      "Window closes"
+     ]
+    ],
+    "reveal": 3,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "KFF says workers paid $7,471 for family coverage in 2026, up from $5,588 in 2020.",
+   "say": "KFF says workers paid seventy-four seventy-one dollars for family coverage in twenty twenty-six, up from fifty-five eighty-eight in twenty twenty.",
+   "scene": {
+    "t": "chart",
+    "title": "Worker family cost",
+    "points": [
+     [
+      2020,
+      5588
+     ],
+     [
+      2021,
+      5969
+     ],
+     [
+      2022,
+      6106
+     ],
+     [
+      2023,
+      6575
+     ],
+     [
+      2024,
+      6296
+     ],
+     [
+      2025,
+      6850
+     ],
+     [
+      2026,
+      7471
+     ]
+    ],
+    "prefix": "$",
+    "end": "$7,471",
+    "color": "up",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's up 9% in just one year.",
+   "say": "That's up nine percent in just one year.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "Worker family cost",
+    "points": [
+     [
+      2020,
+      5588
+     ],
+     [
+      2021,
+      5969
+     ],
+     [
+      2022,
+      6106
+     ],
+     [
+      2023,
+      6575
+     ],
+     [
+      2024,
+      6296
+     ],
+     [
+      2025,
+      6850
+     ],
+     [
+      2026,
+      7471
+     ]
+    ],
+    "prefix": "$",
+    "end": "$7,471",
+    "color": "up",
+    "mood": "shock",
+    "note": {
+     "x": 2026,
+     "text": "+9%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Missed it? Marriage, a baby or lost coverage can open a special enrollment period.",
+   "say": "Missed it? Marriage, a baby or lost coverage can open a special enrollment period.",
+   "scene": {
+    "t": "list",
+    "title": "Life events",
+    "items": [
+     "Marriage",
+     "New baby",
+     "Lost coverage"
+    ],
+    "reveal": 3,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Marketplace plans usually give you 60 days; job plans must give at least 30.",
+   "say": "Marketplace plans usually give you sixty days; job plans must give at least thirty.",
+   "scene": {
+    "t": "compare",
+    "title": "The clock",
+    "left": {
+     "label": "Marketplace",
+     "value": "60 days",
+     "tone": "neutral",
+     "sub": "usually"
+    },
+    "right": {
+     "label": "Job plan",
+     "value": "30 days",
+     "tone": "down",
+     "sub": "at least"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Your FSA pick locks too: the 2027 limit is $3,500.",
+   "say": "Your F S A pick locks too: the twenty twenty-seven limit is thirty-five hundred dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "2027 health FSA",
+    "value": "$3,500",
+    "tone": "neutral",
+    "sub": "IRS, Nov 2026",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: put in $3,500, spend $2,600, $900's left; a $700 carryover, if your plan allows, still loses $200.",
+   "say": "Our math: put in thirty-five hundred, spend twenty-six hundred, nine hundred's left; a seven hundred carryover, if your plan allows, still loses two hundred.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Unspent",
+     "value": "$900"
+    },
+    "to": {
+     "label": "Lost",
+     "value": "$200"
+    },
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Pick once, live with it a year"
+   }
+  }
+ ],
+ "post": {
+  "title": "Open enrollment: why your benefits lock for a whole year",
+  "ig": "Miss this benefits deadline and you're usually locked in for a year.\nOpen enrollment is the yearly window to pick health coverage and pre-tax benefits; HealthCare.gov's window for 2027 coverage ran Nov 1, 2026 to Jan 15, 2027 (some states differ).\nAfter that, a qualifying life event (marriage, a new baby, losing coverage) can open a special enrollment period: usually 60 days for Marketplace plans, at least 30 days for job-based plans (DOL).\nKFF: workers paid $7,471 on average for employer family coverage in 2026, up 9% from 2025 and up from $5,588 in 2020.\nOur math: elect the 2027 health FSA max of $3,500, spend $2,600, and even with the $700 max carryover (if your plan allows it), $200 is forfeited.\nSources: CMS/HealthCare.gov; U.S. Dept. of Labor; IRS Rev. Proc. 2026-35; KFF Employer Health Benefits Survey 2020-2026.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#openenrollment #healthinsurance #fsa #personalfinance #financeprostv",
+  "tiktok": "Open enrollment locks your benefits for a year. Here's what still opens it. Not financial advice. #moneytok #personalfinance #openenrollment #fsa #financeprostv",
+  "yt_desc": "Open enrollment is the once-a-year window to pick health coverage and pre-tax benefits; HealthCare.gov's window for 2027 coverage ran Nov 1, 2026 to Jan 15, 2027, and a qualifying life event can open a special enrollment period (usually 60 days for Marketplace plans, at least 30 for job plans). KFF says workers paid $7,471 for employer family coverage in 2026, and the 2027 health FSA limit is $3,500 with a $700 max carryover (IRS). Sources: CMS, DOL, IRS Rev. Proc. 2026-35, KFF. News and education, not financial advice. #Shorts #openenrollment #healthinsurance",
+  "tags": [
+   "open enrollment explained",
+   "special enrollment period",
+   "health FSA 2027",
+   "qualifying life event",
+   "employee benefits basics"
+  ]
+ }
+}
