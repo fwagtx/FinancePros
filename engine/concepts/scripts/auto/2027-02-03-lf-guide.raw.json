@@ -1,0 +1,1554 @@
+{
+ "series": "ticker",
+ "header": "First tax return:\n2026 edition",
+ "cover": {
+  "title": "Gig = Tax Bill?",
+  "prop": "bill",
+  "label": "1099",
+  "value": "$632"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "A $4,000 side gig turned this refund into a bill.",
+   "say": "A four thousand dollar side gig turned this refund into a bill.",
+   "scene": {
+    "t": "hook",
+    "title": "Refund to [bill]",
+    "prop": "bill",
+    "label": "1099",
+    "value": "$632 due",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Same job, same paycheck. Without the gig, our first-time filer gets $290 back. With it, they owe $632.",
+   "say": "Same job, same paycheck. Without the gig, our first-time filer gets two hundred ninety dollars back. With it, they owe six hundred thirty-two.",
+   "scene": {
+    "t": "compare",
+    "title": "Same job",
+    "left": {
+     "label": "No gig",
+     "value": "+$290",
+     "tone": "up",
+     "sub": "Refund"
+    },
+    "right": {
+     "label": "With gig",
+     "value": "-$632",
+     "tone": "down",
+     "sub": "Owed"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's a $922 swing from $4,000 of profit. Our math, and we'll show every step.",
+   "say": "That's a nine hundred twenty-two dollar swing from four thousand dollars of profit. It's our math, and we'll show every single step.",
+   "scene": {
+    "t": "stat",
+    "label": "Tax from the gig",
+    "value": "$922",
+    "tone": "down",
+    "sub": "Our math, 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Nobody withheld tax from the gig, and a second tax kicked in that most first-timers never see coming.",
+   "say": "It happened because nobody withheld tax from the gig, and a second tax kicked in that most first-timers never see coming.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "No withholding",
+     "+ a second tax"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So here's your first return for tax year 2026, in order: forms, status, what's new, the math, and filing.",
+   "say": "So here's your first return for tax year twenty twenty-six, in order: forms, status, what's new, the math, and filing.",
+   "scene": {
+    "t": "list",
+    "title": "The plan",
+    "items": [
+     "Your forms",
+     "Your status",
+     "New for 2026",
+     "Math and filing"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Every number here is for returns due Thursday, April 15, 2027. Education, not advice.",
+   "say": "Every number here is for returns due Thursday, April fifteenth, twenty twenty-seven. It's education, not advice.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Due: Apr 15, 2027"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 1: Your forms land first",
+   "say": "Chapter one. Your forms land first.",
+   "scene": {
+    "t": "chapter",
+    "n": 1,
+    "title": "Your forms land first"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Tax year 2026 is everything you earned from January through December 2026.",
+   "say": "Tax year twenty twenty-six is everything you earned from January through December of twenty twenty-six.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "2026",
+      "what": "You earn it"
+     },
+     {
+      "when": "Feb 1",
+      "what": "Forms due"
+     },
+     {
+      "when": "Apr 15",
+      "what": "File and pay"
+     },
+     {
+      "when": "Oct 15",
+      "what": "Extended filing"
+     }
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Employers have until January 31 to send your W-2, but in 2027 that's a Sunday, so it's February 1.",
+   "say": "Employers have until January thirty-first to send your W-2, but in twenty twenty-seven that's a Sunday, so it's February first.",
+   "scene": {
+    "t": "timeline",
+    "keep": true,
+    "events": [
+     {
+      "when": "2026",
+      "what": "You earn it"
+     },
+     {
+      "when": "Feb 1",
+      "what": "Forms due"
+     },
+     {
+      "when": "Apr 15",
+      "what": "File and pay"
+     },
+     {
+      "when": "Oct 15",
+      "what": "Extended filing"
+     }
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The IRS usually opens the season in late January; in 2026 it was January 26. The deadline is April 15.",
+   "say": "The IRS usually opens the season in late January; in twenty twenty-six it was January twenty-sixth. The deadline is April fifteenth.",
+   "scene": {
+    "t": "timeline",
+    "keep": true,
+    "events": [
+     {
+      "when": "2026",
+      "what": "You earn it"
+     },
+     {
+      "when": "Feb 1",
+      "what": "Forms due"
+     },
+     {
+      "when": "Apr 15",
+      "what": "File and pay"
+     },
+     {
+      "when": "Oct 15",
+      "what": "Extended filing"
+     }
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "An extension pushes the filing deadline to October 15, but not the payment. Anything you owe is still due in April.",
+   "say": "An extension pushes the filing deadline to October fifteenth, but not the payment. Anything you owe is still due in April.",
+   "scene": {
+    "t": "timeline",
+    "keep": true,
+    "events": [
+     {
+      "when": "2026",
+      "what": "You earn it"
+     },
+     {
+      "when": "Feb 1",
+      "what": "Forms due"
+     },
+     {
+      "when": "Apr 15",
+      "what": "File and pay"
+     },
+     {
+      "when": "Oct 15",
+      "what": "Extended filing"
+     }
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "On your W-2, Box 1 is your wages and Box 2 is the federal tax withheld. For our filer, that's $32,000 and $1,950.",
+   "say": "On your W-2, box one is your wages and box two is the federal tax withheld. For our filer, that's thirty-two thousand and one thousand nine hundred fifty.",
+   "scene": {
+    "t": "compare",
+    "title": "Your W-2",
+    "left": {
+     "label": "Box 1: wages",
+     "value": "$32,000",
+     "tone": "neutral",
+     "sub": "Taxable pay"
+    },
+    "right": {
+     "label": "Box 2: withheld",
+     "value": "$1,950",
+     "tone": "up",
+     "sub": "Tax prepaid"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Gig pay can arrive on a 1099-NEC. For 2026, clients send one at $2,000 or more, up from $600.",
+   "say": "Gig pay can arrive on a ten ninety-nine N E C. For twenty twenty-six, clients send one at two thousand dollars or more, up from six hundred.",
+   "scene": {
+    "t": "stat",
+    "label": "1099-NEC threshold",
+    "value": "$2,000",
+    "tone": "neutral",
+    "sub": "Was $600"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But no form doesn't mean no tax. Every dollar of gig income counts, form or not.",
+   "say": "But no form doesn't mean no tax. Every dollar of gig income counts, form or not.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "No form?",
+     "Still taxable"
+    ],
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Paid through an app or a marketplace? A 1099-K generally comes once you pass $20,000 and 200 transactions.",
+   "say": "Paid through an app or a marketplace? A ten ninety-nine K generally comes once you pass twenty thousand dollars and two hundred transactions.",
+   "scene": {
+    "t": "stat",
+    "label": "1099-K threshold",
+    "value": "$20,000",
+    "tone": "neutral",
+    "sub": "and 200 payments"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The IRS also lists your bank routing and account numbers, since it's phasing out paper refund checks, plus your SSN exactly as printed.",
+   "say": "The IRS also lists your bank routing and account numbers, since it's phasing out paper refund checks, plus your Social Security number exactly as printed.",
+   "scene": {
+    "t": "list",
+    "title": "Also gather",
+    "items": [
+     "Routing number",
+     "Account number",
+     "Social Security number"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "One first-timer quirk: e-filing asks for last year's AGI. Never filed before? The IRS says you can enter $0.",
+   "say": "One first-timer quirk: e-filing asks for last year's A G I. Never filed before? The IRS says you can enter zero dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "Last year's AGI",
+    "value": "$0",
+    "tone": "neutral",
+    "sub": "Never filed before"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 2: Who files, and as what",
+   "say": "Chapter two. Who files, and as what.",
+   "scene": {
+    "t": "chapter",
+    "n": 2,
+    "title": "Who files, and as what"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Do you have to file? Single, under 65, and not a dependent? The 2026 line is $16,100 of gross income.",
+   "say": "Do you have to file? Single, under sixty-five, and not a dependent? The twenty twenty-six line is sixteen thousand one hundred dollars of gross income.",
+   "scene": {
+    "t": "stat",
+    "label": "Must file if over",
+    "value": "$16,100",
+    "tone": "neutral",
+    "sub": "Single, under 65"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Self-employment has its own line. Net $400 or more from a gig, and you file, no matter what else you earned.",
+   "say": "But self-employment has its own line. Net four hundred dollars or more from a gig, and you file, no matter what else you earned.",
+   "scene": {
+    "t": "stat",
+    "label": "Gig profit trigger",
+    "value": "$400",
+    "tone": "down",
+    "sub": "IRS Topic 554"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And filing below the line can still pay. It's the only way to get withheld tax back.",
+   "say": "And filing below the line can still pay off. It's the only way to get withheld tax back.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Under the line?",
+     "File for refunds"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Next, your filing status, set by your situation on December 31. Most first-timers are single; couples file jointly or separately.",
+   "say": "Next, your filing status, set by your situation on December thirty-first. Most first-timers are single; couples file jointly or separately.",
+   "scene": {
+    "t": "list",
+    "title": "Filing status",
+    "items": [
+     "Single",
+     "Married (2 ways)",
+     "Head of household",
+     "Surviving spouse"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Head of household is for unmarried people paying most of a home's costs for a qualifying person. And there's qualifying surviving spouse.",
+   "say": "Head of household is for unmarried people paying most of a home's costs for a qualifying person. And there's qualifying surviving spouse.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Filing status",
+    "items": [
+     "Single",
+     "Married (2 ways)",
+     "Head of household",
+     "Surviving spouse"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Status sets your standard deduction and brackets. Single gets $16,100; head of household gets $24,150.",
+   "say": "Status sets your standard deduction and brackets. Single gets sixteen thousand one hundred dollars; head of household gets twenty-four thousand one hundred fifty.",
+   "scene": {
+    "t": "compare",
+    "title": "Deduction",
+    "left": {
+     "label": "Single",
+     "value": "$16,100",
+     "tone": "neutral",
+     "sub": "2026"
+    },
+    "right": {
+     "label": "Head of hh",
+     "value": "$24,150",
+     "tone": "up",
+     "sub": "2026"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "One trap: if a parent can claim you as a dependent, you must say so, and your standard deduction can be smaller.",
+   "say": "One trap: if a parent can claim you as a dependent, you must say so, and your standard deduction can be smaller.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Parent claims you?",
+     "Check that box"
+    ],
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So settle it with your family first. Two returns claiming the same person is a classic way to get an IRS letter.",
+   "say": "So settle it with your family first. Two returns claiming the same person is a classic way to get an IRS letter.",
+   "scene": {
+    "t": "split",
+    "title": "Dependent?",
+    "left": {
+     "title": "Yes",
+     "items": [
+      "Check the box",
+      "Smaller deduction"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "No",
+     "items": [
+      "Full deduction",
+      "File on your own"
+     ],
+     "tone": "up"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 3: What's new for 2026",
+   "say": "Chapter three. What's new for twenty twenty-six.",
+   "scene": {
+    "t": "chapter",
+    "n": 3,
+    "title": "What's new for 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "First, the standard deduction rose to $16,100 for single filers, from $15,750 in 2025.",
+   "say": "First, the standard deduction rose to sixteen thousand one hundred dollars for single filers, from fifteen thousand seven hundred fifty in twenty twenty-five.",
+   "scene": {
+    "t": "stat",
+    "label": "Standard deduction",
+    "value": "$16,100",
+    "tone": "up",
+    "sub": "Was $15,750"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The brackets moved up too. For a single filer, the first $12,400 of taxable income is taxed at 10%.",
+   "say": "The brackets moved up too. For a single filer, the first twelve thousand four hundred dollars of taxable income is taxed at ten percent.",
+   "scene": {
+    "t": "list",
+    "title": "2026, single",
+    "items": [
+     "10%: to $12,400",
+     "12%: to $50,400",
+     "22%: to $105,700",
+     "24% and up"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The next slice, up to $50,400, is taxed at 12%.",
+   "say": "The next slice, up to fifty thousand four hundred dollars, is taxed at twelve percent.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "2026, single",
+    "items": [
+     "10%: to $12,400",
+     "12%: to $50,400",
+     "22%: to $105,700",
+     "24% and up"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then 22% up to $105,700, and higher rates above that. Each slice only gets its own rate.",
+   "say": "Then it's twenty-two percent up to one hundred five thousand seven hundred, and higher rates above that. Each slice only gets its own rate.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "2026, single",
+    "items": [
+     "10%: to $12,400",
+     "12%: to $50,400",
+     "22%: to $105,700",
+     "24% and up"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then there's the 2025 tax law, which added four new deductions that run from 2025 through 2028.",
+   "say": "Then there's the twenty twenty-five tax law, which added four new deductions that run from twenty twenty-five through twenty twenty-eight.",
+   "scene": {
+    "t": "news",
+    "headline": "4 new deductions",
+    "source": "IRS, 2025 tax law"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "They go on a new form, Schedule 1-A, and you can take them even with the standard deduction.",
+   "say": "They go on a new form called Schedule one A, and you can take them even if you use the standard deduction.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "New: Schedule 1-A",
+     "Std. deduction OK"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "First: tips. Workers in jobs that are customarily tipped can deduct up to $25,000 of qualified tips.",
+   "say": "The first one is tips. Workers in jobs that are customarily tipped can deduct up to twenty-five thousand dollars of qualified tips.",
+   "scene": {
+    "t": "list",
+    "title": "New deductions",
+    "items": [
+     "Tips: up to $25,000",
+     "Overtime: up to $12,500",
+     "Car loan interest: $10,000",
+     "Age 65+: extra $6,000"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Second, overtime: the extra half of time-and-a-half pay, up to $12,500, or $25,000 on a joint return.",
+   "say": "Second, overtime: the extra half of time-and-a-half pay, up to twelve thousand five hundred dollars, or twenty-five thousand on a joint return.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "New deductions",
+    "items": [
+     "Tips: up to $25,000",
+     "Overtime: up to $12,500",
+     "Car loan interest: $10,000",
+     "Age 65+: extra $6,000"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Third: up to $10,000 of interest on a loan for a new, US-assembled car bought for personal use.",
+   "say": "Third, up to ten thousand dollars of interest on a loan for a new, US-assembled car bought for personal use.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "New deductions",
+    "items": [
+     "Tips: up to $25,000",
+     "Overtime: up to $12,500",
+     "Car loan interest: $10,000",
+     "Age 65+: extra $6,000"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And fourth: people 65 and older get an extra $6,000. All four shrink at higher incomes.",
+   "say": "And fourth, people sixty-five and older get an extra six thousand dollars. All four shrink at higher incomes.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "New deductions",
+    "items": [
+     "Tips: up to $25,000",
+     "Overtime: up to $12,500",
+     "Car loan interest: $10,000",
+     "Age 65+: extra $6,000"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "If you itemize, the state and local tax deduction cap is $40,400 for 2026, up from $10,000 in 2024.",
+   "say": "If you itemize, the state and local tax deduction cap is forty thousand four hundred dollars for twenty twenty-six, up from ten thousand in twenty twenty-four.",
+   "scene": {
+    "t": "compare",
+    "title": "SALT cap",
+    "left": {
+     "label": "2024",
+     "value": "$10,000",
+     "tone": "neutral",
+     "sub": "Old cap"
+    },
+    "right": {
+     "label": "2026",
+     "value": "$40,400",
+     "tone": "up",
+     "sub": "Phases down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And new for 2026: even without itemizing, you can deduct up to $1,000 of cash gifts to charity, $2,000 if joint.",
+   "say": "And new for twenty twenty-six: even without itemizing, you can deduct up to one thousand dollars of cash gifts to charity, two thousand if joint.",
+   "scene": {
+    "t": "stat",
+    "label": "Gifts to charity",
+    "value": "$1,000",
+    "tone": "up",
+    "sub": "$2,000 if joint"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For most first-timers, though, the big one is still the standard deduction. Itemizing only helps if your deductions beat it.",
+   "say": "For most first-timers, though, the big one is still the standard deduction. Itemizing only helps if your deductions beat it.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Itemize only if",
+     "it beats $16,100"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 4: Our math: W-2 plus a gig",
+   "say": "Chapter four. Our math: a W-2 plus a gig.",
+   "scene": {
+    "t": "chapter",
+    "n": 4,
+    "title": "Our math: W-2 plus gig"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's our hypothetical filer: single, 25, nobody's dependent, standard deduction, tax year 2026.",
+   "say": "Here's our hypothetical filer: single, twenty-five, nobody's dependent, taking the standard deduction, tax year twenty twenty-six.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Single, age 25",
+     "Tax year 2026"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Without the gig, $32,000 of wages minus the $16,100 standard deduction leaves $15,900 taxable.",
+   "say": "Without the gig, thirty-two thousand dollars of wages minus the sixteen thousand one hundred dollar standard deduction leaves fifteen thousand nine hundred taxable.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Wages",
+     "value": "$32,000"
+    },
+    "to": {
+     "label": "Taxable",
+     "value": "$15,900"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "10% of the first $12,400 is $1,240.",
+   "say": "Ten percent of the first twelve thousand four hundred is one thousand two hundred forty dollars.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "10% x $12,400",
+     "= $1,240"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "12% of the remaining $3,500 is $420, so income tax totals $1,660.",
+   "say": "Twelve percent of the remaining thirty-five hundred is four hundred twenty, so income tax totals one thousand six hundred sixty dollars.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "+ 12% x $3,500",
+     "Tax: $1,660"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Box 2 already withheld $1,950, against $1,660 of tax.",
+   "say": "Box two already withheld one thousand nine hundred fifty dollars, against one thousand six hundred sixty of actual tax.",
+   "scene": {
+    "t": "compare",
+    "title": "No gig",
+    "left": {
+     "label": "Withheld",
+     "value": "$1,950",
+     "tone": "up",
+     "sub": "Box 2"
+    },
+    "right": {
+     "label": "Tax",
+     "value": "$1,660",
+     "tone": "neutral",
+     "sub": "Our math"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Withholding wins by $290. That's the refund.",
+   "say": "Withholding wins by two hundred ninety dollars. That's the refund.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "left",
+    "title": "No gig",
+    "left": {
+     "label": "Withheld",
+     "value": "$1,950",
+     "tone": "up",
+     "sub": "Box 2"
+    },
+    "right": {
+     "label": "Tax",
+     "value": "$1,660",
+     "tone": "neutral",
+     "sub": "Our math"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now add the gig: $4,500 from clients, minus $500 of business costs, reported on Schedule C.",
+   "say": "Now add the gig. Forty-five hundred dollars from clients, minus five hundred of business costs, all reported on Schedule C.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Gig pay: $4,500",
+     "Costs: -$500"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That leaves $4,000 of profit, and nobody withheld a cent of tax from it.",
+   "say": "That leaves four thousand dollars of profit, and nobody withheld a single cent of tax from it.",
+   "scene": {
+    "t": "stat",
+    "label": "Gig profit",
+    "value": "$4,000",
+    "tone": "neutral",
+    "sub": "Nothing withheld"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's the second tax: self-employment tax, 15.3%, for Social Security and Medicare.",
+   "say": "Here's the second tax. It's self-employment tax, fifteen point three percent, and it funds Social Security and Medicare.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Self-employment",
+     "tax: 15.3%"
+    ],
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It applies to 92.35% of profit. $4,000 times that is $3,694.",
+   "say": "It applies to ninety-two point three five percent of profit. Four thousand times that is three thousand six hundred ninety-four.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "$4,000 x 92.35%",
+     "= $3,694"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Times 15.3%, that's about $565, owed on top of income tax.",
+   "say": "Times fifteen point three percent, that's about five hundred sixty-five dollars, owed on top of income tax.",
+   "scene": {
+    "t": "stat",
+    "label": "Self-employ. tax",
+    "value": "$565",
+    "tone": "down",
+    "sub": "15.3% x $3,694"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Employees split this tax with their employer. Gig workers pay both halves, so half of it, $283, is deductible.",
+   "say": "Employees split this tax with their employer. Gig workers pay both halves, so half of it, two hundred eighty-three dollars, is deductible.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Deduct half:",
+     "$283"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So adjusted gross income is $32,000 plus $4,000, minus $283: $35,717.",
+   "say": "So adjusted gross income is thirty-two thousand plus four thousand, minus two eighty-three. That's thirty-five thousand seven hundred seventeen.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Wages + gig",
+     "value": "$36,000"
+    },
+    "to": {
+     "label": "AGI",
+     "value": "$35,717"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Subtract the standard deduction, and $19,617 is left.",
+   "say": "Subtract the standard deduction, and nineteen thousand six hundred seventeen dollars is left.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "$35,717 - $16,100",
+     "= $19,617"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then one more break: the qualified business income deduction, 20% of gig profit after that half. That's $743.",
+   "say": "Then one more break: the qualified business income deduction, twenty percent of gig profit after that half. That's seven hundred forty-three dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "QBI deduction",
+    "value": "$743",
+    "tone": "up",
+    "sub": "20% x $3,717"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Taxable income lands at $18,874.",
+   "say": "So taxable income lands at eighteen thousand eight hundred seventy-four dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "Taxable income",
+    "value": "$18,874",
+    "tone": "neutral",
+    "sub": "Our math"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Income tax: $1,240, plus 12% of $6,474, which is $777. Total: $2,017.",
+   "say": "Income tax is one thousand two hundred forty, plus twelve percent of sixty-four seventy-four, which is seven seventy-seven. Total: two thousand seventeen.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "$1,240 + $777",
+     "= $2,017"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Add $565 of self-employment tax, and the total is $2,582, against $1,950 withheld.",
+   "say": "Add five hundred sixty-five of self-employment tax, and the total is two thousand five hundred eighty-two, against one thousand nine hundred fifty withheld.",
+   "scene": {
+    "t": "compare",
+    "title": "With gig",
+    "left": {
+     "label": "Total tax",
+     "value": "$2,582",
+     "tone": "down",
+     "sub": "Our math"
+    },
+    "right": {
+     "label": "Withheld",
+     "value": "$1,950",
+     "tone": "neutral",
+     "sub": "Box 2"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So instead of a $290 refund, this filer owes $632 by April 15.",
+   "say": "So instead of a two hundred ninety dollar refund, this filer owes six hundred thirty-two dollars by April fifteenth.",
+   "scene": {
+    "t": "stat",
+    "label": "Balance due",
+    "value": "$632",
+    "tone": "down",
+    "sub": "By Apr 15, 2027",
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The gig's real tax cost: $2,582 minus $1,660, or $922.",
+   "say": "The gig's real tax cost: two thousand five hundred eighty-two minus one thousand six hundred sixty, or nine hundred twenty-two dollars.",
+   "scene": {
+    "t": "compare",
+    "title": "Gig cost",
+    "left": {
+     "label": "Profit",
+     "value": "$4,000",
+     "tone": "up",
+     "sub": "Schedule C"
+    },
+    "right": {
+     "label": "Extra tax",
+     "value": "$922",
+     "tone": "down",
+     "sub": "Our math"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's about 23 cents per gig dollar. A real return using IRS tax tables may land a few dollars off.",
+   "say": "That's about twenty-three cents per gig dollar. A real return using IRS tax tables may land a few dollars off.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "title": "Gig cost",
+    "left": {
+     "label": "Profit",
+     "value": "$4,000",
+     "tone": "up",
+     "sub": "Schedule C"
+    },
+    "right": {
+     "label": "Extra tax",
+     "value": "$922",
+     "tone": "down",
+     "sub": "Our math"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The good news: the IRS says most people avoid the underpayment penalty if they owe under $1,000 after withholding.",
+   "say": "The good news: the IRS says most people avoid the underpayment penalty if they owe under one thousand dollars after withholding.",
+   "scene": {
+    "t": "stat",
+    "label": "Penalty line",
+    "value": "$1,000",
+    "tone": "neutral",
+    "sub": "Owed after w/h",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For next year, there are two common ways to avoid the surprise, and each one is a trade-off.",
+   "say": "For next year, there are two common ways to avoid the surprise, and each one is a trade-off.",
+   "scene": {
+    "t": "split",
+    "title": "Next year",
+    "left": {
+     "title": "W-4",
+     "items": [
+      "More withheld",
+      "Smaller paychecks"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Quarterly",
+     "items": [
+      "Form 1040-ES",
+      "Four due dates"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 5: Filing and your refund",
+   "say": "Chapter five. Filing, and your refund.",
+   "scene": {
+    "t": "chapter",
+    "n": 5,
+    "title": "Filing and your refund"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now, how to actually file. One thing you won't find: IRS Direct File.",
+   "say": "Now, how to actually file. One thing you won't find is IRS Direct File.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Direct File:",
+     "not available"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The IRS told states in November 2025 it wouldn't be available in 2026. As of late 2026, no comeback was announced.",
+   "say": "The IRS told states in November twenty twenty-five it wouldn't be available in twenty twenty-six. As of late twenty twenty-six, no comeback was announced.",
+   "scene": {
+    "t": "news",
+    "headline": "Direct File shelved",
+    "source": "IRS email to states, Nov 2025"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "What does exist is IRS Free File, guided software from partner companies. Last season it was free for incomes up to $89,000.",
+   "say": "What does exist is IRS Free File, guided software from partner companies. Last season it was free for incomes up to eighty-nine thousand dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "Free File limit",
+    "value": "$89,000",
+    "tone": "neutral",
+    "sub": "2026 season, AGI"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "You start at IRS.gov/freefile. Each partner sets its own rules, and some charge for state returns.",
+   "say": "You start at I R S dot gov slash free file. Each partner sets its own rules, and some charge for state returns.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Start at",
+     "IRS.gov/freefile"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "There's also Free File Fillable Forms: any income, no fee, but basically blank forms and no state filing.",
+   "say": "There's also Free File Fillable Forms: any income and no fee, but it's basically blank forms, with no state filing.",
+   "scene": {
+    "t": "list",
+    "title": "Your options",
+    "items": [
+     "Free File software",
+     "Fillable Forms",
+     "VITA volunteers",
+     "Paid software or pro"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "There's VITA, free help from IRS-certified volunteers, generally for incomes up to $69,000 last season.",
+   "say": "There's VITA, free help from IRS-certified volunteers, generally for incomes up to sixty-nine thousand dollars last season.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Your options",
+    "items": [
+     "Free File software",
+     "Fillable Forms",
+     "VITA volunteers",
+     "Paid software or pro"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And there's paid software or a paid preparer: more guidance or help with complex returns, at prices that vary a lot.",
+   "say": "And there's paid software or a paid preparer: more guidance or help with complex returns, at prices that vary a lot.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Your options",
+    "items": [
+     "Free File software",
+     "Fillable Forms",
+     "VITA volunteers",
+     "Paid software or pro"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Most states with an income tax want their own return too, often done in the same session.",
+   "say": "And most states with an income tax want their own return too, often done in the same session.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Don't forget",
+     "your state return"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Once you file, the IRS says most e-filed returns with direct deposit get their refund in under 21 days.",
+   "say": "Once you file, the IRS says most e-filed returns with direct deposit get their refund in under twenty-one days.",
+   "scene": {
+    "t": "stat",
+    "label": "E-file + deposit",
+    "value": "<21 days",
+    "tone": "up",
+    "sub": "IRS"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Claim the Earned Income or Additional Child Tax Credit, though, and the law holds your whole refund until mid-February.",
+   "say": "Claim the Earned Income or Additional Child Tax Credit, though, and the law holds your whole refund until mid-February.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "EITC or ACTC?",
+     "Held to mid-Feb"
+    ],
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In 2026, the IRS expected most of those refunds to land by March 2.",
+   "say": "In twenty twenty-six, the IRS expected most of those refunds to land by March second.",
+   "scene": {
+    "t": "stat",
+    "label": "Credit refunds by",
+    "value": "Mar 2",
+    "tone": "neutral",
+    "sub": "IRS, 2026 season"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So how big are refunds? Here's the IRS average at the same point each season, mid-May, from 2021 to 2026.",
+   "say": "So how big are refunds? Here's the IRS average at the same point each season, mid-May, from twenty twenty-one to twenty twenty-six.",
+   "scene": {
+    "t": "chart",
+    "title": "Avg refund, mid-May",
+    "points": [
+     [
+      2021,
+      2856
+     ],
+     [
+      2022,
+      3033
+     ],
+     [
+      2023,
+      2812
+     ],
+     [
+      2024,
+      2869
+     ],
+     [
+      2025,
+      2939
+     ],
+     [
+      2026,
+      3276
+     ]
+    ],
+    "prefix": "$",
+    "end": "$3,276",
+    "color": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It dipped about 7% in 2023, after pandemic-era credit boosts ended.",
+   "say": "It dipped about seven percent in twenty twenty-three, after pandemic-era credit boosts ended.",
+   "scene": {
+    "t": "chart",
+    "title": "Avg refund, mid-May",
+    "points": [
+     [
+      2021,
+      2856
+     ],
+     [
+      2022,
+      3033
+     ],
+     [
+      2023,
+      2812
+     ],
+     [
+      2024,
+      2869
+     ],
+     [
+      2025,
+      2939
+     ],
+     [
+      2026,
+      3276
+     ]
+    ],
+    "prefix": "$",
+    "end": "$3,276",
+    "color": "up",
+    "keep": true,
+    "chart_note": {
+     "x": 2023,
+     "text": "-7.3%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then it jumped about 11.5% in 2026, to $3,276.",
+   "say": "Then it jumped about eleven and a half percent in twenty twenty-six, to three thousand two hundred seventy-six dollars.",
+   "scene": {
+    "t": "chart",
+    "title": "Avg refund, mid-May",
+    "points": [
+     [
+      2021,
+      2856
+     ],
+     [
+      2022,
+      3033
+     ],
+     [
+      2023,
+      2812
+     ],
+     [
+      2024,
+      2869
+     ],
+     [
+      2025,
+      2939
+     ],
+     [
+      2026,
+      3276
+     ]
+    ],
+    "prefix": "$",
+    "end": "$3,276",
+    "color": "up",
+    "keep": true,
+    "chart_note": {
+     "x": 2026,
+     "text": "+11.5%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But an average hides people like our filer. A refund means you overpaid; a bill means you underpaid.",
+   "say": "But an average hides people like our filer. A refund means you overpaid; a bill means you underpaid.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Refund = overpaid",
+     "Bill = underpaid"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 6: Mistakes and your checklist",
+   "say": "Chapter six. Mistakes, and your checklist.",
+   "scene": {
+    "t": "chapter",
+    "n": 6,
+    "title": "Mistakes and your checklist"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "First-timer mistake number one: a Social Security number or name that doesn't match your card.",
+   "say": "First-timer mistake number one is a Social Security number or a name that doesn't match your card.",
+   "scene": {
+    "t": "list",
+    "title": "Top mistakes",
+    "items": [
+     "SSN or name mismatch",
+     "Wrong filing status",
+     "Missing a 1099",
+     "Bad bank numbers"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Two: the wrong filing status, or saying nobody can claim you when a parent does.",
+   "say": "Number two is the wrong filing status, or saying nobody can claim you when a parent does.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Top mistakes",
+    "items": [
+     "SSN or name mismatch",
+     "Wrong filing status",
+     "Missing a 1099",
+     "Bad bank numbers"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Three: leaving off a 1099. The IRS gets a copy, and a mismatch means a letter.",
+   "say": "Three is leaving off a ten ninety-nine. The IRS gets a copy, and a mismatch means a letter.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Top mistakes",
+    "items": [
+     "SSN or name mismatch",
+     "Wrong filing status",
+     "Missing a 1099",
+     "Bad bank numbers"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Four: a typo in your routing or account number, which can send your refund on a long detour.",
+   "say": "And four is a typo in your routing or account number, which can send your refund on a long detour.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Top mistakes",
+    "items": [
+     "SSN or name mismatch",
+     "Wrong filing status",
+     "Missing a 1099",
+     "Bad bank numbers"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Two more: filing before every form arrives, and thinking an extension also delays the payment.",
+   "say": "Two more to watch: filing before every form arrives, and thinking an extension also delays the payment.",
+   "scene": {
+    "t": "split",
+    "title": "Also avoid",
+    "left": {
+     "title": "Too early",
+     "items": [
+      "Forms still coming",
+      "Amended return"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Extension",
+     "items": [
+      "Time to file",
+      "Not to pay"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "After you file, keep copies of your return and forms. The IRS says three years, in general.",
+   "say": "After you file, keep copies of your return and forms. The IRS says three years, in general.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Keep records",
+     "3 years (general)"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's your one-screen checklist. One: every W-2 and 1099 in hand, usually by early February.",
+   "say": "Here's your one-screen checklist. One: every W-2 and ten ninety-nine in hand, usually by early February.",
+   "scene": {
+    "t": "list",
+    "title": "Checklist",
+    "items": [
+     "Every W-2 and 1099",
+     "Status and SSN checked",
+     "Gig profit and SE tax",
+     "File by Apr 15, 2027"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Two: your filing status settled, the dependent question agreed with family, and your SSN checked.",
+   "say": "Two: your filing status settled, the dependent question agreed with your family, and your Social Security number checked.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Checklist",
+    "items": [
+     "Every W-2 and 1099",
+     "Status and SSN checked",
+     "Gig profit and SE tax",
+     "File by Apr 15, 2027"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Three: gig income on Schedule C, with self-employment tax and any Schedule 1-A deductions you qualify for.",
+   "say": "Three: gig income on Schedule C, with self-employment tax and any Schedule one A deductions you qualify for.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Checklist",
+    "items": [
+     "Every W-2 and 1099",
+     "Status and SSN checked",
+     "Gig profit and SE tax",
+     "File by Apr 15, 2027"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Four: a filing method picked, and the return filed and paid by April 15, 2027, even if you extend.",
+   "say": "Four: a filing method picked, and the return filed and paid by April fifteenth, twenty twenty-seven, even if you extend.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Checklist",
+    "items": [
+     "Every W-2 and 1099",
+     "Status and SSN checked",
+     "Gig profit and SE tax",
+     "File by Apr 15, 2027"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So the whole return fits in one line: income minus deductions, through the brackets, plus any self-employment tax.",
+   "say": "So the whole return fits in one line: income minus deductions, run through the brackets, plus any self-employment tax.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Tax = brackets",
+     "+ SE tax"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then compare it with what was withheld. More withheld means a refund; less means a bill.",
+   "say": "Then you compare it with what was withheld. More withheld means a refund, and less withheld means a bill.",
+   "scene": {
+    "t": "compare",
+    "title": "The result",
+    "left": {
+     "label": "Withheld more",
+     "value": "Refund",
+     "tone": "up",
+     "sub": "Overpaid"
+    },
+    "right": {
+     "label": "Withheld less",
+     "value": "Bill",
+     "tone": "down",
+     "sub": "Underpaid"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our filer's $4,000 gig turned a $290 refund into a $632 bill.",
+   "say": "That's how our filer's four thousand dollar gig turned a two hundred ninety dollar refund into a six hundred thirty-two dollar bill.",
+   "scene": {
+    "t": "hook",
+    "title": "Gig = [bill]",
+    "prop": "bill",
+    "label": "1099",
+    "value": "$632 due",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "First time filing taxes? How a $4,000 side gig turned a refund into a $632 bill",
+  "ig": "A $4,000 side gig turned a $290 refund into a $632 bill. Here's how your first tax return works, step by step.",
+  "tiktok": "Same job, same paycheck. A $4,000 side gig flipped a refund into a $632 tax bill. Here's the math.",
+  "yt_desc": "A $4,000 side gig can flip a first-time filer's refund into a bill. This step-by-step guide walks through filing your first federal return for tax year 2026, due April 15, 2027: the W-2 and 1099 forms that arrive by February 1, who has to file, the five filing statuses, the $16,100 standard deduction and 2026 brackets, and the new deductions from the 2025 tax law (tips, overtime, car loan interest, seniors) on Schedule 1-A. Our worked example (our math, hypothetical) adds a $4,000 gig to $32,000 of wages and shows self-employment tax, the QBI deduction and why a $290 refund becomes a $632 balance due. We also cover Free File, Fillable Forms, VITA and paid options, Direct File's status, refund timing, the IRS average refund from 2021 to 2026, common mistakes and a one-screen checklist.\n\nCHAPTERS\n\nSources: IRS IR-2026-140 (Nov 16, 2026); IRS IR-2025-103 and Rev. Proc. 2025-32 (Oct 9, 2025), tax year 2026 adjustments; IRS Working Families Tax Cuts provisions for individuals and Tax Tip 2026-12 (Feb 12, 2026); IRS Topic 554 (self-employment tax) and Topic 306 (underpayment penalty); IRS filing season statistics, weeks ending May 13, 2022, May 12, 2023, May 9, 2025 and May 8, 2026; IRS IR-2026-12 (Jan 26, 2026); Federal News Network and CPA Practice Advisor (Nov 2025) on Direct File; Kiplinger and CRS (2026) on the SALT cap; Tax Foundation on the charitable deduction; CPA Practice Advisor (Jul 2025) on 1099 thresholds. Worked example is our math.\n\nNews and education, not financial advice.\n\n#taxes #firsttimefiler #sidehustle",
+  "tags": [
+   "how to file taxes for the first time",
+   "first tax return 2027",
+   "side gig taxes",
+   "self-employment tax",
+   "1099-NEC",
+   "standard deduction 2026",
+   "Schedule 1-A",
+   "IRS Free File",
+   "tax refund 2027"
+  ]
+ }
+}
