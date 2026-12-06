@@ -1,0 +1,200 @@
+{
+ "id": "2026-12-06-morning",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "The auction behind\nyour power bill",
+ "cover": {
+  "title": "Power Auction",
+  "prop": "bill",
+  "label": "POWER",
+  "value": "67M"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "An auction this week helps price power for 67 million people.",
+   "say": "An auction this week helps price power for sixty-seven million people.",
+   "scene": {
+    "t": "hook",
+    "title": "Power [auction]",
+    "prop": "bill",
+    "label": "POWER",
+    "value": "67M",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It's run by PJM, the grid operator for all or parts of 13 states and DC. Bidding opens Wednesday.",
+   "say": "It's run by P J M, the grid operator for all or parts of thirteen states and D C. Bidding opens Wednesday.",
+   "scene": {
+    "t": "news",
+    "headline": "Power auction: Dec 9",
+    "source": "PJM schedule, Dec 2026",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It sets the capacity price: what power plants get paid to be ready on the busiest days.",
+   "say": "It sets the capacity price: what power plants get paid to be ready on the busiest days.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Capacity =",
+     "standby pay"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For the year starting June 2024, that price was $28.92 per megawatt-day. The latest auction set $325.",
+   "say": "For the year starting June twenty twenty-four, that price was about twenty-nine dollars per megawatt-day. The latest auction set three hundred twenty-five.",
+   "scene": {
+    "t": "chart",
+    "title": "Capacity $/MW-day",
+    "points": [
+     [
+      2024,
+      28.92
+     ],
+     [
+      2025,
+      269.92
+     ],
+     [
+      2026,
+      329.17
+     ],
+     [
+      2027,
+      333.44
+     ],
+     [
+      2028,
+      325
+     ]
+    ],
+    "prefix": "$",
+    "end": "$325",
+    "color": "up",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's more than 11 times higher, and it's right at a price cap.",
+   "say": "That's more than eleven times higher, and it's right at a price cap.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "Capacity $/MW-day",
+    "points": [
+     [
+      2024,
+      28.92
+     ],
+     [
+      2025,
+      269.92
+     ],
+     [
+      2026,
+      329.17
+     ],
+     [
+      2027,
+      333.44
+     ],
+     [
+      2028,
+      325
+     ]
+    ],
+    "prefix": "$",
+    "end": "$325",
+    "color": "up",
+    "mood": "worried",
+    "note": {
+     "x": 2028,
+     "text": "11x"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "PJM's market monitor estimates data center demand could add $5 billion to $10 billion in customer costs through this auction.",
+   "say": "P J M's market monitor estimates data center demand could add five to ten billion dollars in customer costs through this auction.",
+   "scene": {
+    "t": "stat",
+    "label": "Data center cost",
+    "value": "$5-10B",
+    "tone": "down",
+    "sub": "PJM monitor, Nov",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Capacity costs flow into the supply part of your electric bill.",
+   "say": "Capacity costs flow into the supply part of your electric bill.",
+   "scene": {
+    "t": "hook",
+    "title": "On your [bill]",
+    "prop": "bill",
+    "label": "SUPPLY",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Bidding closes December 15, results post December 22, and the new price starts June 2029.",
+   "say": "Bidding closes December fifteenth, results post December twenty-second, and the new price starts June twenty twenty-nine.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "Dec 9",
+      "Bidding opens"
+     ],
+     [
+      "Dec 15",
+      "Bidding closes"
+     ],
+     [
+      "Dec 22",
+      "Results posted"
+     ],
+     [
+      "Jun '29",
+      "New price starts"
+     ]
+    ],
+    "reveal": 4,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "An auction this week helps price power for 67 million people",
+  "ig": "An auction this week helps price power for 67 million people.\nPJM, the grid operator for all or parts of 13 states and DC, opens its capacity auction Dec 9, 2026. Results post Dec 22.\nThe capacity price was $28.92 per MW-day for 2024/25. The last auction cleared at the $325 cap, more than 11 times higher.\nPJM's independent market monitor estimated (Nov 12) that data center demand could add $5B to $10B in customer costs through this auction.\nConsumer advocates have asked FERC to delay the auction; PJM opposes a delay, and FERC had not ruled as of Dec 5.\nSources: PJM auction schedule and July 14, 2026 results, Monitoring Analytics Q3 2026 report (via S&P Global), Latitude Media, Citizens Utility Board.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#electricbill #energy #datacenters #utilities #financeprostv",
+  "tiktok": "A power auction opens Dec 9 for 67M people. Last price: over 11x the 2024/25 price. Not financial advice. #moneytok #personalfinance #electricbill #energy #financeprostv",
+  "yt_desc": "PJM, the grid operator for all or parts of 13 states and DC, opens its 2029/30 capacity auction on Dec 9, 2026, with results due Dec 22. Its last auction cleared at the $325 per MW-day cap, more than 11 times the 2024/25 price of $28.92, and its market monitor estimates data center demand could add $5 billion to $10 billion in customer costs through this auction. Consumer advocates have asked FERC to delay it; as of Dec 5, FERC had not ruled. Sources: PJM, Citizens Utility Board, Latitude Media, S&P Global. News and education, not financial advice. #Shorts #electricbill #energy",
+  "tags": [
+   "PJM capacity auction",
+   "electric bill",
+   "data centers",
+   "power prices",
+   "personal finance"
+  ]
+ }
+}
