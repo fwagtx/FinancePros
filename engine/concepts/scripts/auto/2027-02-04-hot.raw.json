@@ -1,0 +1,230 @@
+{
+ "series": "ticker",
+ "header": "Hot Take\nStreaming vs cable",
+ "cover": {
+  "title": "Stream vs Cable",
+  "prop": "bill",
+  "label": "7 apps",
+  "value": "$123"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Seven big streamers, ad-free, cost about $123 a month.",
+   "say": "Seven big streamers, ad-free, cost about one hundred twenty-three dollars a month.",
+   "scene": {
+    "t": "hook",
+    "title": "The new [cable] bill",
+    "prop": "bill",
+    "label": "7 apps",
+    "value": "$122.92",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's Netflix, Disney+, HBO Max, Peacock, Paramount+, Apple TV and Prime Video, at late 2026 list prices.",
+   "say": "That's Netflix, Disney Plus, HBO Max, Peacock, Paramount Plus, Apple TV and Prime Video, at late twenty twenty-six list prices.",
+   "scene": {
+    "t": "list",
+    "title": "The ad-free stack",
+    "items": [
+     "Netflix, Disney+, HBO Max",
+     "Peacock, Paramount+",
+     "Apple TV, Prime Video"
+    ],
+    "reveal": 3,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The old cable bill? In 2023, Leichtman Research measured an average of $112.70 a month.",
+   "say": "The old cable bill? In twenty twenty-three, Leichtman Research measured an average of about one hundred thirteen dollars a month.",
+   "scene": {
+    "t": "stat",
+    "label": "Avg pay-TV bill",
+    "value": "$112.70",
+    "tone": "neutral",
+    "sub": "Leichtman, 2023",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By our math, all seven cost about $10 a month more.",
+   "say": "By our math, all seven cost about ten dollars a month more.",
+   "scene": {
+    "t": "compare",
+    "title": "Per month",
+    "left": {
+     "label": "7 apps",
+     "value": "$122.92",
+     "tone": "down",
+     "sub": "ad-free, 2026"
+    },
+    "right": {
+     "label": "Pay-TV",
+     "value": "$112.70",
+     "tone": "neutral",
+     "sub": "avg, 2023"
+    },
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Over a year, that's about $1,475 versus about $1,352.",
+   "say": "Over a year, that's about fourteen hundred seventy-five dollars versus about thirteen hundred fifty.",
+   "scene": {
+    "t": "compare",
+    "title": "Per year",
+    "left": {
+     "label": "7 apps",
+     "value": "$1,475",
+     "tone": "down",
+     "sub": "our math"
+    },
+    "right": {
+     "label": "Pay-TV",
+     "value": "$1,352",
+     "tone": "neutral",
+     "sub": "our math"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Netflix's standard plan went from $10.99 in 2018 to $19.99 in 2026.",
+   "say": "Netflix's standard plan went from about eleven dollars in twenty eighteen to about twenty in twenty twenty-six.",
+   "scene": {
+    "t": "chart",
+    "title": "Netflix Standard",
+    "points": [
+     [
+      2018,
+      10.99
+     ],
+     [
+      2020,
+      13.99
+     ],
+     [
+      2022,
+      15.49
+     ],
+     [
+      2024,
+      15.49
+     ],
+     [
+      2026,
+      19.99
+     ]
+    ],
+    "prefix": "$",
+    "end": "$19.99",
+    "color": "up",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's up about 82%, by our math.",
+   "say": "That's up about eighty-two percent, by our math.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "Netflix Standard",
+    "points": [
+     [
+      2018,
+      10.99
+     ],
+     [
+      2020,
+      13.99
+     ],
+     [
+      2022,
+      15.49
+     ],
+     [
+      2024,
+      15.49
+     ],
+     [
+      2026,
+      19.99
+     ]
+    ],
+    "prefix": "$",
+    "end": "$19.99",
+    "color": "up",
+    "chart_note": {
+     "x": 2026,
+     "text": "+82%"
+    },
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But stack just three, say Netflix, Disney+ and HBO Max: about $60, roughly half.",
+   "say": "But stack just three, say Netflix, Disney Plus and HBO Max: about sixty dollars, roughly half.",
+   "scene": {
+    "t": "compare",
+    "title": "Just 3?",
+    "left": {
+     "label": "3 apps",
+     "value": "$59.97",
+     "tone": "up",
+     "sub": "ad-free, 2026"
+    },
+    "right": {
+     "label": "Pay-TV",
+     "value": "$112.70",
+     "tone": "neutral",
+     "sub": "avg, 2023"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So the winner depends on how many apps you stack. Compare your own bills.",
+   "say": "So the winner depends on how many apps you stack. Compare your own bills.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Count your apps",
+     "vs. your bill"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "mood": "happy"
+   }
+  }
+ ],
+ "post": {
+  "title": "7 Ad-Free Streamers vs the Average Cable Bill",
+  "ig": "Seven big streamers, ad-free, cost about $123 a month.\nAt late 2026 list prices: Netflix $19.99, Disney+ $21.49, HBO Max $18.49, Peacock $19.99, Paramount+ $13.99, Apple TV $14.99, Prime Video + ad-free $13.98 = $122.92/mo (our math).\nAverage pay-TV bill: $112.70/mo in 2023 (Leichtman Research).\nStack just three and it's $59.97, roughly half. The winner depends on how many you stack.\nSources: company pricing pages, CNBC, Reuters, NerdWallet, Leichtman Research Group.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#streaming #cordcutting #budgeting #personalfinance #financeprostv",
+  "tiktok": "7 ad-free apps: $122.92/mo. Avg pay-TV bill: $112.70 (2023). Not financial advice. #moneytok #personalfinance #streaming #cordcutting #financeprostv",
+  "yt_desc": "At late 2026 US list prices, seven big ad-free streaming services cost $122.92 a month, or $1,475 a year by our math. Leichtman Research Group put the average pay-TV bill at $112.70 a month in 2023, while a three-service stack is $59.97. Sources: company pricing pages, CNBC, Reuters, NerdWallet, Leichtman Research Group. News and education, not financial advice.\n#Shorts #streaming #personalfinance",
+  "tags": [
+   "streaming vs cable",
+   "streaming prices 2026",
+   "cord cutting",
+   "cable bill",
+   "personal finance"
+  ]
+ }
+}
