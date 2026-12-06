@@ -1,0 +1,239 @@
+{
+ "id": "2027-02-04-explainer",
+ "format": "vertical",
+ "series": "acorn",
+ "header": "Acorn Economics\nWhat earnings are",
+ "cover": {
+  "title": "Acorns Kept",
+  "prop": "acorns",
+  "label": "FY2026",
+  "value": "$132B"
+ },
+ "lines": [
+  {
+   "who": "nutty",
+   "text": "Apple took in $479 billion. Guess what it kept.",
+   "say": "Apple took in four hundred seventy-nine billion dollars. Guess what it kept.",
+   "scene": {
+    "t": "hook",
+    "title": "Guess what it [kept]",
+    "prop": "acorns",
+    "label": "FY2026",
+    "value": "$479B",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Revenue is every acorn the tree drops. Earnings are what's left after costs.",
+   "say": "Revenue is every acorn the tree drops. Earnings are what's left after costs.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Revenue - costs",
+     "= earnings"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "In fiscal 2026, it kept $132.2 billion. That's earnings, or net income.",
+   "say": "In fiscal twenty twenty-six, it kept about one hundred thirty-two billion. That's earnings, or net income.",
+   "scene": {
+    "t": "compare",
+    "title": "Apple FY26",
+    "left": {
+     "label": "Revenue",
+     "value": "$478.8B",
+     "tone": "neutral",
+     "sub": "all acorns"
+    },
+    "right": {
+     "label": "Net income",
+     "value": "$132.2B",
+     "tone": "up",
+     "sub": "acorns kept"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "About 28 cents per dollar, by our math.",
+   "say": "About twenty-eight cents per dollar, by our math.",
+   "scene": {
+    "t": "squirrel",
+    "kind": "think",
+    "caption": "Kept per $1",
+    "value": "28¢",
+    "label": "our math",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Divide by about 14.7 billion shares: $8.98 each. That's EPS.",
+   "say": "Divide by about fourteen point seven billion shares: eight dollars ninety-eight each. That's E P S.",
+   "scene": {
+    "t": "stat",
+    "label": "Earnings per share",
+    "value": "$8.98",
+    "tone": "up",
+    "sub": "FY2026, diluted",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Apple's EPS climbed from $5.61 in fiscal 2021 to $8.98 in fiscal 2026.",
+   "say": "Apple's E P S climbed from five sixty-one in fiscal twenty twenty-one to eight ninety-eight in twenty twenty-six.",
+   "scene": {
+    "t": "chart",
+    "title": "Apple EPS, diluted",
+    "points": [
+     [
+      2021,
+      5.61
+     ],
+     [
+      2022,
+      6.11
+     ],
+     [
+      2023,
+      6.13
+     ],
+     [
+      2024,
+      6.08
+     ],
+     [
+      2025,
+      7.46
+     ],
+     [
+      2026,
+      8.98
+     ]
+    ],
+    "prefix": "$",
+    "end": "$8.98",
+    "color": "up",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "That 2024 dip? A one-time EU tax charge.",
+   "say": "That twenty twenty-four dip? A one-time E U tax charge.",
+   "scene": {
+    "t": "chart",
+    "title": "Apple EPS, diluted",
+    "points": [
+     [
+      2021,
+      5.61
+     ],
+     [
+      2022,
+      6.11
+     ],
+     [
+      2023,
+      6.13
+     ],
+     [
+      2024,
+      6.08
+     ],
+     [
+      2025,
+      7.46
+     ],
+     [
+      2026,
+      8.98
+     ]
+    ],
+    "prefix": "$",
+    "end": "$8.98",
+    "color": "up",
+    "mood": "worried",
+    "keep": true,
+    "note": {
+     "x": 2024,
+     "text": "EU tax"
+    }
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Analysts guess EPS first. For the September 2026 quarter: $1.99. Apple made $2.10.",
+   "say": "Analysts guess E P S first. For the September twenty twenty-six quarter: a dollar ninety-nine. Apple made two dollars ten.",
+   "scene": {
+    "t": "compare",
+    "title": "Q4 FY26",
+    "left": {
+     "label": "Expected",
+     "value": "$1.99",
+     "tone": "neutral",
+     "sub": "LSEG"
+    },
+    "right": {
+     "label": "Actual",
+     "value": "$2.10",
+     "tone": "up",
+     "sub": "Apple"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Above the guess is a beat; below is a miss. Yet the stock dropped on a weak margin forecast.",
+   "say": "Above the guess is a beat; below is a miss. Yet the stock dropped on a weak margin forecast.",
+   "scene": {
+    "t": "compare",
+    "title": "Q4 FY26",
+    "left": {
+     "label": "Expected",
+     "value": "$1.99",
+     "tone": "neutral",
+     "sub": "LSEG"
+    },
+    "right": {
+     "label": "Actual",
+     "value": "$2.10",
+     "tone": "up",
+     "sub": "Apple"
+    },
+    "mood": "shock",
+    "keep": true,
+    "winner": "right"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Squirrel explained earnings. Squirrel would like one follow.",
+   "say": "Squirrel explained earnings. Squirrel would like one follow.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Revenue - costs = earnings"
+   }
+  }
+ ],
+ "post": {
+  "title": "What earnings are: Apple's $479B vs what it kept",
+  "ig": "Apple took in $479 billion. Guess what it kept.\nRevenue is everything a company sells. Earnings (net income) are what's left after all costs and taxes. In fiscal 2026 Apple had $478.8B in revenue and $132.2B in net income: about 28 cents per dollar (our math).\nEPS = net income / shares: $132.2B over about 14.7B diluted shares = $8.98. Apple's diluted EPS went from $5.61 in fiscal 2021 to $8.98 in fiscal 2026, with a 2024 dip from a one-time EU tax charge.\nFor the September 2026 quarter, analysts expected $1.99 (LSEG); Apple reported $2.10, a beat. The stock still dropped on a weak margin forecast.\nSources: Apple 10-K filings and Nov 2, 2026 results release; CNBC/LSEG; Reuters.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#earnings #eps #acorneconomics #investing101 #financeprostv",
+  "tiktok": "Revenue vs earnings vs EPS, explained with acorns and Apple's numbers. Not financial advice. #moneytok #personalfinance #earnings #eps #financeprostv",
+  "yt_desc": "Revenue is every acorn the tree drops; earnings (net income) are what's left after costs. In fiscal 2026 Apple had $478.8B in revenue, $132.2B in net income and $8.98 diluted EPS, and its September 2026 quarter EPS of $2.10 beat the $1.99 LSEG estimate. Sources: Apple 10-K filings and results release, CNBC, Reuters. News and education, not financial advice. #Shorts #earnings #investing",
+  "tags": [
+   "what are earnings",
+   "earnings per share explained",
+   "revenue vs net income",
+   "earnings beat and miss",
+   "acorn economics"
+  ]
+ }
+}
