@@ -1,0 +1,232 @@
+{
+ "id": "2027-02-04-hot",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Hot Take\nStreaming vs cable",
+ "cover": {
+  "title": "Stream vs Cable",
+  "prop": "bill",
+  "label": "7 apps",
+  "value": "$123"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Seven big streamers, ad-free, cost about $123 a month.",
+   "say": "Seven big streamers, ad-free, cost about one hundred twenty-three dollars a month.",
+   "scene": {
+    "t": "hook",
+    "title": "The new [cable] bill",
+    "prop": "bill",
+    "label": "7 apps",
+    "value": "$122.92",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's Netflix, Disney+, HBO Max, Peacock, Paramount+, Apple TV and Prime Video, at list prices as of December 2026.",
+   "say": "That's Netflix, Disney Plus, HBO Max, Peacock, Paramount Plus, Apple TV and Prime Video, at list prices as of December twenty twenty-six.",
+   "scene": {
+    "t": "list",
+    "title": "The ad-free stack",
+    "items": [
+     "Netflix, Disney+, HBO Max",
+     "Peacock, Paramount+",
+     "Apple TV, Prime Video"
+    ],
+    "reveal": 3,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The old cable bill? J.D. Power's average, cable or satellite TV only: $121.86 a month in January 2025.",
+   "say": "The old cable bill? J.D. Power's average, cable or satellite TV only: about one hundred twenty-two dollars a month in January twenty twenty-five.",
+   "scene": {
+    "t": "stat",
+    "label": "Avg cable/sat TV",
+    "value": "$121.86",
+    "tone": "neutral",
+    "sub": "JD Power, Jan 2025",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By our math, all seven cost about a dollar a month more.",
+   "say": "By our math, all seven cost about a dollar a month more.",
+   "scene": {
+    "t": "compare",
+    "title": "Per month",
+    "left": {
+     "label": "7 apps",
+     "value": "$122.92",
+     "tone": "down",
+     "sub": "list, Dec 2026"
+    },
+    "right": {
+     "label": "Cable/sat",
+     "value": "$121.86",
+     "tone": "neutral",
+     "sub": "avg, Jan 2025"
+    },
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Over a year, about $1,475 versus $1,462.",
+   "say": "Over a year, about fourteen hundred seventy-five versus fourteen hundred sixty-two.",
+   "scene": {
+    "t": "compare",
+    "title": "Per year",
+    "left": {
+     "label": "7 apps",
+     "value": "$1,475",
+     "tone": "down",
+     "sub": "our math"
+    },
+    "right": {
+     "label": "Cable/sat",
+     "value": "$1,462",
+     "tone": "neutral",
+     "sub": "our math"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Netflix's standard plan went from $10.99 in 2018 to $19.99 in 2026.",
+   "say": "Netflix's standard plan went from about eleven dollars in twenty eighteen to about twenty in twenty twenty-six.",
+   "scene": {
+    "t": "chart",
+    "title": "Netflix Standard",
+    "points": [
+     [
+      2018,
+      10.99
+     ],
+     [
+      2020,
+      13.99
+     ],
+     [
+      2022,
+      15.49
+     ],
+     [
+      2024,
+      15.49
+     ],
+     [
+      2026,
+      19.99
+     ]
+    ],
+    "prefix": "$",
+    "end": "$19.99",
+    "color": "up",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's up about 82%, by our math.",
+   "say": "That's up about eighty-two percent, by our math.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "Netflix Standard",
+    "points": [
+     [
+      2018,
+      10.99
+     ],
+     [
+      2020,
+      13.99
+     ],
+     [
+      2022,
+      15.49
+     ],
+     [
+      2024,
+      15.49
+     ],
+     [
+      2026,
+      19.99
+     ]
+    ],
+    "prefix": "$",
+    "end": "$19.99",
+    "color": "up",
+    "mood": "shock",
+    "note": {
+     "x": 2026,
+     "text": "+82%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But stack just three, say Netflix, Disney+ and HBO Max: about $60, roughly half.",
+   "say": "But stack just three, say Netflix, Disney Plus and HBO Max: about sixty dollars, roughly half.",
+   "scene": {
+    "t": "compare",
+    "title": "Just 3?",
+    "left": {
+     "label": "3 apps",
+     "value": "$59.97",
+     "tone": "up",
+     "sub": "list, Dec 2026"
+    },
+    "right": {
+     "label": "Cable/sat",
+     "value": "$121.86",
+     "tone": "neutral",
+     "sub": "avg, Jan 2025"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The winner depends on how many apps you stack. Compare your own bills.",
+   "say": "The winner depends on how many apps you stack. Compare your own bills.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Count your apps",
+     "vs. your bill"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "mood": "happy"
+   }
+  }
+ ],
+ "post": {
+  "title": "7 Ad-Free Streamers vs the Average Cable TV Bill",
+  "ig": "Seven big streamers, ad-free, cost about $123 a month.\nUS list prices as of December 2026: Netflix Standard $19.99, Disney+ Premium $21.49, HBO Max Standard $18.49, Peacock Premium Plus $19.99, Paramount+ Premium $13.99, Apple TV $14.99, Prime Video $8.99 + Prime Video Ultra (ad-free) $4.99 = $122.92/mo, $1,475.04/yr (our math).\nAverage unbundled cable/satellite TV bill: $121.86/mo as of January 2025 (J.D. Power) = $1,462.32/yr (our math). Different dates; prices change.\nStack just three (Netflix, Disney+, HBO Max) and it's $59.97, roughly half. The winner depends on how many you stack.\nSources: company pricing pages, CNBC, Reuters, Men's Journal/Yahoo Finance, NerdWallet, J.D. Power.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#streaming #cordcutting #budgeting #personalfinance #financeprostv",
+  "tiktok": "7 ad-free apps: $122.92/mo (list prices, Dec 2026). Avg cable/satellite TV bill: $121.86 (J.D. Power, Jan 2025). Not financial advice. #moneytok #personalfinance #streaming #cordcutting #financeprostv",
+  "yt_desc": "At US list prices as of December 2026, seven big ad-free streaming services cost $122.92 a month, or $1,475 a year by our math. J.D. Power put the average unbundled cable or satellite TV bill at $121.86 a month as of January 2025 (about $1,462 a year), while a three-service stack is $59.97. Sources: company pricing pages, CNBC, Reuters, Men's Journal/Yahoo Finance, NerdWallet, J.D. Power. News and education, not financial advice.\n#Shorts #streaming #personalfinance",
+  "tags": [
+   "streaming vs cable",
+   "streaming prices 2026",
+   "cord cutting",
+   "cable bill",
+   "personal finance"
+  ]
+ }
+}
