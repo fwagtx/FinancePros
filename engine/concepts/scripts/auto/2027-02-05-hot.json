@@ -1,0 +1,185 @@
+{
+ "id": "2027-02-05-hot",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Scam alert:\nfake application fees",
+ "cover": {
+  "title": "Fake Rental Fees",
+  "prop": "house",
+  "label": "App fee",
+  "value": "SCAM"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "That apartment application fee might go straight to a scammer.",
+   "say": "That apartment application fee might go straight to a scammer.",
+   "scene": {
+    "t": "hook",
+    "title": "Fake [Fee] Alert",
+    "prop": "house",
+    "label": "App fee",
+    "value": "SCAM",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Rental scams reported to the FTC cost about $65 million from 2020 to mid-2025.",
+   "say": "Rental scams reported to the FTC cost about sixty-five million dollars from twenty twenty to mid twenty twenty-five.",
+   "scene": {
+    "t": "stat",
+    "label": "Rental scam losses",
+    "value": "$65M",
+    "tone": "down",
+    "sub": "FTC, 2020-Jun 2025",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Hypothetical: 40 applicants paying a $50 fee is $2,000, for a place the scammer doesn't own.",
+   "say": "Hypothetical: forty applicants paying a fifty dollar fee is two thousand dollars, for a place the scammer doesn't own.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "40 x $50 fee",
+     "= $2,000"
+    ],
+    "mood": "angry"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "FTC red flags: pay before seeing it, owner 'out of the country', rent way low, and pressure.",
+   "say": "FTC red flags: pay before seeing it, owner's out of the country, rent's way low, and pressure.",
+   "scene": {
+    "t": "list",
+    "title": "Red flags",
+    "items": [
+     "Pay before seeing",
+     "Owner out of country",
+     "Rent way below market",
+     "Pressure to hurry"
+    ],
+    "reveal": 4,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Paying by wire, gift card or crypto? FTC says that's like sending cash.",
+   "say": "Paying by wire, gift card or crypto? FTC says that's like sending cash.",
+   "scene": {
+    "t": "split",
+    "title": "Pay how?",
+    "left": {
+     "title": "Red flag",
+     "items": [
+      "Wire transfer",
+      "Gift cards",
+      "Crypto"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "FTC says",
+     "items": [
+      "Like cash",
+      "Hard to recover"
+     ],
+     "tone": "neutral"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "FBI real estate fraud losses, rentals included, hit about $275 million in 2025.",
+   "say": "FBI real estate fraud losses, rentals included, hit about two hundred seventy-five million dollars in twenty twenty-five.",
+   "scene": {
+    "t": "chart",
+    "title": "Real estate fraud",
+    "points": [
+     [
+      2022,
+      397
+     ],
+     [
+      2023,
+      145
+     ],
+     [
+      2024,
+      174
+     ],
+     [
+      2025,
+      275
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "M",
+    "end": "$275M",
+    "color": "up",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "From mid-2024 to mid-2025, ages 18-29 filed 46% of FTC rental loss reports; 30s, 23%.",
+   "say": "From mid twenty twenty-four to mid twenty twenty-five, ages eighteen to twenty-nine filed forty-six percent of FTC rental loss reports; thirties, twenty-three percent.",
+   "scene": {
+    "t": "compare",
+    "title": "By age",
+    "left": {
+     "label": "Ages 18-29",
+     "value": "46%",
+     "tone": "down",
+     "sub": "FTC, 7/24-6/25"
+    },
+    "right": {
+     "label": "Ages 30-39",
+     "value": "23%",
+     "tone": "neutral",
+     "sub": "FTC, 7/24-6/25"
+    },
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "See it, sign it, then pay. Report scams at ReportFraud.ftc.gov.",
+   "say": "See it, sign it, then pay. Report scams at Report Fraud dot F T C dot gov.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "See it, sign it,",
+     "then pay"
+    ],
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "Scam alert: the fake apartment application fee trick",
+  "ig": "That apartment application fee might go straight to a scammer.\nFrom January 2020 to June 2025, people reported nearly 65,000 rental scams to the FTC, with about $65 million lost (median loss $1,000). From July 2024 to June 2025, people 18-29 filed 46% of rental scam loss reports and were 3x more likely than other adults to report a loss.\nFTC red flags: paying before you see the place, an owner who is 'out of the country', rent far below market, pressure to hurry, and payment by wire, gift cards or crypto.\nOur hypothetical math: one fake listing x 40 applicants x $50 fee = $2,000. FBI IC3 real estate fraud losses (incl. rentals) were about $275M in 2025. New York caps rental screening fees at $20 or actual cost, whichever is less (RPL 238-a). Report scams at ReportFraud.ftc.gov.\nSources: FTC Data Spotlight (Dec 2025), FTC Consumer Advice, FBI IC3 annual reports, NY Real Property Law 238-a.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#rentalscam #apartmenthunting #scamalert #renting #financeprostv",
+  "tiktok": "Fake apartment application fees: FTC red flags before you pay. Not financial advice. #moneytok #personalfinance #rentalscam #scamalert #financeprostv",
+  "yt_desc": "People reported nearly 65,000 rental scams to the FTC from January 2020 to June 2025, with about $65 million lost; the FTC's red flags include paying before seeing the place, an owner 'out of the country', below-market rent, and wire, gift card or crypto payments. FBI IC3 real estate fraud losses, which include rental fraud, were about $275 million in 2025, and New York caps rental screening fees at $20 or actual cost, whichever is less. Sources: FTC Data Spotlight (Dec 2025), FTC Consumer Advice, FBI IC3 reports, NY RPL 238-a. News and education, not financial advice. #Shorts #RentalScam #ScamAlert",
+  "tags": [
+   "rental scam",
+   "apartment application fee scam",
+   "fake rental listing",
+   "FTC scam red flags",
+   "renting tips"
+  ]
+ }
+}
