@@ -1,0 +1,215 @@
+{
+ "series": "ticker",
+ "header": "How urgent care\nclinics make money",
+ "cover": {
+  "title": "Urgent Care Math",
+  "prop": "tag",
+  "label": "UC visit",
+  "value": "$171"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Urgent care charges a tenth of the ER. How's that profitable?",
+   "say": "Urgent care charges a tenth of the ER. How's that profitable?",
+   "scene": {
+    "t": "hook",
+    "title": "Tenth of [ER]",
+    "prop": "tag",
+    "label": "UC visit",
+    "value": "$171",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A 2021 Health Affairs study: $171 per urgent care visit, versus $1,646 at the ER.",
+   "say": "A twenty twenty-one Health Affairs study put urgent care at about a hundred seventy dollars a visit, versus sixteen hundred at the ER.",
+   "scene": {
+    "t": "compare",
+    "title": "Avg visit",
+    "left": {
+     "label": "Urgent care",
+     "value": "$171",
+     "tone": "neutral",
+     "sub": "per visit"
+    },
+    "right": {
+     "label": "ER",
+     "value": "$1,646",
+     "tone": "down",
+     "sub": "per visit"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The answer: volume. About 34 patients a day per center in 2025.",
+   "say": "The answer: volume. About thirty-four patients a day per center in twenty twenty-five.",
+   "scene": {
+    "t": "stat",
+    "label": "Patients per day",
+    "value": "33.96",
+    "tone": "up",
+    "sub": "per center, 2025",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: 34 x $171 is about $5,800 a day.",
+   "say": "Our math: thirty-four times a hundred seventy-one is about fifty-eight hundred dollars a day.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "34 x $171",
+     "= ~$5,800/day"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then add X-rays, lab tests and employer contracts.",
+   "say": "Then add X-rays, lab tests and employer contracts.",
+   "scene": {
+    "t": "list",
+    "title": "Add-ons",
+    "items": [
+     "X-rays",
+     "Lab tests",
+     "Employer contracts"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Concentra, a listed employer-clinic chain, made $147.42 a visit in 2025.",
+   "say": "Concentra, a listed employer-clinic chain, made about a hundred forty-seven dollars a visit in twenty twenty-five.",
+   "scene": {
+    "t": "stat",
+    "label": "Revenue per visit",
+    "value": "$147.42",
+    "tone": "up",
+    "sub": "Concentra, FY2025",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Commercial insurers pay most bills; nurse practitioners and physician assistants see many patients.",
+   "say": "Commercial insurers pay most bills; nurse practitioners and physician assistants see many patients.",
+   "scene": {
+    "t": "split",
+    "title": "The setup",
+    "left": {
+     "title": "Who pays",
+     "items": [
+      "Mostly commercial",
+      "Some Medicare"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Who treats",
+     "items": [
+      "NPs and PAs",
+      "Doctors"
+     ],
+     "tone": "neutral"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So it works: centers nearly doubled, from 7,220 in 2014 to 14,382 by mid-2023.",
+   "say": "So it works: centers nearly doubled, from about seventy-two hundred in twenty fourteen to over fourteen thousand by mid twenty twenty-three.",
+   "scene": {
+    "t": "chart",
+    "title": "US urgent cares",
+    "points": [
+     [
+      2014,
+      7220
+     ],
+     [
+      2015,
+      7983
+     ],
+     [
+      2016,
+      8676
+     ],
+     [
+      2017,
+      9553
+     ],
+     [
+      2018,
+      10484
+     ],
+     [
+      2019,
+      11481
+     ],
+     [
+      2020,
+      12392
+     ],
+     [
+      2021,
+      13306
+     ],
+     [
+      2022,
+      14075
+     ],
+     [
+      2023,
+      14382
+     ]
+    ],
+    "end": "14,382",
+    "color": "up",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The catch? That study found 37 urgent visits per ER visit avoided, so spending rose.",
+   "say": "The catch? That study found thirty-seven urgent visits per ER visit avoided, so spending rose.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "37 urgent visits",
+     "= 1 fewer ER"
+    ],
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "How urgent care clinics make money at a tenth of ER prices",
+  "ig": "Urgent care charges about a tenth of the ER. So how does it make money?\nA 2021 Health Affairs study put the average urgent care visit at $171 vs $1,646 for an ER visit.\nThe answer: volume. About 34 patients per center per day in 2025 (Experity data via the Urgent Care Association), plus X-rays, labs and employer contracts. Our math: 34 x $171 = about $5,800 a day.\nConcentra, a listed occupational health chain, made $147.42 per visit in 2025 (FY2025 10-K). US centers went from 7,220 in 2014 to 14,382 in mid-2023 (UCA).\nThe catch: the same study found 37 urgent care visits for every ER visit avoided, so total spending rose.\nSources: Urgent Care Association (2023 White Paper, Urgent Care Data page), Health Affairs (Apr 2021), Concentra FY2025 10-K.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#urgentcare #healthcare #howtheymakemoney #businessmodel #financeprostv",
+  "tiktok": "Urgent care charges a tenth of the ER. How it makes money. Not financial advice. #moneytok #personalfinance #urgentcare #healthcare #financeprostv",
+  "yt_desc": "A 2021 Health Affairs study put the average urgent care visit at $171 vs $1,646 at the ER; centers make it work on volume (about 34 patients a day in 2025, per Experity data via the Urgent Care Association), add-ons like X-rays and labs, and employer contracts. Concentra's FY2025 10-K shows $147.42 revenue per visit, and the UCA counted 14,382 US centers by mid-2023, up from 7,220 in 2014. News and education, not financial advice. #Shorts #UrgentCare #Healthcare",
+  "tags": [
+   "how urgent care makes money",
+   "urgent care vs er cost",
+   "urgent care business model",
+   "healthcare costs",
+   "how they make money"
+  ]
+ }
+}
