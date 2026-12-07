@@ -1,0 +1,229 @@
+{
+ "id": "2027-02-05-explainer",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Zero-based budget\nEvery dollar a job",
+ "cover": {
+  "title": "Budget to Zero?",
+  "prop": "bill",
+  "label": "Budget",
+  "value": "$0"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "This budget ends at exactly $0. On purpose.",
+   "say": "This budget ends at exactly zero dollars. On purpose.",
+   "scene": {
+    "t": "hook",
+    "title": "Ends at [zero]",
+    "prop": "bill",
+    "label": "Budget",
+    "value": "$0",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It's called zero-based budgeting: income minus every planned dollar equals zero.",
+   "say": "It's called zero-based budgeting: income minus every planned dollar equals zero.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Income - plan",
+     "= $0"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In 2023, the average US household had about $7,322 a month after taxes.",
+   "say": "In twenty twenty-three, the average US household had about seven thousand three hundred twenty-two a month after taxes.",
+   "scene": {
+    "t": "stat",
+    "label": "Take-home a month",
+    "value": "$7,322",
+    "tone": "neutral",
+    "sub": "BLS 2023, our math",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Give every dollar a job, for example: $4,500 bills, $1,000 savings, $800 debt, $1,022 fun.",
+   "say": "Give every dollar a job, for example: forty-five hundred bills, a thousand savings, eight hundred debt, ten twenty-two fun.",
+   "scene": {
+    "t": "list",
+    "title": "Example split",
+    "items": [
+     "Bills: $4,500",
+     "Savings: $1,000",
+     "Debt: $800",
+     "Fun: $1,022"
+    ],
+    "reveal": 4,
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "$7,322 minus $7,322 is $0. Zero isn't broke; savings already has a job.",
+   "say": "Seventy-three twenty-two minus seventy-three twenty-two is zero. Zero isn't broke; savings already has a job.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "7,322 - 7,322",
+     "= $0 left"
+    ],
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Why redo it monthly? Average household spending went from $66,928 in 2021 to $81,905 in 2025.",
+   "say": "Why redo it monthly? Average household spending went from about sixty-seven thousand dollars in twenty twenty-one to about eighty-two thousand in twenty twenty-five.",
+   "scene": {
+    "t": "chart",
+    "title": "Avg household spend",
+    "points": [
+     [
+      2021,
+      66928
+     ],
+     [
+      2022,
+      72973
+     ],
+     [
+      2023,
+      77158
+     ],
+     [
+      2024,
+      78527
+     ],
+     [
+      2025,
+      81905
+     ]
+    ],
+    "prefix": "$",
+    "end": "$81,905",
+    "color": "up",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's up about 22% in four years, by our math.",
+   "say": "That's up about twenty-two percent in four years, by our math.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "Avg household spend",
+    "points": [
+     [
+      2021,
+      66928
+     ],
+     [
+      2022,
+      72973
+     ],
+     [
+      2023,
+      77158
+     ],
+     [
+      2024,
+      78527
+     ],
+     [
+      2025,
+      81905
+     ]
+    ],
+    "prefix": "$",
+    "end": "$81,905",
+    "color": "up",
+    "mood": "shock",
+    "note": {
+     "x": 2025,
+     "text": "+22%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It began as a corporate tool: Peter Pyhrr of Texas Instruments wrote it up in 1970.",
+   "say": "It began as a corporate tool: Peter Pyhrr of Texas Instruments wrote it up in nineteen seventy.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "1970",
+      "Texas Instruments"
+     ],
+     [
+      "1970s",
+      "Georgia, then U.S."
+     ],
+     [
+      "Now",
+      "Your paycheck"
+     ]
+    ],
+    "reveal": 3,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Takeaway: each month, start from zero, not last month's plan.",
+   "say": "Takeaway: each month, start from zero, not last month's plan.",
+   "scene": {
+    "t": "split",
+    "title": "Each month",
+    "left": {
+     "title": "Copy-paste",
+     "items": [
+      "Last month's plan",
+      "Leftover drifts"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Zero-based",
+     "items": [
+      "Start at $0",
+      "Every $ a job"
+     ],
+     "tone": "up"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "Why a zero-based budget ends at exactly $0",
+  "ig": "A zero-based budget ends at exactly $0. On purpose.\nZero-based budgeting: income minus every planned dollar = $0. Savings and debt payoff get jobs too.\nExample: about $7,322 a month (2023 average US household after-tax income, BLS, our math) could split as $4,500 bills + $1,000 savings + $800 debt + $1,022 fun (a hypothetical split, not BLS category data).\nAverage household spending rose from $66,928 in 2021 to $81,905 in 2025, about 22% (not inflation-adjusted, our math), so the plan gets redone monthly.\nThe idea started with Peter Pyhrr at Texas Instruments (Harvard Business Review, 1970).\nSources: BLS Consumer Expenditure Surveys; Harvard Business Review.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#budgeting #zerobasedbudget #personalfinance #moneytips #financeprostv",
+  "tiktok": "Why a zero-based budget ends at $0. Not financial advice. #moneytok #personalfinance #budgeting #zerobasedbudget #financeprostv",
+  "yt_desc": "Zero-based budgeting means income minus every planned dollar equals $0, with savings and debt as jobs too. Using the 2023 BLS average household take-home of about $7,322 a month, we show a hypothetical split of every dollar into bills, savings, debt and fun. BLS data show average household spending rose from $66,928 in 2021 to $81,905 in 2025. News and education, not financial advice. #Shorts #budgeting #personalfinance",
+  "tags": [
+   "zero-based budgeting",
+   "budgeting",
+   "personal finance",
+   "give every dollar a job",
+   "how to budget"
+  ]
+ }
+}
