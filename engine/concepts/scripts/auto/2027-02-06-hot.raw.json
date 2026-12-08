@@ -1,0 +1,194 @@
+{
+ "series": "ticker",
+ "header": "Face-off:\ndealer vs credit union",
+ "cover": {
+  "title": "Dealer vs CU?",
+  "prop": "car",
+  "label": "Car loan",
+  "value": "$2,246"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "The dealer can add extra interest to your car loan.",
+   "say": "The dealer can add extra interest to your car loan.",
+   "scene": {
+    "t": "hook",
+    "title": "Hidden [Markup]",
+    "prop": "car",
+    "label": "Car loan",
+    "value": "+APR",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Per the CFPB, dealer rates are generally the lender's 'buy rate' plus extra interest.",
+   "say": "Per the C F P B, dealer rates are generally the lender's buy rate plus extra interest.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Lender buy rate",
+     "+ dealer extra"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Credit unions averaged 5.44% on 60-month new car loans; banks, 7.41% (NCUA, Dec 2025).",
+   "say": "Credit unions averaged about five point four percent on sixty-month new car loans; banks, about seven point four.",
+   "scene": {
+    "t": "compare",
+    "title": "60-mo APR",
+    "left": {
+     "label": "Credit unions",
+     "value": "5.44%",
+     "tone": "up",
+     "sub": "NCUA, 12/2025"
+    },
+    "right": {
+     "label": "Banks",
+     "value": "7.41%",
+     "tone": "down",
+     "sub": "NCUA, 12/2025"
+    },
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But they're not magic: 2.83% in 2021, 5.64% in 2025 (NCUA, Q3).",
+   "say": "But they're not magic: about two point eight percent in twenty twenty-one, about five point six in twenty twenty-five.",
+   "scene": {
+    "t": "chart",
+    "title": "CU 60-mo car rate",
+    "points": [
+     [
+      2021,
+      2.83
+     ],
+     [
+      2022,
+      3.72
+     ],
+     [
+      2023,
+      6.18
+     ],
+     [
+      2024,
+      6.27
+     ],
+     [
+      2025,
+      5.64
+     ]
+    ],
+    "suffix": "%",
+    "end": "5.64%",
+    "color": "up",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: $40,000 over five years at 5.44% is $762.94 a month. With a hypothetical 2-point markup (7.44%), $800.38.",
+   "say": "Our math: forty thousand dollars over five years at five point four four percent is about seven sixty-three a month. With a hypothetical two-point markup, about eight hundred.",
+   "scene": {
+    "t": "compare",
+    "title": "$40K loan",
+    "left": {
+     "label": "At 5.44%",
+     "value": "$763",
+     "tone": "up",
+     "sub": "per month"
+    },
+    "right": {
+     "label": "At 7.44%",
+     "value": "$800",
+     "tone": "down",
+     "sub": "per month"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's about $2,246 more in interest.",
+   "say": "That's about two thousand two hundred fifty dollars more in interest.",
+   "scene": {
+    "t": "stat",
+    "label": "Extra interest",
+    "value": "$2,246",
+    "tone": "down",
+    "sub": "Our math, 60 mo",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Dealers can still win with 0% promos or rebates, and credit unions make you join first.",
+   "say": "Dealers can still win with zero percent promos or rebates, and credit unions make you join first.",
+   "scene": {
+    "t": "split",
+    "title": "Who wins?",
+    "left": {
+     "title": "Dealer",
+     "items": [
+      "0% promos",
+      "Rebates",
+      "One stop"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "CU loan",
+     "items": [
+      "Lower avg rate",
+      "Must join first"
+     ],
+     "tone": "neutral"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "CFPB tip: get preapproved, compare offers, and ask about other offers.",
+   "say": "C F P B tip: get preapproved, compare offers, and ask about other offers.",
+   "scene": {
+    "t": "list",
+    "title": "CFPB tips",
+    "items": [
+     "Get preapproved",
+     "Compare offers",
+     "Ask about other offers"
+    ],
+    "reveal": 3,
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "Dealer financing vs credit union car loan: the hidden markup",
+  "ig": "The dealer can add extra interest to your car loan.\nPer the CFPB, a lender quotes the dealer a \"buy rate,\" and dealer rates are generally that plus extra interest the lender shares with the dealer.\nNCUA data for Dec 26, 2025: 60-month new car loans averaged 5.44% at credit unions vs 7.41% at banks. The credit union average itself rose from 2.83% (Q3 2021) to 5.64% (Q3 2025).\nOur math: $40,000 over 60 months at 5.44% = $762.94/mo; with a hypothetical 2-point markup (7.44%) = $800.38/mo, about $2,246 more interest. Dealers can still win with 0% promos or rebates, and credit unions require membership eligibility.\nCFPB tips: get preapproved, compare offers, ask the dealer about other offers.\nSources: NCUA Credit Union and Bank Rates (2021-2025), CFPB Ask CFPB, CFPB 2013 auto finance bulletin.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#carloan #creditunion #autoloan #carbuying #financeprostv",
+  "tiktok": "Dealer financing vs credit union: the buy rate markup. Not financial advice. #moneytok #personalfinance #carloan #creditunion #financeprostv",
+  "yt_desc": "Per the CFPB, dealer-arranged car loans are generally the lender's buy rate plus extra interest, while NCUA data for Dec 26, 2025 shows 60-month new car loans averaging 5.44% at credit unions vs 7.41% at banks. Our math: on $40,000 over 60 months, a hypothetical 2-point markup (5.44% to 7.44%) adds about $37 a month and about $2,246 in interest. Dealers can still win with 0% promos or rebates, and credit unions require membership. Sources: NCUA, CFPB. News and education, not financial advice. #Shorts #CarLoan #CreditUnion",
+  "tags": [
+   "dealer financing vs credit union",
+   "car loan interest rate",
+   "dealer markup buy rate",
+   "credit union auto loan",
+   "how to finance a car"
+  ]
+ }
+}
