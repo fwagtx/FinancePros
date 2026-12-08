@@ -1,0 +1,184 @@
+{
+ "series": "ticker",
+ "header": "Surprise medical bills:\nwhat the law covers",
+ "cover": {
+  "title": "Surprise Bills?",
+  "prop": "bill",
+  "label": "ER bill",
+  "value": "$200"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Got a surprise ER bill? A federal law may cap it.",
+   "say": "Got a surprise E R bill? A federal law may cap it.",
+   "scene": {
+    "t": "hook",
+    "title": "Surprise [Bill]?",
+    "prop": "bill",
+    "label": "ER bill",
+    "value": "CAPPED",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It's the No Surprises Act, in effect since January 1, 2022.",
+   "say": "It's the No Surprises Act, in effect since January first, twenty twenty-two.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "No Surprises Act",
+     "Since Jan 2022"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It covers ER care, outside doctors at in-network hospitals, and air ambulances.",
+   "say": "It covers E R care, outside doctors at in-network hospitals, and air ambulances.",
+   "scene": {
+    "t": "list",
+    "title": "It covers",
+    "items": [
+     "ER care, any network",
+     "Outside docs, in-network hospital",
+     "Air ambulances"
+    ],
+    "reveal": 3,
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But ground ambulances generally aren't covered, unless state law says so.",
+   "say": "But ground ambulances generally aren't covered, unless state law says so.",
+   "scene": {
+    "t": "compare",
+    "title": "Ambulance",
+    "left": {
+     "label": "Air",
+     "value": "Covered",
+     "tone": "up",
+     "sub": "No Surprises Act"
+    },
+    "right": {
+     "label": "Ground",
+     "value": "Not",
+     "tone": "down",
+     "sub": "unless state law"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "You owe in-network cost sharing. Hypothetical: 20% of $1,000 = $200.",
+   "say": "You owe in-network cost sharing: say twenty percent of a thousand dollars, so two hundred.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "$1,000 x 20%",
+     "= $200 you owe"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: without the law, a $3,000 bill could cost you $2,200.",
+   "say": "Our math: without the law, a three thousand dollar bill could cost you twenty-two hundred.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Balance bill",
+     "value": "$2,200"
+    },
+    "to": {
+     "label": "Protected",
+     "value": "$200"
+    },
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Uninsured? A bill $400+ over your good faith estimate is disputable.",
+   "say": "Uninsured? A bill four hundred dollars or more over your good faith estimate is disputable.",
+   "scene": {
+    "t": "stat",
+    "label": "Dispute if",
+    "value": "$400+",
+    "tone": "neutral",
+    "sub": "over your estimate",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Doctors and insurers fight over the rest: about 2.56 million disputes started in 2025, per CMS.",
+   "say": "Doctors and insurers fight over the rest: about two point six million disputes started in twenty twenty-five, per C M S.",
+   "scene": {
+    "t": "chart",
+    "title": "IDR disputes a year",
+    "points": [
+     [
+      2022,
+      0.2
+     ],
+     [
+      2023,
+      0.68
+     ],
+     [
+      2024,
+      1.46
+     ],
+     [
+      2025,
+      2.56
+     ]
+    ],
+    "suffix": "M",
+    "end": "2.56M",
+    "color": "up",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Call the No Surprises Help Desk at 1-800-985-3059.",
+   "say": "Call the No Surprises Help Desk at one, eight hundred, nine eight five, three zero five nine.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "1-800-985-3059",
+     "Help Desk"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "Surprise ER bill? What the No Surprises Act covers",
+  "ig": "Got a surprise ER bill? A federal law may cap it.\nThe No Surprises Act (in effect since Jan 1, 2022) limits you to in-network cost sharing for ER care, outside doctors at in-network hospitals, and air ambulances.\nGround ambulances generally aren't covered.\nUninsured? A bill $400+ over your good faith estimate can be disputed.\nHelp desk: 1-800-985-3059. About 2.56 million payer-provider disputes started in 2025.\nSources: CMS (cms.gov/nosurprises), CMS IDR reports.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#medicalbills #nosurprisesact #healthinsurance #personalfinance #financeprostv",
+  "tiktok": "Surprise ER bill? The No Surprises Act caps what you owe. Not financial advice. #moneytok #personalfinance #medicalbills #financeprostv",
+  "yt_desc": "The No Surprises Act, in effect since January 1, 2022, limits you to in-network cost sharing for emergency care, out-of-network doctors at in-network facilities and air ambulances; ground ambulances generally aren't covered. Uninsured or self-pay patients can dispute a bill $400 or more above their good faith estimate. Sources: CMS (cms.gov/nosurprises) and CMS IDR reports. News and education, not financial advice. #Shorts #medicalbills #healthinsurance",
+  "tags": [
+   "no surprises act",
+   "surprise medical bills",
+   "medical bills",
+   "health insurance",
+   "personal finance"
+  ]
+ }
+}
