@@ -33,3 +33,4 @@ VERDICT: PASS
 
 
 Round 2 (editor): reviewed checker fixes (deferred wash-sale wording, unrealized framing, rounded S&P value matches voice); balance line confirmed; limits re-checked. VERDICT: PASS
+Editor: fire scene basket defaulted to 'INDEX FUND', contradicting the narration (index recovered); relabeled '1 STOCK' and rebuilt.
