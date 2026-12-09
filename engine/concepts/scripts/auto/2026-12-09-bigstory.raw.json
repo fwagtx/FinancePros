@@ -1,0 +1,204 @@
+{
+ "series": "ticker",
+ "header": "The Fed Hiked Again\nWhat It Costs You",
+ "cover": {
+  "title": "Fed Hikes Again",
+  "prop": "fed",
+  "label": "Top rate",
+  "value": "4.25%"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "The Fed just raised rates again. Here's what it means for you.",
+   "say": "The Fed just raised rates again. Here's what it means for you.",
+   "scene": {
+    "t": "hook",
+    "title": "Fed Hikes [Again]",
+    "prop": "fed",
+    "label": "Top rate",
+    "value": "4.25%",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It was unanimous, 12 to 0, lifting the range to 4% to 4.25%.",
+   "say": "It was unanimous, twelve to zero, lifting the range to four to four and a quarter percent.",
+   "scene": {
+    "t": "stat",
+    "label": "Fed rate range",
+    "value": "4-4.25%",
+    "tone": "down",
+    "sub": "Vote 12-0, Dec. 9",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Second hike this year. The top rate's gone from 0.25% in 2021 to 4.25%.",
+   "say": "Second hike this year. The top rate's gone from a quarter percent in twenty twenty-one to four and a quarter.",
+   "scene": {
+    "t": "chart",
+    "title": "Fed rate, top end",
+    "points": [
+     [
+      2021,
+      0.25
+     ],
+     [
+      2022,
+      4.5
+     ],
+     [
+      2023,
+      5.5
+     ],
+     [
+      2024,
+      4.5
+     ],
+     [
+      2025,
+      3.75
+     ],
+     [
+      2026,
+      4.25
+     ]
+    ],
+    "suffix": "%",
+    "end": "4.25%",
+    "color": "up",
+    "chart_note": {
+     "x": 2026,
+     "text": "now"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Why? In the Fed's words, \"Inflation remains elevated.\"",
+   "say": "Why? In the Fed's words, inflation remains elevated.",
+   "scene": {
+    "t": "quote",
+    "text": "Inflation remains elevated.",
+    "source": "Fed statement, Dec. 9, 2026",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Fed officials projected about 4.6% for the end of 2027, up from 4.1%.",
+   "say": "Fed officials projected about four point six percent for the end of twenty twenty-seven, up from four point one.",
+   "scene": {
+    "t": "compare",
+    "title": "2027 dots",
+    "left": {
+     "label": "September",
+     "value": "4.1%",
+     "tone": "neutral",
+     "sub": "end of 2027"
+    },
+    "right": {
+     "label": "December",
+     "value": "4.6%",
+     "tone": "down",
+     "sub": "end of 2027"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Most card rates track prime, which banks typically raise a quarter point, to 7.25%.",
+   "say": "Most card rates track prime, which banks typically raise a quarter point, to seven and a quarter.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Prime rate",
+     "value": "7.00%"
+    },
+    "to": {
+     "label": "Typical move",
+     "value": "7.25%"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So the average card APR, about 19.8%, could edge toward 20%.",
+   "say": "So the average card A P R, about nineteen point eight percent, could edge toward twenty.",
+   "scene": {
+    "t": "stat",
+    "label": "Avg card APR",
+    "value": "19.77%",
+    "tone": "down",
+    "sub": "Bankrate, Dec. 2",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Savings may pay a bit more. Mortgages aren't set directly by the Fed.",
+   "say": "Savings may pay a bit more. Mortgages aren't set directly by the Fed.",
+   "scene": {
+    "t": "split",
+    "title": "The ripple",
+    "left": {
+     "title": "Could rise",
+     "items": [
+      "Savings",
+      "New CDs"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Not direct",
+     "items": [
+      "Mortgages",
+      "Fixed loans"
+     ],
+     "tone": "neutral"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Bottom line: a card balance is about to cost a little more.",
+   "say": "Bottom line: a card balance is about to cost a little more.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Card balance?",
+     "A bit pricier"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "Fed hikes again to 4%-4.25%: what it means for you",
+  "ig": "The Fed just raised rates again. Here's what it means for you.\nOn Dec. 9 the Fed voted 12-0 to raise its target range a quarter point to 4%-4.25%, its second hike of 2026. Its statement: \"Inflation remains elevated.\"\nFed officials' median projection for the end of 2027 is now 4.6%, up from 4.1% in September.\nBanks typically lift the prime rate (7%) by the same quarter point, and most card APRs follow prime. The average card APR is 19.77% (Bankrate, Dec. 2).\nSavings and new CDs may pay a bit more; mortgage rates aren't set directly by the Fed.\nSources: Federal Reserve, CNBC, Bankrate.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#federalreserve #interestrates #creditcards #personalfinance #financeprostv",
+  "tiktok": "The Fed hiked again: 4%-4.25%, vote 12-0. What it means for card and savings. Not financial advice. #moneytok #personalfinance #fed #financeprostv",
+  "yt_desc": "On December 9, 2026, the Federal Reserve voted 12-0 to raise its target range a quarter point to 4%-4.25%, its second hike of 2026, saying inflation remains elevated. Fed officials' median projection for the end of 2027 rose to 4.6% from 4.1% in September (Federal Reserve projections). Banks typically raise the 7% prime rate by the same amount, and the average card APR is 19.77% (Bankrate, Dec. 2). News and education, not financial advice. #Shorts #federalreserve #interestrates",
+  "tags": [
+   "federal reserve",
+   "rate hike",
+   "fed decision december 2026",
+   "credit card APR",
+   "interest rates"
+  ]
+ }
+}
