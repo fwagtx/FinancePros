@@ -1,0 +1,189 @@
+{
+ "series": "ticker",
+ "header": "Money Myth:\novertime and taxes",
+ "cover": {
+  "title": "Overtime Myth?",
+  "prop": "bill",
+  "label": "OT pay",
+  "value": "MYTH"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Overtime can't shrink your paycheck by pushing you into a higher bracket.",
+   "say": "Overtime can't shrink your pay by bumping your tax bracket.",
+   "scene": {
+    "t": "hook",
+    "title": "Bracket [Myth]",
+    "prop": "bill",
+    "label": "OT pay",
+    "value": "MYTH",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Brackets are marginal: only dollars above each line get the higher rate.",
+   "say": "Brackets are marginal: only dollars above each line get the higher rate.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Marginal rates:",
+     "extra $ only"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In tax year 2026, single filers pay 22% only above $50,400 of taxable income (IRS).",
+   "say": "In tax year twenty twenty-six, single filers pay twenty-two percent only above fifty thousand four hundred dollars of taxable income.",
+   "scene": {
+    "t": "chart",
+    "title": "22% bracket starts",
+    "points": [
+     [
+      2022,
+      41775
+     ],
+     [
+      2023,
+      44725
+     ],
+     [
+      2024,
+      47150
+     ],
+     [
+      2025,
+      48475
+     ],
+     [
+      2026,
+      50400
+     ]
+    ],
+    "prefix": "$",
+    "end": "$50,400",
+    "color": "up",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Plus, a 2025 law lets you deduct the overtime premium, up to $12,500 a year.",
+   "say": "Plus, a twenty twenty-five law lets you deduct the overtime premium, up to twelve thousand five hundred a year.",
+   "scene": {
+    "t": "stat",
+    "label": "OT deduction cap",
+    "value": "$12,500",
+    "tone": "up",
+    "sub": "Tax yrs 2025-28",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: at $25 an hour, overtime pays $37.50. Only the $12.50 premium counts.",
+   "say": "Our math: at twenty-five an hour, overtime pays thirty-seven fifty. Only the twelve-fifty premium counts.",
+   "scene": {
+    "t": "compare",
+    "title": "Per OT hr",
+    "left": {
+     "label": "OT pay",
+     "value": "$37.50",
+     "tone": "neutral",
+     "sub": "time-and-a-half"
+    },
+    "right": {
+     "label": "Deductible",
+     "value": "$12.50",
+     "tone": "up",
+     "sub": "the half only"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "5 overtime hours a week is $3,250 a year, about $390 less tax at 12% (hypothetical).",
+   "say": "Five overtime hours a week is thirty-two fifty a year, about three hundred ninety less tax at twelve percent.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "OT premium/yr",
+     "value": "$3,250"
+    },
+    "to": {
+     "label": "Tax saved at 12%",
+     "value": "$390"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But Social Security, Medicare and many state taxes still apply, and it phases out above $150,000 (MAGI, single).",
+   "say": "But Social Security, Medicare, and many state taxes still apply, and it phases out above one hundred fifty thousand.",
+   "scene": {
+    "t": "split",
+    "title": "The catch",
+    "left": {
+     "title": "Still taxed",
+     "items": [
+      "Social Security",
+      "Medicare",
+      "Many states"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Limits",
+     "items": [
+      "Phases out over $150K",
+      "FLSA premium only"
+     ],
+     "tone": "neutral"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It's claimed on Schedule 1-A from W-2 box 12, code TT, and withholding isn't your final tax.",
+   "say": "It's claimed on Schedule one A from W-2 box twelve, code T T, and withholding isn't your final tax.",
+   "scene": {
+    "t": "list",
+    "title": "Tax year 2026",
+    "items": [
+     "W-2 box 12, code TT",
+     "Schedule 1-A",
+     "Withholding isn't final"
+    ],
+    "reveal": 3,
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "Does overtime push you into a higher tax bracket? Myth vs fact",
+  "ig": "Overtime can't shrink your pay by bumping your tax bracket.\nFederal brackets are marginal: for single filers in tax year 2026, 22% applies only to taxable income above $50,400 (up from $41,775 in 2022).\nThe 2025 tax law adds a deduction for the FLSA overtime premium (the \"half\" of time-and-a-half): up to $12,500 a year ($25,000 joint), tax years 2025-2028, phasing out above $150,000 MAGI ($300,000 joint). Social Security, Medicare and many state taxes still apply.\nOur math (hypothetical): $25/hr, 5 OT hours a week = $3,250 premium a year, about $390 less federal income tax at 12%. For 2026 returns it's claimed on Schedule 1-A using W-2 box 12, code TT.\nSources: IRS (Rev. Proc. 2025-32, FS-2025-03, overtime deduction FAQs), CRS.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#taxes #overtime #taxseason #taxbrackets #financeprostv",
+  "tiktok": "Overtime and tax brackets: the myth, plus the new OT deduction. Not financial advice. #moneytok #personalfinance #taxes #overtime #financeprostv",
+  "yt_desc": "Overtime can't shrink your take-home pay by bumping your bracket: for single filers in tax year 2026, 22% applies only above $50,400 of taxable income. The 2025 tax law also lets eligible workers deduct the FLSA overtime premium, up to $12,500 a year ($25,000 joint) for 2025-2028, claimed on Schedule 1-A using W-2 box 12 code TT for 2026; Social Security, Medicare and many state taxes still apply. Our hypothetical math: $25/hr with 5 overtime hours a week saves about $390 in federal income tax. Sources: IRS, CRS. News and education, not financial advice. #Shorts #Taxes #Overtime",
+  "tags": [
+   "overtime taxes",
+   "no tax on overtime",
+   "tax brackets explained",
+   "schedule 1-a overtime deduction",
+   "2026 tax brackets"
+  ]
+ }
+}
