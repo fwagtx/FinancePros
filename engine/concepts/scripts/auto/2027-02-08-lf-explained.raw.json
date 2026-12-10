@@ -1,0 +1,1504 @@
+{
+ "series": "ticker",
+ "header": "EXPLAINED",
+ "cover": {
+  "title": "Invisible Bill",
+  "prop": "car",
+  "label": "NEW",
+  "value": "$4,422"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Your car's biggest cost never shows up on a bill.",
+   "say": "Your car's biggest cost never shows up on a bill.",
+   "scene": {
+    "t": "hook",
+    "title": "The [invisible] bill",
+    "prop": "car",
+    "label": "NEW",
+    "value": "$4,422",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It's not gas. In AAA's 2026 study, it's depreciation: about $4,422 a year.",
+   "say": "It's not gas. In triple A's twenty twenty-six study, it's depreciation, about four thousand four hundred dollars a year.",
+   "scene": {
+    "t": "stat",
+    "label": "Depreciation/year",
+    "value": "$4,422",
+    "tone": "down",
+    "sub": "AAA, 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the value your car loses just by getting older, and you only feel it when you sell.",
+   "say": "That's the value your car loses just by getting older, and you only feel it when you sell.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Value lost",
+     "= real money"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Add everything up, and AAA says a new car costs $12,863 a year to own and drive.",
+   "say": "Add everything up, and triple A says a new car costs about twelve thousand nine hundred dollars a year to own and drive.",
+   "scene": {
+    "t": "stat",
+    "label": "New car, per year",
+    "value": "$12,863",
+    "tone": "down",
+    "sub": "AAA, Sept 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's about $1,072 a month. Way more than the car payment most people think about.",
+   "say": "That's about one thousand seventy-two dollars a month, which is a lot more than the car payment most people think about.",
+   "scene": {
+    "t": "compare",
+    "title": "Per month",
+    "left": {
+     "label": "Avg payment",
+     "value": "$787",
+     "tone": "neutral",
+     "sub": "Edmunds Q3'26"
+    },
+    "right": {
+     "label": "Full cost",
+     "value": "$1,072",
+     "tone": "down",
+     "sub": "AAA 2026"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The average new-car payment was $787 in Q3 2026. The full cost wins.",
+   "say": "The average new car payment was about seven hundred eighty-seven dollars in the third quarter of twenty twenty-six. The full cost wins.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "right",
+    "title": "Per month",
+    "left": {
+     "label": "Avg payment",
+     "value": "$787",
+     "tone": "neutral",
+     "sub": "Edmunds Q3'26"
+    },
+    "right": {
+     "label": "Full cost",
+     "value": "$1,072",
+     "tone": "down",
+     "sub": "AAA 2026"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So where does all that money go? A few places, and most are easy to miss.",
+   "say": "So where does all that money actually go? It goes a few places, and most are easy to miss.",
+   "scene": {
+    "t": "list",
+    "title": "Where it goes",
+    "items": [
+     "Depreciation",
+     "Loan interest",
+     "Insurance",
+     "Fuel and repairs"
+    ],
+    "reveal": 4,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By the end, you'll know the real number, and a new-versus-used example with real math.",
+   "say": "By the end, you'll know the real number, and see a new versus used example with real math.",
+   "scene": {
+    "t": "hook",
+    "title": "New vs [used]",
+    "prop": "tag",
+    "label": "$48K",
+    "value": "5 years",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter one. The real number.",
+   "say": "Chapter one. The real number.",
+   "scene": {
+    "t": "chapter",
+    "n": 1,
+    "title": "The real number"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Every year, the motor club AAA prices out what it costs to own and run a new car.",
+   "say": "Every year, the motor club triple A prices out what it costs to own and run a new car.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "AAA: Your",
+     "Driving Costs"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Its 2026 version assumes 15,000 miles a year, kept for five years: 75,000 miles total.",
+   "say": "Its twenty twenty-six version assumes fifteen thousand miles a year, kept for five years. That's seventy-five thousand miles in total.",
+   "scene": {
+    "t": "stat",
+    "label": "Miles assumed",
+    "value": "75,000",
+    "tone": "neutral",
+    "sub": "5 yrs x 15,000"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The answer: $12,863 a year, or about $1,072 a month.",
+   "say": "And the answer comes out to about twelve thousand nine hundred dollars a year, or roughly one thousand seventy-two dollars a month.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Per year",
+     "value": "$12,863"
+    },
+    "to": {
+     "label": "Per month",
+     "value": "$1,072"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Break it down further and it's about $35 a day, every day, even when the car's parked.",
+   "say": "Break it down further and it's about thirty-five dollars a day, every day, even when the car's parked.",
+   "scene": {
+    "t": "stat",
+    "label": "Per day",
+    "value": "$35.24",
+    "tone": "down",
+    "sub": "AAA, 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Or nearly 86 cents for every mile you drive.",
+   "say": "Or nearly eighty-six cents for every mile you drive.",
+   "scene": {
+    "t": "hook",
+    "title": "Every [mile]",
+    "prop": "coins",
+    "label": "1 MILE",
+    "value": "86¢",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Over five years, by our math, that adds up to $64,315.",
+   "say": "Keep that car for the full five years, and by our math it adds up to about sixty-four thousand three hundred dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "5 years, our math",
+    "value": "$64,315",
+    "tone": "down",
+    "sub": "$12,863 x 5"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And it's been climbing. AAA's number was $8,849 in 2018 and $9,561 in 2020.",
+   "say": "And that number has been climbing for years. Triple A's figure was about eight thousand eight hundred fifty dollars in twenty eighteen, and about nine thousand five hundred sixty in twenty twenty.",
+   "scene": {
+    "t": "chart",
+    "title": "AAA yearly car cost",
+    "points": [
+     [
+      2018,
+      8849
+     ],
+     [
+      2020,
+      9561
+     ],
+     [
+      2022,
+      10728
+     ],
+     [
+      2024,
+      12297
+     ],
+     [
+      2026,
+      12863
+     ]
+    ],
+    "prefix": "$",
+    "end": "$12,863",
+    "color": "down"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It hit $10,728 in 2022, $12,297 in 2024, and $12,863 in 2026.",
+   "say": "It hit about ten thousand seven hundred in twenty twenty-two, about twelve thousand three hundred in twenty twenty-four, and about twelve thousand nine hundred in twenty twenty-six.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "AAA yearly car cost",
+    "points": [
+     [
+      2018,
+      8849
+     ],
+     [
+      2020,
+      9561
+     ],
+     [
+      2022,
+      10728
+     ],
+     [
+      2024,
+      12297
+     ],
+     [
+      2026,
+      12863
+     ]
+    ],
+    "prefix": "$",
+    "end": "$12,863",
+    "color": "down",
+    "chart_note": {
+     "x": 2026,
+     "text": "+45%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By our math, that's up about 45% since 2018. One caveat: AAA tweaks its method, and says 2026 isn't directly comparable to 2025.",
+   "say": "By our math, that's up about forty-five percent since twenty eighteen. One caveat, though. Triple A tweaks its method, and it says twenty twenty-six isn't directly comparable to twenty twenty-five.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Method changes,",
+     "trend is clear"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For example, its 2025 figure was $11,577, before EVs and hybrids were folded into the main categories.",
+   "say": "For example, its twenty twenty-five figure was about eleven thousand six hundred dollars, before electric cars and hybrids were folded into the main vehicle categories.",
+   "scene": {
+    "t": "stat",
+    "label": "AAA 2025 study",
+    "value": "$11,577",
+    "tone": "neutral",
+    "sub": "older method"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Either way, the trend is the same. So let's open up the bill, starting with the biggest line.",
+   "say": "Either way, the trend is the same. So let's open up the bill, starting with the biggest line.",
+   "scene": {
+    "t": "hook",
+    "title": "Biggest [line]",
+    "prop": "car",
+    "label": "NEW",
+    "value": "$4,422",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter two. The invisible cost.",
+   "say": "Chapter two. The invisible cost.",
+   "scene": {
+    "t": "chapter",
+    "n": 2,
+    "title": "The invisible cost"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Depreciation is the gap between what you pay and what the car is worth later.",
+   "say": "Depreciation is simply the gap between what you pay for a car and what it's worth later on.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Paid - worth later",
+     "= depreciation"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In AAA's 2026 study, it averaged $4,422 a year, the single largest cost.",
+   "say": "In triple A's twenty twenty-six study, it averaged about four thousand four hundred dollars a year, the single largest cost of owning a car.",
+   "scene": {
+    "t": "stat",
+    "label": "AAA depreciation",
+    "value": "$4,422",
+    "tone": "down",
+    "sub": "per year, 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's more than double the $2,098 AAA uses for full-coverage insurance.",
+   "say": "That's more than double the roughly two thousand one hundred dollars triple A uses for a year of full coverage insurance.",
+   "scene": {
+    "t": "compare",
+    "title": "AAA 2026",
+    "left": {
+     "label": "Depreciation",
+     "value": "$4,422",
+     "tone": "down",
+     "sub": "per year"
+    },
+    "right": {
+     "label": "Insurance",
+     "value": "$2,098",
+     "tone": "neutral",
+     "sub": "per year"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Depreciation wins, by a lot.",
+   "say": "Depreciation wins that matchup, and it's not even close.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "left",
+    "title": "AAA 2026",
+    "left": {
+     "label": "Depreciation",
+     "value": "$4,422",
+     "tone": "down",
+     "sub": "per year"
+    },
+    "right": {
+     "label": "Insurance",
+     "value": "$2,098",
+     "tone": "neutral",
+     "sub": "per year"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And it hits hardest early. Kelley Blue Book's average new car loses about 16% in year one.",
+   "say": "And it hits hardest early. Kelley Blue Book's average new car loses about sixteen percent of its value in the very first year.",
+   "scene": {
+    "t": "list",
+    "title": "KBB: value lost",
+    "items": [
+     "Year 1: 16%",
+     "Year 2: 12%",
+     "Year 3: 11%"
+    ],
+    "reveal": 1,
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then about 12% in year two.",
+   "say": "Then it loses about another twelve percent in year two.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "KBB: value lost",
+    "items": [
+     "Year 1: 16%",
+     "Year 2: 12%",
+     "Year 3: 11%"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And about 11% in year three. KBB notes many models lose 20% or more in year one.",
+   "say": "And about eleven percent more in year three. Kelley Blue Book also notes that plenty of models lose twenty percent or more in that first year.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "KBB: value lost",
+    "items": [
+     "Year 1: 16%",
+     "Year 2: 12%",
+     "Year 3: 11%"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Carfax figures, cited by Experian: a $50,000 car loses about $10,000 in its first year.",
+   "say": "Carfax figures, cited by Experian, say a fifty thousand dollar car loses about ten thousand dollars in its first year.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "New",
+     "value": "$50,000"
+    },
+    "to": {
+     "label": "After 1 year",
+     "value": "$40,000"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And about $20,000 by year five. That's 40% gone.",
+   "say": "And about twenty thousand dollars by year five. That's around forty percent of the price, gone.",
+   "scene": {
+    "t": "money",
+    "keep": true,
+    "from": {
+     "label": "New",
+     "value": "$50,000"
+    },
+    "to": {
+     "label": "After 5 years",
+     "value": "$30,000"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "iSeeCars' 2026 study of over 950,000 five-year-old cars found average 5-year depreciation of 41.8%.",
+   "say": "The car site iSeeCars studied more than nine hundred fifty thousand five-year-old cars in twenty twenty-six, and found average five-year depreciation of about forty-two percent.",
+   "scene": {
+    "t": "stat",
+    "label": "5-year value lost",
+    "value": "41.8%",
+    "tone": "down",
+    "sub": "iSeeCars, 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Type matters. In that study, EVs lost 57.2% on average, while hybrids lost 35.4%.",
+   "say": "Type matters. In that study, electric vehicles lost about fifty-seven percent on average, while hybrids lost only about thirty-five percent.",
+   "scene": {
+    "t": "compare",
+    "title": "5 yrs lost",
+    "left": {
+     "label": "EVs",
+     "value": "57.2%",
+     "tone": "down",
+     "sub": "iSeeCars 2026"
+    },
+    "right": {
+     "label": "Hybrids",
+     "value": "35.4%",
+     "tone": "up",
+     "sub": "iSeeCars 2026"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Trucks were the best segment overall at holding value.",
+   "say": "And trucks were the best segment overall at holding on to their value.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "right",
+    "title": "5 yrs lost",
+    "left": {
+     "label": "EVs",
+     "value": "57.2%",
+     "tone": "down",
+     "sub": "iSeeCars 2026"
+    },
+    "right": {
+     "label": "Hybrids",
+     "value": "35.4%",
+     "tone": "up",
+     "sub": "iSeeCars 2026"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Depreciation isn't something you write a check for. But it's real money, and you collect the loss when you sell.",
+   "say": "Depreciation isn't something you write a check for. But it's real money, and you collect the loss when you sell or trade in.",
+   "scene": {
+    "t": "split",
+    "title": "Two costs",
+    "left": {
+     "title": "You see",
+     "items": [
+      "Gas",
+      "Insurance",
+      "Payment"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "You don't",
+     "items": [
+      "Depreciation",
+      "Interest"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The good news: the yearly loss shrinks as a car ages, so keeping a car longer spreads it out.",
+   "say": "The good news is that the yearly loss shrinks as a car ages, so keeping a car longer spreads that big early hit over more years.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Keep it longer,",
+     "loss spreads out"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Which brings us to the other invisible cost: interest.",
+   "say": "Which brings us to the other cost that hides in plain sight. Interest.",
+   "scene": {
+    "t": "hook",
+    "title": "Hidden [interest]",
+    "prop": "card",
+    "label": "LOAN",
+    "value": "7%",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter three. The loan.",
+   "say": "Chapter three. The loan.",
+   "scene": {
+    "t": "chapter",
+    "n": 3,
+    "title": "The loan"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "New cars got pricey. KBB's average new-vehicle transaction price hit a record $51,109 in October 2026.",
+   "say": "First, new cars got pricey. Kelley Blue Book's average new vehicle transaction price hit a record of about fifty-one thousand one hundred dollars in October twenty twenty-six.",
+   "scene": {
+    "t": "news",
+    "headline": "New car: $51,109",
+    "source": "Kelley Blue Book, Nov 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That was the first time it topped $51,000.",
+   "say": "That was the first time ever that it topped fifty-one thousand dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "Avg new-car price",
+    "value": "$51,109",
+    "tone": "down",
+    "sub": "KBB, Oct 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So most people borrow. Edmunds says the average amount financed on a new car was a record $44,664 in Q3 2026.",
+   "say": "So most people borrow. Edmunds says the average amount financed on a new car hit a record of about forty-four thousand seven hundred dollars in the third quarter of twenty twenty-six.",
+   "scene": {
+    "t": "stat",
+    "label": "Amount financed",
+    "value": "$44,664",
+    "tone": "down",
+    "sub": "Edmunds, Q3 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The average new-car APR was 7.0%, and the average monthly payment was a record $787.",
+   "say": "The average new car A P R was seven percent, and the average monthly payment was a record of about seven hundred eighty-seven dollars.",
+   "scene": {
+    "t": "compare",
+    "title": "New car",
+    "left": {
+     "label": "APR",
+     "value": "7.0%",
+     "tone": "neutral",
+     "sub": "Edmunds Q3'26"
+    },
+    "right": {
+     "label": "Payment",
+     "value": "$787",
+     "tone": "down",
+     "sub": "per month"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "To keep payments down, people stretch the loan. A record 25.5% of new-car loans ran 84 months or longer.",
+   "say": "To keep payments down, people stretch the loan. A record twenty-five and a half percent of new car loans ran eighty-four months or longer. That's seven years.",
+   "scene": {
+    "t": "stat",
+    "label": "84+ month loans",
+    "value": "25.5%",
+    "tone": "down",
+    "sub": "Edmunds, Q3 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A year earlier, that share was 21.8%.",
+   "say": "Just a year earlier, that share was about twenty-two percent.",
+   "scene": {
+    "t": "compare",
+    "title": "7-yr loans",
+    "left": {
+     "label": "Q3 2025",
+     "value": "21.8%",
+     "tone": "neutral",
+     "sub": "Edmunds"
+    },
+    "right": {
+     "label": "Q3 2026",
+     "value": "25.5%",
+     "tone": "down",
+     "sub": "Edmunds"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Longer loans mean smaller payments, but more total interest. Edmunds put the average at a record $9,938 per new-car loan.",
+   "say": "Longer loans mean smaller payments, but more total interest. Edmunds put the average at a record of about nine thousand nine hundred forty dollars of interest per new car loan.",
+   "scene": {
+    "t": "stat",
+    "label": "Avg total interest",
+    "value": "$9,938",
+    "tone": "down",
+    "sub": "Edmunds, Q3 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Meanwhile, the average down payment fell to $5,554, from $6,021 a year earlier.",
+   "say": "Meanwhile, the average down payment actually fell, to about fifty-five hundred dollars, from about six thousand a year earlier.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Q3 2025",
+     "value": "$6,021"
+    },
+    "to": {
+     "label": "Q3 2026",
+     "value": "$5,554"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Used cars cost less, but the loans cost more. The average used APR was 10.6% in Q3 2026.",
+   "say": "Used cars cost less up front, but their loans cost more. The average used car A P R was about ten point six percent in the third quarter of twenty twenty-six.",
+   "scene": {
+    "t": "compare",
+    "title": "APR Q3'26",
+    "left": {
+     "label": "New",
+     "value": "7.0%",
+     "tone": "neutral",
+     "sub": "Edmunds"
+    },
+    "right": {
+     "label": "Used",
+     "value": "10.6%",
+     "tone": "down",
+     "sub": "Edmunds"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The average used payment was $582 a month, on about $30,703 financed.",
+   "say": "The average used car payment was about five hundred eighty-two dollars a month, on roughly thirty thousand seven hundred dollars financed.",
+   "scene": {
+    "t": "stat",
+    "label": "Used car payment",
+    "value": "$582",
+    "tone": "neutral",
+    "sub": "Edmunds, Q3 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Rule of thumb: the monthly payment tells you what fits your budget. The total interest tells you what it costs.",
+   "say": "Here's a rule of thumb. The monthly payment tells you what fits your budget, but the total interest tells you what the loan really costs.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Payment = fit",
+     "Interest = cost"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now for the bills you do see every month.",
+   "say": "Now let's get to the bills you actually do see every month.",
+   "scene": {
+    "t": "hook",
+    "title": "Monthly [bills]",
+    "prop": "bill",
+    "label": "DUE",
+    "value": "$2,098",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter four. Insurance and the rest.",
+   "say": "Chapter four. Insurance and the rest.",
+   "scene": {
+    "t": "chapter",
+    "n": 4,
+    "title": "Insurance and the rest"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "AAA's 2026 study uses $2,098 a year for full-coverage insurance on a new car.",
+   "say": "Triple A's twenty twenty-six study uses about two thousand one hundred dollars a year for full coverage insurance on a new car.",
+   "scene": {
+    "t": "stat",
+    "label": "AAA insurance",
+    "value": "$2,098",
+    "tone": "down",
+    "sub": "per year, 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Bankrate's national average for full coverage was even higher: about $2,697 a year as of March 2026.",
+   "say": "But Bankrate's national average for full coverage was even higher, at about two thousand seven hundred dollars a year as of March twenty twenty-six.",
+   "scene": {
+    "t": "compare",
+    "title": "Full cover",
+    "left": {
+     "label": "AAA study",
+     "value": "$2,098",
+     "tone": "neutral",
+     "sub": "2026"
+    },
+    "right": {
+     "label": "Bankrate",
+     "value": "$2,697",
+     "tone": "down",
+     "sub": "Mar 2026"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Why the gap? Different methods. Your price depends on your age, state, record, and car.",
+   "say": "Why the gap? Different methods. Your own price depends on your age, your state, your driving record, and the car itself.",
+   "scene": {
+    "t": "list",
+    "title": "Your premium",
+    "items": [
+     "Age",
+     "State",
+     "Driving record",
+     "The car"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then there's the government's cut: license, registration and taxes ran $802 a year in AAA's study.",
+   "say": "Then there's the government's cut. License, registration and taxes ran about eight hundred dollars a year in triple A's study.",
+   "scene": {
+    "t": "stat",
+    "label": "Fees and taxes",
+    "value": "$802",
+    "tone": "neutral",
+    "sub": "AAA, per year"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Put the known pieces together. Depreciation, $4,422.",
+   "say": "So let's put the known pieces together. Depreciation comes first, at about four thousand four hundred dollars.",
+   "scene": {
+    "t": "list",
+    "title": "AAA 2026, per year",
+    "items": [
+     "Depreciation: $4,422",
+     "Insurance: $2,098",
+     "Fees and taxes: $802",
+     "Everything else: $5,541"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Insurance, $2,098.",
+   "say": "Insurance is next, at about two thousand one hundred dollars.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "AAA 2026, per year",
+    "items": [
+     "Depreciation: $4,422",
+     "Insurance: $2,098",
+     "Fees and taxes: $802",
+     "Everything else: $5,541"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Fees and taxes, $802.",
+   "say": "Then fees and taxes, at about eight hundred dollars.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "AAA 2026, per year",
+    "items": [
+     "Depreciation: $4,422",
+     "Insurance: $2,098",
+     "Fees and taxes: $802",
+     "Everything else: $5,541"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By our math, the other $5,541 is fuel, maintenance, repairs, tires and loan interest.",
+   "say": "And by our math, the other fifty-five hundred dollars or so goes to fuel, maintenance, repairs, tires and loan interest.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "AAA 2026, per year",
+    "items": [
+     "Depreciation: $4,422",
+     "Insurance: $2,098",
+     "Fees and taxes: $802",
+     "Everything else: $5,541"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the full $12,863. Notice the payment isn't even a line. It's the price plus interest, spread out.",
+   "say": "That's the full twelve thousand nine hundred. Notice the payment isn't even a line. It's just the price plus interest, spread out.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "The payment is",
+     "not the cost"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Of course AAA's car is brand new. So what happens if you buy used instead?",
+   "say": "Of course, triple A's numbers are for a brand new car. So what happens if you buy used instead?",
+   "scene": {
+    "t": "hook",
+    "title": "New or [used]?",
+    "prop": "tag",
+    "label": "USED",
+    "value": "?",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter five. New versus used.",
+   "say": "Chapter five. New versus used.",
+   "scene": {
+    "t": "chapter",
+    "n": 5,
+    "title": "New versus used"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Let's run an example. This is our math, with our own assumptions, so your numbers will differ.",
+   "say": "Let's run an example. This is our math, with our own simple assumptions, so your real numbers will be different.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Our math,",
+     "our assumptions"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "We'll count the money that disappears over five years: depreciation and interest. Gas and insurance, we treat as roughly equal.",
+   "say": "We'll count the money that simply disappears over five years, which is depreciation and interest. Gas and insurance, we'll treat as roughly equal for both cars.",
+   "scene": {
+    "t": "split",
+    "title": "We count",
+    "left": {
+     "title": "Counted",
+     "items": [
+      "Depreciation",
+      "Interest",
+      "Extra repairs"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Not counted",
+     "items": [
+      "Gas",
+      "Insurance"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Car one is new: $48,000.",
+   "say": "Car one is new, with a price of forty-eight thousand dollars.",
+   "scene": {
+    "t": "list",
+    "title": "New car",
+    "items": [
+     "Price: $48,000",
+     "Borrow $43,200 at 7%",
+     "Lose 40% in 5 years"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "You put 10% down and borrow $43,200 at 7% for five years, close to the average new-car rate.",
+   "say": "You put ten percent down and borrow forty-three thousand two hundred dollars at seven percent for five years, close to the average new car rate.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "New car",
+    "items": [
+     "Price: $48,000",
+     "Borrow $43,200 at 7%",
+     "Lose 40% in 5 years"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And we assume it loses 40% of its value in five years, in line with Carfax and iSeeCars.",
+   "say": "And we assume it loses forty percent of its value over five years, in line with the Carfax and iSeeCars figures.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "New car",
+    "items": [
+     "Price: $48,000",
+     "Borrow $43,200 at 7%",
+     "Lose 40% in 5 years"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The payment works out to about $855 a month.",
+   "say": "The payment works out to about eight hundred fifty-five dollars a month.",
+   "scene": {
+    "t": "stat",
+    "label": "New car payment",
+    "value": "$855",
+    "tone": "neutral",
+    "sub": "our math"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Over 60 months you pay $51,325, so about $8,125 of that is interest.",
+   "say": "Over sixty months you pay about fifty-one thousand three hundred dollars in total, so about eight thousand one hundred dollars of that is pure interest.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Borrowed",
+     "value": "$43,200"
+    },
+    "to": {
+     "label": "Repaid",
+     "value": "$51,325"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Depreciation: 40% of $48,000 is $19,200. The car's worth $28,800 at the end.",
+   "say": "Now depreciation. Forty percent of forty-eight thousand dollars is nineteen thousand two hundred, so the car's worth about twenty-eight thousand eight hundred at the end.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Bought",
+     "value": "$48,000"
+    },
+    "to": {
+     "label": "Year 5",
+     "value": "$28,800"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So the new car's five-year cost: $19,200 plus $8,125, or $27,325.",
+   "say": "So the new car's five-year disappearing cost is nineteen thousand two hundred plus eight thousand one hundred twenty-five. That's about twenty-seven thousand three hundred dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "New: 5-yr cost",
+    "value": "$27,325",
+    "tone": "down",
+    "sub": "our math"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Car two is three years old: $32,000, close to Edmunds' Q3 2026 average for that age.",
+   "say": "Car two is three years old, at thirty-two thousand dollars, which is close to Edmunds' average for a three-year-old car in the third quarter of twenty twenty-six.",
+   "scene": {
+    "t": "list",
+    "title": "Used car",
+    "items": [
+     "3 years old: $32,000",
+     "Borrow $28,800 at 10.6%",
+     "Lose 30% in 5 years",
+     "Extra repairs: $1,000/yr"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Again 10% down. You borrow $28,800, but at the used average of 10.6%.",
+   "say": "Again you put ten percent down. You borrow twenty-eight thousand eight hundred dollars, but at the used car average of ten point six percent.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Used car",
+    "items": [
+     "3 years old: $32,000",
+     "Borrow $28,800 at 10.6%",
+     "Lose 30% in 5 years",
+     "Extra repairs: $1,000/yr"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "We assume it loses 30% over the next five years, since the steepest drop already happened.",
+   "say": "We assume it loses thirty percent over the next five years, since the steepest drop already happened to the first owner.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Used car",
+    "items": [
+     "3 years old: $32,000",
+     "Borrow $28,800 at 10.6%",
+     "Lose 30% in 5 years",
+     "Extra repairs: $1,000/yr"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And because it's older, we add $1,000 a year in extra repairs. That's $5,000.",
+   "say": "And because it's older, we add a thousand dollars a year in extra repairs. That's five thousand dollars over five years.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Used car",
+    "items": [
+     "3 years old: $32,000",
+     "Borrow $28,800 at 10.6%",
+     "Lose 30% in 5 years",
+     "Extra repairs: $1,000/yr"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's the twist. The payment is about $620, but the interest comes to about $8,427.",
+   "say": "Here's the twist. The payment is only about six hundred twenty dollars, but the interest comes to about eight thousand four hundred dollars.",
+   "scene": {
+    "t": "compare",
+    "title": "Interest",
+    "left": {
+     "label": "New, 7%",
+     "value": "$8,125",
+     "tone": "neutral",
+     "sub": "on $43,200"
+    },
+    "right": {
+     "label": "Used, 10.6%",
+     "value": "$8,427",
+     "tone": "down",
+     "sub": "on $28,800"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "You borrow $14,400 less and still pay about $300 more interest, because of the higher rate.",
+   "say": "You borrow fourteen thousand four hundred dollars less, and still pay about three hundred dollars more in interest, all because of the higher rate.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "left",
+    "title": "Interest",
+    "left": {
+     "label": "New, 7%",
+     "value": "$8,125",
+     "tone": "neutral",
+     "sub": "on $43,200"
+    },
+    "right": {
+     "label": "Used, 10.6%",
+     "value": "$8,427",
+     "tone": "down",
+     "sub": "on $28,800"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Depreciation is smaller, though: 30% of $32,000 is $9,600, leaving it worth $22,400.",
+   "say": "Depreciation is much smaller, though. Thirty percent of thirty-two thousand dollars is nine thousand six hundred, leaving it worth twenty-two thousand four hundred.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Bought",
+     "value": "$32,000"
+    },
+    "to": {
+     "label": "Year 5",
+     "value": "$22,400"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Add it up: $9,600 plus $8,427 plus $5,000 in repairs is $23,027.",
+   "say": "Add it all up. Nine thousand six hundred, plus eight thousand four hundred twenty-seven, plus five thousand in repairs, is about twenty-three thousand dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "Used: 5-yr cost",
+    "value": "$23,027",
+    "tone": "neutral",
+    "sub": "our math"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So, under these assumptions, the used car costs about $4,298 less over five years.",
+   "say": "So, under these particular assumptions, the used car costs about four thousand three hundred dollars less over five years.",
+   "scene": {
+    "t": "compare",
+    "title": "5-yr cost",
+    "left": {
+     "label": "New",
+     "value": "$27,325",
+     "tone": "down",
+     "sub": "our math"
+    },
+    "right": {
+     "label": "Used",
+     "value": "$23,027",
+     "tone": "up",
+     "sub": "our math"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Used wins this one, but not by as much as the $16,000 sticker gap suggests.",
+   "say": "Used wins this one, but not by as much as the sixteen thousand dollar sticker gap suggests.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "right",
+    "title": "5-yr cost",
+    "left": {
+     "label": "New",
+     "value": "$27,325",
+     "tone": "down",
+     "sub": "our math"
+    },
+    "right": {
+     "label": "Used",
+     "value": "$23,027",
+     "tone": "up",
+     "sub": "our math"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Change the rate, the repairs, or how well the model holds value, and the answer can flip.",
+   "say": "Change the interest rate, the repair bills, or how well the model holds its value, and the answer can shrink or even flip.",
+   "scene": {
+    "t": "split",
+    "title": "What flips",
+    "left": {
+     "title": "Helps used",
+     "items": [
+      "Low used rate",
+      "Reliable model"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Helps new",
+     "items": [
+      "Low promo rate",
+      "Holds value"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The point isn't new or used. It's to run the total, not just the payment.",
+   "say": "So the point isn't really new or used. It's to run the total cost, not just the monthly payment.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Run the total,",
+     "not the payment"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter six. The recap.",
+   "say": "Chapter six. The recap.",
+   "scene": {
+    "t": "chapter",
+    "n": 6,
+    "title": "The recap"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "One: AAA puts a new car at $12,863 a year, or about $1,072 a month.",
+   "say": "One. Triple A puts a new car at about twelve thousand nine hundred dollars a year, or roughly one thousand seventy-two dollars a month.",
+   "scene": {
+    "t": "list",
+    "title": "Recap",
+    "items": [
+     "About $12,863 a year",
+     "Depreciation is biggest",
+     "Total interest, not payment",
+     "Used can cost less"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Two: depreciation is the biggest piece, about $4,422 a year, and you never get a bill for it.",
+   "say": "Two. Depreciation is the biggest piece, at about four thousand four hundred a year, and you never get a bill for it.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Recap",
+    "items": [
+     "About $12,863 a year",
+     "Depreciation is biggest",
+     "Total interest, not payment",
+     "Used can cost less"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Three: a smaller payment over a longer loan usually means more total interest.",
+   "say": "Three. A smaller payment over a longer loan usually means you pay more total interest.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Recap",
+    "items": [
+     "About $12,863 a year",
+     "Depreciation is biggest",
+     "Total interest, not payment",
+     "Used can cost less"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Four: in our example, a 3-year-old car cost about $4,300 less over five years, but higher used rates ate into the savings.",
+   "say": "And four. In our example, a three-year-old car cost about forty-three hundred dollars less over five years, but higher used car rates ate into the savings.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Recap",
+    "items": [
+     "About $12,863 a year",
+     "Depreciation is biggest",
+     "Total interest, not payment",
+     "Used can cost less"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A few general habits help whatever you drive. First, price the total cost before you sign.",
+   "say": "A few general habits help, whatever you drive. First, price out the total cost before you sign.",
+   "scene": {
+    "t": "list",
+    "title": "Habits",
+    "items": [
+     "Price the total cost",
+     "Shorter loan, less interest",
+     "Shop insurance yearly",
+     "Keep it longer"
+    ],
+    "reveal": 1,
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Second, compare loan terms. A shorter loan usually means less interest.",
+   "say": "Second, compare the loan terms side by side, because a shorter loan usually means less interest.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Habits",
+    "items": [
+     "Price the total cost",
+     "Shorter loan, less interest",
+     "Shop insurance yearly",
+     "Keep it longer"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Third, insurance prices vary a lot, so compare quotes now and then.",
+   "say": "Third, insurance prices vary a lot, so it's worth comparing quotes now and then.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Habits",
+    "items": [
+     "Price the total cost",
+     "Shorter loan, less interest",
+     "Shop insurance yearly",
+     "Keep it longer"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And fourth, the longer you keep a car, the more its depreciation gets spread out.",
+   "say": "And fourth, the longer you keep a car, the more that early depreciation gets spread out over the years.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Habits",
+    "items": [
+     "Price the total cost",
+     "Shorter loan, less interest",
+     "Shop insurance yearly",
+     "Keep it longer"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Your car's biggest cost never shows up on a bill. Now you know where to find it.",
+   "say": "Your car's biggest cost never shows up on a bill. But now you know exactly where to find it.",
+   "scene": {
+    "t": "hook",
+    "title": "Now you [know]",
+    "prop": "car",
+    "label": "NEW",
+    "value": "86¢/mi",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "The real cost of owning a car: $12,863 a year, and the biggest cost never shows up on a bill",
+  "ig": "Your car's biggest cost never shows up on a bill. AAA puts it at $4,422 a year.",
+  "tiktok": "The biggest cost of owning a car isn't gas or the payment. It's invisible.",
+  "yt_desc": "AAA's 2026 Your Driving Costs study puts the cost of owning and running a new car at $12,863 a year, about $1,072 a month or nearly 86 cents a mile, and the biggest piece, depreciation at $4,422 a year, never shows up on a bill. This video breaks down depreciation, loan interest, insurance and fees with real data from AAA, Kelley Blue Book, Edmunds, iSeeCars and Bankrate, and charts AAA's annual cost from 2018 to 2026. We also run a worked five-year example comparing a $48,000 new car with a $32,000 three-year-old used car, including why higher used-car rates eat into the savings.\n\nCHAPTERS\n\nSources: AAA Your Driving Costs 2026 (Sept 2026), 2025, 2024, 2022, 2020 and 2018 editions; Kelley Blue Book/Cox Automotive Average Transaction Price report (October 2026 data, Nov 2026); Edmunds Q3 2026 new and used vehicle financing data (Oct 2026); iSeeCars five-year depreciation study (2026); Kelley Blue Book depreciation guide; Experian citing Carfax; Bankrate car insurance rates (Mar 2026). The new-versus-used example is our math with stated assumptions.\n\nNews and education, not financial advice.\n\n#carownership #personalfinance #carloans",
+  "tags": [
+   "cost of owning a car",
+   "car depreciation",
+   "car loan",
+   "new vs used car",
+   "AAA driving costs",
+   "car insurance",
+   "auto loan APR",
+   "personal finance"
+  ]
+ }
+}
