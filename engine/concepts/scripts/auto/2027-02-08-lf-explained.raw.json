@@ -105,7 +105,7 @@
   {
    "who": "ticker",
    "text": "So where does all that money go? A few places, and most are easy to miss.",
-   "say": "So where does all that money actually go? It goes a few places, and most are easy to miss.",
+   "say": "So where does all that money actually go? A few places, and most are easy to miss.",
    "scene": {
     "t": "list",
     "title": "Where it goes",
@@ -388,7 +388,7 @@
   {
    "who": "ticker",
    "text": "Depreciation wins, by a lot.",
-   "say": "Depreciation wins that matchup, and it's not even close.",
+   "say": "Depreciation wins that matchup, and it's not close.",
    "scene": {
     "t": "compare",
     "keep": true,
@@ -524,25 +524,14 @@
   },
   {
    "who": "ticker",
-   "text": "Trucks were the best segment overall at holding value.",
-   "say": "And trucks were the best segment overall at holding on to their value.",
+   "text": "Trucks did even better, losing just 34.2%, the best of any segment.",
+   "say": "And trucks did even better, losing only about thirty-four percent, the best of any segment.",
    "scene": {
-    "t": "compare",
-    "keep": true,
-    "winner": "right",
-    "title": "5 yrs lost",
-    "left": {
-     "label": "EVs",
-     "value": "57.2%",
-     "tone": "down",
-     "sub": "iSeeCars 2026"
-    },
-    "right": {
-     "label": "Hybrids",
-     "value": "35.4%",
-     "tone": "up",
-     "sub": "iSeeCars 2026"
-    }
+    "t": "stat",
+    "label": "Trucks, 5 yrs lost",
+    "value": "34.2%",
+    "tone": "up",
+    "sub": "iSeeCars 2026"
    }
   },
   {
@@ -574,7 +563,7 @@
   {
    "who": "ticker",
    "text": "The good news: the yearly loss shrinks as a car ages, so keeping a car longer spreads it out.",
-   "say": "The good news is that the yearly loss shrinks as a car ages, so keeping a car longer spreads that big early hit over more years.",
+   "say": "The good news is that the yearly loss shrinks as a car ages, so keeping a car longer spreads that early hit over more years.",
    "scene": {
     "t": "board",
     "lines": [
@@ -609,8 +598,8 @@
   },
   {
    "who": "ticker",
-   "text": "New cars got pricey. KBB's average new-vehicle transaction price hit a record $51,109 in October 2026.",
-   "say": "First, new cars got pricey. Kelley Blue Book's average new vehicle transaction price hit a record of about fifty-one thousand one hundred dollars in October twenty twenty-six.",
+   "text": "New cars got pricey. KBB's average new-vehicle transaction price hit $51,109 in October 2026, a record at the time.",
+   "say": "First, new cars got pricey. Kelley Blue Book's average new vehicle transaction price hit about fifty-one thousand one hundred dollars in October twenty twenty-six, a record at the time.",
    "scene": {
     "t": "news",
     "headline": "New car: $51,109",
@@ -775,9 +764,9 @@
    "say": "Now let's get to the bills you actually do see every month.",
    "scene": {
     "t": "hook",
-    "title": "Monthly [bills]",
+    "title": "Bills you [see]",
     "prop": "bill",
-    "label": "DUE",
+    "label": "PER YEAR",
     "value": "$2,098",
     "mood": "think"
    }
