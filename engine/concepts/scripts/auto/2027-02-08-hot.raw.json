@@ -1,0 +1,190 @@
+{
+ "series": "ticker",
+ "header": "New build vs\nexisting home",
+ "cover": {
+  "title": "New vs Used Home",
+  "prop": "house",
+  "label": "Oct 2026",
+  "value": "-$25K"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "A brand-new house cost less than a used one.",
+   "say": "A brand-new house cost less than a used one.",
+   "scene": {
+    "t": "hook",
+    "title": "New costs [less]?",
+    "prop": "house",
+    "label": "NEW",
+    "value": "-$25K",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In October 2026, the median new home sold for about $391,000. Existing? About $417,000.",
+   "say": "In October twenty twenty-six, the median new home sold for about three hundred ninety-one thousand dollars. Existing? About four hundred seventeen thousand.",
+   "scene": {
+    "t": "compare",
+    "title": "Oct 2026",
+    "left": {
+     "label": "New",
+     "value": "$391.3K",
+     "tone": "up",
+     "sub": "Census median"
+    },
+    "right": {
+     "label": "Existing",
+     "value": "$416.7K",
+     "tone": "down",
+     "sub": "NAR median"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: about $25,000 less for new.",
+   "say": "Our math: about twenty-five thousand less for new.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "title": "Oct 2026",
+    "left": {
+     "label": "New",
+     "value": "$391.3K",
+     "tone": "up",
+     "sub": "Census median"
+    },
+    "right": {
+     "label": "Existing",
+     "value": "$416.7K",
+     "tone": "down",
+     "sub": "NAR median"
+    },
+    "winner": "left",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By our math, the October new-home median dropped about $100,000 from 2022 to 2026.",
+   "say": "By our math, the October new-home median dropped about a hundred thousand dollars from twenty twenty-two to twenty twenty-six.",
+   "scene": {
+    "t": "chart",
+    "title": "New home, Oct median",
+    "points": [
+     [
+      2022,
+      493
+     ],
+     [
+      2023,
+      409.3
+     ],
+     [
+      2024,
+      437.3
+     ],
+     [
+      2025,
+      404.2
+     ],
+     [
+      2026,
+      391.3
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "K",
+    "end": "$391K",
+    "color": "down",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Why? 46% of builders cut prices in November 2026, per the NAHB.",
+   "say": "Why? Forty-six percent of builders cut prices in November twenty twenty-six, per the N A H B.",
+   "scene": {
+    "t": "stat",
+    "label": "Builders cutting",
+    "value": "46%",
+    "tone": "down",
+    "sub": "NAHB, Nov 2026",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But about 66% of new single-family homes started in 2024 had a community association, like an HOA.",
+   "say": "But about sixty-six percent of new single-family homes started in twenty twenty-four had a community association, like an H O A.",
+   "scene": {
+    "t": "stat",
+    "label": "New homes in HOAs",
+    "value": "65.7%",
+    "tone": "neutral",
+    "sub": "NAHB, 2024 starts",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Upkeep leans new: a common rule budgets 1% of value yearly for newer homes, up to 4% for homes over 30.",
+   "say": "Upkeep leans new: a common rule budgets one percent of value yearly for newer homes, up to four percent for homes over thirty.",
+   "scene": {
+    "t": "compare",
+    "title": "Upkeep/yr",
+    "left": {
+     "label": "Newer",
+     "value": "1%",
+     "tone": "up",
+     "sub": "of home value"
+    },
+    "right": {
+     "label": "30+ yrs",
+     "value": "4%",
+     "tone": "down",
+     "sub": "of home value"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The real face-off? Total cost: price minus deals, plus HOA and upkeep.",
+   "say": "The real face-off? Total cost: price minus deals, plus H O A and upkeep.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Price - deals",
+     "+ HOA + upkeep"
+    ],
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Compare total cost"
+   }
+  }
+ ],
+ "post": {
+  "title": "New homes cheaper than existing ones? The Oct 2026 numbers",
+  "ig": "A brand-new house sold for less than a used one.\nOct 2026 medians: new $391,300 (Census) vs existing $416,700 (NAR), about $25,000 apart (our math).\n46% of builders cut prices in Nov 2026 (NAHB).\n65.7% of new single-family homes started in 2024 were in a community association like an HOA (NAHB).\nUpkeep rule of thumb: about 1% of value a year for newer homes, up to 4% for 30+ years old.\nSources: Census/HUD, NAR, NAHB.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#homebuying #realestate #newconstruction #personalfinance #financeprostv",
+  "tiktok": "New home vs existing: Oct 2026 medians $391K vs $417K. Not financial advice. #moneytok #personalfinance #homebuying #realestate #financeprostv",
+  "yt_desc": "In October 2026 the median new home sold for $391,300 (Census) versus $416,700 for an existing home (NAR). 46% of builders cut prices in November 2026, but 65.7% of new single-family homes started in 2024 were in a community association like an HOA (NAHB). News and education, not financial advice. #Shorts #homebuying #realestate",
+  "tags": [
+   "new construction vs existing home",
+   "new home prices",
+   "existing home sales",
+   "builder incentives",
+   "home buying"
+  ]
+ }
+}
