@@ -1,0 +1,197 @@
+{
+ "id": "2027-02-09-hot",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Inherit a house\nwith a mortgage?",
+ "cover": {
+  "title": "Inherited Debt?",
+  "prop": "house",
+  "label": "HEIR",
+  "value": "$10K"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "You inherit a house. The mortgage doesn't die with the owner.",
+   "say": "You inherit a house. The mortgage doesn't die with the owner.",
+   "scene": {
+    "t": "hook",
+    "title": "Mortgage [stays]",
+    "prop": "house",
+    "label": "HEIR",
+    "value": "Not gone",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Can the bank demand it all at once? Usually, no.",
+   "say": "Can the bank demand it all at once? Usually, no.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Myth: pay it all",
+     "right away?"
+    ],
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A 1982 law, Garn-St Germain, generally blocks that when a relative inherits.",
+   "say": "A nineteen eighty-two law, Garn-Saint Germain, generally blocks that when a relative inherits.",
+   "scene": {
+    "t": "stat",
+    "label": "Garn-St Germain",
+    "value": "1982",
+    "tone": "up",
+    "sub": "Federal law",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "You're usually not liable unless you co-signed, but missed payments can mean foreclosure.",
+   "say": "You're usually not liable unless you co-signed, but missed payments can mean foreclosure.",
+   "scene": {
+    "t": "split",
+    "title": "Who owes?",
+    "left": {
+     "title": "The heir",
+     "items": [
+      "Usually not liable",
+      "Unless co-signed"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "The house",
+     "items": [
+      "Still collateral",
+      "Can be foreclosed"
+     ],
+     "tone": "down"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Tell the servicer, then choose: keep paying, refinance, sell, or let it go.",
+   "say": "Tell the servicer, then choose: keep paying, refinance, sell, or let it go.",
+   "scene": {
+    "t": "list",
+    "title": "Your options",
+    "items": [
+     "Keep paying",
+     "Refinance",
+     "Sell it",
+     "Let it go"
+    ],
+    "reveal": 4,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Selling? The median price went from about $347,000 in 2021 to about $414,000 in 2025.",
+   "say": "Selling? The median price went from about three hundred forty-seven thousand in twenty twenty-one to about four hundred fourteen thousand in twenty twenty-five.",
+   "scene": {
+    "t": "chart",
+    "title": "NAR median home",
+    "points": [
+     [
+      2021,
+      346.9
+     ],
+     [
+      2022,
+      386.3
+     ],
+     [
+      2023,
+      389.8
+     ],
+     [
+      2024,
+      407.5
+     ],
+     [
+      2025,
+      414.4
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "K",
+    "end": "$414K",
+    "color": "up",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But your tax basis usually resets at death: paid $150,000, worth $400,000.",
+   "say": "But your tax basis usually resets at death: paid a hundred fifty thousand, worth four hundred thousand.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Parent paid",
+     "value": "$150K"
+    },
+    "to": {
+     "label": "Your basis",
+     "value": "$400K"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Sell for $410,000, and the taxable gain is $10,000. Our math, before selling costs.",
+   "say": "Sell for four hundred ten thousand, and the taxable gain is ten thousand. Our math, before selling costs.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "$410K - $400K",
+     "= $10K gain"
+    ],
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Reverse mortgages differ: heirs can settle by selling for at least 95% of appraised value.",
+   "say": "Reverse mortgages differ: heirs can settle by selling for at least ninety-five percent of appraised value.",
+   "scene": {
+    "t": "stat",
+    "label": "FHA reverse loan",
+    "value": "95%",
+    "tone": "neutral",
+    "sub": "of appraised value",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "mood": "happy"
+   }
+  }
+ ],
+ "post": {
+  "title": "Inherited a house with a mortgage? What actually happens",
+  "ig": "You inherit a house. The mortgage doesn't die with the owner.\nA 1982 federal law (Garn-St Germain) generally stops lenders from calling the loan due when a relative inherits a 1-4 unit home.\nHeirs usually aren't personally liable unless they co-signed, but missed payments can lead to foreclosure.\nOptions (keep paying, refinance, sell, or let it go) are worth discussing with the servicer or an estate attorney; rules vary by loan type and state.\nSince 2018, CFPB rules require servicers to treat confirmed heirs (successors in interest) much like the borrower.\nStepped-up basis, our math: parent paid $150K, worth $400K at death, sold for $410K = $10K taxable gain, before selling costs.\nSources: 12 U.S.C. 1701j-3, CFPB, IRS (IRC 1014), HUD, NAR.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#inheritance #mortgage #realestate #personalfinance #financeprostv",
+  "tiktok": "Inherit a house with a mortgage? The loan stays, but the bank usually can't call it due. Not financial advice. #mortgage #inheritance #financeprostv",
+  "yt_desc": "Inheriting a house with a mortgage: the loan stays with the home, but the 1982 Garn-St Germain Act generally stops lenders from calling it due when a relative inherits, and CFPB rules since 2018 protect confirmed heirs. Stepped-up basis (IRC 1014) can shrink the taxable gain if you sell; reverse mortgages (FHA HECMs) follow different rules. Sources: 12 U.S.C. 1701j-3, CFPB, IRS, HUD, NAR. News and education, not financial advice. #Shorts #mortgage #inheritance",
+  "tags": [
+   "inherited house mortgage",
+   "stepped up basis",
+   "garn st germain",
+   "successor in interest",
+   "reverse mortgage heirs"
+  ]
+ }
+}
