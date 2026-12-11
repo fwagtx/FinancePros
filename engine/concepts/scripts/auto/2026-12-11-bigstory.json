@@ -1,0 +1,217 @@
+{
+ "id": "2026-12-11-bigstory",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Oil Just Plunged\nWhat About Gas?",
+ "cover": {
+  "title": "Oil Plunges",
+  "prop": "chart-down",
+  "label": "Brent",
+  "value": "-5%+"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Oil fell over 5% by midday Friday.",
+   "say": "Oil fell over five percent by midday Friday.",
+   "scene": {
+    "t": "hook",
+    "title": "Oil [Plunges]",
+    "prop": "chart-down",
+    "label": "Brent",
+    "value": "-5%+",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Brent was near $85 a barrel, its lowest since August.",
+   "say": "Brent was near eighty-five dollars a barrel, its lowest since August.",
+   "scene": {
+    "t": "stat",
+    "label": "Brent, Fri midday",
+    "value": "~$85",
+    "tone": "neutral",
+    "sub": "Reuters, CNBC",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Analysts tied it to a US House vote to curb the Iran war, and Israel's new leader.",
+   "say": "Analysts tied it to a US House vote to curb the Iran war, and Israel's new leader.",
+   "scene": {
+    "t": "list",
+    "title": "Why oil fell",
+    "items": [
+     "House Iran vote",
+     "New Israeli PM"
+    ],
+    "reveal": 2,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But the House measure still needs the Senate, and analysts say the war's end is uncertain.",
+   "say": "But the House measure still needs the Senate, and analysts say the war's end is uncertain.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Needs the Senate",
+     "End uncertain"
+    ],
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Brent averaged about $71 in February, then about $124 in October, EIA data shows.",
+   "say": "Brent averaged about seventy-one dollars in February, then about a hundred twenty-four in October, E I A data shows.",
+   "scene": {
+    "t": "chart",
+    "title": "Brent, $ per barrel",
+    "points": [
+     [
+      2,
+      70.89
+     ],
+     [
+      4,
+      117.29
+     ],
+     [
+      6,
+      85.4
+     ],
+     [
+      8,
+      91.08
+     ],
+     [
+      10,
+      123.93
+     ],
+     [
+      12,
+      85
+     ]
+    ],
+    "prefix": "$",
+    "end": "$85 now",
+    "color": "up",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Still, by our math, oil's about 20% above February's average.",
+   "say": "Still, by our math, oil's about twenty percent above February's average.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "points": [
+     [
+      2,
+      70.89
+     ],
+     [
+      4,
+      117.29
+     ],
+     [
+      6,
+      85.4
+     ],
+     [
+      8,
+      91.08
+     ],
+     [
+      10,
+      123.93
+     ],
+     [
+      12,
+      85
+     ]
+    ],
+    "mood": "think",
+    "note": {
+     "x": 12,
+     "text": "+20%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "At the pump, AAA's average was $3.46 a gallon Thursday, versus $2.94 a year ago.",
+   "say": "At the pump, triple A's average was three forty-six a gallon Thursday, versus two ninety-four a year ago.",
+   "scene": {
+    "t": "compare",
+    "title": "Gas, AAA",
+    "left": {
+     "label": "Year ago",
+     "value": "$2.94",
+     "tone": "neutral",
+     "sub": "Dec 2025"
+    },
+    "right": {
+     "label": "Thursday",
+     "value": "$3.46",
+     "tone": "down",
+     "sub": "Dec 10, 2026"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's 52 cents more, about $8 per 15-gallon fill-up, by our math.",
+   "say": "That's fifty-two cents more, about eight dollars per fifteen-gallon fill-up, by our math.",
+   "scene": {
+    "t": "stat",
+    "label": "Extra per fill-up",
+    "value": "+$7.80",
+    "tone": "down",
+    "sub": "our math, 15 gal",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The EIA's December outlook sees gas easing through February, but oil can swing fast.",
+   "say": "The E I A's December outlook sees gas easing through February, but oil can swing fast.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "EIA: gas easing",
+     "through Feb."
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "mood": "happy"
+   }
+  }
+ ],
+ "post": {
+  "title": "Oil fell over 5% by midday. Why gas still costs more",
+  "ig": "Oil fell over 5% by midday Friday.\nBy midday Friday, Dec 11, Brent crude was near $85 a barrel, its lowest since August (Reuters, CNBC data). Reuters linked the drop to a US House vote to curb the Iran war and a new Israeli government; analysts said an end to the war remains uncertain.\nBrent averaged about $71 in February and $124 in October (EIA). Our math: it's still about 20% above February.\nAAA's gas average was $3.46 on Dec 10 vs $2.94 a year ago. Our math: about $7.80 more per 15-gallon fill-up.\nThe EIA's December outlook expects pump prices to keep easing through February.\nSources: Reuters, CNBC market data, AAA, EIA.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#oilprices #gasprices #economy #personalfinance #financeprostv",
+  "tiktok": "Oil fell 5%+ by midday Friday. Gas is still 52 cents above last year. Not financial advice. #moneytok #personalfinance #oil #gasprices #financeprostv",
+  "yt_desc": "Brent crude fell more than 5% to near $85 a barrel by midday Friday, Dec 11, 2026, its lowest since August (Reuters, CNBC data). Reuters linked the drop to a US House Iran war-powers vote and a new Israeli government. AAA's national gas average was $3.46 on Dec 10, 52 cents above a year ago, and the EIA's December outlook expects pump prices to keep easing through February. News and education, not financial advice. #Shorts #oilprices #gasprices",
+  "tags": [
+   "oil prices",
+   "brent crude",
+   "gas prices",
+   "oil price drop december 2026",
+   "AAA gas average"
+  ]
+ }
+}
