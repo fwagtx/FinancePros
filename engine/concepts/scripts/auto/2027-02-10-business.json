@@ -1,0 +1,206 @@
+{
+ "id": "2027-02-10-business",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "How MRI centers\nmake their money",
+ "cover": {
+  "title": "The Busy Magnet",
+  "prop": "tag",
+  "label": "MRI",
+  "value": "$1M+"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "A million-dollar MRI machine only makes money if it stays busy.",
+   "say": "A million-dollar MRI machine only makes money if it stays busy.",
+   "scene": {
+    "t": "hook",
+    "title": "The [Busy] Magnet",
+    "prop": "tag",
+    "label": "MRI",
+    "value": "$1M+",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Industry guides put a new 1.5 tesla scanner at roughly $1 million to $2 million.",
+   "say": "Industry guides put a new one point five tesla scanner at roughly one to two million.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "New 1.5T MRI",
+     "$1M-$2M"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: $1.2 million over 5 years is $240,000 a year.",
+   "say": "Our math: one point two million over five years is two hundred forty thousand a year.",
+   "scene": {
+    "t": "stat",
+    "label": "Machine cost/yr",
+    "value": "$240,000",
+    "tone": "neutral",
+    "sub": "Our math: $1.2M/5y",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "At 20 scans a day for 300 days, that's $40 a scan; at 5, $160.",
+   "say": "At twenty scans a day for three hundred days, that's forty dollars a scan; at five, a hundred sixty.",
+   "scene": {
+    "t": "compare",
+    "title": "Per scan",
+    "left": {
+     "label": "20/day",
+     "value": "$40",
+     "tone": "up",
+     "sub": "6,000 scans/yr"
+    },
+    "right": {
+     "label": "5/day",
+     "value": "$160",
+     "tone": "down",
+     "sub": "1,500 scans/yr"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Same rent, same magnet, so volume matters a lot.",
+   "say": "Same rent, same magnet, so volume matters a lot.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "title": "Per scan",
+    "left": {
+     "label": "20/day",
+     "value": "$40",
+     "tone": "up",
+     "sub": "6,000 scans/yr"
+    },
+    "right": {
+     "label": "5/day",
+     "value": "$160",
+     "tone": "down",
+     "sub": "1,500 scans/yr"
+    },
+    "winner": "left",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "RadNet, one of the biggest US outpatient imaging chains, had $2.04 billion in 2025 revenue.",
+   "say": "RadNet, one of the biggest US outpatient imaging chains, had about two billion in twenty twenty-five revenue.",
+   "scene": {
+    "t": "chart",
+    "title": "RadNet revenue FY",
+    "points": [
+     [
+      2021,
+      1.32
+     ],
+     [
+      2022,
+      1.43
+     ],
+     [
+      2023,
+      1.62
+     ],
+     [
+      2024,
+      1.83
+     ],
+     [
+      2025,
+      2.04
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$2.04B",
+    "color": "up",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It ran 418 centers by late 2025.",
+   "say": "It ran four hundred eighteen centers by late twenty twenty-five.",
+   "scene": {
+    "t": "stat",
+    "label": "RadNet centers",
+    "value": "418",
+    "tone": "up",
+    "sub": "10-K, Dec 31 2025",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "UnitedHealth's 2019 data: routine imaging like MRIs and CT scans averaged $1,855 at hospitals versus $699 at freestanding centers.",
+   "say": "UnitedHealth's twenty nineteen data: routine imaging like MRIs and CT scans averaged about eighteen fifty-five at hospitals versus six ninety-nine at freestanding centers.",
+   "scene": {
+    "t": "compare",
+    "title": "Avg price",
+    "left": {
+     "label": "Hospital",
+     "value": "$1,855",
+     "tone": "down",
+     "sub": "outpatient, 2019"
+    },
+    "right": {
+     "label": "Center",
+     "value": "$699",
+     "tone": "up",
+     "sub": "freestanding"
+    },
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Before a scan, ask the cash price and check what's in-network.",
+   "say": "Before a scan, ask the cash price and check what's in-network.",
+   "scene": {
+    "t": "list",
+    "title": "Before a scan",
+    "items": [
+     "Ask cash price",
+     "Check in-network"
+    ],
+    "reveal": 2,
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "How MRI centers turn a $1M machine into profit",
+  "ig": "A million-dollar MRI machine only makes money if it stays busy.\nIndustry price guides put a new 1.5T scanner at roughly $1M-$2M before installation.\nOur math: a $1.2M machine over 5 years is $240,000 a year: $40 a scan at 20 scans a day, $160 at 5 a day.\nRadNet, one of the largest US outpatient imaging operators, had $2.04B in fiscal 2025 revenue and 418 centers at Dec 31, 2025 (FY2025 10-K).\nIn 2019 UnitedHealth data, routine imaging such as MRI and CT averaged $1,855 at hospital outpatient departments vs $699 at freestanding centers.\nSources: RadNet FY2025 10-K and Q4 2025 release; UnitedHealth Group 2020 brief (2019 data); MRI price guides.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#mri #healthcarecosts #howtheymakemoney #personalfinance #financeprostv",
+  "tiktok": "How a $1M MRI machine pays for itself: volume. Not financial advice. #moneytok #personalfinance #healthcare #mri #financeprostv",
+  "yt_desc": "Industry price guides put a new 1.5T MRI scanner at roughly $1M-$2M, so imaging centers profit by keeping it busy: our math shows $40 of machine cost per scan at 20 scans a day versus $160 at 5. RadNet reported $2.04B in fiscal 2025 revenue across 418 centers (FY2025 10-K), and 2019 UnitedHealth data put routine hospital outpatient imaging such as MRI and CT at $1,855 versus $699 at freestanding centers. News and education, not financial advice. #Shorts #healthcare #personalfinance",
+  "tags": [
+   "mri cost",
+   "imaging centers",
+   "radnet",
+   "healthcare business",
+   "how they make money"
+  ]
+ }
+}
