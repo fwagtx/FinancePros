@@ -2,10 +2,10 @@
  "series": "ticker",
  "header": "The jobs number\nbehind the jobs number",
  "cover": {
-  "title": "Jobs Rate Trick",
+  "title": "Hidden Jobs Stat",
   "prop": "chart-down",
-  "label": "Jobless",
-  "value": "0 jobs"
+  "label": "Labor",
+  "value": "61.8%"
  },
  "lines": [
   {
@@ -14,11 +14,11 @@
    "say": "The unemployment rate can drop without anyone finding a job.",
    "scene": {
     "t": "hook",
-    "title": "The Jobs [Trick]",
+    "title": "The Hidden [Stat]",
     "prop": "chart-down",
-    "label": "Jobless",
-    "value": "0 jobs",
-    "mood": "shock"
+    "label": "Labor",
+    "value": "61.8%",
+    "mood": "think"
    }
   },
   {
@@ -36,8 +36,8 @@
   },
   {
    "who": "ticker",
-   "text": "Say 5 of 100 job seekers are jobless: 5%. One quits: 4 of 99, about 4%.",
-   "say": "Say five of a hundred job seekers are jobless: five percent. One quits: four of ninety-nine, about four percent.",
+   "text": "Say 5 of 100 workers are jobless: 5%. One stops looking: 4 of 99, about 4%.",
+   "say": "Say five of a hundred workers are jobless: five percent. One stops looking: four of ninety-nine, about four percent.",
    "scene": {
     "t": "compare",
     "title": "Toy math",
@@ -48,7 +48,7 @@
      "sub": "5.0%"
     },
     "right": {
-     "label": "1 quits",
+     "label": "Gives up",
      "value": "4/99",
      "tone": "down",
      "sub": "4.04%"
@@ -58,8 +58,8 @@
   },
   {
    "who": "ticker",
-   "text": "Enter participation: everyone 16+ who's working or looking. In November 2026: 61.8%.",
-   "say": "Enter participation: everyone sixteen and up who's working or looking. In November twenty twenty-six: sixty-one point eight percent.",
+   "text": "Enter participation: the share of people 16+ working or looking. In November 2026: 61.8%.",
+   "say": "Enter participation: the share of people sixteen and up working or looking. In November twenty twenty-six: sixty-one point eight percent.",
    "scene": {
     "t": "stat",
     "label": "Participation",
@@ -71,8 +71,8 @@
   },
   {
    "who": "ticker",
-   "text": "Yearly, it slid from 67.1% in 2000 to 62.4% in 2025.",
-   "say": "Yearly, it slid from sixty-seven point one percent in two thousand to sixty-two point four in twenty twenty-five.",
+   "text": "Yearly, it slid from 67.1% in 2000 to about 62.4% in 2025.",
+   "say": "Yearly, it slid from sixty-seven point one percent in two thousand to about sixty-two point four in twenty twenty-five.",
    "scene": {
     "t": "chart",
     "title": "Labor force share",
@@ -123,8 +123,8 @@
   },
   {
    "who": "ticker",
-   "text": "The CBO points mainly to aging: only 19.1% of people 65+ were in the labor force in 2025.",
-   "say": "The CBO points mainly to aging: only about nineteen percent of people sixty-five plus were in the labor force in twenty twenty-five.",
+   "text": "CBO points mainly to aging: 19.1% of people 65+ were in the labor force in 2025.",
+   "say": "CBO points mainly to aging: about nineteen percent of people sixty-five plus were in the labor force in twenty twenty-five.",
    "scene": {
     "t": "list",
     "title": "Main driver",
@@ -138,15 +138,15 @@
   },
   {
    "who": "ticker",
-   "text": "So also watch ages 25 to 54: 83.5% in November 2026.",
-   "say": "So also watch ages twenty-five to fifty-four: eighty-three point five percent in November twenty twenty-six.",
+   "text": "So watch ages 25 to 54: 83.5% in November 2026.",
+   "say": "So watch ages twenty-five to fifty-four: eighty-three point five percent in November twenty twenty-six.",
    "scene": {
     "t": "stat",
     "label": "Ages 25-54",
     "value": "83.5%",
-    "tone": "up",
+    "tone": "neutral",
     "sub": "BLS, Nov 2026",
-    "mood": "happy"
+    "mood": "think"
    }
   },
   {
@@ -174,9 +174,9 @@
  ],
  "post": {
   "title": "Why the unemployment rate can fall with zero new jobs",
-  "ig": "The unemployment rate can drop without anyone finding a job.\nIf you stop looking for work, BLS no longer counts you as unemployed, so you leave the math entirely.\nThat's why jobs reports also show labor force participation: the share of people 16+ working or looking. It was 61.8% in November 2026, versus a 67.3% peak in early 2000 and a 60.1% low in April 2020.\nOur math: with 275.8 million people 16+, one point of participation is about 2.8 million people. CBO says aging is the main driver of the long decline; prime-age (25-54) participation was 83.5% in November 2026.\nSources: BLS Employment Situation (Nov 2026), BLS CPS, FRED, CBO.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#jobsreport #unemployment #economics #personalfinance #financeprostv",
+  "ig": "The unemployment rate can drop without anyone finding a job. Here's how the math works.\nIf you stop looking for work, BLS no longer counts you as unemployed or in the labor force, so you drop out of the unemployment-rate math.\nThat's why jobs reports also show labor force participation: the share of people 16+ working or looking. It was 61.8% in November 2026, versus a 67.3% peak in early 2000 and a pandemic low of about 60% in April 2020.\nOur math: with 275.8 million people 16+, one point of participation is about 2.8 million people. CBO says aging is the main driver of the long decline; prime-age (25-54) participation was 83.5% in November 2026.\nSources: BLS Employment Situation (Nov 2026), BLS CPS, FRED, CBO.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#jobsreport #unemployment #economics #personalfinance #financeprostv",
   "tiktok": "The unemployment rate can drop with zero new jobs. Not financial advice. #moneytok #personalfinance #jobsreport #economics #financeprostv",
-  "yt_desc": "The unemployment rate only counts people who are looking for work, so it can fall when people give up. Labor force participation, the share of people 16+ working or looking, was 61.8% in November 2026 (BLS), down from a 67.3% peak in early 2000; CBO attributes most of the long decline to aging, and prime-age (25-54) participation was 83.5%. Sources: BLS Employment Situation, BLS CPS, FRED, CBO. News and education, not financial advice. #Shorts #jobsreport #economics",
+  "yt_desc": "The unemployment rate only counts jobless people as unemployed if they are looking for work, so it can fall when job seekers give up. Labor force participation, the share of people 16+ working or looking, was 61.8% in November 2026 (BLS), down from a 67.3% peak in early 2000; CBO points to aging as the main driver of the long decline, and prime-age (25-54) participation was 83.5% in November 2026. Sources: BLS Employment Situation, BLS CPS, FRED, CBO. News and education, not financial advice. #Shorts #jobsreport #economics",
   "tags": [
    "labor force participation rate",
    "unemployment rate explained",

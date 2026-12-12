@@ -1,0 +1,190 @@
+{
+ "id": "2027-02-10-explainer",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "The jobs number\nbehind the jobs number",
+ "cover": {
+  "title": "Hidden Jobs Stat",
+  "prop": "chart-down",
+  "label": "Labor",
+  "value": "61.8%"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "The unemployment rate can drop without anyone finding a job.",
+   "say": "The unemployment rate can drop without anyone finding a job.",
+   "scene": {
+    "t": "hook",
+    "title": "The Hidden [Stat]",
+    "prop": "chart-down",
+    "label": "Labor",
+    "value": "61.8%",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "If you stop looking for work, you're not counted as unemployed.",
+   "say": "If you stop looking for work, you're not counted as unemployed.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Not looking =",
+     "not unemployed"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Say 5 of 100 workers are jobless: 5%. One stops looking: 4 of 99, about 4%.",
+   "say": "Say five of a hundred workers are jobless: five percent. One stops looking: four of ninety-nine, about four percent.",
+   "scene": {
+    "t": "compare",
+    "title": "Toy math",
+    "left": {
+     "label": "Before",
+     "value": "5/100",
+     "tone": "neutral",
+     "sub": "5.0%"
+    },
+    "right": {
+     "label": "Gives up",
+     "value": "4/99",
+     "tone": "down",
+     "sub": "4.04%"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Enter participation: the share of people 16+ working or looking. In November 2026: 61.8%.",
+   "say": "Enter participation: the share of people sixteen and up working or looking. In November twenty twenty-six: sixty-one point eight percent.",
+   "scene": {
+    "t": "stat",
+    "label": "Participation",
+    "value": "61.8%",
+    "tone": "neutral",
+    "sub": "BLS, Nov 2026",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Yearly, it slid from 67.1% in 2000 to about 62.4% in 2025.",
+   "say": "Yearly, it slid from sixty-seven point one percent in two thousand to about sixty-two point four in twenty twenty-five.",
+   "scene": {
+    "t": "chart",
+    "title": "Labor force share",
+    "points": [
+     [
+      2000,
+      67.1
+     ],
+     [
+      2005,
+      66.0
+     ],
+     [
+      2010,
+      64.7
+     ],
+     [
+      2015,
+      62.7
+     ],
+     [
+      2020,
+      61.7
+     ],
+     [
+      2025,
+      62.4
+     ]
+    ],
+    "suffix": "%",
+    "end": "62.4%",
+    "color": "down",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: 1 point is about 2.8 million people.",
+   "say": "Our math: one point is about two point eight million people.",
+   "scene": {
+    "t": "stat",
+    "label": "1 point equals",
+    "value": "2.76M",
+    "tone": "neutral",
+    "sub": "our math, Nov 2026",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "CBO points mainly to aging: 19.1% of people 65+ were in the labor force in 2025.",
+   "say": "CBO points mainly to aging: about nineteen percent of people sixty-five plus were in the labor force in twenty twenty-five.",
+   "scene": {
+    "t": "list",
+    "title": "Main driver",
+    "items": [
+     "Boomers retiring",
+     "65+ rate: 19.1%"
+    ],
+    "reveal": 2,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So watch ages 25 to 54: 83.5% in November 2026.",
+   "say": "So watch ages twenty-five to fifty-four: eighty-three point five percent in November twenty twenty-six.",
+   "scene": {
+    "t": "stat",
+    "label": "Ages 25-54",
+    "value": "83.5%",
+    "tone": "neutral",
+    "sub": "BLS, Nov 2026",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Takeaway: always read the unemployment rate right next to participation.",
+   "say": "Takeaway: always read the unemployment rate right next to participation.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Unemployment +",
+     "participation"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Who's even looking?"
+   }
+  }
+ ],
+ "post": {
+  "title": "Why the unemployment rate can fall with zero new jobs",
+  "ig": "The unemployment rate can drop without anyone finding a job. Here's how the math works.\nIf you stop looking for work, BLS no longer counts you as unemployed or in the labor force, so you drop out of the unemployment-rate math.\nThat's why jobs reports also show labor force participation: the share of people 16+ working or looking. It was 61.8% in November 2026, versus a 67.3% peak in early 2000 and a pandemic low of about 60% in April 2020.\nOur math: with 275.8 million people 16+, one point of participation is about 2.8 million people. CBO says aging is the main driver of the long decline; prime-age (25-54) participation was 83.5% in November 2026.\nSources: BLS Employment Situation (Nov 2026), BLS CPS, FRED, CBO.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#jobsreport #unemployment #economics #personalfinance #financeprostv",
+  "tiktok": "The unemployment rate can drop with zero new jobs. Not financial advice. #moneytok #personalfinance #jobsreport #economics #financeprostv",
+  "yt_desc": "The unemployment rate only counts jobless people as unemployed if they are looking for work, so it can fall when job seekers give up. Labor force participation, the share of people 16+ working or looking, was 61.8% in November 2026 (BLS), down from a 67.3% peak in early 2000; CBO points to aging as the main driver of the long decline, and prime-age (25-54) participation was 83.5% in November 2026. Sources: BLS Employment Situation, BLS CPS, FRED, CBO. News and education, not financial advice. #Shorts #jobsreport #economics",
+  "tags": [
+   "labor force participation rate",
+   "unemployment rate explained",
+   "jobs report explained",
+   "prime age participation",
+   "economics explained"
+  ]
+ }
+}
