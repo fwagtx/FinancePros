@@ -1,0 +1,1588 @@
+{
+ "series": "ticker",
+ "header": "Bank accounts:\npick one, skip fees",
+ "cover": {
+  "title": "Is Your Bank Underpaying You?",
+  "prop": "coins",
+  "label": "$10,000",
+  "value": "$361"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "$10,000 saved: one account pays $39, another pays $400.",
+   "say": "Ten thousand dollars saved: one account pays thirty-nine dollars, another four hundred.",
+   "scene": {
+    "t": "hook",
+    "title": "[$39] or $400?",
+    "prop": "coins",
+    "label": "$10,000",
+    "value": "$361",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "At the FDIC national average of 0.39%, it earns $39. At a 4.00% APY, it earns $400.",
+   "say": "At the FDIC national average of zero point three nine percent, it earns thirty-nine dollars. At a four percent A P Y, it earns four hundred.",
+   "scene": {
+    "t": "compare",
+    "title": "Same $10K",
+    "left": {
+     "label": "Avg savings",
+     "value": "$39",
+     "tone": "down",
+     "sub": "0.39%, Nov 2026"
+    },
+    "right": {
+     "label": "4.00% APY",
+     "value": "$400",
+     "tone": "up",
+     "sub": "Our math"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's a $361 gap in one year, and you didn't do anything different. That's our math.",
+   "say": "That's a three hundred sixty-one dollar gap in one year, and you didn't do anything different. That's our math.",
+   "scene": {
+    "t": "stat",
+    "label": "Gap in one year",
+    "value": "$361",
+    "tone": "up",
+    "sub": "Our math"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And on the fee side, our example costs about $287 a year.",
+   "say": "And on the fee side, our example costs about two hundred eighty-seven dollars a year.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Fees: ~$287/yr"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "An out-of-network ATM cost a record $4.86 a withdrawal in Bankrate's 2025 study.",
+   "say": "An out-of-network ATM cost a record four dollars and eighty-six cents a withdrawal in Bankrate's twenty twenty-five study.",
+   "scene": {
+    "t": "stat",
+    "label": "Avg ATM fee",
+    "value": "$4.86",
+    "tone": "down",
+    "sub": "Bankrate, 2025"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's the plan: account types, the fees that bite, overdraft rules, savings and safety, and a checklist.",
+   "say": "Here's the plan: account types, the fees that bite, overdraft rules, savings and safety, and then a checklist.",
+   "scene": {
+    "t": "list",
+    "title": "The plan",
+    "items": [
+     "Account types",
+     "Fees that bite",
+     "Overdraft rules",
+     "Savings and safety"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "This is education, not advice. We won't name banks, but we'll show you how to judge them.",
+   "say": "This is education, not advice. We won't name banks, but we'll show you how to judge them.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Education,",
+     "not advice"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 1: Know your account types",
+   "say": "Chapter one. Know your account types.",
+   "scene": {
+    "t": "chapter",
+    "n": 1,
+    "title": "Know your account types"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Checking is your everyday account: the debit card, bill pay, and where your paycheck lands.",
+   "say": "Checking is your everyday account: the debit card, bill pay, and where your paycheck lands.",
+   "scene": {
+    "t": "list",
+    "title": "Account types",
+    "items": [
+     "Checking",
+     "Savings",
+     "Money market",
+     "CD"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Savings is for money you're not spending yet, and it usually pays at least some interest.",
+   "say": "Savings is for money you're not spending yet, and it usually pays at least some interest.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Account types",
+    "items": [
+     "Checking",
+     "Savings",
+     "Money market",
+     "CD"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A money market account is a savings-type account that sometimes adds checks or a debit card.",
+   "say": "A money market account is a savings-type account that sometimes adds checks or a debit card.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Account types",
+    "items": [
+     "Checking",
+     "Savings",
+     "Money market",
+     "CD"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And a CD, or certificate of deposit, locks your money for a set term, like 12 months, at a fixed rate, with a penalty if you leave early.",
+   "say": "And a CD, or certificate of deposit, locks your money for a set term, like twelve months, at a fixed rate, with a penalty if you leave early.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Account types",
+    "items": [
+     "Checking",
+     "Savings",
+     "Money market",
+     "CD"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Checking pays almost nothing. The FDIC's national average for interest checking was 0.07% in November 2026.",
+   "say": "Checking pays almost nothing. The FDIC's national average for interest checking was zero point zero seven percent in November twenty twenty-six.",
+   "scene": {
+    "t": "stat",
+    "label": "Interest checking",
+    "value": "0.07%",
+    "tone": "down",
+    "sub": "FDIC avg, Nov 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Other FDIC averages that month: savings at 0.39%, and money market at 0.64%.",
+   "say": "Other FDIC averages that month: savings at zero point three nine percent, and money market at zero point six four.",
+   "scene": {
+    "t": "compare",
+    "title": "FDIC avg",
+    "left": {
+     "label": "Savings",
+     "value": "0.39%",
+     "tone": "down",
+     "sub": "Nov 2026"
+    },
+    "right": {
+     "label": "Money market",
+     "value": "0.64%",
+     "tone": "neutral",
+     "sub": "Nov 2026"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And a 12-month CD averaged 1.81%, in exchange for locking your money up.",
+   "say": "And a twelve-month CD averaged one point eight one percent, in exchange for locking your money up.",
+   "scene": {
+    "t": "stat",
+    "label": "12-month CD avg",
+    "value": "1.81%",
+    "tone": "neutral",
+    "sub": "FDIC, Nov 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "High-yield savings is just a savings account that pays far more than average, often at an online bank.",
+   "say": "High-yield savings is just a savings account that pays far more than average, often at an online bank.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "High-yield savings",
+     "= more interest"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In early December 2026, top advertised high-yield savings rates were around 4.40% APY, according to Bankrate and the Motley Fool.",
+   "say": "In early December twenty twenty-six, top advertised high-yield savings rates were around four point four percent A P Y, according to Bankrate and the Motley Fool.",
+   "scene": {
+    "t": "stat",
+    "label": "Top savings APYs",
+    "value": "~4.40%",
+    "tone": "up",
+    "sub": "Early Dec 2026",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "APY means annual percentage yield, which is what you earn in a year with compounding baked in.",
+   "say": "A P Y means annual percentage yield, which is what you earn in a year with compounding baked in.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "APY = yearly yield",
+     "with compounding"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "These rates are variable, too. The bank can change them anytime, so a promo rate isn't forever.",
+   "say": "These rates are variable, too. The bank can change them anytime, so a promo rate isn't forever.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Rates can change"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "One old rule is gone: the Fed dropped its limit of six savings withdrawals a month in April 2020, though banks can still set their own.",
+   "say": "One old rule is gone: the Fed dropped its limit of six savings withdrawals a month in April twenty twenty, though banks can still set their own.",
+   "scene": {
+    "t": "news",
+    "headline": "Reg D limit removed",
+    "source": "Federal Reserve, April 2020"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 2: The fees that bite",
+   "say": "Chapter two. The fees that bite.",
+   "scene": {
+    "t": "chapter",
+    "n": 2,
+    "title": "The fees that bite"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Four fees do most of the damage, starting with the monthly maintenance fee, which you pay just for having the account.",
+   "say": "Four fees do most of the damage, starting with the monthly maintenance fee, which you pay just for having the account.",
+   "scene": {
+    "t": "list",
+    "title": "Common fees",
+    "items": [
+     "Monthly maintenance",
+     "Out-of-network ATM",
+     "Overdraft",
+     "NSF"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In Bankrate's 2025 study, interest checking accounts charged an average monthly fee of $15.65.",
+   "say": "In Bankrate's twenty twenty-five study, interest checking accounts charged an average monthly fee of fifteen dollars and sixty-five cents.",
+   "scene": {
+    "t": "stat",
+    "label": "Interest checking",
+    "value": "$15.65/mo",
+    "tone": "down",
+    "sub": "Bankrate, 2025"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "To skip that fee, you needed an average minimum balance of about $10,700.",
+   "say": "To skip that fee, you needed an average minimum balance of about ten thousand seven hundred dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "Balance to waive",
+    "value": "$10,705",
+    "tone": "neutral",
+    "sub": "Avg, Bankrate 2025",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Miss it every month, and $15.65 times 12 is $187.80 a year. That's our math.",
+   "say": "Miss it every month, and fifteen sixty-five times twelve is one hundred eighty-seven eighty a year. That's our math.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Per month",
+     "value": "$15.65"
+    },
+    "to": {
+     "label": "Per year",
+     "value": "$187.80"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Basic checking is friendlier. In that study, 47% of non-interest checking accounts charged no monthly fee at all.",
+   "say": "Basic checking is friendlier. In that study, forty-seven percent of non-interest checking accounts charged no monthly fee at all.",
+   "scene": {
+    "t": "stat",
+    "label": "No monthly fee",
+    "value": "47%",
+    "tone": "up",
+    "sub": "Bankrate, 2025",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Another 48% waived the fee if you set up direct deposit.",
+   "say": "Another forty-eight percent waived the fee if you set up direct deposit.",
+   "scene": {
+    "t": "stat",
+    "label": "Waive by deposit",
+    "value": "48%",
+    "tone": "up",
+    "sub": "Bankrate, 2025"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The usual waivers are direct deposit or a minimum balance, but read the exact rule. Some need a minimum deposit, and a daily balance isn't an average one.",
+   "say": "The usual waivers are direct deposit or a minimum balance, but read the exact rule. Some need a minimum deposit, and a daily balance isn't an average one.",
+   "scene": {
+    "t": "split",
+    "title": "Waive it",
+    "left": {
+     "title": "Usual ways",
+     "items": [
+      "Direct deposit",
+      "Minimum balance"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Watch for",
+     "items": [
+      "Deposit minimums",
+      "Daily vs average"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Even a $12 monthly fee adds up to $144 a year. That's our math.",
+   "say": "Even a twelve dollar monthly fee adds up to one hundred forty-four dollars a year. That's our math.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Monthly fee",
+     "value": "$12"
+    },
+    "to": {
+     "label": "Per year",
+     "value": "$144"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Fee number two is the out-of-network ATM, and it's really two fees stacked on top of each other.",
+   "say": "Fee number two is the out-of-network ATM, and it's really two fees stacked on top of each other.",
+   "scene": {
+    "t": "list",
+    "title": "Common fees",
+    "items": [
+     "Monthly maintenance",
+     "Out-of-network ATM",
+     "Overdraft",
+     "NSF"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In 2025, the ATM's owner charged an average surcharge of $3.22, and your own bank added $1.64.",
+   "say": "In twenty twenty-five, the ATM's owner charged an average surcharge of three twenty-two, and your own bank added a dollar sixty-four.",
+   "scene": {
+    "t": "compare",
+    "title": "Two fees",
+    "left": {
+     "label": "ATM owner",
+     "value": "$3.22",
+     "tone": "down",
+     "sub": "Surcharge"
+    },
+    "right": {
+     "label": "Your bank",
+     "value": "$1.64",
+     "tone": "down",
+     "sub": "Out-of-network"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Together that's $4.86, a record. Here's Bankrate's total by year, starting at $4.64 in 2020.",
+   "say": "Together that's four eighty-six, a record. Here's Bankrate's total by year, starting at four sixty-four in twenty twenty.",
+   "scene": {
+    "t": "chart",
+    "title": "Avg ATM fee total",
+    "points": [
+     [
+      2020,
+      4.64
+     ],
+     [
+      2021,
+      4.59
+     ],
+     [
+      2022,
+      4.66
+     ],
+     [
+      2023,
+      4.73
+     ],
+     [
+      2024,
+      4.77
+     ],
+     [
+      2025,
+      4.86
+     ]
+    ],
+    "prefix": "$",
+    "end": "$4.86",
+    "color": "down"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It dipped to $4.59 in 2021, then climbed four years in a row to $4.86 in 2025.",
+   "say": "It dipped to four fifty-nine in twenty twenty-one, then climbed four years in a row to four eighty-six in twenty twenty-five.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "Avg ATM fee total",
+    "points": [
+     [
+      2020,
+      4.64
+     ],
+     [
+      2021,
+      4.59
+     ],
+     [
+      2022,
+      4.66
+     ],
+     [
+      2023,
+      4.73
+     ],
+     [
+      2024,
+      4.77
+     ],
+     [
+      2025,
+      4.86
+     ]
+    ],
+    "prefix": "$",
+    "end": "$4.86",
+    "color": "down",
+    "chart_note": {
+     "x": 2025,
+     "text": "Record"
+    },
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Two out-of-network withdrawals a month is $9.72, or $116.64 a year. That's our math.",
+   "say": "Two out-of-network withdrawals a month is nine seventy-two, or one hundred sixteen dollars and sixty-four cents a year. That's our math.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "2 a month",
+     "value": "$9.72"
+    },
+    "to": {
+     "label": "Per year",
+     "value": "$116.64"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The usual fixes: stick to your bank's network, get cash back at a store, or look for accounts that refund ATM fees.",
+   "say": "The usual fixes are boring: stick to your bank's network, get cash back at a store, or look for accounts that refund ATM fees.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "In-network ATMs",
+     "or cash back"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And fees three and four, overdraft and NSF, have changed so much they get their own chapter.",
+   "say": "And fees three and four, overdraft and NSF, have changed so much that they get their own chapter.",
+   "scene": {
+    "t": "list",
+    "title": "Common fees",
+    "items": [
+     "Monthly maintenance",
+     "Out-of-network ATM",
+     "Overdraft",
+     "NSF"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 3: Overdraft, what changed",
+   "say": "Chapter three. Overdraft, and what changed.",
+   "scene": {
+    "t": "chapter",
+    "n": 3,
+    "title": "Overdraft: what changed"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "An overdraft is when the bank pays a charge you can't cover, and then bills you a fee for it.",
+   "say": "An overdraft is when the bank pays a charge you can't cover, and then bills you a fee for it.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Overdraft:",
+     "bank pays, you pay"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "An NSF fee, for non-sufficient funds, is when the bank declines or returns the payment and still charges you.",
+   "say": "An NSF fee, short for non-sufficient funds, is when the bank declines or returns the payment and still charges you.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "NSF: declined,",
+     "still charged"
+    ],
+    "mood": "angry"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In Bankrate's 2025 study, the average overdraft fee was $26.77, and the average NSF fee hit a record low of $16.82.",
+   "say": "In Bankrate's twenty twenty-five study, the average overdraft fee was twenty-six seventy-seven, and the average NSF fee hit a record low of sixteen eighty-two.",
+   "scene": {
+    "t": "compare",
+    "title": "2025 avgs",
+    "left": {
+     "label": "Overdraft",
+     "value": "$26.77",
+     "tone": "down",
+     "sub": "Per item"
+    },
+    "right": {
+     "label": "NSF",
+     "value": "$16.82",
+     "tone": "down",
+     "sub": "Record low"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Overdraft fees used to be higher. Bankrate's average was $33.47 in 2020, and it hit a record $33.58 in 2021.",
+   "say": "Overdraft fees used to be higher. Bankrate's average was thirty-three forty-seven in twenty twenty, and it hit a record thirty-three fifty-eight in twenty twenty-one.",
+   "scene": {
+    "t": "chart",
+    "title": "Avg overdraft fee",
+    "points": [
+     [
+      2020,
+      33.47
+     ],
+     [
+      2021,
+      33.58
+     ],
+     [
+      2022,
+      29.8
+     ],
+     [
+      2023,
+      26.61
+     ],
+     [
+      2024,
+      27.08
+     ],
+     [
+      2025,
+      26.77
+     ]
+    ],
+    "prefix": "$",
+    "end": "$26.77",
+    "color": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then it fell to $29.80 in 2022, and it's stayed under $28 in every study since.",
+   "say": "Then it fell to twenty-nine eighty in twenty twenty-two, and it's stayed under twenty-eight dollars in every study since.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "Avg overdraft fee",
+    "points": [
+     [
+      2020,
+      33.47
+     ],
+     [
+      2021,
+      33.58
+     ],
+     [
+      2022,
+      29.8
+     ],
+     [
+      2023,
+      26.61
+     ],
+     [
+      2024,
+      27.08
+     ],
+     [
+      2025,
+      26.77
+     ]
+    ],
+    "prefix": "$",
+    "end": "$26.77",
+    "color": "up",
+    "chart_note": {
+     "x": 2021,
+     "text": "Peak"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "From the 2021 peak to 2025, that's $6.81 less per overdraft, about 20%. That's our math.",
+   "say": "From the twenty twenty-one peak to twenty twenty-five, that's six dollars and eighty-one cents less per overdraft, about twenty percent. That's our math.",
+   "scene": {
+    "t": "stat",
+    "label": "Since 2021 peak",
+    "value": "-$6.81",
+    "tone": "up",
+    "sub": "Our math, -20%"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The CFPB found overdraft and NSF fee revenue at banks with over $1 billion in assets fell 51% from 2019 to 2023.",
+   "say": "The CFPB found overdraft and NSF fee revenue at banks with over a billion dollars in assets fell fifty-one percent from twenty nineteen to twenty twenty-three.",
+   "scene": {
+    "t": "news",
+    "headline": "Fee revenue -51%",
+    "source": "CFPB, April 2024"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's from $11.96 billion to $5.83 billion, and the CFPB says most of the drop came from policy changes banks made in 2022.",
+   "say": "That's from about twelve billion dollars to about five point eight billion, and the CFPB says most of the drop came from policy changes banks made in twenty twenty-two.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "2019",
+     "value": "$11.96B"
+    },
+    "to": {
+     "label": "2023",
+     "value": "$5.83B"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Many big banks dropped NSF fees in 2021 and 2022, and by October 2023, the CFPB said the vast majority of NSF fees had been eliminated.",
+   "say": "Many big banks dropped NSF fees in twenty twenty-one and twenty twenty-two, and by October twenty twenty-three, the CFPB said the vast majority had been eliminated.",
+   "scene": {
+    "t": "news",
+    "headline": "Most NSF fees gone",
+    "source": "CFPB, October 2023",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then came a federal rule. In December 2024, the CFPB finalized one for banks and credit unions with over $10 billion in assets.",
+   "say": "Then came a federal rule. In December twenty twenty-four, the CFPB finalized one for banks and credit unions with over ten billion dollars in assets.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "2024",
+      "what": "CFPB finalizes rule"
+     },
+     {
+      "when": "Mar 27",
+      "what": "Senate votes to repeal"
+     },
+     {
+      "when": "Apr 9",
+      "what": "House votes to repeal"
+     },
+     {
+      "when": "May 9",
+      "what": "Signed; rule void"
+     }
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That meant a $5 overdraft fee, a fee that covers the bank's costs, or treating overdraft as a loan, starting October 1, 2025.",
+   "say": "That meant a five dollar overdraft fee, a fee that covers the bank's costs, or treating overdraft as a loan, starting October first, twenty twenty-five.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "$5, at cost,",
+     "or a loan"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "On March 27, 2025, the Senate voted to overturn it under the Congressional Review Act.",
+   "say": "On March twenty-seventh, twenty twenty-five, the Senate voted to overturn it under the Congressional Review Act.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "2024",
+      "what": "CFPB finalizes rule"
+     },
+     {
+      "when": "Mar 27",
+      "what": "Senate votes to repeal"
+     },
+     {
+      "when": "Apr 9",
+      "what": "House votes to repeal"
+     },
+     {
+      "when": "May 9",
+      "what": "Signed; rule void"
+     }
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The House followed on April 9, 2025.",
+   "say": "The House followed on April ninth, twenty twenty-five.",
+   "scene": {
+    "t": "timeline",
+    "keep": true,
+    "events": [
+     {
+      "when": "2024",
+      "what": "CFPB finalizes rule"
+     },
+     {
+      "when": "Mar 27",
+      "what": "Senate votes to repeal"
+     },
+     {
+      "when": "Apr 9",
+      "what": "House votes to repeal"
+     },
+     {
+      "when": "May 9",
+      "what": "Signed; rule void"
+     }
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And the repeal was signed into law on May 9, 2025, so the rule never took effect.",
+   "say": "And the repeal was signed into law on May ninth, twenty twenty-five, so the rule never took effect.",
+   "scene": {
+    "t": "timeline",
+    "keep": true,
+    "events": [
+     {
+      "when": "2024",
+      "what": "CFPB finalizes rule"
+     },
+     {
+      "when": "Mar 27",
+      "what": "Senate votes to repeal"
+     },
+     {
+      "when": "Apr 9",
+      "what": "House votes to repeal"
+     },
+     {
+      "when": "May 9",
+      "what": "Signed; rule void"
+     }
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So overdraft fees are still set by each bank. What does still protect you is an older opt-in rule.",
+   "say": "So overdraft fees are still set by each bank. What does still protect you is an older opt-in rule.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Fees: set by",
+     "each bank"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Under federal rules, a bank needs your opt-in before charging overdraft fees on ATM withdrawals and one-time debit card purchases. Checks and recurring bills aren't covered.",
+   "say": "Under federal rules, a bank needs your opt-in before charging overdraft fees on ATM withdrawals and one-time debit card purchases. Checks and recurring bills aren't covered.",
+   "scene": {
+    "t": "split",
+    "title": "Opt-in",
+    "left": {
+     "title": "Covered",
+     "items": [
+      "ATM cash",
+      "One-time debit"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Not covered",
+     "items": [
+      "Checks",
+      "Recurring bills"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "You can revoke that opt-in anytime. Then those card purchases are usually just declined, with no overdraft fee.",
+   "say": "You can revoke that opt-in anytime. Then those card purchases are usually just declined, with no overdraft fee.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Revoke anytime"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Other common tools: low-balance alerts, linking savings as a backup, knowing your opt-in status, and keeping a small buffer.",
+   "say": "Other common tools are low-balance alerts, linking savings as a backup, knowing your opt-in status, and keeping a small buffer in checking.",
+   "scene": {
+    "t": "list",
+    "title": "Avoid overdraft",
+    "items": [
+     "Low-balance alerts",
+     "Link your savings",
+     "Know your opt-in",
+     "Keep a buffer"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 4: Make your savings earn",
+   "say": "Chapter four. Make your savings earn.",
+   "scene": {
+    "t": "chapter",
+    "n": 4,
+    "title": "Make your savings earn"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's the worked example from the start. $10,000 sits in savings for one full year, with nothing added.",
+   "say": "Here's the worked example from the start. Ten thousand dollars sits in savings for one full year, with nothing added.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "$10,000",
+     "1 year, no adds"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Interest is the balance times the APY, and since the APY already includes compounding, one year is simple multiplication.",
+   "say": "Interest is the balance times the A P Y, and since the A P Y already includes compounding, one year is simple multiplication.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Interest =",
+     "balance x APY"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "At the FDIC national average of 0.39%, $10,000 times 0.0039 is $39.",
+   "say": "At the FDIC national average of zero point three nine percent, ten thousand times zero point zero zero three nine is thirty-nine dollars.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "At 0.39%",
+     "value": "$10,000"
+    },
+    "to": {
+     "label": "Interest",
+     "value": "$39"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "At a 4.00% APY, $10,000 times 0.04 is $400.",
+   "say": "At a four percent A P Y, ten thousand times zero point zero four is four hundred dollars.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "At 4.00%",
+     "value": "$10,000"
+    },
+    "to": {
+     "label": "Interest",
+     "value": "$400"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Side by side, that's $39 versus $400 on the exact same money, over the exact same year.",
+   "say": "Side by side, that's thirty-nine dollars versus four hundred, on the exact same money, over the exact same year.",
+   "scene": {
+    "t": "compare",
+    "title": "1 year",
+    "left": {
+     "label": "Avg savings",
+     "value": "$39",
+     "tone": "down",
+     "sub": "0.39% APY"
+    },
+    "right": {
+     "label": "High-yield",
+     "value": "$400",
+     "tone": "up",
+     "sub": "4.00% APY"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The gap is $361, and $400 is about 10 times $39. That's our math.",
+   "say": "The gap is three hundred sixty-one dollars, and four hundred is about ten times thirty-nine. That's our math.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "title": "1 year",
+    "left": {
+     "label": "Avg savings",
+     "value": "$39",
+     "tone": "down",
+     "sub": "0.39% APY"
+    },
+    "right": {
+     "label": "High-yield",
+     "value": "$400",
+     "tone": "up",
+     "sub": "4.00% APY"
+    },
+    "winner": "right",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And 4.00% isn't cherry-picked. It's below the roughly 4.40% top advertised rates of early December 2026.",
+   "say": "And four percent isn't cherry-picked. It's below the roughly four point four percent top advertised rates of early December twenty twenty-six.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "4.00% < top rates"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The national average barely budges, at 0.38% in October 2026 and 0.39% in November.",
+   "say": "The national average barely budges, at zero point three eight percent in October twenty twenty-six and zero point three nine in November.",
+   "scene": {
+    "t": "stat",
+    "label": "FDIC savings avg",
+    "value": "0.39%",
+    "tone": "down",
+    "sub": "Nov 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "High-yield savings or a CD? Savings rates can change, but your money stays flexible. A CD locks the rate and charges you to leave early.",
+   "say": "High-yield savings or a CD? Savings rates can change, but your money stays flexible. A CD locks in the rate and charges you to leave early.",
+   "scene": {
+    "t": "split",
+    "title": "CD or HYSA",
+    "left": {
+     "title": "Savings",
+     "items": [
+      "Rate can change",
+      "Withdraw anytime"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "CD",
+     "items": [
+      "Rate locked",
+      "Penalty to exit"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 5: Where to bank, and safety",
+   "say": "Chapter five. Where to bank, and is it safe.",
+   "scene": {
+    "t": "chapter",
+    "n": 5,
+    "title": "Where to bank, and safety"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "There are three broad kinds of places to bank, each with its own trade-offs. Let's start with big national banks.",
+   "say": "There are three broad kinds of places to bank, each with its own trade-offs. Let's start with big national banks.",
+   "scene": {
+    "t": "list",
+    "title": "Three kinds",
+    "items": [
+     "Big banks",
+     "Online banks",
+     "Credit unions"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Big banks have plenty of branches and ATMs, but savings rates often sit near the national average, and monthly fees are common, though often waivable.",
+   "say": "Big banks have plenty of branches and ATMs, but their savings rates often sit near the national average, and monthly fees are common, though often waivable.",
+   "scene": {
+    "t": "split",
+    "title": "Big banks",
+    "left": {
+     "title": "Pluses",
+     "items": [
+      "Many branches",
+      "Big ATM network"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Watch for",
+     "items": [
+      "Low savings rates",
+      "Monthly fees"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Online banks have few or no branches, which is part of why many of them can pay more and charge less.",
+   "say": "Online banks have few or no branches, which is part of why many of them can pay more and charge less.",
+   "scene": {
+    "t": "list",
+    "title": "Three kinds",
+    "items": [
+     "Big banks",
+     "Online banks",
+     "Credit unions"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The trade-off: everything's in an app, cash deposits can be awkward, and ATM access depends on the bank's network or refunds.",
+   "say": "The trade-off is that everything's in an app, cash deposits can be awkward, and ATM access depends on the bank's network or refunds.",
+   "scene": {
+    "t": "split",
+    "title": "Online",
+    "left": {
+     "title": "Pluses",
+     "items": [
+      "Higher APYs, often",
+      "Fewer fees"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Watch for",
+     "items": [
+      "No branches",
+      "Cash deposits"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Credit unions are member-owned, not-for-profit co-ops, and you have to qualify to join, often through where you live or work.",
+   "say": "Credit unions are member-owned, not-for-profit co-ops, and you have to qualify to join, often through where you live or work.",
+   "scene": {
+    "t": "list",
+    "title": "Three kinds",
+    "items": [
+     "Big banks",
+     "Online banks",
+     "Credit unions"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Many credit unions share branch and ATM networks with each other, but membership rules vary, and some are pretty small.",
+   "say": "Many credit unions share branch and ATM networks with each other, but membership rules vary, and some of them are pretty small.",
+   "scene": {
+    "t": "split",
+    "title": "Members",
+    "left": {
+     "title": "Pluses",
+     "items": [
+      "Member-owned",
+      "Shared branches"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Watch for",
+     "items": [
+      "Must qualify",
+      "Smaller networks"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now, safety. FDIC insurance covers $250,000 per depositor, per insured bank, for each ownership category.",
+   "say": "Now, safety. FDIC insurance covers two hundred fifty thousand dollars per depositor, per insured bank, for each ownership category.",
+   "scene": {
+    "t": "stat",
+    "label": "FDIC coverage",
+    "value": "$250,000",
+    "tone": "up",
+    "sub": "Per depositor"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Credit unions get the same $250,000 of coverage through the NCUA.",
+   "say": "Credit unions get the same two hundred fifty thousand dollars of coverage through the N C U A.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "NCUA: $250,000 too"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Ownership categories include single accounts, joint accounts, certain retirement accounts like IRAs, and trust accounts.",
+   "say": "Ownership categories include single accounts, joint accounts, certain retirement accounts like I R As, and trust accounts.",
+   "scene": {
+    "t": "list",
+    "title": "Categories",
+    "items": [
+     "Single accounts",
+     "Joint accounts",
+     "Certain retirement",
+     "Trust accounts"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So a joint account with two owners can be covered up to $500,000, or $250,000 for each owner.",
+   "say": "So a joint account with two owners can be covered up to five hundred thousand dollars, or two hundred fifty thousand for each owner.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "2 joint owners",
+     "value": "2 x $250K"
+    },
+    "to": {
+     "label": "Covered",
+     "value": "$500,000"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But $300,000 in one single-owner account at one bank? $50,000 of it is over the standard limit. That's our math.",
+   "say": "But three hundred thousand dollars in one single-owner account at one bank? Fifty thousand of it is over the standard limit. That's our math.",
+   "scene": {
+    "t": "stat",
+    "label": "Over the limit",
+    "value": "$50,000",
+    "tone": "down",
+    "sub": "$300K, one bank",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Insurance covers deposits like checking, savings, money market deposit accounts, and CDs. It doesn't cover stocks, bonds, mutual funds, or crypto.",
+   "say": "Insurance covers deposits like checking, savings, money market deposit accounts, and CDs. It doesn't cover stocks, bonds, mutual funds, or crypto.",
+   "scene": {
+    "t": "split",
+    "title": "Covered?",
+    "left": {
+     "title": "Covered",
+     "items": [
+      "Checking, savings",
+      "CDs, money market"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Not covered",
+     "items": [
+      "Stocks, funds",
+      "Crypto"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Some money apps aren't banks themselves, so check the actual bank's name on the FDIC's BankFind tool or the NCUA's lookup.",
+   "say": "Some money apps aren't banks themselves, so check the actual bank's name on the FDIC's BankFind tool or the N C U A's lookup.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Check the name:",
+     "BankFind / NCUA"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 6: Your checklist",
+   "say": "Chapter six. Your checklist.",
+   "scene": {
+    "t": "chapter",
+    "n": 6,
+    "title": "Your checklist"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Step one: map how you actually use money, like direct deposit, cash, ATMs, and whether you ever need a branch.",
+   "say": "Step one: map how you actually use money, like direct deposit, cash, ATMs, and whether you ever need a branch.",
+   "scene": {
+    "t": "list",
+    "title": "Checklist",
+    "items": [
+     "Map how you bank",
+     "Pick a no-fee path",
+     "Read fee schedules",
+     "Decide on overdraft"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Step two: pick checking with no monthly fee, or one whose waiver you'll meet every single month.",
+   "say": "Step two: pick checking with no monthly fee, or one whose waiver you'll actually meet every single month.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Checklist",
+    "items": [
+     "Map how you bank",
+     "Pick a no-fee path",
+     "Read fee schedules",
+     "Decide on overdraft"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Step three: read the fee schedule for maintenance, overdraft, NSF, ATM, and foreign transaction fees.",
+   "say": "Step three: read the fee schedule for maintenance, overdraft, NSF, ATM, and foreign transaction fees.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Checklist",
+    "items": [
+     "Map how you bank",
+     "Pick a no-fee path",
+     "Read fee schedules",
+     "Decide on overdraft"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Step four: decide on overdraft coverage, opt in or not, and turn on low-balance alerts.",
+   "say": "Step four: decide on overdraft coverage, opt in or not, and turn on low-balance alerts.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Checklist",
+    "items": [
+     "Map how you bank",
+     "Pick a no-fee path",
+     "Read fee schedules",
+     "Decide on overdraft"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Step five: compare your savings APY with the FDIC national average, which is published every month.",
+   "say": "Step five: compare your savings A P Y with the FDIC national average, which is published every month.",
+   "scene": {
+    "t": "list",
+    "title": "More steps",
+    "items": [
+     "Compare savings APYs",
+     "Confirm FDIC or NCUA",
+     "Stay under $250,000",
+     "Recheck every year"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Step six: confirm the bank is FDIC-insured, or the credit union is NCUA-insured.",
+   "say": "Step six: confirm the bank is FDIC-insured, or the credit union is N C U A insured.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "More steps",
+    "items": [
+     "Compare savings APYs",
+     "Confirm FDIC or NCUA",
+     "Stay under $250,000",
+     "Recheck every year"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Step seven: keep each ownership category at each bank at or under $250,000.",
+   "say": "Step seven: keep each ownership category at each bank at or under two hundred fifty thousand dollars.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "More steps",
+    "items": [
+     "Compare savings APYs",
+     "Confirm FDIC or NCUA",
+     "Stay under $250,000",
+     "Recheck every year"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And step eight: recheck once a year, because fees and rates change.",
+   "say": "And step eight: recheck once a year, because fees and rates both change.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "More steps",
+    "items": [
+     "Compare savings APYs",
+     "Confirm FDIC or NCUA",
+     "Stay under $250,000",
+     "Recheck every year"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Common mistakes: assuming a fee is waived, using any ATM, leaving savings in a near-zero account, and treating a promo rate as permanent.",
+   "say": "The common mistakes are assuming a fee is waived, using any ATM, leaving savings in a near-zero account, and treating a promo rate as permanent.",
+   "scene": {
+    "t": "split",
+    "title": "Mistakes",
+    "left": {
+     "title": "Fees",
+     "items": [
+      "Assume it's waived",
+      "Any ATM will do"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Savings",
+     "items": [
+      "Default account",
+      "Promo forever"
+     ],
+     "tone": "down"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Recap: a $12 monthly fee, two out-of-network ATM trips a month, and one overdraft cost $287.41 a year in our example.",
+   "say": "To recap, a twelve dollar monthly fee, two out-of-network ATM trips a month, and one overdraft cost two hundred eighty-seven dollars and forty-one cents a year in our example.",
+   "scene": {
+    "t": "stat",
+    "label": "Fees in one year",
+    "value": "$287.41",
+    "tone": "down",
+    "sub": "Our math"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's $144, plus $116.64, plus $26.77.",
+   "say": "That's one hundred forty-four, plus one hundred sixteen sixty-four, plus twenty-six seventy-seven.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "$144 + $116.64",
+     "+ $26.77"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And the same $10,000 earned $39 or $400, a $361 gap, depending only on where it sat.",
+   "say": "And the same ten thousand dollars earned thirty-nine dollars or four hundred, a three hundred sixty-one dollar gap, depending only on where it sat.",
+   "scene": {
+    "t": "hook",
+    "title": "[$39] or $400",
+    "prop": "coins",
+    "label": "$10,000",
+    "value": "$361",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "How to choose a bank account and avoid fees: why $10,000 can earn $39 or $400",
+  "ig": "Same $10,000, same year: $39 at the national average savings rate, $400 at a 4% APY. Here's how to pick a bank account and dodge the fees.",
+  "tiktok": "Your $10,000 could earn $39 or $400 a year depending on where it sits. Plus the four bank fees that bite.",
+  "yt_desc": "The same $10,000 can earn $39 or $400 in a year depending only on where it sits. This step-by-step guide explains the main bank account types (checking, savings, high-yield savings, money market, CDs), the four fees that do the most damage (monthly maintenance, out-of-network ATM, overdraft, NSF) with Bankrate's 2025 averages, how fee waivers work, what changed with overdraft fees since 2021 including the CFPB's 2024 rule and its 2025 repeal, and how FDIC and NCUA insurance limits work. Our worked examples (our math, hypothetical) compare the FDIC national average savings rate of 0.39% (November 2026) with a 4.00% APY and add up a year of common fees to $287.41, then finish with an eight-step checklist and the common mistakes. We don't recommend any bank; rates and fees change, so check current numbers.\n\nCHAPTERS\n\nSources: Bankrate 2025 Checking Account and ATM Fee Study (Sept 2025) and earlier Bankrate studies 2020-2024 as reported by CBS News, CNBC and Fox Business; FDIC National Rates and Rate Caps (Nov 16, 2026); Bankrate and the Motley Fool high-yield savings rate tables (Dec 2026); CFPB Data Spotlights (Oct 2023, Apr 2024); Congressional Research Service IN12513 (Sept 10, 2025); CFPB on Regulation E overdraft opt-in; Federal Reserve Regulation D interim final rule (Apr 24, 2020); FDIC and NCUA deposit insurance guides. Worked examples are our math.\n\nNews and education, not financial advice.\n\n#banking #savings #personalfinance",
+  "tags": [
+   "how to choose a bank account",
+   "bank fees",
+   "overdraft fees",
+   "ATM fees",
+   "high-yield savings account",
+   "FDIC insurance",
+   "NCUA",
+   "checking account",
+   "savings account interest"
+  ]
+ }
+}
