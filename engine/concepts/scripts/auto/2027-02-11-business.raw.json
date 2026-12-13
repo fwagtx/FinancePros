@@ -1,0 +1,203 @@
+{
+ "series": "ticker",
+ "header": "Humira lost its patent\nThen what?",
+ "cover": {
+  "title": "Humira's Cliff",
+  "prop": "chart-down",
+  "label": "Humira",
+  "value": "$16.7B"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "AbbVie's top drug lost about $16.7B in yearly sales. AbbVie grew.",
+   "say": "AbbVie's top drug lost about seventeen billion in yearly sales. AbbVie grew.",
+   "scene": {
+    "t": "hook",
+    "title": "Top drug [crashed]",
+    "prop": "chart-down",
+    "label": "Humira",
+    "value": "-$16.7B",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's Humira: $21.2B in 2022, $4.5B by 2025.",
+   "say": "That's Humira: about twenty-one billion dollars in twenty twenty-two, about four and a half billion by twenty twenty-five.",
+   "scene": {
+    "t": "chart",
+    "title": "Humira sales",
+    "points": [
+     [
+      2022,
+      21.2
+     ],
+     [
+      2023,
+      14.4
+     ],
+     [
+      2024,
+      9.0
+     ],
+     [
+      2025,
+      4.5
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$4.5B",
+    "color": "down",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Cheaper copies called biosimilars hit Europe in 2018, and the US in 2023.",
+   "say": "Cheaper copies called biosimilars hit Europe in twenty eighteen, and the US in twenty twenty-three.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "Oct'18",
+      "what": "Europe copies launch"
+     },
+     {
+      "when": "Jan'23",
+      "what": "Amgen's Amjevita, US"
+     },
+     {
+      "when": "Jul'23",
+      "what": "More US copies"
+     }
+    ],
+    "reveal": 3,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The US wait came from a patent thicket: 132 patents, per the nonprofit I-MAK.",
+   "say": "The US wait came from a patent thicket: a hundred thirty-two patents, per the nonprofit I-MAK.",
+   "scene": {
+    "t": "stat",
+    "label": "Humira patents",
+    "value": "132",
+    "tone": "neutral",
+    "sub": "granted, per I-MAK",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Some copies launched at up to 85% off Humira's list price of $6,922.",
+   "say": "Some copies launched at up to eighty-five percent off Humira's list price of about sixty-nine hundred dollars.",
+   "scene": {
+    "t": "compare",
+    "title": "List price",
+    "left": {
+     "label": "Humira",
+     "value": "$6,922",
+     "tone": "neutral",
+     "sub": "two pens"
+    },
+    "right": {
+     "label": "Copies",
+     "value": "-85%",
+     "tone": "down",
+     "sub": "up to, 2023"
+    },
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But in 2025, newer drugs Skyrizi and Rinvoq made $17.6B and $8.3B.",
+   "say": "But in twenty twenty-five, newer drugs Skyrizi and Rinvoq made about eighteen and eight billion.",
+   "scene": {
+    "t": "compare",
+    "title": "2025 sales",
+    "left": {
+     "label": "Skyrizi",
+     "value": "$17.6B",
+     "tone": "up",
+     "sub": "AbbVie"
+    },
+    "right": {
+     "label": "Rinvoq",
+     "value": "$8.3B",
+     "tone": "up",
+     "sub": "AbbVie"
+    },
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: $25.9B together, more than Humira's peak.",
+   "say": "Our math: about twenty-six billion together, more than Humira's peak.",
+   "scene": {
+    "t": "stat",
+    "label": "Skyrizi + Rinvoq",
+    "value": "$25.9B",
+    "tone": "up",
+    "sub": "our math, 2025",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So AbbVie's total revenue still rose, from $58.1B to $61.2B.",
+   "say": "So AbbVie's total revenue still rose, from about fifty-eight billion to sixty-one billion.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "2022 revenue",
+     "value": "$58.1B"
+    },
+    "to": {
+     "label": "2025 revenue",
+     "value": "$61.2B"
+    },
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The lesson: every patent has a clock, so drugmakers race to build the next hit.",
+   "say": "The lesson: every patent has a clock, so drugmakers race to build the next hit.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Patents expire",
+     "Build the next"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Every patent has a clock."
+   }
+  }
+ ],
+ "post": {
+  "title": "Humira lost $16.7B in yearly sales. AbbVie still grew.",
+  "ig": "Humira lost about $16.7 billion in yearly sales. AbbVie still grew.\nHumira global sales: $21.2B in 2022 to $4.5B in 2025 (down about 79%, our math).\nCheaper biosimilars hit Europe in Oct 2018 and the US from Jan 2023.\nSkyrizi ($17.6B) and Rinvoq ($8.3B) made $25.9B together in 2025, and AbbVie's revenue hit $61.2B.\nSources: AbbVie full-year results 2022-2025, Center for Biosimilars, MDedge, I-MAK.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#abbvie #humira #pharma #patents #financeprostv",
+  "tiktok": "Humira lost $16.7B in yearly sales. AbbVie still grew. Not financial advice. #moneytok #personalfinance #abbvie #pharma #financeprostv",
+  "yt_desc": "Humira's global sales fell from $21.2 billion in 2022 to $4.5 billion in 2025 as cheaper biosimilars arrived, yet AbbVie's total revenue rose to $61.2 billion in 2025. Skyrizi and Rinvoq made $25.9 billion together in 2025, more than Humira's 2022 peak. Sources: AbbVie full-year results 2022-2025, Center for Biosimilars, MDedge, I-MAK. News and education, not financial advice. #Shorts #abbvie #pharma",
+  "tags": [
+   "AbbVie",
+   "Humira",
+   "biosimilars",
+   "patent cliff",
+   "how they make money"
+  ]
+ }
+}
