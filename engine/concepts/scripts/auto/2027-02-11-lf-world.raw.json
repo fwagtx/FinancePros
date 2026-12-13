@@ -1,0 +1,1573 @@
+{
+ "series": "ticker",
+ "header": "World Money:\nExchange Rates Explained",
+ "cover": {
+  "title": "Where Did $100 Go?",
+  "prop": "bill",
+  "label": "$1,000",
+  "value": "-$100"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Airport exchange kiosks can quietly keep up to 10%.",
+   "say": "Airport exchange kiosks can quietly keep up to ten percent.",
+   "scene": {
+    "t": "hook",
+    "title": "The [airport] markup",
+    "prop": "bill",
+    "label": "$1,000",
+    "value": "-10%",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "On $1,000, that's up to about $100 gone before you even leave the terminal.",
+   "say": "On a thousand dollars, that's up to about a hundred bucks gone before you even leave the terminal.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "You hand over",
+     "value": "$1,000"
+    },
+    "to": {
+     "label": "Value lost",
+     "value": "~$100"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Bankrate puts traditional airport kiosk premiums at about 8% to 10% above market rates.",
+   "say": "Bankrate puts traditional airport kiosk premiums at about eight to ten percent above market rates.",
+   "scene": {
+    "t": "stat",
+    "label": "Airport kiosk",
+    "value": "8-10%",
+    "tone": "down",
+    "sub": "above market rate",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Kiosks are just one leak. There's also the card fee, the ATM fee, and one sneaky question at checkout.",
+   "say": "Kiosks are just one leak. There's also the card fee, the ATM fee, and one sneaky question at checkout.",
+   "scene": {
+    "t": "list",
+    "title": "Where it leaks",
+    "items": [
+     "Kiosk spread",
+     "Card fee",
+     "ATM fees",
+     "Pay in dollars?"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "None of these are hidden, exactly. They're just easy to miss when you're jet-lagged and hungry.",
+   "say": "None of these are hidden, exactly. They're just easy to miss when you're jet-lagged and hungry.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Not hidden.",
+     "Just easy to miss."
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Let's follow $1,000 from your bank to a bowl of ramen in Tokyo, and see who takes a slice.",
+   "say": "Let's follow a thousand dollars from your bank to a bowl of ramen in Tokyo, and see who takes a slice.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "Here's $1,000"
+     },
+     {
+      "name": "japan",
+      "mood": "happy",
+      "says": "Welcome!"
+     }
+    ],
+    "caption": "Follow the money"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By the end, you'll know the real rate, your rate, and the one button that's usually worth saying no to.",
+   "say": "By the end, you'll know the real rate, your rate, and the one button that's usually worth saying no to.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Real rate vs",
+     "your rate"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 1: What an exchange rate is",
+   "say": "Chapter one. What an exchange rate is.",
+   "scene": {
+    "t": "chapter",
+    "n": 1,
+    "title": "What an exchange rate is"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "An exchange rate is just a price. It's the price of one currency, paid in another currency.",
+   "say": "An exchange rate is just a price. It's the price of one currency, paid for in another currency.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Exchange rate =",
+     "a currency's price"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "On Dec 11, 2026, $1 bought about ¥161.55, according to the Bank of Japan.",
+   "say": "On December eleventh, twenty twenty-six, one dollar bought about one hundred sixty-one and a half yen, according to the Bank of Japan.",
+   "scene": {
+    "t": "stat",
+    "label": "Yen per $1",
+    "value": "¥161.55",
+    "tone": "neutral",
+    "sub": "BOJ, Dec 11, 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So a ¥1,000 bowl of ramen cost a bit over $6 at that rate.",
+   "say": "So a one thousand yen bowl of ramen cost a bit over six dollars at that rate.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Ramen",
+     "value": "¥1,000"
+    },
+    "to": {
+     "label": "In dollars",
+     "value": "~$6.19"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's the confusing part: some currencies are quoted the other way around.",
+   "say": "Here's the confusing part. Some currencies are quoted the other way around.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Which way",
+     "is it quoted?"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The yen is quoted as yen per dollar. But the euro is quoted as dollars per euro, the other way around.",
+   "say": "The yen is quoted as yen per dollar. But the euro is quoted as dollars per euro, the other way around.",
+   "scene": {
+    "t": "compare",
+    "title": "Quotes",
+    "left": {
+     "label": "Yen",
+     "value": "¥ per $",
+     "tone": "neutral",
+     "sub": "Yen per dollar"
+    },
+    "right": {
+     "label": "Euro",
+     "value": "$ per €",
+     "tone": "neutral",
+     "sub": "Dollars per euro"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In mid-December 2026, one euro cost about $1.08.",
+   "say": "In mid-December twenty twenty-six, one euro cost about a dollar and eight cents.",
+   "scene": {
+    "t": "stat",
+    "label": "Dollars per euro",
+    "value": "$1.08",
+    "tone": "neutral",
+    "sub": "Mid-Dec 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's a quick rule. More yen per dollar means your dollar buys more. More dollars per euro means it buys less.",
+   "say": "Here's a quick rule. More yen per dollar means your dollar buys more. More dollars per euro means it buys less.",
+   "scene": {
+    "t": "split",
+    "title": "Read it",
+    "left": {
+     "title": "¥ per $ up",
+     "items": [
+      "Dollar stronger",
+      "Japan cheaper"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "$ per € up",
+     "items": [
+      "Dollar weaker",
+      "Europe pricier"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Who sets these prices? Nobody, really. They're set by trading in a giant global market.",
+   "say": "So who sets these prices? Nobody, really. They're set by trading in a giant global market.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Who sets it?",
+     "The market."
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The Bank for International Settlements says currency trading averaged about $9.6 trillion a day in April 2025.",
+   "say": "The Bank for International Settlements says currency trading averaged about nine point six trillion dollars a day in April twenty twenty-five.",
+   "scene": {
+    "t": "stat",
+    "label": "FX trading per day",
+    "value": "$9.6T",
+    "tone": "up",
+    "sub": "BIS, April 2025",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And the US dollar was on one side of 89% of those trades. It's the world's go-between currency.",
+   "say": "And the US dollar was on one side of eighty-nine percent of those trades. It's the world's go-between currency.",
+   "scene": {
+    "t": "stat",
+    "label": "Trades with the $",
+    "value": "89%",
+    "tone": "up",
+    "sub": "BIS, April 2025"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Official scorekeepers, like the Federal Reserve and the European Central Bank, publish daily reference rates.",
+   "say": "Official scorekeepers, like the Federal Reserve and the European Central Bank, publish daily reference rates.",
+   "scene": {
+    "t": "building",
+    "kind": "fed",
+    "name": "EUROPEAN CENTRAL BANK",
+    "label": "Daily rates",
+    "caption": "Reference rates"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But here's the catch: those official rates are not the rate you get at the counter.",
+   "say": "But here's the catch. Those official rates are not the rate you get at the counter.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Official rate",
+     "is not your rate"
+    ],
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 2: Mid-market vs your rate",
+   "say": "Chapter two. Mid-market versus your rate.",
+   "scene": {
+    "t": "chapter",
+    "n": 2,
+    "title": "Mid-market vs your rate"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Currency markets always have a price to buy and a price to sell. The point in the middle is the mid-market rate.",
+   "say": "Currency markets always have a price to buy and a price to sell. The point in the middle is the mid-market rate.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Mid-market =",
+     "halfway point"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The money company Wise calls it the real rate, the midpoint between buy and sell prices. Big banks trade near it.",
+   "say": "The money company Wise calls it the real rate, the midpoint between buy and sell prices. Big banks trade near it.",
+   "scene": {
+    "t": "compare",
+    "title": "Market",
+    "left": {
+     "label": "Buy price",
+     "value": "Higher",
+     "tone": "neutral",
+     "sub": "Dealer sells"
+    },
+    "right": {
+     "label": "Sell price",
+     "value": "Lower",
+     "tone": "neutral",
+     "sub": "Dealer buys"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But regular people rarely get it. Whoever swaps your money adds a margin on top, called the spread.",
+   "say": "But regular people rarely get it. Whoever swaps your money adds a margin on top, called the spread.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "The gap =",
+     "the spread"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The spread is how a currency counter gets paid, even when the sign says no commission.",
+   "say": "The spread is how a currency counter gets paid, even when the sign says no commission.",
+   "scene": {
+    "t": "building",
+    "kind": "store",
+    "name": "CURRENCY EXCHANGE",
+    "label": "0% fee!",
+    "caption": "Fee hides in rate"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "At that rate, $1,000 at mid-market gets you about ¥161,550.",
+   "say": "At that rate, a thousand dollars at mid-market gets you about one hundred sixty-one thousand, five hundred yen.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Mid-market",
+     "value": "$1,000"
+    },
+    "to": {
+     "label": "You get",
+     "value": "¥161,550"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now say an airport kiosk takes a 10% spread, the top of Bankrate's range. Your rate drops to about ¥145.40.",
+   "say": "Now say an airport kiosk takes a ten percent spread, the top of Bankrate's range. Your rate drops to about one hundred forty-five yen.",
+   "scene": {
+    "t": "compare",
+    "title": "Per $1",
+    "left": {
+     "label": "Mid-market",
+     "value": "¥161.55",
+     "tone": "up",
+     "sub": "Dec 11, 2026"
+    },
+    "right": {
+     "label": "Kiosk",
+     "value": "¥145.40",
+     "tone": "down",
+     "sub": "10% spread"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Same $1,000, and you walk away with only about ¥145,395.",
+   "say": "Same thousand dollars, and you walk away with only about one hundred forty-five thousand, four hundred yen.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "title": "Per $1",
+    "left": {
+     "label": "Mid-market",
+     "value": "¥161.55",
+     "tone": "up",
+     "sub": "Dec 11, 2026"
+    },
+    "right": {
+     "label": "Kiosk",
+     "value": "¥145.40",
+     "tone": "down",
+     "sub": "10% spread"
+    },
+    "winner": "left"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The gap is about ¥16,155. In dollars, that's exactly $100. That's our math.",
+   "say": "The gap is about sixteen thousand yen. In dollars, that's exactly one hundred bucks. That's our math.",
+   "scene": {
+    "t": "stat",
+    "label": "Value lost",
+    "value": "$100",
+    "tone": "down",
+    "sub": "Our math, 10%",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Even at the low end, an 8% spread, you'd still lose about $80 of value.",
+   "say": "Even at the low end, an eight percent spread, you'd still lose about eighty dollars of value.",
+   "scene": {
+    "t": "stat",
+    "label": "At an 8% spread",
+    "value": "$80",
+    "tone": "down",
+    "sub": "Our math"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Regular exchange services do better, but Bankrate still puts them at about 3% to 5% above market rates.",
+   "say": "Regular exchange services do better, but Bankrate still puts them at about three to five percent above market rates.",
+   "scene": {
+    "t": "compare",
+    "title": "Spreads",
+    "left": {
+     "label": "Airport",
+     "value": "8-10%",
+     "tone": "down",
+     "sub": "Bankrate"
+    },
+    "right": {
+     "label": "Exchange",
+     "value": "3-5%",
+     "tone": "neutral",
+     "sub": "Bankrate"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Why do airports charge so much? Part of it is convenience. You just landed, and you need cash now.",
+   "say": "Why do airports charge so much? Part of it is convenience. You just landed, and you need cash now.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "japan",
+      "mood": "happy",
+      "says": "Welcome!"
+     },
+     {
+      "name": "us",
+      "mood": "worried",
+      "says": "I need yen now"
+     }
+    ],
+    "caption": "Convenience costs"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Convenience can be worth paying for sometimes. The point is to know the price before you pay it.",
+   "say": "Convenience can be worth paying for sometimes. The point is to know the price before you pay it.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Know the price",
+     "before you pay"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The easy way to know that price is to look up the mid-market rate first, and then compare.",
+   "say": "The easy way to know that price is to look up the mid-market rate first, and then compare.",
+   "scene": {
+    "t": "list",
+    "title": "Watch for",
+    "items": [
+     "Mid-market rate",
+     "Card fee",
+     "ATM fees",
+     "Pay in local"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 3: Card fees and ATMs",
+   "say": "Chapter three. Card fees and ATMs.",
+   "scene": {
+    "t": "chapter",
+    "n": 3,
+    "title": "Card fees and ATMs"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Cards usually get a rate close to the network's own rate. But many add a foreign transaction fee abroad.",
+   "say": "Cards usually get a rate close to the network's own rate. But many add a foreign transaction fee abroad.",
+   "scene": {
+    "t": "hook",
+    "title": "The [card] fee",
+    "prop": "card",
+    "label": "Abroad",
+    "value": "3%",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Bankrate says these fees typically run 1% to 3%, and 3% is common.",
+   "say": "Bankrate says these fees typically run from one to three percent, and three percent is common.",
+   "scene": {
+    "t": "stat",
+    "label": "Foreign card fee",
+    "value": "1-3%",
+    "tone": "down",
+    "sub": "Bankrate"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's the stack. Visa and Mastercard typically charge about 1%, and your card's bank may add 1% to 2% more.",
+   "say": "Here's the stack. Visa and Mastercard typically charge about one percent, and your card's bank may add one to two percent more.",
+   "scene": {
+    "t": "compare",
+    "title": "Fee stack",
+    "left": {
+     "label": "Network",
+     "value": "~1%",
+     "tone": "down",
+     "sub": "Visa, Mastercard"
+    },
+    "right": {
+     "label": "Your bank",
+     "value": "1-2%",
+     "tone": "down",
+     "sub": "Card issuer"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "American Express is a bit different. Its fee is about 2.7% on its fee-charging cards, according to Bankrate.",
+   "say": "American Express is a bit different. Its fee is about two point seven percent on its fee-charging cards, according to Bankrate.",
+   "scene": {
+    "t": "stat",
+    "label": "Amex network fee",
+    "value": "2.7%",
+    "tone": "down",
+    "sub": "Bankrate"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "With a 3% fee, spending that same ¥161,550 costs you $1,030 instead of $1,000. That's our math.",
+   "say": "With a three percent fee, spending that same pile of yen costs you one thousand thirty dollars instead of one thousand. That's our math.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Mid-market",
+     "value": "$1,000"
+    },
+    "to": {
+     "label": "With 3% fee",
+     "value": "$1,030"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Thirty bucks isn't a disaster. It's one nice dinner, added to your bill a few cents at a time.",
+   "say": "Thirty bucks isn't a disaster. It's one nice dinner, added to your bill a few cents at a time.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "$30 =",
+     "one nice dinner"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Spend $3,000 on a trip, and a 3% fee adds $90. Again, our math.",
+   "say": "Spend three thousand dollars on a trip, and a three percent fee adds ninety dollars. Again, our math.",
+   "scene": {
+    "t": "stat",
+    "label": "3% on $3,000",
+    "value": "$90",
+    "tone": "down",
+    "sub": "Our math"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The good news is that plenty of cards, often travel cards, charge 0% abroad. It's in the card's rates and fees table.",
+   "say": "The good news is that plenty of cards, often travel cards, charge zero percent abroad. It's in the card's rates and fees table.",
+   "scene": {
+    "t": "split",
+    "title": "Card fees",
+    "left": {
+     "title": "Some cards",
+     "items": [
+      "3% abroad",
+      "Adds up fast"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Many others",
+     "items": [
+      "0% abroad",
+      "Check the table"
+     ],
+     "tone": "up"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now, cash. At a foreign ATM, you can get hit twice, once by the ATM's owner and once by your own bank.",
+   "say": "Now, cash. At a foreign ATM, you can get hit twice, once by the ATM's owner and once by your own bank.",
+   "scene": {
+    "t": "compare",
+    "title": "ATM abroad",
+    "left": {
+     "label": "ATM owner",
+     "value": "Fee 1",
+     "tone": "down",
+     "sub": "Local machine"
+    },
+    "right": {
+     "label": "Your bank",
+     "value": "Fee 2",
+     "tone": "down",
+     "sub": "Out of network"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Some cards add the foreign transaction fee on top. So one withdrawal can carry three separate charges.",
+   "say": "Some cards add the foreign transaction fee on top. So one withdrawal can carry three separate charges.",
+   "scene": {
+    "t": "list",
+    "title": "One withdrawal",
+    "items": [
+     "ATM owner fee",
+     "Your bank's fee",
+     "Foreign fee"
+    ],
+    "reveal": 3,
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's why a few bigger withdrawals often cost less in fees than lots of small ones. Flat fees hit small amounts hardest.",
+   "say": "That's why a few bigger withdrawals often cost less in fees than lots of small ones. Flat fees hit small amounts hardest.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Flat fees hit",
+     "small amounts"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The FDIC's advice is simple. Before you go, ask your bank what it charges for ATM use and purchases abroad.",
+   "say": "The F D I C's advice is simple. Before you go, ask your bank what it charges for ATM use and purchases abroad.",
+   "scene": {
+    "t": "building",
+    "kind": "fed",
+    "name": "FDIC",
+    "label": "Ask first",
+    "caption": "Check before you go"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Card fees and ATM fees: two more things to check before you go.",
+   "say": "So that's card fees and ATM fees, two more things to check before you go.",
+   "scene": {
+    "t": "list",
+    "title": "Watch for",
+    "items": [
+     "Mid-market rate",
+     "Card fee",
+     "ATM fees",
+     "Pay in local"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 4: The 'pay in dollars?' trap",
+   "say": "Chapter four. The pay in dollars trap.",
+   "scene": {
+    "t": "chapter",
+    "n": 4,
+    "title": "The 'pay in dollars?' trap"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Picture a restaurant in Tokyo. The card machine asks: pay in yen, or pay in US dollars?",
+   "say": "Picture a restaurant in Tokyo. The card machine asks you, pay in yen, or pay in US dollars?",
+   "scene": {
+    "t": "hook",
+    "title": "Yen or [dollars]?",
+    "prop": "card",
+    "label": "¥ or $?",
+    "value": "?",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Dollars sounds friendly, because you know exactly what you're paying. But that convenience usually has a price.",
+   "say": "Dollars sounds friendly, because you know exactly what you're paying. But that convenience usually has a price.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Sounds friendly.",
+     "Costs extra."
+    ],
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It's called dynamic currency conversion. The shop's payment provider converts for you, at a rate it picks.",
+   "say": "It's called dynamic currency conversion. The shop's payment provider converts for you, at a rate it picks.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Dynamic currency",
+     "conversion"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That rate is usually the wholesale rate plus a markup. And your card may still add its own foreign fee on top.",
+   "say": "That rate is usually the wholesale rate plus a markup. And your card may still add its own foreign fee on top.",
+   "scene": {
+    "t": "list",
+    "title": "DCC costs",
+    "items": [
+     "Their exchange rate",
+     "Plus a markup",
+     "Maybe your card fee"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So how big is the markup? One study by Jakub Stastny found an average of about 5% across Europe.",
+   "say": "So how big is the markup? One study by Jakub Stastny found an average of about five percent across Europe.",
+   "scene": {
+    "t": "stat",
+    "label": "DCC markup, Europe",
+    "value": "~5%",
+    "tone": "down",
+    "sub": "Stastny study"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And one investigation reported by The Motley Fool found it raised prices from 2.6% to 12%.",
+   "say": "And one investigation reported by The Motley Fool found it raised prices anywhere from two point six to twelve percent.",
+   "scene": {
+    "t": "stat",
+    "label": "DCC price bump",
+    "value": "2.6-12%",
+    "tone": "down",
+    "sub": "Motley Fool",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Take a ¥10,000 dinner. At the mid-market rate on Dec 11, 2026, that's $61.90.",
+   "say": "Take a ten thousand yen dinner. At the mid-market rate on December eleventh, twenty twenty-six, that's sixty-one dollars and ninety cents.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Dinner",
+     "value": "¥10,000"
+    },
+    "to": {
+     "label": "Mid-market",
+     "value": "$61.90"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Pay in yen on a card with no foreign fee, and it's $61.90. Choose dollars with a 5% markup, and it's $65.00.",
+   "say": "Pay in yen on a card with no foreign fee, and it's sixty-one ninety. Choose dollars with a five percent markup, and it's sixty-five even.",
+   "scene": {
+    "t": "compare",
+    "title": "¥10,000",
+    "left": {
+     "label": "Pay in yen",
+     "value": "$61.90",
+     "tone": "up",
+     "sub": "No-fee card"
+    },
+    "right": {
+     "label": "Pay in $",
+     "value": "$65.00",
+     "tone": "down",
+     "sub": "5% markup"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "At a 12% markup, it's $69.33. Same food, same table, different button. That's our math.",
+   "say": "At a twelve percent markup, it's sixty-nine thirty-three. Same food, same table, different button. That's our math.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "title": "¥10,000",
+    "left": {
+     "label": "Pay in yen",
+     "value": "$61.90",
+     "tone": "up",
+     "sub": "No-fee card"
+    },
+    "right": {
+     "label": "Pay in $",
+     "value": "$65.00",
+     "tone": "down",
+     "sub": "5% markup"
+    },
+    "winner": "left"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Visa says you get to choose. Merchants and ATMs should give you the choice, and must not choose on your behalf.",
+   "say": "Visa says you get to choose. Merchants and ATMs should give you the choice, and must not choose on your behalf.",
+   "scene": {
+    "t": "quote",
+    "text": "Merchants and ATMs should give you a choice to accept or decline currency conversion and must not choose on your behalf.",
+    "source": "Visa, consumer guidance on DCC"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Visa also says the screen should show both amounts, the exchange rate used, and any markup or fees.",
+   "say": "Visa also says the screen should show both amounts, the exchange rate used, and any markup or fees.",
+   "scene": {
+    "t": "list",
+    "title": "Screen shows",
+    "items": [
+     "Both amounts",
+     "The rate used",
+     "Markup or fees"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Foreign ATMs ask the very same question. An offer to lock in your rate in dollars is usually the same deal.",
+   "say": "Foreign ATMs ask the very same question. An offer to lock in your rate in dollars is usually the same deal.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "ATMs ask it too"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Europe took notice. A 2019 EU rule made card conversion charges show up as a markup over the European Central Bank's rate.",
+   "say": "Europe took notice. A twenty nineteen European Union rule made card conversion charges show up as a markup over the European Central Bank's rate.",
+   "scene": {
+    "t": "news",
+    "headline": "EU: show the markup",
+    "source": "Regulation (EU) 2019/518"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The FDIC's tip is to choose the local currency at the terminal or ATM, when your card has no conversion fees.",
+   "say": "The F D I C's tip is to choose the local currency at the terminal or ATM, when your card has no conversion fees.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "japan",
+      "mood": "happy",
+      "says": "Yen, please"
+     },
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "Pay in yen"
+     }
+    ],
+    "caption": "Pick local currency"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the fourth leak: the 'pay in dollars?' button.",
+   "say": "And that's the fourth leak, the pay in dollars button.",
+   "scene": {
+    "t": "list",
+    "title": "Watch for",
+    "items": [
+     "Mid-market rate",
+     "Card fee",
+     "ATM fees",
+     "Pay in local"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 5: What moves exchange rates",
+   "say": "Chapter five. What moves exchange rates.",
+   "scene": {
+    "t": "chapter",
+    "n": 5,
+    "title": "What moves exchange rates"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So far we've talked about the slice other people take. But the rate itself moves too, sometimes a lot.",
+   "say": "So far we've talked about the slice other people take. But the rate itself moves too, sometimes a lot.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "The rate",
+     "moves too"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's how many yen $1 bought, in Federal Reserve yearly averages: about 110 in 2021, about 150 in 2025.",
+   "say": "Here's how many yen a dollar bought, in Federal Reserve yearly averages. About a hundred ten in twenty twenty-one, about a hundred fifty in twenty twenty-five.",
+   "scene": {
+    "t": "chart",
+    "title": "Yen per $1",
+    "points": [
+     [
+      2021,
+      109.84
+     ],
+     [
+      2022,
+      131.46
+     ],
+     [
+      2023,
+      140.5
+     ],
+     [
+      2024,
+      151.46
+     ],
+     [
+      2025,
+      149.57
+     ],
+     [
+      2026,
+      161.55
+     ]
+    ],
+    "prefix": "¥",
+    "end": "¥161.55",
+    "color": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The last point isn't a yearly average. It's the Bank of Japan's rate on Dec 11, 2026, about ¥161.55.",
+   "say": "The last point isn't a yearly average. It's the Bank of Japan's rate on December eleventh, twenty twenty-six, about one hundred sixty-one and a half.",
+   "scene": {
+    "keep": true,
+    "chart_note": {
+     "x": 2026,
+     "text": "now"
+    },
+    "t": "chart",
+    "title": "Yen per $1",
+    "points": [
+     [
+      2021,
+      109.84
+     ],
+     [
+      2022,
+      131.46
+     ],
+     [
+      2023,
+      140.5
+     ],
+     [
+      2024,
+      151.46
+     ],
+     [
+      2025,
+      149.57
+     ],
+     [
+      2026,
+      161.55
+     ]
+    ],
+    "prefix": "¥",
+    "end": "¥161.55",
+    "color": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So $1,000 bought about ¥109,843 at the 2021 average, and about ¥161,550 on Dec 11, 2026.",
+   "say": "So a thousand dollars bought about one hundred ten thousand yen at the twenty twenty-one average, and about one sixty-one thousand on December eleventh.",
+   "scene": {
+    "t": "compare",
+    "title": "$1,000",
+    "left": {
+     "label": "2021 avg",
+     "value": "¥109.8K",
+     "tone": "neutral",
+     "sub": "Fed G.5A"
+    },
+    "right": {
+     "label": "Dec 11, '26",
+     "value": "¥161.6K",
+     "tone": "up",
+     "sub": "BOJ"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's about 47% more yen for the same dollars. Great for American tourists, and tougher for Japanese tourists visiting the US.",
+   "say": "That's about forty-seven percent more yen for the same dollars. Great for American tourists, and tougher for Japanese tourists visiting the US.",
+   "scene": {
+    "t": "stat",
+    "label": "More yen per $",
+    "value": "+47%",
+    "tone": "up",
+    "sub": "Our math, 2021-26"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So why do rates move? Economists point to a few big forces, and the first is interest rates.",
+   "say": "So why do rates move? Economists point to a few big forces, and the first is interest rates.",
+   "scene": {
+    "t": "list",
+    "title": "What moves it",
+    "items": [
+     "Interest rates",
+     "Inflation",
+     "Trade",
+     "Risk"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "When one country pays higher interest, money tends to flow toward it, and getting in means buying that currency.",
+   "say": "When one country pays higher interest, money tends to flow toward it, and getting in means buying that currency.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "Higher rates here"
+     },
+     {
+      "name": "japan",
+      "mood": "worried",
+      "says": "Lower rates here"
+     }
+    ],
+    "caption": "Money chases yield"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The Fed raised rates in December 2026, and reports tied the yen's slide to the Fed raising rates faster than the Bank of Japan.",
+   "say": "The Fed raised rates in December twenty twenty-six, and reports tied the yen's slide to the Fed raising rates faster than the Bank of Japan.",
+   "scene": {
+    "t": "building",
+    "kind": "fed",
+    "name": "BANK OF JAPAN",
+    "label": "Lower rates",
+    "caption": "Rate gap matters"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The second force is inflation. Over long stretches, a currency that loses buying power at home tends to lose value abroad too.",
+   "say": "The second force is inflation. Over long stretches, a currency that loses buying power at home tends to lose value abroad too.",
+   "scene": {
+    "t": "list",
+    "title": "What moves it",
+    "items": [
+     "Interest rates",
+     "Inflation",
+     "Trade",
+     "Risk"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The third is trade. If the world wants Mexico's avocados or Germany's cars, buyers need pesos or euros to pay.",
+   "say": "The third is trade. If the world wants Mexico's avocados or Germany's cars, buyers need pesos or euros to pay.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "mexico",
+      "mood": "happy",
+      "says": "Pay in pesos"
+     },
+     {
+      "name": "germany",
+      "mood": "happy",
+      "says": "Pay in euros"
+     }
+    ],
+    "caption": "Trade needs currency"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And the fourth is risk. When the world gets nervous, money often runs toward currencies seen as safe, like the dollar.",
+   "say": "And the fourth is risk. When the world gets nervous, money often runs toward currencies seen as safe, like the dollar.",
+   "scene": {
+    "t": "list",
+    "title": "What moves it",
+    "items": [
+     "Interest rates",
+     "Inflation",
+     "Trade",
+     "Risk"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Nobody can reliably say where rates go next, and we won't try. What matters is knowing that they move.",
+   "say": "Nobody can reliably say where rates go next, and we won't try. What matters is knowing that they move.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "No predictions.",
+     "Rates move."
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The dollar, the euro, the yen, the pound, and the Canadian dollar all float, which means the market sets their price.",
+   "say": "The dollar, the euro, the yen, the pound, and the Canadian dollar all float, which means the market sets their price.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "uk",
+      "mood": "happy",
+      "says": "Pound floats"
+     },
+     {
+      "name": "canada",
+      "mood": "happy",
+      "says": "So does ours"
+     },
+     {
+      "name": "japan",
+      "mood": "happy",
+      "says": "Yen too"
+     }
+    ],
+    "caption": "Floating currencies"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The IMF says a floating rate lets a country run its own interest rate policy.",
+   "say": "The I M F says a floating rate lets a country run its own independent interest rate policy.",
+   "scene": {
+    "t": "split",
+    "title": "Float/peg",
+    "left": {
+     "title": "Floating",
+     "items": [
+      "Market sets it",
+      "Own rate policy"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Pegged",
+     "items": [
+      "Tied to anchor",
+      "Kept in a band"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Other currencies are pegged, tied to an anchor currency within a band. Hong Kong's dollar, which we covered in an earlier video, is one.",
+   "say": "Other currencies are pegged, tied to an anchor currency within a band. Hong Kong's dollar, which we covered in an earlier video, is one.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Pegged = tied",
+     "to an anchor"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Even floating currencies get a nudge. Reports say Japan stepped in from July 30 to Aug 3, 2026, after the yen slid to about 164.",
+   "say": "Even floating currencies get a nudge. Reports say Japan stepped in from July thirtieth to August third, twenty twenty-six, after the yen slid to about one sixty-four.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "2021",
+      "what": "About ¥110 per $"
+     },
+     {
+      "when": "2024",
+      "what": "About ¥151 per $"
+     },
+     {
+      "when": "2026",
+      "what": "Near ¥164, Japan acts"
+     },
+     {
+      "when": "Dec 11",
+      "what": "About ¥161.55"
+     }
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By Dec 11, 2026, the dollar was back near ¥161.55. Steering a currency is hard, even for a big country.",
+   "say": "By December eleventh, the dollar was back near one sixty-one and a half yen. Steering a currency is hard, even for a big country.",
+   "scene": {
+    "t": "timeline",
+    "keep": true,
+    "events": [
+     {
+      "when": "2021",
+      "what": "About ¥110 per $"
+     },
+     {
+      "when": "2024",
+      "what": "About ¥151 per $"
+     },
+     {
+      "when": "2026",
+      "what": "Near ¥164, Japan acts"
+     },
+     {
+      "when": "Dec 11",
+      "what": "About ¥161.55"
+     }
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For a traveler, the takeaway is simple. The rate on your trip may not be the rate you saw when you booked.",
+   "say": "For a traveler, the takeaway is simple. The rate on your trip may not be the rate you saw when you booked.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Booking rate vs",
+     "trip rate"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "You can't control the rate. But you can control the fees on top of it.",
+   "say": "You can't control the rate. But you can absolutely control the fees on top of it.",
+   "scene": {
+    "t": "split",
+    "title": "Control",
+    "left": {
+     "title": "Can't",
+     "items": [
+      "The rate",
+      "The market"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Can",
+     "items": [
+      "Card fees",
+      "Pay in local"
+     ],
+     "tone": "up"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 6: Recap and checklist",
+   "say": "Chapter six. Recap and checklist.",
+   "scene": {
+    "t": "chapter",
+    "n": 6,
+    "title": "Recap and checklist"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Let's go back to our $1,000 and see how each choice changed what you actually got.",
+   "say": "Let's go back to our thousand dollars and see how each choice changed what you actually got.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "Where'd it go?"
+     }
+    ],
+    "caption": "Back to $1,000"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "At mid-market, $1,000 bought about ¥161,550 on Dec 11, 2026. That's the benchmark.",
+   "say": "At mid-market, a thousand dollars bought about one hundred sixty-one thousand, five hundred yen on December eleventh. That's the benchmark.",
+   "scene": {
+    "t": "stat",
+    "label": "Benchmark",
+    "value": "¥161,550",
+    "tone": "up",
+    "sub": "Mid-market, $1,000"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A 3% card fee cost $30. A 10% airport spread cost about $100. That's our math.",
+   "say": "A three percent card fee cost thirty dollars. A ten percent airport spread cost about a hundred. That's our math.",
+   "scene": {
+    "t": "compare",
+    "title": "Cost",
+    "left": {
+     "label": "3% card fee",
+     "value": "$30",
+     "tone": "down",
+     "sub": "Our math"
+    },
+    "right": {
+     "label": "10% kiosk",
+     "value": "$100",
+     "tone": "down",
+     "sub": "Our math"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And saying yes to 'pay in dollars?' turned a $61.90 dinner into $65 or more.",
+   "say": "And saying yes to pay in dollars turned a sixty-one ninety dinner into sixty-five dollars or more.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Pay in yen",
+     "value": "$61.90"
+    },
+    "to": {
+     "label": "Pay in $",
+     "value": "$65.00"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So here's the checklist. Number 1: look up the mid-market rate before you go, so you know the real price.",
+   "say": "So here's the checklist. Number one, look up the mid-market rate before you go, so you know the real price.",
+   "scene": {
+    "t": "list",
+    "title": "Trip checklist",
+    "items": [
+     "Look up mid-market",
+     "Check card's FX fee",
+     "Ask about ATM fees",
+     "Pay local currency"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Number 2: check your card's foreign transaction fee in its rates and fees table. It's either a number or zero.",
+   "say": "Number two, check your card's foreign transaction fee in its rates and fees table. It's either a number or zero.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Trip checklist",
+    "items": [
+     "Look up mid-market",
+     "Check card's FX fee",
+     "Ask about ATM fees",
+     "Pay local currency"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Number 3: ask your bank what it charges at foreign ATMs, and think about fewer, bigger withdrawals.",
+   "say": "Number three, ask your bank what it charges at foreign ATMs, and think about fewer, bigger withdrawals.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Trip checklist",
+    "items": [
+     "Look up mid-market",
+     "Check card's FX fee",
+     "Ask about ATM fees",
+     "Pay local currency"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Number 4: when the machine asks, pay in the local currency. Yen in Japan, pesos in Mexico, pounds in the UK.",
+   "say": "Number four, when the machine asks, pay in the local currency. Yen in Japan, pesos in Mexico, pounds in the UK.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Trip checklist",
+    "items": [
+     "Look up mid-market",
+     "Check card's FX fee",
+     "Ask about ATM fees",
+     "Pay local currency"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And here's a bonus. At the airport, compare the posted rate with the mid-market rate before you swap a big pile.",
+   "say": "And here's a bonus. At the airport, compare the posted rate with the mid-market rate before you swap a big pile.",
+   "scene": {
+    "t": "building",
+    "kind": "store",
+    "name": "AIRPORT EXCHANGE",
+    "label": "Compare",
+    "caption": "Check the spread"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "An exchange rate is just a price. The trick is making sure you only pay that price once.",
+   "say": "An exchange rate is just a price. The trick is making sure you only pay that price once.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Pay the price",
+     "only once"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Next time you travel, check your receipt. The rate and the fees show exactly where your money went.",
+   "say": "Next time you travel, check your receipt. The rate and the fees show exactly where your money went.",
+   "scene": {
+    "t": "stat",
+    "label": "On your receipt",
+    "value": "Rate+fees",
+    "tone": "neutral",
+    "sub": "Check both"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "Exchange Rates Explained: Where Your Dollars Really Go Abroad",
+  "ig": "An airport kiosk can keep up to 10% of your cash. Here's where your dollars really go abroad.",
+  "tiktok": "Swap $1,000 at an airport kiosk and up to $100 of value can vanish. Here's why.",
+  "yt_desc": "An exchange rate is just a price, but the rate you see online is rarely the rate you get. We follow $1,000 from a US bank account to Tokyo and show where it leaks: airport kiosk spreads (Bankrate puts them at about 8-10% above market rates), foreign transaction fees (typically 1-3%), double ATM fees, and dynamic currency conversion, the 'pay in dollars?' question at checkout. Then we explain what moves exchange rates, from interest rates to trade, floating versus pegged currencies, and how many yen a dollar bought from 2021 to December 2026, plus a simple traveler checklist.\n\nCHAPTERS\n\nSources: Federal Reserve G.5A annual foreign exchange rates (Jan 3, 2022 and Jan 5, 2026 releases); Bank of Japan FX daily rates (Dec 11, 2026); BIS Triennial Central Bank Survey (Sept 30, 2025); Bankrate, currency exchange misconceptions, foreign transaction fees and dynamic currency conversion guides; Wise, mid-market rate explainer; FDIC Consumer News (April 2024); Visa, dynamic currency conversion guidance; Motley Fool on DCC costs; Regulation (EU) 2019/518; IMF Finance & Development, exchange rate regimes (March 2008); FXStreet and The Edge market reports (Dec 2026). Worked examples are our math.\n\nNews and education, not financial advice.\n\n#money #travel #economics",
+  "tags": [
+   "exchange rates",
+   "foreign transaction fees",
+   "dynamic currency conversion",
+   "mid-market rate",
+   "travel money",
+   "yen",
+   "currency exchange",
+   "airport currency exchange",
+   "personal finance"
+  ]
+ }
+}
