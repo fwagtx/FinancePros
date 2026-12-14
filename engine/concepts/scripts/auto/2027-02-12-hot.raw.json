@@ -1,0 +1,246 @@
+{
+ "series": "ticker",
+ "header": "Strong dollar vs\nweak dollar",
+ "cover": {
+  "title": "Why $130 Less?",
+  "prop": "tag",
+  "label": "€1,000",
+  "value": "-$130"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Same €1,000 trip, about $130 cheaper. Why?",
+   "say": "Same thousand-euro trip, about a hundred thirty dollars cheaper. Why?",
+   "scene": {
+    "t": "hook",
+    "title": "Same Trip, [$130] Less",
+    "prop": "tag",
+    "label": "€1,000",
+    "value": "-$130",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: $1,183 at the 2021 average rate, $1,053 in 2022.",
+   "say": "Our math: eleven hundred eighty-three dollars at the twenty twenty-one average rate, ten fifty-three in twenty twenty-two.",
+   "scene": {
+    "t": "compare",
+    "title": "Trip cost",
+    "left": {
+     "label": "2021",
+     "value": "$1,183",
+     "tone": "up",
+     "sub": "$1.18 per €"
+    },
+    "right": {
+     "label": "2022",
+     "value": "$1,053",
+     "tone": "down",
+     "sub": "$1.05 per €"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The trip didn't change. The dollar got stronger.",
+   "say": "The trip didn't change. The dollar got stronger.",
+   "scene": {
+    "t": "compare",
+    "title": "Trip cost",
+    "left": {
+     "label": "2021",
+     "value": "$1,183",
+     "tone": "up",
+     "sub": "$1.18 per €"
+    },
+    "right": {
+     "label": "2022",
+     "value": "$1,053",
+     "tone": "down",
+     "sub": "$1.05 per €"
+    },
+    "keep": true,
+    "winner": "right",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The Fed's broad dollar index rose from about 113 in 2021 to 123 by 2025.",
+   "say": "The Fed's broad dollar index rose from about one thirteen in twenty twenty-one to one twenty-three by twenty twenty-five.",
+   "scene": {
+    "t": "chart",
+    "title": "Broad dollar index",
+    "points": [
+     [
+      2021,
+      113.12
+     ],
+     [
+      2022,
+      120.7
+     ],
+     [
+      2023,
+      120.49
+     ],
+     [
+      2024,
+      123.2
+     ],
+     [
+      2025,
+      123.06
+     ]
+    ],
+    "end": "123.06",
+    "color": "up",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: almost 7% in 2022 alone.",
+   "say": "Our math: almost seven percent in twenty twenty-two alone.",
+   "scene": {
+    "t": "chart",
+    "title": "Broad dollar index",
+    "points": [
+     [
+      2021,
+      113.12
+     ],
+     [
+      2022,
+      120.7
+     ],
+     [
+      2023,
+      120.49
+     ],
+     [
+      2024,
+      123.2
+     ],
+     [
+      2025,
+      123.06
+     ]
+    ],
+    "end": "123.06",
+    "color": "up",
+    "keep": true,
+    "chart_note": {
+     "x": 2022,
+     "text": "+6.7%"
+    },
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A strong dollar helps travelers abroad and import buyers, but squeezes exporters, overseas profits and foreign tourists.",
+   "say": "A strong dollar helps travelers abroad and import buyers, but squeezes exporters, overseas profits and foreign tourists.",
+   "scene": {
+    "t": "split",
+    "title": "Strong $",
+    "left": {
+     "title": "Wins",
+     "items": [
+      "Trips abroad",
+      "Imported goods"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Loses",
+     "items": [
+      "US exporters",
+      "Overseas profits",
+      "Foreign tourists"
+     ],
+     "tone": "down"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: in those years, a $100 US product went from about €85 to €95 for Europeans.",
+   "say": "Our math: in those years, a hundred-dollar US product went from about eighty-five euros to ninety-five for Europeans.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "$100 US product",
+     "€85 → €95"
+    ],
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A weak dollar flips it: exporters, overseas profits and visitors win, while trips abroad and imports cost more.",
+   "say": "A weak dollar flips it: exporters, overseas profits and visitors win, while trips abroad and imports cost more.",
+   "scene": {
+    "t": "split",
+    "title": "Weak $",
+    "left": {
+     "title": "Wins",
+     "items": [
+      "US exporters",
+      "Overseas profits",
+      "Foreign visitors"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Loses",
+     "items": [
+      "Trips abroad",
+      "Imported goods"
+     ],
+     "tone": "down"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So neither one is good or bad. It's a trade-off, and it depends which side you're on.",
+   "say": "So neither one is good or bad. It's a trade-off, and it depends which side you're on.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Not good or bad",
+     "A trade-off"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Strong for some, weak for others."
+   }
+  }
+ ],
+ "post": {
+  "title": "Strong dollar vs weak dollar: who wins and who loses",
+  "ig": "Same €1,000 trip, about $130 cheaper. Why?\nOur math: a €1,000 trip cost $1,183 at the 2021 average euro rate ($1.1830) and $1,053 in 2022 ($1.0534), per the Federal Reserve.\nThe Fed's broad dollar index rose from about 113 (2021) to about 123 (2025), up about 6.7% in 2022 alone.\nStrong dollar: cheaper trips abroad and imports, tougher for US exporters, overseas profits and foreign tourists. A weak dollar flips it.\nSources: Federal Reserve G.5A, BLS, NPR, Kiplinger.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#dollar #exchangerates #travel #personalfinance #financeprostv",
+  "tiktok": "Same €1,000 trip, about $130 cheaper. Who wins and loses when the dollar is strong? Not financial advice. #moneytok #personalfinance #dollar #travel #financeprostv",
+  "yt_desc": "Our math with Federal Reserve G.5A annual averages: a €1,000 trip cost $1,183 in 2021 and $1,053 in 2022, as the Fed's broad dollar index rose from about 113 to about 121, and it averaged about 123 in 2025. A strong dollar helps US travelers abroad and import buyers but squeezes US exporters, multinationals' overseas profits and foreign tourists; a weak dollar does the reverse. Sources: Federal Reserve G.5A, BLS, NPR, Kiplinger. News and education, not financial advice. #Shorts #dollar #personalfinance",
+  "tags": [
+   "strong dollar vs weak dollar",
+   "exchange rates explained",
+   "dollar index",
+   "travel abroad costs",
+   "who wins strong dollar"
+  ]
+ }
+}
