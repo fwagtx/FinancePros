@@ -1,0 +1,222 @@
+{
+ "id": "2026-12-15-bigstory",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Wholesale Prices\nFell. Or Did They?",
+ "cover": {
+  "title": "Prices Fell?",
+  "prop": "tag",
+  "label": "core",
+  "value": "+0.4%"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Wholesale prices just fell. Strip out food and energy, and they jumped.",
+   "say": "Wholesale prices just fell. Strip out food and energy, and they jumped.",
+   "scene": {
+    "t": "hook",
+    "title": "Prices [Fell]?",
+    "prop": "tag",
+    "label": "PPI",
+    "value": "-0.1%",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The PPI tracks what businesses get paid, before prices reach you.",
+   "say": "The P P I tracks what businesses get paid, before prices reach you.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "PPI =",
+     "seller prices"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "This morning's report says it slipped 0.1% in November.",
+   "say": "This morning's report says it slipped one tenth of a percent in November.",
+   "scene": {
+    "t": "stat",
+    "label": "Nov PPI, monthly",
+    "value": "-0.1%",
+    "tone": "up",
+    "sub": "BLS, Dec 15",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Why? Wholesale gasoline dropped 15.6%, over 80% of the drop in goods prices.",
+   "say": "Why? Wholesale gasoline dropped fifteen point six percent, more than eighty percent of the drop in goods prices.",
+   "scene": {
+    "t": "stat",
+    "label": "Wholesale gasoline",
+    "value": "-15.6%",
+    "tone": "up",
+    "sub": "November, BLS",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But core prices, minus food and energy, rose 0.4%. Economists expected 0.2%.",
+   "say": "But core prices, minus food and energy, rose four tenths of a percent. Economists expected two tenths.",
+   "scene": {
+    "t": "compare",
+    "title": "Core, Nov",
+    "left": {
+     "label": "Expected",
+     "value": "+0.2%",
+     "tone": "neutral",
+     "sub": "forecast"
+    },
+    "right": {
+     "label": "Actual",
+     "value": "+0.4%",
+     "tone": "down",
+     "sub": "BLS"
+    },
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's double. And over 12 months, wholesale prices are up 5.7%, versus 3% a year ago.",
+   "say": "That's double. And over twelve months, wholesale prices are up five point seven percent, versus three percent a year ago.",
+   "scene": {
+    "t": "chart",
+    "title": "PPI, year to Nov",
+    "points": [
+     [
+      2021,
+      9.6
+     ],
+     [
+      2022,
+      7.4
+     ],
+     [
+      2023,
+      0.9
+     ],
+     [
+      2024,
+      3.0
+     ],
+     [
+      2025,
+      3.0
+     ],
+     [
+      2026,
+      5.7
+     ]
+    ],
+    "suffix": "%",
+    "end": "5.7%",
+    "color": "down",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the highest November reading since 2022.",
+   "say": "That's the highest November reading since twenty twenty-two.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "mood": "worried",
+    "points": [
+     [
+      2021,
+      9.6
+     ],
+     [
+      2022,
+      7.4
+     ],
+     [
+      2023,
+      0.9
+     ],
+     [
+      2024,
+      3.0
+     ],
+     [
+      2025,
+      3.0
+     ],
+     [
+      2026,
+      5.7
+     ]
+    ],
+    "title": "PPI, year to Nov",
+    "suffix": "%",
+    "end": "5.7%",
+    "color": "down",
+    "note": {
+     "x": 2026,
+     "text": "5.7%!"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Why care? Business costs can get passed down the line to your receipt.",
+   "say": "Why care? Business costs can get passed down the line, all the way to your receipt.",
+   "scene": {
+    "t": "list",
+    "title": "Cost trail",
+    "items": [
+     "Factory cost",
+     "Store price",
+     "Your receipt"
+    ],
+    "reveal": 3,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So cheaper gas is real relief. The rest of the price tag is still climbing.",
+   "say": "So cheaper gas is real relief. The rest of the price tag is still climbing.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Gas: cheaper",
+     "Core: climbing"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "mood": "happy"
+   }
+  }
+ ],
+ "post": {
+  "title": "Wholesale prices fell in November. Core prices jumped 0.4%",
+  "ig": "Wholesale prices just fell. Strip out food and energy, and they jumped.\nThe Producer Price Index fell 0.1% in November, the BLS reported Tuesday, Dec 15. Wholesale gasoline dropped 15.6% and drove more than 80% of the decline in goods prices (CNBC, Reuters).\nCore PPI, excluding food and energy, rose 0.4%, double the 0.2% economists expected (CNBC).\nOver 12 months, wholesale prices are up 5.7%, versus 3.0% in the year to November 2025 and the highest November reading since 2022 (BLS).\nSources: BLS, CNBC, Reuters.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#inflation #ppi #economy #personalfinance #financeprostv",
+  "tiktok": "Wholesale prices fell 0.1% in November, but core rose 0.4%, double forecasts. Not financial advice. #moneytok #personalfinance #ppi #financeprostv",
+  "yt_desc": "The Producer Price Index fell 0.1% in November as wholesale gasoline dropped 15.6%, the BLS reported Dec 15, 2026, but core prices excluding food and energy rose 0.4%, double the 0.2% forecast (CNBC, Reuters). Over 12 months, wholesale prices are up 5.7%, the highest November reading since 2022 (BLS). News and education, not financial advice. #Shorts #inflation #ppi",
+  "tags": [
+   "ppi november 2026",
+   "producer price index",
+   "wholesale prices",
+   "core inflation",
+   "inflation news"
+  ]
+ }
+}
