@@ -1,0 +1,212 @@
+{
+ "id": "2026-12-15-morning",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Oracle's AI Cloud:\nBig Growth, Big Bill",
+ "cover": {
+  "title": "Oracle's AI Bill",
+  "prop": "bill",
+  "label": "Oracle",
+  "value": "-$24B"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Oracle just spent almost $31 billion in three months.",
+   "say": "Oracle just spent almost thirty-one billion dollars in three months.",
+   "scene": {
+    "t": "hook",
+    "title": "Spent in [3 Months]",
+    "prop": "bill",
+    "label": "Oracle",
+    "value": "$30.8B",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Out late Monday, its results show where it went: AI data centers.",
+   "say": "Out late Monday, its results show where it went: A I data centers.",
+   "scene": {
+    "t": "news",
+    "headline": "Oracle cloud +80%",
+    "source": "Oracle, CNBC, Dec 14, 2026",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Its computer-rental business went from about $1.6 billion a quarter in 2023 to $10 billion now.",
+   "say": "Its computer-rental business went from about one point six billion dollars a quarter in twenty twenty-three to ten billion now.",
+   "scene": {
+    "t": "chart",
+    "title": "Cloud rental Sep-Nov",
+    "points": [
+     [
+      2023,
+      1.6
+     ],
+     [
+      2024,
+      2.4
+     ],
+     [
+      2025,
+      4.1
+     ],
+     [
+      2026,
+      10.0
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$10B",
+    "color": "up",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's up 146% in a year.",
+   "say": "That's up a hundred forty-six percent in a year.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "Cloud rental Sep-Nov",
+    "points": [
+     [
+      2023,
+      1.6
+     ],
+     [
+      2024,
+      2.4
+     ],
+     [
+      2025,
+      4.1
+     ],
+     [
+      2026,
+      10.0
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$10B",
+    "color": "up",
+    "mood": "shock",
+    "note": {
+     "x": 2026,
+     "text": "+146%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The catch? It brought in about $6.4 billion in cash and spent almost $31 billion.",
+   "say": "The catch? It brought in about six point four billion in cash and spent almost thirty-one billion.",
+   "scene": {
+    "t": "compare",
+    "title": "Cash flow",
+    "left": {
+     "label": "Cash in",
+     "value": "$6.4B",
+     "tone": "up",
+     "sub": "from business"
+    },
+    "right": {
+     "label": "Spent",
+     "value": "$30.8B",
+     "tone": "down",
+     "sub": "on data centers"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's a gap of about $24 billion in one quarter.",
+   "say": "That's a gap of about twenty-four billion dollars in one quarter.",
+   "scene": {
+    "t": "stat",
+    "label": "Free cash flow",
+    "value": "-$24.4B",
+    "tone": "down",
+    "sub": "Qtr ended Nov 30",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Why? It has $638 billion in signed contracts to deliver. That's down from August, though.",
+   "say": "Why? It has six hundred thirty-eight billion dollars in signed contracts to deliver. That's down from August, though.",
+   "scene": {
+    "t": "stat",
+    "label": "Signed contracts",
+    "value": "$638B",
+    "tone": "up",
+    "sub": "down from $664B",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Own an S&P 500 fund in your 401(k)? You own a slice of this bet.",
+   "say": "Own an S and P five hundred fund in your four oh one K? You own a slice of this bet.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "S&P 500 fund?",
+     "You own Oracle"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Oracle forecasts a gap of about $5 billion over the next six months. Watch that.",
+   "say": "Oracle forecasts a gap of about five billion over the next six months. Watch that.",
+   "scene": {
+    "t": "compare",
+    "title": "Cash gap",
+    "left": {
+     "label": "Last qtr",
+     "value": "-$24.4B",
+     "tone": "down",
+     "sub": "actual"
+    },
+    "right": {
+     "label": "Next 6 mo",
+     "value": "-$5B",
+     "tone": "neutral",
+     "sub": "Oracle's forecast"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "mood": "happy"
+   }
+  }
+ ],
+ "post": {
+  "title": "Oracle's AI cloud grew 146%. Its capex hit $30.8B.",
+  "ig": "Oracle just spent almost $31 billion in three months.\nIts results, released Monday, Dec 14, 2026, show cloud infrastructure revenue up 146% to $10.0 billion and total cloud revenue up 80% to $14.3 billion.\nBut capital spending hit about $30.8 billion in the quarter, against about $6.4 billion of operating cash flow, for free cash flow of about -$24.4 billion.\nOracle has $638 billion in signed contracts not yet delivered, down from $664 billion at the end of August. Oracle forecasts free cash flow of about -$5 billion for the second half of its fiscal year (December through May).\nSources: Oracle Q2 fiscal 2027 release, CNBC, Reuters, Yahoo Finance.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#oracle #ai #investing #stocks #financeprostv",
+  "tiktok": "Oracle's AI cloud grew 146%, but it spent $30.8B on capex in 3 months. Not financial advice. #moneytok #personalfinance #financeprostv",
+  "yt_desc": "Oracle's fiscal Q2 2027 results, released Monday, Dec 14, 2026, showed cloud infrastructure revenue up 146% to $10.0 billion, but about $30.8 billion of capital spending left free cash flow at about -$24.4 billion for the quarter (Oracle, CNBC, Reuters). Oracle has $638 billion in signed contracts, down from $664 billion in August, and forecasts free cash flow of about -$5 billion over the next six months. News and education, not financial advice. #Shorts #oracle #ai",
+  "tags": [
+   "oracle earnings",
+   "ai data centers",
+   "free cash flow",
+   "cloud computing",
+   "s&p 500 index fund"
+  ]
+ }
+}
