@@ -1,0 +1,215 @@
+{
+ "series": "ticker",
+ "header": "The Dow's 2026 Gain:\nGone",
+ "cover": {
+  "title": "Dow's Year: Gone",
+  "prop": "chart-down",
+  "label": "Dow",
+  "value": "-0.7%"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "The Dow just wiped out its entire 2026 gain.",
+   "say": "The Dow just wiped out its entire twenty twenty-six gain.",
+   "scene": {
+    "t": "hook",
+    "title": "Dow's Year: [Gone]",
+    "prop": "chart-down",
+    "label": "Dow",
+    "value": "-0.7%",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "On Tuesday it fell 786 points. Fifth straight loss.",
+   "say": "On Tuesday it fell seven hundred eighty-six points. Fifth straight loss.",
+   "scene": {
+    "t": "news",
+    "headline": "Dow -786 points",
+    "source": "CNN, MarketWatch, Dec 15, 2026",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That snaps a streak. The Dow gained over 12% in each of the last three years.",
+   "say": "That snaps a streak. The Dow gained over twelve percent in each of the last three years.",
+   "scene": {
+    "t": "chart",
+    "title": "Dow by year",
+    "points": [
+     [
+      2022,
+      33147
+     ],
+     [
+      2023,
+      37690
+     ],
+     [
+      2024,
+      42544
+     ],
+     [
+      2025,
+      48063
+     ],
+     [
+      2026,
+      47714
+     ]
+    ],
+    "prefix": "",
+    "suffix": "",
+    "color": "down",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "This year? Down about 0.7%, as of Tuesday.",
+   "say": "This year? Down about seven tenths of a percent, as of Tuesday.",
+   "scene": {
+    "t": "chart",
+    "title": "Dow by year",
+    "points": [
+     [
+      2022,
+      33147
+     ],
+     [
+      2023,
+      37690
+     ],
+     [
+      2024,
+      42544
+     ],
+     [
+      2025,
+      48063
+     ],
+     [
+      2026,
+      47714
+     ]
+    ],
+    "prefix": "",
+    "suffix": "",
+    "color": "down",
+    "keep": true,
+    "chart_note": {
+     "x": 2026,
+     "text": "-0.7%"
+    },
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In August it was up 13%. By our math, it's fallen about 12% since.",
+   "say": "In August it was up thirteen percent. By our math, it's fallen about twelve percent since.",
+   "scene": {
+    "t": "compare",
+    "title": "Dow peak",
+    "left": {
+     "label": "Aug 5",
+     "value": "+13%",
+     "tone": "up",
+     "sub": "for 2026"
+    },
+    "right": {
+     "label": "Since then",
+     "value": "-12%",
+     "tone": "down",
+     "sub": "our math"
+    },
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Why? CNN cites worries about higher rates and the cost of the AI boom.",
+   "say": "Why? CNN cites worries about higher rates and the cost of the A I boom.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Rate worries",
+     "AI cost fears"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Japan's Nikkei, meanwhile, is up about 15.6% this year.",
+   "say": "Japan's Nikkei, meanwhile, is up about fifteen and a half percent this year.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "sad",
+      "says": "Dow -0.7%"
+     },
+     {
+      "name": "japan",
+      "mood": "happy",
+      "says": "Nikkei +15.6%"
+     }
+    ],
+    "caption": "Same year, two markets"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Got an S&P 500 fund in your 401(k)? It's up 0.7% this year.",
+   "say": "Got an S and P five hundred fund in your four oh one K? It's up seven tenths of a percent this year.",
+   "scene": {
+    "t": "stat",
+    "label": "S&P 500 in 2026",
+    "value": "+0.7%",
+    "tone": "neutral",
+    "sub": "thru Dec 15 close",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Zoom out: by our math, the Dow's still up about 44% since 2022 ended.",
+   "say": "Zoom out: by our math, the Dow's still up about forty-four percent since twenty twenty-two ended.",
+   "scene": {
+    "t": "stat",
+    "label": "Dow since 2022",
+    "value": "+44%",
+    "tone": "up",
+    "sub": "our math",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "mood": "happy"
+   }
+  }
+ ],
+ "post": {
+  "title": "The Dow just erased its entire 2026 gain. Japan is up 15%",
+  "ig": "The Dow just wiped out its entire 2026 gain.\nOn Tuesday, Dec 15, 2026, the Dow fell 786 points (1.6%) to 47,713.51, its fifth straight loss, leaving it down 0.7% for the year. The S&P 500 is up just 0.7%.\nThe Dow closed near 54,350 on Aug 5, up 13% for the year, and had gained more than 12% in each of the last three years.\nJapan's Nikkei 225 is up 15.6% this year through Tuesday. Zoomed out, the Dow is still up about 44% since the end of 2022 (our math).\nSources: CNN, MarketWatch, CNBC, Yahoo Finance index data.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#stockmarket #dowjones #investing #401k #financeprostv",
+  "tiktok": "The Dow just erased its whole 2026 gain. Japan's Nikkei is up 15.6%. Not financial advice. #moneytok #personalfinance #dowjones #financeprostv",
+  "yt_desc": "The Dow fell 786 points on Tuesday, Dec 15, 2026, to 47,713.51, its fifth straight loss, wiping out its 2026 gain (down 0.7% for the year) while the S&P 500 clings to a 0.7% gain (CNN, MarketWatch, CNBC). Japan's Nikkei is up 15.6% this year, and the Dow is still about 44% above its end-of-2022 level (our math, Yahoo Finance data). News and education, not financial advice. #Shorts #stockmarket #dowjones",
+  "tags": [
+   "dow jones",
+   "stock market today",
+   "s&p 500",
+   "401k",
+   "nikkei"
+  ]
+ }
+}
