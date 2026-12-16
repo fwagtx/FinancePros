@@ -1,0 +1,199 @@
+{
+ "id": "2027-02-14-hot",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Forgot an old\nbank account?",
+ "cover": {
+  "title": "Forgotten Money?",
+  "prop": "bag",
+  "label": "Old acct",
+  "value": "1 in 7"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Forget a bank account, and your money can go to the state.",
+   "say": "Forget a bank account, and your money can go to the state.",
+   "scene": {
+    "t": "hook",
+    "title": "Sent to the [State]",
+    "prop": "bag",
+    "label": "Old acct",
+    "value": "3-5 yrs",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In many states, 3 to 5 idle years makes it legally abandoned.",
+   "say": "In many states, three to five idle years makes it legally abandoned.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "3-5 yrs, no use",
+     "= abandoned"
+    ],
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Some banks charge fees first. Our math: $10 a month for a year turns $500 into $380.",
+   "say": "Some banks charge fees first. Our math: ten dollars a month for a year turns five hundred into three hundred eighty.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Old balance",
+     "value": "$500"
+    },
+    "to": {
+     "label": "After 12 fees",
+     "value": "$380"
+    },
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "If the bank can't reach you, the state's unclaimed property program gets it.",
+   "say": "If the bank can't reach you, the state's unclaimed property program gets it.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "Year 0",
+      "Last deposit"
+     ],
+     [
+      "Months",
+      "Fees may hit"
+     ],
+     [
+      "Yr 3-5",
+      "Sent to state"
+     ]
+    ],
+    "reveal": 3,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "About 1 in 7 Americans has unclaimed property, state administrators estimate.",
+   "say": "About one in seven Americans has unclaimed property, state administrators estimate.",
+   "scene": {
+    "t": "stat",
+    "label": "Have unclaimed $",
+    "value": "1 in 7",
+    "tone": "neutral",
+    "sub": "NAUPA estimate",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "States give it back: about $4.25 billion in fiscal 2025, after a record $5.4 billion in fiscal 2023.",
+   "say": "States give it back: about four and a quarter billion dollars in fiscal twenty twenty-five, after a record five point four billion in twenty twenty-three.",
+   "scene": {
+    "t": "chart",
+    "title": "Returned (fiscal yr)",
+    "points": [
+     [
+      2022,
+      4.0
+     ],
+     [
+      2023,
+      5.4
+     ],
+     [
+      2024,
+      4.49
+     ],
+     [
+      2025,
+      4.25
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$4.25B",
+    "color": "down",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The surprise: in most states, there's no deadline to claim it.",
+   "say": "The surprise: in most states, there's no deadline to claim it.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "No deadline",
+     "in most states"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Search free at MissingMoney.com or your state's site. You don't have to pay anyone to claim.",
+   "say": "Search free at Missing Money dot com or your state's site. You don't have to pay anyone to claim.",
+   "scene": {
+    "t": "list",
+    "title": "Search free",
+    "items": [
+     "MissingMoney.com",
+     "State's own site",
+     "No fee to claim"
+    ],
+    "reveal": 3,
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And one deposit or withdrawal usually resets the dormancy clock.",
+   "say": "And one deposit or withdrawal usually resets the dormancy clock.",
+   "scene": {
+    "t": "compare",
+    "title": "Old acct",
+    "left": {
+     "label": "Untouched",
+     "value": "Dormant",
+     "tone": "down",
+     "sub": "clock runs"
+    },
+    "right": {
+     "label": "Used",
+     "value": "Active",
+     "tone": "up",
+     "sub": "clock resets"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Forgotten isn't gone."
+   }
+  }
+ ],
+ "post": {
+  "title": "What happens to a forgotten bank account? It goes to the state",
+  "ig": "Forget an old bank account, and the money can end up with your state.\nIn many states, 3 to 5 years with no activity makes a bank account legally abandoned, and the bank turns it over to the state's unclaimed property program.\nSome banks charge inactivity fees first. Our math: a $10 monthly fee for 12 months turns $500 into $380.\nAbout 1 in 7 Americans has unclaimed property (NAUPA). States returned about $4.25 billion to owners in fiscal 2025, after a record $5.4 billion in fiscal 2023 (NAUPA; fiscal years end June 30).\nIn most states there's no deadline to claim, and searching is free at MissingMoney.com or your state's site. You don't have to pay anyone to claim.\nSources: NAUPA annual reports, state treasurers, OCC, AARP, FOX TV stations, WKMG.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#unclaimedmoney #banking #moneytips #personalfinance #financeprostv",
+  "tiktok": "Forgot a bank account? It can go to the state. About 1 in 7 have money waiting. Not financial advice. #moneytok #personalfinance #financeprostv",
+  "yt_desc": "In many states, 3 to 5 years of inactivity makes a bank account abandoned, and the bank turns it over to the state's unclaimed property program; some banks charge inactivity fees first. About 1 in 7 Americans has unclaimed property, and states returned about $4.25 billion to owners in fiscal 2025, per NAUPA. In most states there's no deadline, and you can search free at MissingMoney.com or your state's site. News and education, not financial advice. #Shorts #unclaimedmoney #personalfinance",
+  "tags": [
+   "forgotten bank account",
+   "unclaimed money",
+   "dormant bank account",
+   "escheatment explained",
+   "missingmoney"
+  ]
+ }
+}
