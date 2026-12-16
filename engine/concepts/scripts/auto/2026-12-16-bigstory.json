@@ -1,0 +1,188 @@
+{
+ "id": "2026-12-16-bigstory",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Retail Sales Flat?\nLook Under the Hood",
+ "cover": {
+  "title": "Sales Went Flat?",
+  "prop": "store",
+  "label": "Nov",
+  "value": "0.0%"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Retail sales went nowhere in November. Your gas tank explains why.",
+   "say": "Retail sales went nowhere in November. Your gas tank explains why.",
+   "scene": {
+    "t": "hook",
+    "title": "Sales [Flat]?",
+    "prop": "store",
+    "label": "Nov",
+    "value": "0.0%",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "This morning's report: shoppers spent $748.7 billion, the same as October.",
+   "say": "This morning's report says shoppers spent about seven hundred forty-nine billion dollars, the same as October.",
+   "scene": {
+    "t": "stat",
+    "label": "Nov retail sales",
+    "value": "$748.7B",
+    "tone": "neutral",
+    "sub": "Census, Dec 16",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But gas station sales fell 5.3% as pump prices dropped.",
+   "say": "But gas station sales fell about five percent as pump prices dropped.",
+   "scene": {
+    "t": "stat",
+    "label": "Gas station sales",
+    "value": "-5.3%",
+    "tone": "down",
+    "sub": "November",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Strip out cars, gas, building supplies and restaurants, and you get the control group.",
+   "say": "Strip out cars, gas, building supplies and restaurants, and you get what economists call the control group.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Control group =",
+     "core shopping"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That core number rose 0.7%. Economists polled by Reuters expected about 0.4%.",
+   "say": "That core number rose seven tenths of a percent. Economists polled by Reuters expected about four tenths.",
+   "scene": {
+    "t": "compare",
+    "title": "Core, Nov",
+    "left": {
+     "label": "Expected",
+     "value": "+0.4%",
+     "tone": "neutral",
+     "sub": "Reuters poll"
+    },
+    "right": {
+     "label": "Actual",
+     "value": "+0.7%",
+     "tone": "up",
+     "sub": "Census"
+    },
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And it's the piece that feeds into GDP, the economy's biggest scorecard.",
+   "say": "And it's the piece that feeds into G D P, the economy's biggest scorecard.",
+   "scene": {
+    "t": "compare",
+    "title": "Core, Nov",
+    "left": {
+     "label": "Expected",
+     "value": "+0.4%",
+     "tone": "neutral",
+     "sub": "Reuters poll"
+    },
+    "right": {
+     "label": "Actual",
+     "value": "+0.7%",
+     "tone": "up",
+     "sub": "Census"
+    },
+    "keep": true,
+    "winner": "right",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Sporting goods, hobby, music and book stores rose 1.9%, and online sellers 0.9%.",
+   "say": "Sporting goods, hobby, music and book stores rose almost two percent, and online sellers almost one percent.",
+   "scene": {
+    "t": "list",
+    "title": "Where it went",
+    "items": [
+     "Sporting +1.9%",
+     "Online +0.9%"
+    ],
+    "reveal": 2,
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "One catch: these numbers aren't adjusted for inflation, so the same dollars can buy less stuff.",
+   "say": "One catch: these numbers aren't adjusted for inflation, so the same dollars can buy less stuff.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Same dollars",
+     "can buy less"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So a flat headline hid two stories: cheaper gas, and shoppers still spending.",
+   "say": "So a flat headline hid two stories: cheaper gas, and shoppers still spending.",
+   "scene": {
+    "t": "split",
+    "title": "November",
+    "left": {
+     "title": "Gas",
+     "items": [
+      "Cheaper",
+      "Sales -5.3%"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Core",
+     "items": [
+      "Still busy",
+      "Sales +0.7%"
+     ],
+     "tone": "up"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "mood": "happy"
+   }
+  }
+ ],
+ "post": {
+  "title": "November retail sales were flat. Core shopping jumped 0.7%",
+  "ig": "Retail sales went nowhere in November. Your gas tank explains why.\nRetail sales were $748.7 billion in November, unchanged from October, the Commerce Department reported Wednesday, Dec 16 (Reuters, Bloomberg).\nGas station sales fell 5.3% as pump prices dropped (Reuters).\nThe control group, which excludes autos, gas, building materials and restaurants and feeds into GDP, rose 0.7%, versus about 0.4% expected in a Reuters poll.\nThe figures are not adjusted for inflation (Yahoo Finance).\nSources: Commerce Department, Reuters, Bloomberg, Yahoo Finance.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#retailsales #economy #gasprices #personalfinance #financeprostv",
+  "tiktok": "November retail sales were flat as gas sales fell 5.3%, but core shopping rose 0.7%. Not financial advice. #moneytok #personalfinance #financeprostv",
+  "yt_desc": "US retail sales were flat at $748.7 billion in November as gas station sales fell 5.3%, the Commerce Department reported Dec 16, 2026, but the control group that feeds GDP rose 0.7%, above the roughly 0.4% economists expected (Reuters, Bloomberg). The figures are not adjusted for inflation. News and education, not financial advice. #Shorts #retailsales #economy",
+  "tags": [
+   "retail sales november 2026",
+   "control group",
+   "consumer spending",
+   "gas prices",
+   "economy news"
+  ]
+ }
+}
