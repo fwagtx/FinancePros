@@ -1,0 +1,1537 @@
+{
+ "series": "ticker",
+ "header": "EXPLAINED",
+ "cover": {
+  "title": "The 40% Tax Few Pay.",
+  "prop": "bag",
+  "label": "Estate",
+  "value": "40%"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "This 40% tax hits about 1 in 1,000 deaths.",
+   "say": "This forty percent tax hits about one in a thousand deaths.",
+   "scene": {
+    "t": "hook",
+    "title": "The [40%] tax",
+    "prop": "bag",
+    "label": "Estate",
+    "value": "0.1%",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It's the federal estate tax. About 3,900 estates owe it, around 0.1% of deaths, per a 2026 Tax Policy Center estimate.",
+   "say": "It's the federal estate tax. About three thousand nine hundred estates owe it, around zero point one percent of deaths, according to a twenty twenty-six Tax Policy Center estimate.",
+   "scene": {
+    "t": "stat",
+    "label": "Taxable estates",
+    "value": "~3,900",
+    "tone": "down",
+    "sub": "TPC, Aug 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Part of the reason is a huge exemption. The other part is a toolkit of trusts and holding companies.",
+   "say": "Part of the reason is a huge exemption. The other part is a whole toolkit of trusts and holding companies.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Big exemption",
+     "+ a legal toolkit"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "ProPublica reported in 2021 that more than half of America's 100 richest people used special trusts to cut estate taxes.",
+   "say": "ProPublica reported in twenty twenty-one that more than half of America's one hundred richest people used special trusts to cut estate taxes.",
+   "scene": {
+    "t": "news",
+    "headline": "Richest use trusts",
+    "source": "ProPublica, Sept 2021"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By the end you'll know what a trust is, how a GRAT passes on growth, why South Dakota matters, and what 'buy, borrow, die' means.",
+   "say": "By the end, you'll know what a trust is, how a GRAT passes on growth, why South Dakota matters, and what buy, borrow, die means.",
+   "scene": {
+    "t": "list",
+    "title": "Coming up",
+    "items": [
+     "Trusts 101",
+     "GRATs",
+     "Dynasty trusts",
+     "Buy, borrow, die"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "This is education, not advice. Let's go.",
+   "say": "Quick note: this is education, not advice. Let's go.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Not advice"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 1: The 40% tax",
+   "say": "Chapter one. The forty percent tax.",
+   "scene": {
+    "t": "chapter",
+    "n": 1,
+    "title": "The 40% tax"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "When someone dies, the federal estate tax looks at everything they owned: stocks, homes, businesses, cash.",
+   "say": "When someone dies, the federal estate tax looks at everything they owned. Stocks, homes, businesses, cash.",
+   "scene": {
+    "t": "list",
+    "title": "The estate",
+    "items": [
+     "Stocks",
+     "Homes",
+     "Businesses",
+     "Cash"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But the first chunk is exempt. For deaths in 2026, the IRS exemption is $15 million per person.",
+   "say": "But the first big chunk is exempt. For deaths in twenty twenty-six, the IRS exemption is fifteen million dollars per person.",
+   "scene": {
+    "t": "stat",
+    "label": "Exemption, 2026",
+    "value": "$15M",
+    "tone": "up",
+    "sub": "IRS, per person"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It's indexed to inflation. For deaths in 2027, the IRS set it at $15.48 million.",
+   "say": "It's indexed to inflation. For deaths in twenty twenty-seven, the IRS set it at about fifteen and a half million dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "Exemption, 2027",
+    "value": "$15.48M",
+    "tone": "up",
+    "sub": "IRS Rev. Proc."
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Above that line, the top rate is 40%.",
+   "say": "Above that line, the top rate is forty percent.",
+   "scene": {
+    "t": "hook",
+    "title": "Top rate",
+    "prop": "tag",
+    "label": "Over cap",
+    "value": "40%",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: someone dies in 2027 with a $25 million taxable estate. $25M minus $15.48M leaves $9.52M taxed.",
+   "say": "Our math: someone dies in twenty twenty-seven with a twenty-five million dollar taxable estate. Subtract the exemption, and about nine and a half million is taxed.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Estate",
+     "value": "$25M"
+    },
+    "to": {
+     "label": "Taxable part",
+     "value": "$9.52M"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "40% of $9.52 million is $3,808,000 owed to the IRS, by our math.",
+   "say": "Forty percent of that is about three point eight million dollars owed to the IRS, by our math.",
+   "scene": {
+    "t": "stat",
+    "label": "Estate tax owed",
+    "value": "$3.81M",
+    "tone": "down",
+    "sub": "Our math, 2027"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And married couples can combine exemptions. Our math: 2 times $15.48 million is $30.96 million in 2027.",
+   "say": "And married couples can effectively combine their exemptions. By our math, that's about thirty-one million dollars in twenty twenty-seven.",
+   "scene": {
+    "t": "compare",
+    "title": "2027",
+    "left": {
+     "label": "Single",
+     "value": "$15.48M",
+     "tone": "neutral",
+     "sub": "IRS"
+    },
+    "right": {
+     "label": "Couple",
+     "value": "$30.96M",
+     "tone": "up",
+     "sub": "Our math"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The exemption wasn't always this big. Here it is every two years since 2016, in millions of dollars, from IRS tables.",
+   "say": "The exemption wasn't always this big. Here it is every two years since twenty sixteen, in millions of dollars, from IRS tables.",
+   "scene": {
+    "t": "chart",
+    "title": "Estate exemption",
+    "points": [
+     [
+      2016,
+      5.45
+     ],
+     [
+      2018,
+      11.18
+     ],
+     [
+      2020,
+      11.58
+     ],
+     [
+      2022,
+      12.06
+     ],
+     [
+      2024,
+      13.61
+     ],
+     [
+      2026,
+      15.0
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "M",
+    "end": "$15M",
+    "color": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In 2016 it was $5.45 million. A 2017 law roughly doubled it to $11.18 million for 2018.",
+   "say": "In twenty sixteen it was about five and a half million. A twenty seventeen law roughly doubled it, to about eleven point two million for twenty eighteen.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "Estate exemption",
+    "points": [
+     [
+      2016,
+      5.45
+     ],
+     [
+      2018,
+      11.18
+     ],
+     [
+      2020,
+      11.58
+     ],
+     [
+      2022,
+      12.06
+     ],
+     [
+      2024,
+      13.61
+     ],
+     [
+      2026,
+      15.0
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "M",
+    "end": "$15M",
+    "color": "up",
+    "chart_note": {
+     "x": 2018,
+     "text": "x2"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That doubling was set to expire after 2025. Instead, a 2025 federal law set it at $15 million for 2026, indexed after that.",
+   "say": "That doubling was set to expire after twenty twenty-five. Instead, a twenty twenty-five federal law set it at fifteen million for twenty twenty-six, indexed after that.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "Estate exemption",
+    "points": [
+     [
+      2016,
+      5.45
+     ],
+     [
+      2018,
+      11.18
+     ],
+     [
+      2020,
+      11.58
+     ],
+     [
+      2022,
+      12.06
+     ],
+     [
+      2024,
+      13.61
+     ],
+     [
+      2026,
+      15.0
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "M",
+    "end": "$15M",
+    "color": "up",
+    "chart_note": {
+     "x": 2026,
+     "text": "$15M"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Go back further: in 2001, the exemption was $675,000 and the top rate was 55%.",
+   "say": "Go back further. In two thousand one, the exemption was six hundred seventy-five thousand dollars, and the top rate was fifty-five percent.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "2001",
+      "what": "$675K, 55% top rate"
+     },
+     {
+      "when": "2009",
+      "what": "$3.5M, 45% top rate"
+     },
+     {
+      "when": "2018",
+      "what": "$11.18M, doubled"
+     },
+     {
+      "when": "2026",
+      "what": "$15M, then indexed"
+     }
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By 2009 it was $3.5 million with a 45% top rate.",
+   "say": "By two thousand nine, it was three and a half million dollars, with a forty-five percent top rate.",
+   "scene": {
+    "t": "timeline",
+    "keep": true,
+    "events": [
+     {
+      "when": "2001",
+      "what": "$675K, 55% top rate"
+     },
+     {
+      "when": "2009",
+      "what": "$3.5M, 45% top rate"
+     },
+     {
+      "when": "2018",
+      "what": "$11.18M, doubled"
+     },
+     {
+      "when": "2026",
+      "what": "$15M, then indexed"
+     }
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then came the 2018 doubling and the 2026 reset to $15 million.",
+   "say": "Then came the twenty eighteen doubling, and the twenty twenty-six reset to fifteen million.",
+   "scene": {
+    "t": "timeline",
+    "keep": true,
+    "events": [
+     {
+      "when": "2001",
+      "what": "$675K, 55% top rate"
+     },
+     {
+      "when": "2009",
+      "what": "$3.5M, 45% top rate"
+     },
+     {
+      "when": "2018",
+      "what": "$11.18M, doubled"
+     },
+     {
+      "when": "2026",
+      "what": "$15M, then indexed"
+     }
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The result: about 50,500 estates owed tax for 2001 deaths, per the Tax Policy Center. Its 2026 estimate is about 3,900.",
+   "say": "The result? About fifty thousand five hundred estates owed tax for two thousand one deaths, according to the Tax Policy Center. Its twenty twenty-six estimate is about three thousand nine hundred.",
+   "scene": {
+    "t": "compare",
+    "title": "Taxable",
+    "left": {
+     "label": "2001",
+     "value": "50,500",
+     "tone": "neutral",
+     "sub": "TPC"
+    },
+    "right": {
+     "label": "2026 est.",
+     "value": "3,900",
+     "tone": "down",
+     "sub": "TPC"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So the estate tax now lands on the very top. The question is how the very top plans for it.",
+   "say": "So the estate tax now lands on the very top. The question is how the very top plans for it.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Only the very top",
+     "How do they plan?"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 2: Trusts 101",
+   "say": "Chapter two. Trusts one-oh-one.",
+   "scene": {
+    "t": "chapter",
+    "n": 2,
+    "title": "Trusts 101"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A trust is a legal container. One person puts assets in, a trustee manages them, and heirs get them under set rules.",
+   "say": "A trust is a legal container. One person puts assets in, a trustee manages them, and the heirs get them under rules written in advance.",
+   "scene": {
+    "t": "list",
+    "title": "A trust",
+    "items": [
+     "Grantor puts in",
+     "Trustee manages",
+     "Heirs receive"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "There are two big families of trusts: revocable and irrevocable.",
+   "say": "There are two big families of trusts. Revocable, and irrevocable.",
+   "scene": {
+    "t": "split",
+    "title": "Two kinds",
+    "left": {
+     "title": "Revocable",
+     "items": [
+      "Changeable"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Irrevocable",
+     "items": [
+      "Locked in"
+     ],
+     "tone": "up"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A revocable, or living, trust lets you change your mind any time. Its big job is skipping probate, the court process for a will.",
+   "say": "A revocable trust, or living trust, lets you change your mind any time. Its big job is skipping probate, the court process for settling a will.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Revocable trust",
+     "= skip probate"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It's also more private. A will that goes through probate generally becomes public record. A trust usually doesn't.",
+   "say": "It's also more private. A will that goes through probate generally becomes a public record. A trust usually doesn't.",
+   "scene": {
+    "t": "split",
+    "title": "Privacy",
+    "left": {
+     "title": "Will",
+     "items": [
+      "Probate court",
+      "Public record"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Trust",
+     "items": [
+      "No probate",
+      "Stays private"
+     ],
+     "tone": "up"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But here's the catch: a revocable trust saves zero estate tax. You still control it, so it still counts in your estate.",
+   "say": "But here's the catch. A revocable trust saves zero estate tax. You still control it, so it still counts as part of your estate.",
+   "scene": {
+    "t": "stat",
+    "label": "Estate tax saved",
+    "value": "$0",
+    "tone": "down",
+    "sub": "Revocable trust"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The tax planning happens in irrevocable trusts. You give assets away for good, so they and their future growth leave your estate.",
+   "say": "The tax planning happens in irrevocable trusts. You give the assets away for good, so they and their future growth leave your estate.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Your estate",
+     "value": "$10M"
+    },
+    "to": {
+     "label": "Irrevocable trust",
+     "value": "$10M"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That gift uses up part of your lifetime exemption, unless it fits under the annual gift exclusion.",
+   "say": "That gift uses up part of your lifetime exemption, unless it fits under the annual gift exclusion.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Gift = uses",
+     "the exemption"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The annual exclusion is $19,000 per recipient in 2026 and $20,000 in 2027, per the IRS. Here it is every two years.",
+   "say": "The annual exclusion is nineteen thousand dollars per recipient in twenty twenty-six, and twenty thousand in twenty twenty-seven, according to the IRS. Here it is every two years.",
+   "scene": {
+    "t": "chart",
+    "title": "Annual gift limit",
+    "points": [
+     [
+      2019,
+      15
+     ],
+     [
+      2021,
+      15
+     ],
+     [
+      2023,
+      17
+     ],
+     [
+      2025,
+      19
+     ],
+     [
+      2027,
+      20
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "K",
+    "end": "$20K",
+    "color": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: a married couple giving to 4 people in 2027 can move $160,000 a year without touching the exemption.",
+   "say": "By our math, a married couple giving to four people in twenty twenty-seven can move a hundred sixty thousand dollars a year without touching the exemption.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "8 gifts",
+     "value": "$20K each"
+    },
+    "to": {
+     "label": "Per year",
+     "value": "$160K"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Useful, but small next to a $1 billion fortune. For that, families use trusts built to move growth, not just gifts.",
+   "say": "Useful, but tiny next to a billion-dollar fortune. For that, families use trusts built to move growth, not just gifts.",
+   "scene": {
+    "t": "hook",
+    "title": "Move the [growth]",
+    "prop": "chart-up",
+    "value": "$1B",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 3: Trusts that move growth",
+   "say": "Chapter three. Trusts that move growth.",
+   "scene": {
+    "t": "chapter",
+    "n": 3,
+    "title": "Trusts that move growth"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "GRAT stands for grantor retained annuity trust. You put assets in, and the trust pays you back in fixed annual payments.",
+   "say": "GRAT stands for grantor retained annuity trust. You put assets in, and the trust pays you back in fixed yearly payments.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "GRAT = assets in,",
+     "payments back"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The IRS assumes the assets grow at a set rate, called the Section 7520 rate, tied to Treasury yields.",
+   "say": "The IRS assumes the assets grow at a set rate, called the section seventy-five twenty rate, which is tied to Treasury yields.",
+   "scene": {
+    "t": "building",
+    "kind": "fed",
+    "name": "IRS",
+    "label": "7520 rate",
+    "caption": "The hurdle"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "If you set the payments to return everything plus that rate, the gift to your heirs is valued at about zero. That's a 'zeroed-out' GRAT.",
+   "say": "If you set the payments to return everything plus that rate, the gift to your heirs is valued at about zero. Planners call that a zeroed-out GRAT.",
+   "scene": {
+    "t": "stat",
+    "label": "Taxable gift",
+    "value": "~$0",
+    "tone": "up",
+    "sub": "Zeroed-out GRAT"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Any growth above the hurdle rate stays in the trust and passes to heirs free of gift tax.",
+   "say": "Any growth above that hurdle rate stays in the trust and passes to the heirs free of gift tax.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Above the hurdle",
+     "goes to heirs"
+    ],
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A hypothetical, with our math: $10 million of stock goes into a 2-year GRAT, and we assume a 5% IRS rate.",
+   "say": "A hypothetical, with our math. Ten million dollars of stock goes into a two-year GRAT, and we'll assume a five percent IRS rate.",
+   "scene": {
+    "t": "list",
+    "title": "Hypothetical",
+    "items": [
+     "$10M of stock",
+     "2-year GRAT",
+     "Assumed 5% rate"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "To zero it out, the trust pays back $5,378,049 each year, or $10,756,098 in total.",
+   "say": "To zero it out, the trust pays back about five point three eight million dollars each year, or about ten point seven six million in total.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Put in",
+     "value": "$10M"
+    },
+    "to": {
+     "label": "Paid back",
+     "value": "$10.76M"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now say the stock grows 20% a year. After year 1: $12 million, minus a payment, leaves $6.62 million.",
+   "say": "Now say the stock grows twenty percent a year. After year one, it's twelve million, and after the first payment about six point six two million is left.",
+   "scene": {
+    "t": "stat",
+    "label": "After year 1",
+    "value": "$6.62M",
+    "tone": "neutral",
+    "sub": "Our math"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "After year 2: grow 20% again to $7.95 million, pay the last $5.38 million, and $2.57 million is left over.",
+   "say": "After year two, it grows twenty percent again to about seven point nine five million, pays the last five point three eight million, and about two point five seven million is left over.",
+   "scene": {
+    "t": "stat",
+    "label": "Left for heirs",
+    "value": "$2.57M",
+    "tone": "up",
+    "sub": "Our math"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That $2.57 million goes to the heirs, and the taxable gift was valued at about zero.",
+   "say": "That two point five seven million goes to the heirs, and the taxable gift was valued at about zero.",
+   "scene": {
+    "t": "compare",
+    "title": "Result",
+    "left": {
+     "label": "To heirs",
+     "value": "$2.57M",
+     "tone": "up",
+     "sub": "Hypothetical"
+    },
+    "right": {
+     "label": "Taxed gift",
+     "value": "~$0",
+     "tone": "neutral",
+     "sub": "Zeroed-out"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And if the stock falls? Everything just comes back to you. You're roughly back where you started, minus legal costs.",
+   "say": "And if the stock falls? Everything just comes back to you. You're roughly back where you started, minus the legal costs.",
+   "scene": {
+    "t": "split",
+    "title": "Outcomes",
+    "left": {
+     "title": "Stock rises",
+     "items": [
+      "Heirs get extra"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Stock falls",
+     "items": [
+      "Assets come back"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "There are real limits. If the grantor dies during the term, the assets are pulled back into the estate.",
+   "say": "There are real limits, though. If the grantor dies during the term, the assets are pulled back into the estate.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Die during term?",
+     "Back in estate"
+    ],
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "How big is this? In 2013, the lawyer who pioneered GRATs estimated they may have cost the Treasury about $100 billion over 13 years.",
+   "say": "How big is this? In twenty thirteen, the lawyer who pioneered GRATs estimated they may have cost the Treasury about one hundred billion dollars over thirteen years.",
+   "scene": {
+    "t": "stat",
+    "label": "Est. tax cost",
+    "value": "~$100B",
+    "tone": "down",
+    "sub": "2013 estimate"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The Tax Foundation argues banning GRATs wouldn't raise anything like that. And in 2026, the IRS was reported to be challenging how some GRATs were run.",
+   "say": "The Tax Foundation argues that banning GRATs wouldn't raise anything like that. And in twenty twenty-six, the IRS was reported to be challenging how some GRATs were run.",
+   "scene": {
+    "t": "news",
+    "headline": "IRS eyes GRATs",
+    "source": "WSJ, Sept 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Next: most trusts have an expiration date, thanks to an old legal idea called the rule against perpetuities.",
+   "say": "Next up, most trusts have an expiration date, thanks to an old legal idea called the rule against perpetuities.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Rule against",
+     "perpetuities"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Traditionally, it limits a trust to roughly 90 years, or about a lifetime plus 21 years.",
+   "say": "Traditionally, it limits a trust to roughly ninety years, or about a lifetime plus twenty-one years.",
+   "scene": {
+    "t": "stat",
+    "label": "Typical trust life",
+    "value": "~90 yrs",
+    "tone": "neutral",
+    "sub": "Traditional rule"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "South Dakota abolished that rule in 1983. A trust there can, in principle, last forever. That's a dynasty trust.",
+   "say": "South Dakota abolished that rule in nineteen eighty-three. A trust there can, in principle, last forever. That's called a dynasty trust.",
+   "scene": {
+    "t": "building",
+    "kind": "store",
+    "name": "SOUTH DAKOTA",
+    "label": "No limit",
+    "caption": "Since 1983"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Why forever? Money in a well-built dynasty trust can skip estate tax at each generation, within limits.",
+   "say": "Why forever? Money in a well-built dynasty trust can skip estate tax at each generation, within limits.",
+   "scene": {
+    "t": "list",
+    "title": "Generations",
+    "items": [
+     "Kids",
+     "Grandkids",
+     "Great-grandkids"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The limit is the generation-skipping transfer tax. Its exemption matches the estate exemption: $15 million per person in 2026.",
+   "say": "The limit is the generation-skipping transfer tax. Its exemption matches the estate exemption, which is fifteen million dollars per person in twenty twenty-six.",
+   "scene": {
+    "t": "stat",
+    "label": "GST exemption",
+    "value": "$15M",
+    "tone": "neutral",
+    "sub": "IRS, 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Money has followed the rules. South Dakota trust companies held nearly $815 billion at the end of 2024, local outlets reported.",
+   "say": "Money has followed the rules. South Dakota trust companies held nearly eight hundred fifteen billion dollars at the end of twenty twenty-four, local outlets reported.",
+   "scene": {
+    "t": "stat",
+    "label": "SD trust assets",
+    "value": "~$815B",
+    "tone": "up",
+    "sub": "End of 2024"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That was up 22% from about $680 billion a year earlier.",
+   "say": "That was up about twenty-two percent from roughly six hundred eighty billion dollars a year earlier.",
+   "scene": {
+    "t": "compare",
+    "title": "SD trusts",
+    "left": {
+     "label": "End 2023",
+     "value": "$680B",
+     "tone": "neutral",
+     "sub": "SDPB"
+    },
+    "right": {
+     "label": "End 2024",
+     "value": "$815B",
+     "tone": "up",
+     "sub": "KELO"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Another tool has a strange name: the intentionally defective grantor trust, or IDGT.",
+   "say": "Another tool has a really strange name. The intentionally defective grantor trust, or I D G T.",
+   "scene": {
+    "t": "hook",
+    "title": "A [defective] trust",
+    "prop": "box",
+    "label": "IDGT",
+    "value": "Defect",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It's outside your estate for estate tax, but you're still treated as the owner for income tax.",
+   "say": "It's outside your estate for estate tax purposes, but you're still treated as the owner for income tax purposes.",
+   "scene": {
+    "t": "split",
+    "title": "IDGT",
+    "left": {
+     "title": "Estate tax",
+     "items": [
+      "Not yours"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Income tax",
+     "items": [
+      "Still yours"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So you pay the trust's income tax yourself. The IRS ruled in 2004 that this isn't an extra gift, so the trust keeps compounding without paying its own tax.",
+   "say": "So you pay the trust's income tax yourself. The IRS ruled in two thousand four that this isn't an extra gift, so the trust keeps compounding without paying its own tax.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "You pay its tax,",
+     "trust grows"
+    ],
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 4: Holding companies",
+   "say": "Chapter four. Holding companies.",
+   "scene": {
+    "t": "chapter",
+    "n": 4,
+    "title": "Holding companies"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A holding company is a company whose main job is owning other things: businesses, stock, real estate.",
+   "say": "A holding company is a company whose main job is owning other things, like businesses, stock and real estate.",
+   "scene": {
+    "t": "list",
+    "title": "It owns",
+    "items": [
+     "Businesses",
+     "Stock",
+     "Real estate"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Berkshire Hathaway is a famous public example. It owns whole companies, like GEICO and the BNSF railroad.",
+   "say": "Berkshire Hathaway is a famous public example. It owns whole companies, like GEICO and the B N S F railroad.",
+   "scene": {
+    "t": "building",
+    "kind": "store",
+    "name": "HOLDING CO.",
+    "label": "Owns many",
+    "caption": "Berkshire-style"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Wealthy families build private versions, often a family LLC or a family limited partnership.",
+   "say": "Wealthy families build private versions, often a family L L C, or a family limited partnership.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Family LLC",
+     "or partnership"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Parents keep control as managers, and give their kids small, non-controlling slices.",
+   "say": "The parents keep control as the managers, and give their kids small, non-controlling slices.",
+   "scene": {
+    "t": "split",
+    "title": "Family LLC",
+    "left": {
+     "title": "Parents",
+     "items": [
+      "Keep control"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Kids",
+     "items": [
+      "Own slices",
+      "No control"
+     ],
+     "tone": "up"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's the key: a slice you can't control or easily sell is appraised for less than its share of the assets.",
+   "say": "Here's the key. A slice you can't control, and can't easily sell, is appraised for less than its share of the assets.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "No control +",
+     "hard to sell"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Valuation firms say combined discounts often land around 20% to 40%, and the IRS challenges weak cases.",
+   "say": "Valuation firms say combined discounts often land around twenty to forty percent, and the IRS challenges weak cases.",
+   "scene": {
+    "t": "stat",
+    "label": "Typical discount",
+    "value": "20%-40%",
+    "tone": "neutral",
+    "sub": "Valuation firms"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A hypothetical, our math: a $10 million family LLC. A 40% slice is worth $4 million on paper.",
+   "say": "A hypothetical, with our math. Take a ten million dollar family L L C. A forty percent slice is worth four million on paper.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "LLC",
+     "value": "$10M"
+    },
+    "to": {
+     "label": "40% slice",
+     "value": "$4M"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Apply a 30% discount, and the gift is reported at $2.8 million. That's $1.2 million less counted against the exemption.",
+   "say": "Apply a thirty percent discount, and the gift is reported at two point eight million. That's one point two million less counted against the exemption.",
+   "scene": {
+    "t": "compare",
+    "title": "Gift value",
+    "left": {
+     "label": "On paper",
+     "value": "$4M",
+     "tone": "neutral",
+     "sub": "Pro rata"
+    },
+    "right": {
+     "label": "Reported",
+     "value": "$2.8M",
+     "tone": "up",
+     "sub": "30% discount"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "At the top end, families run family offices: private firms that manage one family's money.",
+   "say": "At the very top, families run family offices. Those are private firms that manage one family's money.",
+   "scene": {
+    "t": "building",
+    "kind": "store",
+    "name": "FAMILY OFFICE",
+    "label": "One family",
+    "caption": "Private firm"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Deloitte estimated about 8,030 single-family offices worldwide in 2024, managing about $3.1 trillion.",
+   "say": "Deloitte estimated there were about eight thousand thirty single-family offices worldwide in twenty twenty-four, managing about three point one trillion dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "Family offices",
+    "value": "~8,030",
+    "tone": "up",
+    "sub": "Deloitte, 2024"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's up from about 6,130 in 2019, by Deloitte's count.",
+   "say": "That's up from about six thousand one hundred thirty in twenty nineteen, by Deloitte's count.",
+   "scene": {
+    "t": "compare",
+    "title": "Offices",
+    "left": {
+     "label": "2019",
+     "value": "6,130",
+     "tone": "neutral",
+     "sub": "Deloitte"
+    },
+    "right": {
+     "label": "2024",
+     "value": "8,030",
+     "tone": "up",
+     "sub": "Deloitte"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 5: Buy, borrow, die",
+   "say": "Chapter five. Buy, borrow, die.",
+   "scene": {
+    "t": "chapter",
+    "n": 5,
+    "title": "Buy, borrow, die"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The last idea has a blunt name: buy, borrow, die.",
+   "say": "The last idea has a pretty blunt name. Buy, borrow, die.",
+   "scene": {
+    "t": "list",
+    "title": "The idea",
+    "items": [
+     "Buy",
+     "Borrow",
+     "Die"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Step one: buy assets that grow, like stock or real estate, and don't sell them.",
+   "say": "Step one. Buy assets that grow, like stock or real estate, and don't sell them.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "The idea",
+    "items": [
+     "Buy",
+     "Borrow",
+     "Die"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Step two: need cash? Borrow against them. A loan isn't income, so it isn't taxed.",
+   "say": "Step two. Need cash? Borrow against them instead. A loan isn't income, so it isn't taxed.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "The idea",
+    "items": [
+     "Buy",
+     "Borrow",
+     "Die"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Step three: hold until death. That's where the real tax break lives: the step-up in basis.",
+   "say": "Step three. Hold everything until death. That's where the real tax break lives: the step-up in basis.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "The idea",
+    "items": [
+     "Buy",
+     "Borrow",
+     "Die"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Basis is what you paid. Under the tax code, heirs' basis resets to the value on the date of death.",
+   "say": "Basis is basically what you paid. Under the tax code, the heirs' basis resets to the value on the date of death.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Basis resets",
+     "at death"
+    ],
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: stock bought for $1 million is worth $10 million at death. That's a $9 million gain.",
+   "say": "Here's our math. Stock bought for one million dollars is worth ten million at death. That's a nine million dollar gain.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Bought for",
+     "value": "$1M"
+    },
+    "to": {
+     "label": "Worth at death",
+     "value": "$10M"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Sold while alive at the top federal rate of 23.8%, that gain would owe $2,142,000.",
+   "say": "Sold while alive, at the top federal rate of twenty-three point eight percent, that gain would owe about two point one four million dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "Tax if sold alive",
+    "value": "$2.14M",
+    "tone": "down",
+    "sub": "Our math, 23.8%"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Inherited instead, the heirs' basis is $10 million. Sell at $10 million, and the capital gain is zero.",
+   "say": "Inherited instead, the heirs' basis is ten million. Sell at ten million, and the capital gain is zero.",
+   "scene": {
+    "t": "compare",
+    "title": "$9M gain",
+    "left": {
+     "label": "Sold alive",
+     "value": "$2.14M",
+     "tone": "down",
+     "sub": "Federal tax"
+    },
+    "right": {
+     "label": "Inherited",
+     "value": "$0",
+     "tone": "up",
+     "sub": "Gains tax"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The gain is never taxed as income. The estate tax can still apply, but only above that exemption.",
+   "say": "That gain is never taxed as income. The estate tax can still apply, but only above that big exemption.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "right",
+    "title": "$9M gain",
+    "left": {
+     "label": "Sold alive",
+     "value": "$2.14M",
+     "tone": "down",
+     "sub": "Federal tax"
+    },
+    "right": {
+     "label": "Inherited",
+     "value": "$0",
+     "tone": "up",
+     "sub": "Gains tax"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Borrowing has risks. If the assets fall, lenders can demand more collateral or force a sale.",
+   "say": "Borrowing has real risks. If the assets fall, lenders can demand more collateral, or even force a sale.",
+   "scene": {
+    "t": "hook",
+    "title": "Margin [call]",
+    "prop": "chart-down",
+    "value": "Risk",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And the Tax Policy Center argues the very wealthy mostly save rather than borrow. In its view, the step-up is the bigger deal.",
+   "say": "And the Tax Policy Center argues the very wealthy mostly save rather than borrow. In its view, the step-up is the bigger deal.",
+   "scene": {
+    "t": "quote",
+    "text": "The Rich's Real Tax Trick Isn't 'Buy, Borrow, Die'",
+    "source": "Tax Policy Center, TaxVox"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "There's a trade-off, too. Assets already given to most irrevocable trusts generally don't get a step-up at death.",
+   "say": "There's a trade-off, too. Assets already given away to most irrevocable trusts generally don't get that step-up at death.",
+   "scene": {
+    "t": "split",
+    "title": "Trade-off",
+    "left": {
+     "title": "Keep it",
+     "items": [
+      "Step-up at death",
+      "In your estate"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Give it",
+     "items": [
+      "Out of estate",
+      "No step-up"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So planners weigh estate tax against capital gains tax, asset by asset.",
+   "say": "So planners end up weighing estate tax against capital gains tax, one asset at a time.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Estate tax vs",
+     "gains tax"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 6: The recap",
+   "say": "Chapter six. The recap.",
+   "scene": {
+    "t": "chapter",
+    "n": 6,
+    "title": "The recap"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The estate tax is 40% at the top, but in 2027 the first $15.48 million per person is exempt.",
+   "say": "The estate tax is forty percent at the top, but in twenty twenty-seven the first fifteen and a half million dollars per person is exempt.",
+   "scene": {
+    "t": "stat",
+    "label": "2027 exemption",
+    "value": "$15.48M",
+    "tone": "neutral",
+    "sub": "IRS"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Revocable trusts skip probate and keep things private, but save no estate tax.",
+   "say": "Revocable trusts skip probate and keep things private, but they save no estate tax.",
+   "scene": {
+    "t": "list",
+    "title": "Recap",
+    "items": [
+     "Trusts: privacy",
+     "GRATs: growth",
+     "Dynasty: forever",
+     "Step-up at death"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "GRATs move growth above an IRS hurdle to heirs, with a taxable gift valued near zero.",
+   "say": "GRATs move growth above an IRS hurdle rate to heirs, with a taxable gift valued near zero.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Recap",
+    "items": [
+     "Trusts: privacy",
+     "GRATs: growth",
+     "Dynasty: forever",
+     "Step-up at death"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Dynasty trusts in states like South Dakota can last for generations.",
+   "say": "Dynasty trusts, in states like South Dakota, can last for generations.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Recap",
+    "items": [
+     "Trusts: privacy",
+     "GRATs: growth",
+     "Dynasty: forever",
+     "Step-up at death"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And holding growing assets until death can wipe out the capital gains tax on that growth for heirs.",
+   "say": "And holding growing assets until death can wipe out the capital gains tax on that growth for the heirs.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Recap",
+    "items": [
+     "Trusts: privacy",
+     "GRATs: growth",
+     "Dynasty: forever",
+     "Step-up at death"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Family LLCs and holding companies add control, and discounts, on top.",
+   "say": "Family L L Cs and holding companies add control, and valuation discounts, on top.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "+ LLCs and",
+     "holding companies"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "None of it is secret, and all of it is legal. It mostly takes lawyers, appraisers and a lot of money to start with.",
+   "say": "None of it is secret, and all of it is legal. It mostly takes lawyers, appraisers, and a lot of money to start.",
+   "scene": {
+    "t": "split",
+    "title": "In short",
+    "left": {
+     "title": "It's legal",
+     "items": [
+      "In the tax code"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "It's costly",
+     "items": [
+      "Lawyers",
+      "Appraisers"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Which is why a 40% tax ends up touching about 1 in 1,000 deaths.",
+   "say": "Which is why a forty percent tax ends up touching only about one in a thousand deaths.",
+   "scene": {
+    "t": "hook",
+    "title": "About [1 in 1,000]",
+    "prop": "bag",
+    "label": "Estate",
+    "value": "0.1%",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "How the ultra-wealthy use trusts and holding companies (GRATs, dynasty trusts, step-up)",
+  "ig": "A 40% tax that hits about 1 in 1,000 deaths. Here's how trusts and holding companies work.",
+  "tiktok": "This 40% tax hits about 1 in 1,000 deaths. Here's why.",
+  "yt_desc": "The federal estate tax has a 40% top rate, yet the Tax Policy Center estimates only about 3,900 estates owe it, around 0.1% of deaths. This video explains, from zero, the exemption ($15 million per person in 2026 and $15.48 million in 2027, per the IRS), revocable versus irrevocable trusts, probate and privacy, and the annual gift exclusion. We walk through GRATs with a worked hypothetical, dynasty trusts and South Dakota, intentionally defective grantor trusts, family LLCs and valuation discounts, family offices, and 'buy, borrow, die' with the step-up in basis, all with our own math labelled.\n\nCHAPTERS\n\nSources: IRS estate and gift tax tables and 2027 inflation adjustments (Rev. Proc. 2026-35); Congressional Research Service, The Estate and Gift Tax: An Overview (2025); Tax Policy Center (Aug 10, 2026; Jan 2024); ProPublica (Sept 2021); Drake Law Review (2015); WSJ (Sept 2026); KELO and SDPB on South Dakota trust assets (2024 data); Journal of Accountancy (2008) on IDGTs; Mercer Capital and ThinkAdvisor on valuation discounts; Deloitte, Defining the Family Office Landscape (2024); Fortune (Dec 2026) and Kiplinger on capital gains rates. Worked examples are our math and hypothetical.\n\nNews and education, not financial advice.\n\n#estatetax #trusts #personalfinance",
+  "tags": [
+   "estate tax",
+   "trusts",
+   "GRAT",
+   "dynasty trust",
+   "step-up in basis",
+   "buy borrow die",
+   "family office",
+   "holding company",
+   "personal finance"
+  ]
+ }
+}
