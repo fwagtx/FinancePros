@@ -1,0 +1,186 @@
+{
+ "series": "ticker",
+ "header": "Can collectors\ncall anytime?",
+ "cover": {
+  "title": "Call Anytime?",
+  "prop": "bill",
+  "label": "Past due",
+  "value": "7 in 7"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Myth: debt collectors can call you whenever they want. Nope.",
+   "say": "Myth: debt collectors can call you whenever they want. Nope.",
+   "scene": {
+    "t": "hook",
+    "title": "Call [Anytime]?",
+    "prop": "bill",
+    "label": "Past due",
+    "value": "8am-9pm",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Federal rules set their hours: generally no calls before 8 a.m. or after 9 p.m., your local time.",
+   "say": "Federal rules set their hours: generally no calls before eight a.m. or after nine p.m., your local time.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Not before 8am",
+     "or after 9pm"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "There's even a speed limit. More than 7 calls in 7 days about one debt is presumed harassment.",
+   "say": "There's even a speed limit. More than seven calls in seven days about one debt is presumed harassment.",
+   "scene": {
+    "t": "stat",
+    "label": "Calls in 7 days",
+    "value": "7 max",
+    "tone": "neutral",
+    "sub": "Reg F, since 2021",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And once you actually talk, they generally have to wait 7 days to call again.",
+   "say": "And once you actually talk, they generally have to wait seven days to call again.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "Day 1",
+      "what": "You talk"
+     },
+     {
+      "when": "Day 7",
+      "what": "Still waiting"
+     },
+     {
+      "when": "Day 8",
+      "what": "Can call again"
+     }
+    ],
+    "reveal": 3,
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "You can say your job bans calls at work, or tell them in writing to stop.",
+   "say": "You can say your job bans calls at work, or tell them in writing to stop.",
+   "scene": {
+    "t": "list",
+    "title": "Your moves",
+    "items": [
+     "No calls at work",
+     "Stop, in writing"
+    ],
+    "reveal": 2,
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The catch: stopping the calls doesn't erase the debt. They can still sue or report it.",
+   "say": "The catch: stopping the calls doesn't erase the debt. They can still sue or report it.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Calls stop.",
+     "Debt doesn't."
+    ],
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "These rules mostly cover third-party collectors, usually not your original lender, though some state laws add more.",
+   "say": "These rules mostly cover third-party collectors, usually not your original lender, though some state laws add more.",
+   "scene": {
+    "t": "split",
+    "title": "Covered?",
+    "left": {
+     "title": "Collectors",
+     "items": [
+      "Agencies",
+      "For others"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Your lender",
+     "items": [
+      "Usually not",
+      "Some states: yes"
+     ],
+     "tone": "neutral"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Debt collection complaints are up too: about 387,000 to the CFPB in 2025, about 3 times 2021.",
+   "say": "Debt collection complaints are up too: about three hundred eighty-seven thousand to the C F P B in twenty twenty-five, about triple twenty twenty-one.",
+   "scene": {
+    "t": "chart",
+    "title": "CFPB complaints",
+    "points": [
+     [
+      2021,
+      121.7
+     ],
+     [
+      2022,
+      115.9
+     ],
+     [
+      2023,
+      109.9
+     ],
+     [
+      2024,
+      207.8
+     ],
+     [
+      2025,
+      387.4
+     ]
+    ],
+    "suffix": "K",
+    "end": "387K",
+    "color": "up",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Know the rules."
+   }
+  }
+ ],
+ "post": {
+  "title": "Can debt collectors call you anytime? Federal rules say no",
+  "ig": "Myth: debt collectors can call you whenever they want.\nUnder the FDCPA and the CFPB's Regulation F (in effect since Nov 30, 2021), collectors generally can't call before 8 a.m. or after 9 p.m. your local time.\nMore than 7 calls in 7 days about one debt, or a call within 7 days after you talk to them, is presumed harassment.\nYou can say your job bans calls at work, or tell them in writing to stop. That doesn't erase the debt: they can still sue or report it.\nThe CFPB received about 387,400 debt collection complaints in 2025, up from about 121,700 in 2021. Rules mainly cover third-party collectors; state laws may add more.\nSources: CFPB, FTC, Regulation F (12 CFR 1006), CFPB annual reports.\nNews and education, not financial advice. Not legal advice.\nFollow @financeprostv for money explained simply.\n#debtcollection #consumerrights #moneytips #personalfinance #financeprostv",
+  "tiktok": "Debt collectors can't call whenever they want: no calls before 8am or after 9pm. Not financial advice. #moneytok #personalfinance #debt #financeprostv",
+  "yt_desc": "Under the FDCPA and the CFPB's Regulation F (since Nov 30, 2021), debt collectors generally can't call before 8 a.m. or after 9 p.m. your time, and more than 7 calls in 7 days about one debt is presumed harassment. You can ask them in writing to stop, but that doesn't erase the debt; the CFPB got about 387,400 debt collection complaints in 2025 (CFPB, FTC). News and education, not financial advice. #Shorts #debtcollection #personalfinance",
+  "tags": [
+   "debt collector rules",
+   "fdcpa explained",
+   "regulation f",
+   "debt collection calls",
+   "consumer rights"
+  ]
+ }
+}
