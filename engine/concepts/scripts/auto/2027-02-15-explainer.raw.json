@@ -1,0 +1,200 @@
+{
+ "series": "acorn",
+ "header": "Acorn Economics\nReplant your acorns",
+ "cover": {
+  "title": "Replant Acorns?",
+  "prop": "acorns",
+  "label": "$10,000",
+  "value": "$7.6M"
+ },
+ "lines": [
+  {
+   "who": "nutty",
+   "text": "Same $10,000. $1.1 million, or $7.6 million?",
+   "say": "Same ten grand. One point one million, or seven point six?",
+   "scene": {
+    "t": "hook",
+    "title": "Same [acorns]",
+    "prop": "acorns",
+    "label": "$10,000",
+    "value": "$7.6M",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "That's $10,000 in the S&P 500, 1960 to 2025, per Hartford Funds: price only versus dividends reinvested.",
+   "say": "That's ten grand in the S and P five hundred, nineteen sixty to twenty twenty-five, per Hartford Funds: price only, versus dividends reinvested.",
+   "scene": {
+    "t": "compare",
+    "title": "Since 1960",
+    "left": {
+     "label": "Price only",
+     "value": "$1.14M",
+     "tone": "down",
+     "sub": "no dividends"
+    },
+    "right": {
+     "label": "Replanted",
+     "value": "$7.58M",
+     "tone": "up",
+     "sub": "dividends back in"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Hartford says 85% of that total return came from reinvested dividends and compounding.",
+   "say": "Hartford says eighty-five percent of that total return came from reinvested dividends and compounding.",
+   "scene": {
+    "t": "compare",
+    "title": "Since 1960",
+    "left": {
+     "label": "Price only",
+     "value": "$1.14M",
+     "tone": "down",
+     "sub": "no dividends"
+    },
+    "right": {
+     "label": "Replanted",
+     "value": "$7.58M",
+     "tone": "up",
+     "sub": "dividends back in"
+    },
+    "keep": true,
+    "winner": "right",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Squirrel owns a tree. Each year it drops free acorns: dividends.",
+   "say": "Squirrel owns a tree. Each year it drops free acorns: dividends.",
+   "scene": {
+    "t": "squirrel",
+    "kind": "tree",
+    "caption": "Free acorns",
+    "label": "dividends",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Spend them, or replant them? Auto-replanting is a DRIP: a dividend reinvestment plan.",
+   "say": "Spend them, or replant them? Auto-replanting is a drip: a dividend reinvestment plan.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "DRIP =",
+     "auto-replant"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Our math, hypothetical, not a forecast: $10,000, 7% growth plus a 2% dividend, for 20 years.",
+   "say": "Our math, hypothetical, not a forecast: ten thousand dollars, seven percent growth plus a two percent dividend, for twenty years.",
+   "scene": {
+    "t": "chart",
+    "title": "Replanted, our math",
+    "points": [
+     [
+      0,
+      10000
+     ],
+     [
+      5,
+      15386
+     ],
+     [
+      10,
+      23674
+     ],
+     [
+      15,
+      36425
+     ],
+     [
+      20,
+      56044
+     ]
+    ],
+    "prefix": "$",
+    "end": "$56,044",
+    "color": "up",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Take them as cash: about $47,000. Replant them: about $56,000.",
+   "say": "Take them as cash: about forty-seven thousand. Replant them: about fifty-six thousand.",
+   "scene": {
+    "t": "compare",
+    "title": "20 years",
+    "left": {
+     "label": "Take cash",
+     "value": "$46,896",
+     "tone": "neutral",
+     "sub": "shares + cash"
+    },
+    "right": {
+     "label": "Replant",
+     "value": "$56,044",
+     "tone": "up",
+     "sub": "all shares"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "One catch: in a regular brokerage account, the IRS still taxes reinvested dividends.",
+   "say": "One catch: in a regular brokerage account, the IRS still taxes reinvested dividends.",
+   "scene": {
+    "t": "stat",
+    "label": "Replanted divs",
+    "value": "Taxable",
+    "tone": "down",
+    "sub": "IRS, regular acct",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Squirrel replants. Boring. Then the new trees drop acorns too.",
+   "say": "Squirrel replants. Boring. Then the new trees drop acorns too.",
+   "scene": {
+    "t": "squirrel",
+    "kind": "plant",
+    "caption": "Acorns plant acorns",
+    "label": "DRIP",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Squirrel explained dividend reinvesting. Squirrel would like one follow.",
+   "say": "Squirrel explained dividend reinvesting. Squirrel would like one follow.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Replanted acorns grow trees"
+   }
+  }
+ ],
+ "post": {
+  "title": "$10,000 since 1960: $1.1M or $7.6M? Dividends decided",
+  "ig": "Same $10,000. $1.1 million, or $7.6 million?\nHartford Funds: $10,000 in the S&P 500 from 1960 to 2025 grew to $1,143,013 on price alone, or $7,580,231 with dividends reinvested. They attribute 85% of that cumulative total return to reinvested dividends and compounding.\nA DRIP (dividend reinvestment plan) uses dividends to buy more shares automatically.\nOur math, hypothetical, not a forecast: $10,000 at 7% growth plus a 2% dividend for 20 years is $56,044 replanted vs $46,896 taken as cash (no taxes or fees). For context, the S&P 500 yielded 1.12% as of April 30, 2026 (S&P DJI).\nThe IRS taxes reinvested dividends in a regular brokerage account, the same as cash dividends.\nSources: Hartford Funds, The Power of Dividends (data to 12/31/2025); S&P Dow Jones Indices; IRS.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#acorneconomics #dividends #investing #personalfinance #financeprostv",
+  "tiktok": "Same $10,000 since 1960: $1.1M or $7.6M? Replanted dividends. Not financial advice. #moneytok #personalfinance #dividends #financeprostv",
+  "yt_desc": "Per Hartford Funds, $10,000 in the S&P 500 from 1960 to 2025 grew to about $1.14 million on price alone, or about $7.58 million with dividends reinvested. A DRIP reinvests dividends automatically; in a regular brokerage account the IRS still taxes them. Our hypothetical math: $10,000 at 7% growth plus a 2% dividend for 20 years is $56,044 replanted vs $46,896 taken as cash. News and education, not financial advice. #Shorts #dividends #personalfinance",
+  "tags": [
+   "dividend reinvestment explained",
+   "what is a DRIP",
+   "reinvesting dividends",
+   "S&P 500 total return",
+   "acorn economics"
+  ]
+ }
+}
