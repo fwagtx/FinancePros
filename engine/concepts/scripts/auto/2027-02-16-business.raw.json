@@ -4,20 +4,20 @@
  "cover": {
   "title": "The Growing Loan",
   "prop": "house",
-  "label": "Owed",
-  "value": "+97%"
+  "label": "Loan pmt",
+  "value": "$0/mo"
  },
  "lines": [
   {
    "who": "ticker",
-   "text": "This loan can nearly double without a single monthly payment.",
-   "say": "This loan can nearly double without a single monthly payment.",
+   "text": "This loan grows every month, with no monthly loan payments.",
+   "say": "This loan grows every month, with no monthly loan payments.",
    "scene": {
     "t": "hook",
     "title": "No [payments], owes more",
     "prop": "house",
-    "label": "Owed",
-    "value": "+97%",
+    "label": "Loan pmt",
+    "value": "$0/mo",
     "mood": "shock"
    }
   },
@@ -53,8 +53,8 @@
   },
   {
    "who": "ticker",
-   "text": "Then interest and a monthly servicing fee, both added to the balance.",
-   "say": "Then interest and a monthly servicing fee, both added to the balance.",
+   "text": "Then interest and any servicing fee, all added to the balance.",
+   "say": "Then interest and any servicing fee, all added to the balance.",
    "scene": {
     "t": "list",
     "keep": true,
@@ -138,7 +138,7 @@
      "label": "Upfront",
      "value": "2%",
      "tone": "neutral",
-     "sub": "of home value"
+     "sub": "of value or limit"
     },
     "right": {
      "label": "Yearly",
@@ -151,8 +151,8 @@
   },
   {
    "who": "ticker",
-   "text": "Why? Heirs never owe more than the home is worth; FHA covers the gap.",
-   "say": "Why? Heirs never owe more than the home is worth; F H A covers the gap.",
+   "text": "Why? Neither you nor your heirs owe more than the home's value.",
+   "say": "Why? Neither you nor your heirs owe more than the home's value.",
    "scene": {
     "t": "board",
     "lines": [
@@ -164,8 +164,8 @@
   },
   {
    "who": "ticker",
-   "text": "Lenders earn fees and interest; FHA takes the home-value risk. Education only, not financial advice.",
-   "say": "Lenders earn fees and interest; F H A takes the home value risk. Education only, not financial advice.",
+   "text": "Lenders earn fees and interest; FHA takes the shortfall risk. You still pay property taxes, insurance and upkeep. Not financial advice.",
+   "say": "Lenders earn fees and interest; F H A takes the shortfall risk. You still pay property taxes, insurance and upkeep. Not financial advice.",
    "scene": {
     "t": "split",
     "title": "Who earns",
@@ -201,9 +201,9 @@
  ],
  "post": {
   "title": "How reverse mortgage lenders make money on a growing loan",
-  "ig": "This loan can nearly double without a single monthly payment.\nMost reverse mortgages are FHA-insured HECMs for homeowners 62 and older; interest and fees are added to the balance each month.\nLenders earn an origination fee (HUD cap: greater of $2,500 or 2% of the first $200,000 plus 1% above, max $6,000), interest, a monthly servicing fee, and by selling the loans into Ginnie Mae-guaranteed HMBS.\nThe mortgage insurance (2% upfront, 0.5% a year) goes to FHA, which covers any gap: heirs never owe more than the home is worth (or 95% of appraised value).\nOur math, hypothetical: $150,000 at 7% compounding yearly = about $295,073 after 10 years. Not a forecast.\nSources: HUD, CFPB, Ginnie Mae, 24 CFR 206.27.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#howtheymakemoney #reversemortgage #retirement #business #financeprostv",
-  "tiktok": "This loan can nearly double with no monthly payments. Here's how the lenders get paid. Not financial advice. #moneytok #personalfinance #financeprostv",
-  "yt_desc": "Most reverse mortgages are FHA-insured HECMs for homeowners 62+, and lenders earn an origination fee capped at $6,000, interest and servicing fees added to the balance, and proceeds from selling the loans into Ginnie Mae-guaranteed HMBS. The 2% upfront and 0.5% annual mortgage insurance goes to FHA, which covers the gap if the loan outgrows the home. Our hypothetical math: $150,000 at 7% compounding yearly grows to about $295,073 in 10 years. Sources: HUD, CFPB, Ginnie Mae. News and education, not financial advice. #Shorts #reversemortgage #business",
+  "ig": "This loan grows every month, with no monthly loan payments.\nMost reverse mortgages are FHA-insured HECMs for homeowners 62 and older; interest, mortgage insurance and any servicing fee are added to the balance each month, so it compounds. You still pay property taxes, homeowners insurance and upkeep.\nLenders earn an origination fee (HUD cap: greater of $2,500 or 2% of the first $200,000 plus 1% above, max $6,000), interest, a monthly servicing fee where charged (HUD cap $30, or $35 on monthly-adjusting loans; many lenders build it into the rate), and by selling the loans into Ginnie Mae-guaranteed HMBS.\nThe mortgage insurance (2% upfront on the home's value up to the FHA limit, plus 0.5% a year of the balance) goes to FHA, which covers any gap: neither you nor your heirs owe more than the home is worth, and heirs can settle the loan for 95% of appraised value.\nOur math, hypothetical: $150,000 at 7% compounding yearly = about $295,073 after 10 years (+97%). Not a forecast.\nSources: HUD, CFPB, Ginnie Mae, 24 CFR 206.27.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#howtheymakemoney #reversemortgage #retirement #business #financeprostv",
+  "tiktok": "This loan grows every month with no monthly loan payments. Here's how lenders profit. Not financial advice. #moneytok #personalfinance #financeprostv",
+  "yt_desc": "Most reverse mortgages are FHA-insured HECMs for homeowners 62+, with no monthly loan payments (you still pay property taxes, insurance and upkeep). Lenders earn an origination fee capped at $6,000, interest and any servicing fee added to the balance, and proceeds from selling the loans into Ginnie Mae-guaranteed HMBS. The 2% upfront and 0.5% annual mortgage insurance goes to FHA, which covers the gap if the loan outgrows the home. Our hypothetical math: $150,000 at 7% compounding yearly grows to about $295,073 in 10 years. Sources: HUD, CFPB, Ginnie Mae. News and education, not financial advice. #Shorts #reversemortgage #business",
   "tags": [
    "reverse mortgage",
    "how they make money",
