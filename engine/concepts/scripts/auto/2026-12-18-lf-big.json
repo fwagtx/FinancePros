@@ -1,0 +1,1731 @@
+{
+ "id": "2026-12-18-lf-big",
+ "format": "landscape",
+ "series": "ticker",
+ "header": "THE BIG STORY",
+ "cover": {
+  "title": "Your Dollar Got Stronger.",
+  "prop": "bill",
+  "label": "$1",
+  "value": "+9.7%"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Your dollar buys almost 10% more euros than last New Year's.",
+   "say": "Your dollar buys almost ten percent more euros than last New Year's.",
+   "scene": {
+    "t": "hook",
+    "title": "Your dollar [grew]",
+    "prop": "bill",
+    "label": "$1",
+    "value": "+9.7%",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And this week, three of the world's biggest central banks made big rate calls in just two days.",
+   "say": "And this week, three of the world's biggest central banks made big rate calls in just two days.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "germany",
+      "mood": "worried",
+      "says": "Euro area: hike"
+     },
+     {
+      "name": "uk",
+      "mood": "happy",
+      "says": "Hold!"
+     },
+     {
+      "name": "japan",
+      "mood": "worried",
+      "says": "Hike"
+     }
+    ],
+    "caption": "Central bank week"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Europe hiked. Japan hiked, to its highest rate since 1995.",
+   "say": "Europe hiked. Japan hiked, to its highest rate since nineteen ninety-five.",
+   "scene": {
+    "t": "stat",
+    "label": "Japan's rate",
+    "value": "1.5%",
+    "tone": "up",
+    "sub": "Highest since 1995",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And Britain froze, even though markets had priced in about an 80% chance of a hike.",
+   "say": "And Britain froze, even though markets had priced in about an eighty percent chance of a hike.",
+   "scene": {
+    "t": "stat",
+    "label": "UK hike odds",
+    "value": "~80%",
+    "tone": "neutral",
+    "sub": "Market pricing"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The vote was 5 to 4. A single vote made all the difference.",
+   "say": "The vote was five to four. A single vote made all the difference.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Vote: 5-4",
+     "One vote decided"
+    ],
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So why is almost everyone hiking, and why is your dollar still so strong?",
+   "say": "So why is almost everyone hiking, and why is your dollar still so strong?",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Everyone hikes.",
+     "Dollar still up?"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Today: what happened, why, the dollar's big year, and what it means for you.",
+   "say": "Today: what happened, why, the dollar's big year, and what it means for you.",
+   "scene": {
+    "t": "list",
+    "title": "Today",
+    "items": [
+     "What happened",
+     "Why now",
+     "The dollar",
+     "Your money"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By the end, you'll know how a vote in Tokyo reaches your next trip, and even your 401(k).",
+   "say": "By the end, you'll know how a vote in Tokyo reaches your next trip, and even your four oh one k.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "London, Tokyo...",
+     "...your wallet"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 1: Three banks, three moves",
+   "say": "Chapter one. Three banks, three moves.",
+   "scene": {
+    "t": "chapter",
+    "n": 1,
+    "title": "Three banks, three moves"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Start Thursday in Frankfurt, where the European Central Bank sets rates for the 21 euro countries.",
+   "say": "Start Thursday in Frankfurt, where the European Central Bank sets rates for the twenty-one euro countries.",
+   "scene": {
+    "t": "building",
+    "kind": "fed",
+    "name": "EUROPEAN CENTRAL BANK",
+    "label": "Dec 17",
+    "caption": "Rates for 21 nations"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It raised its deposit rate by a quarter point, to 2.75% from 2.5%. It takes effect December 23.",
+   "say": "It raised its deposit rate by a quarter point, to two point seven five percent from two and a half. It takes effect December twenty-third.",
+   "scene": {
+    "t": "compare",
+    "title": "ECB rate",
+    "left": {
+     "label": "Before",
+     "value": "2.50%",
+     "tone": "neutral",
+     "sub": "deposit rate"
+    },
+    "right": {
+     "label": "Now",
+     "value": "2.75%",
+     "tone": "up",
+     "sub": "from Dec 23"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's its third hike this year, after June and September, and markets fully expected it.",
+   "say": "That's its third hike this year, after June and September, and markets fully expected it.",
+   "scene": {
+    "t": "list",
+    "title": "ECB in 2026",
+    "items": [
+     "June: 2.25%",
+     "September: 2.50%",
+     "December: 2.75%"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The reason, in the bank's own words: the energy shock that started in March has proved more persistent over recent months.",
+   "say": "The reason, in the bank's own words: the energy shock that started in March has proved more persistent over recent months.",
+   "scene": {
+    "t": "quote",
+    "text": "The energy shock that started in March has proved more persistent over recent months.",
+    "source": "European Central Bank, Dec 17, 2026",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Euro area prices were up 3.7% in November from a year earlier, and energy alone was up almost 18%.",
+   "say": "Euro area prices were up three point seven percent in November from a year earlier, and energy alone was up almost eighteen percent.",
+   "scene": {
+    "t": "compare",
+    "title": "Euro area",
+    "left": {
+     "label": "All prices",
+     "value": "3.7%",
+     "tone": "down",
+     "sub": "Nov, 1 year"
+    },
+    "right": {
+     "label": "Energy",
+     "value": "+17.9%",
+     "tone": "down",
+     "sub": "Nov, 1 year"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's a big jump for a region that started 2026 with inflation at just 1.7%.",
+   "say": "That's a big jump for a region that started twenty twenty-six with inflation at just one point seven percent.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Start of 2026",
+     "value": "1.7%"
+    },
+    "to": {
+     "label": "November 2026",
+     "value": "3.7%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "ECB staff expect inflation to average 3.1% next year, and to get back to 2% only in 2029.",
+   "say": "E C B staff expect inflation to average three point one percent next year, and to get back to two percent only in twenty twenty-nine.",
+   "scene": {
+    "t": "stat",
+    "label": "ECB staff, 2027",
+    "value": "3.1%",
+    "tone": "down",
+    "sub": "2% only by 2029"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Germany stands in for the whole euro area here, and borrowing just got pricier across the bloc.",
+   "say": "Germany stands in for the whole euro area here, and borrowing just got pricier across the bloc.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "germany",
+      "mood": "worried",
+      "says": "Euro area: 2.75%"
+     }
+    ],
+    "caption": "Germany = euro area"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A little earlier that same day, it was London's turn.",
+   "say": "A little earlier that same day, it was London's turn.",
+   "scene": {
+    "t": "building",
+    "kind": "fed",
+    "name": "BANK OF ENGLAND",
+    "label": "Dec 17",
+    "caption": "London's turn"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Right before the decision, markets priced in about an 80% chance of a hike.",
+   "say": "Right before the decision, markets priced in about an eighty percent chance of a hike.",
+   "scene": {
+    "t": "stat",
+    "label": "Hike odds, before",
+    "value": "~80%",
+    "tone": "neutral",
+    "sub": "Market pricing",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Instead, the Bank of England held at 4%. Five members voted to hold, and four wanted a hike to 4.25%.",
+   "say": "Instead, the Bank of England held at four percent. Five members voted to hold, and four wanted a hike to four and a quarter.",
+   "scene": {
+    "t": "compare",
+    "title": "UK vote",
+    "left": {
+     "label": "Hold",
+     "value": "5",
+     "tone": "neutral",
+     "sub": "stay at 4%"
+    },
+    "right": {
+     "label": "Hike",
+     "value": "4",
+     "tone": "up",
+     "sub": "to 4.25%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Five beat four, so the rate stayed put, and traders were caught off guard.",
+   "say": "Five beat four, so the rate stayed put, and traders were caught off guard.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "left",
+    "title": "UK vote",
+    "left": {
+     "label": "Hold",
+     "value": "5",
+     "tone": "neutral",
+     "sub": "stay at 4%"
+    },
+    "right": {
+     "label": "Hike",
+     "value": "4",
+     "tone": "up",
+     "sub": "to 4.25%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Its explanation: the evidence since then does not justify a back-to-back increase at this meeting, although a further increase as soon as February is possible.",
+   "say": "Its explanation: the evidence since then does not justify a back-to-back increase at this meeting, although a further increase as soon as February is possible.",
+   "scene": {
+    "t": "quote",
+    "text": "...the evidence since then does not justify a back-to-back increase at this meeting, although a further increase as soon as February is possible.",
+    "source": "Bank of England, Dec 17, 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Back-to-back, because in November it hiked from 3.75% to 4%, its first increase since 2023.",
+   "say": "Back-to-back, because in November it hiked from three point seven five percent to four, its first increase since twenty twenty-three.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Nov: 3.75% to 4%",
+     "First since 2023"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And UK inflation was 3.6% in November, still well above the bank's 2% goal.",
+   "say": "And U K inflation was three point six percent in November, still well above the bank's two percent goal.",
+   "scene": {
+    "t": "stat",
+    "label": "UK inflation, Nov",
+    "value": "3.6%",
+    "tone": "down",
+    "sub": "Goal: 2%"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So for now, Britain is saying not yet, even with prices rising almost twice as fast as it wants.",
+   "say": "So for now, Britain is saying not yet, even with prices rising almost twice as fast as it wants.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "uk",
+      "mood": "happy",
+      "says": "Not yet."
+     }
+    ],
+    "caption": "UK: hold at 4%"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then, overnight, Tokyo. The Bank of Japan raised its rate to 1.5%, from 1.25%.",
+   "say": "Then, overnight, Tokyo. The Bank of Japan raised its rate to one and a half percent, from one and a quarter.",
+   "scene": {
+    "t": "building",
+    "kind": "fed",
+    "name": "BANK OF JAPAN",
+    "label": "1.5%",
+    "caption": "Dec 18, Tokyo"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the highest since 1995, and its third hike this year, after June and September.",
+   "say": "That's the highest since nineteen ninety-five, and its third hike this year, after June and September.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "June",
+      "Up to 1%"
+     ],
+     [
+      "Sept",
+      "Up to 1.25%"
+     ],
+     [
+      "Dec",
+      "Up to 1.5%"
+     ]
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Japan hadn't had a three-hike year since 1989, at the height of its famous bubble economy.",
+   "say": "Japan hadn't had a three-hike year since nineteen eighty-nine, at the height of its famous bubble economy.",
+   "scene": {
+    "t": "hook",
+    "title": "First since [1989]",
+    "prop": "chart-up",
+    "label": "Japan",
+    "value": "3 hikes",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The vote was 7 to 2, and the governor said the bank will consider raising rates at every meeting.",
+   "say": "The vote was seven to two, and the governor said the bank will consider raising rates at every meeting.",
+   "scene": {
+    "t": "stat",
+    "label": "Japan vote, Dec 18",
+    "value": "7-2",
+    "tone": "neutral",
+    "sub": "Kyodo News"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The governor also called the yen's moves a big factor for policy. Remember that, because it matters later.",
+   "say": "The governor also called the yen's moves a big factor for policy. Remember that, because it matters later.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "The yen:",
+     "\"a big factor\""
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Japan's core prices rose 2.6% in November from a year earlier, up from 2.2% in October.",
+   "say": "Japan's core prices rose two point six percent in November from a year earlier, up from two point two percent in October.",
+   "scene": {
+    "t": "compare",
+    "title": "Japan core",
+    "left": {
+     "label": "October",
+     "value": "2.2%",
+     "tone": "neutral",
+     "sub": "1 year"
+    },
+    "right": {
+     "label": "November",
+     "value": "2.6%",
+     "tone": "down",
+     "sub": "1 year"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In Japan, loans now cost more, savings earn more, and a weak yen makes imported food and fuel pricier.",
+   "say": "In Japan, loans now cost more, savings earn more, and a weak yen makes imported food and fuel pricier.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "japan",
+      "mood": "worried",
+      "says": "Rates: 1.5%"
+     }
+    ],
+    "caption": "Japan: hike to 1.5%"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 2: Why everyone is hiking",
+   "say": "Chapter two. Why everyone is hiking.",
+   "scene": {
+    "t": "chapter",
+    "n": 2,
+    "title": "Why everyone is hiking"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "To see why, rewind to 2022, when nearly every big central bank hiked hard to fight post-pandemic inflation.",
+   "say": "To see why, rewind to twenty twenty-two, when nearly every big central bank hiked hard to fight post-pandemic inflation.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "2022",
+      "Hikes everywhere"
+     ],
+     [
+      "2023",
+      "Rates peak"
+     ],
+     [
+      "'24-25",
+      "Cuts begin"
+     ],
+     [
+      "Feb'26",
+      "Energy shock"
+     ],
+     [
+      "2026",
+      "Hikes again"
+     ]
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By 2023 rates had peaked: 5.5% at the top of the Fed's range, 5.25% in Britain, and 4% at the ECB.",
+   "say": "By twenty twenty-three rates had peaked: five and a half percent at the top of the Fed's range, five and a quarter in Britain, and four percent at the E C B.",
+   "scene": {
+    "t": "timeline",
+    "keep": true,
+    "events": [
+     [
+      "2022",
+      "Hikes everywhere"
+     ],
+     [
+      "2023",
+      "Rates peak"
+     ],
+     [
+      "'24-25",
+      "Cuts begin"
+     ],
+     [
+      "Feb'26",
+      "Energy shock"
+     ],
+     [
+      "2026",
+      "Hikes again"
+     ]
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then in 2024 and 2025 inflation cooled, and America, Britain and the euro area all cut rates.",
+   "say": "Then in twenty twenty-four and twenty twenty-five inflation cooled, and America, Britain and the euro area all cut rates.",
+   "scene": {
+    "t": "timeline",
+    "keep": true,
+    "events": [
+     [
+      "2022",
+      "Hikes everywhere"
+     ],
+     [
+      "2023",
+      "Rates peak"
+     ],
+     [
+      "'24-25",
+      "Cuts begin"
+     ],
+     [
+      "Feb'26",
+      "Energy shock"
+     ],
+     [
+      "2026",
+      "Hikes again"
+     ]
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In late February 2026, the Iran war began, energy prices jumped, and inflation started climbing again.",
+   "say": "In late February twenty twenty-six, the Iran war began, energy prices jumped, and inflation started climbing again.",
+   "scene": {
+    "t": "timeline",
+    "keep": true,
+    "events": [
+     [
+      "2022",
+      "Hikes everywhere"
+     ],
+     [
+      "2023",
+      "Rates peak"
+     ],
+     [
+      "'24-25",
+      "Cuts begin"
+     ],
+     [
+      "Feb'26",
+      "Energy shock"
+     ],
+     [
+      "2026",
+      "Hikes again"
+     ]
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So this year, the Fed hiked twice, the ECB three times, Japan three times, and Britain once.",
+   "say": "So this year, the Fed hiked twice, the E C B three times, Japan three times, and Britain once.",
+   "scene": {
+    "t": "timeline",
+    "keep": true,
+    "events": [
+     [
+      "2022",
+      "Hikes everywhere"
+     ],
+     [
+      "2023",
+      "Rates peak"
+     ],
+     [
+      "'24-25",
+      "Cuts begin"
+     ],
+     [
+      "Feb'26",
+      "Energy shock"
+     ],
+     [
+      "2026",
+      "Hikes again"
+     ]
+    ],
+    "reveal": 5
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's the ECB's deposit rate at the end of each year: up to 4% in 2023, back down to 2% last year, and 2.75% now.",
+   "say": "Here's the E C B's deposit rate at the end of each year: up to four percent in twenty twenty-three, back down to two percent last year, and two point seven five now.",
+   "scene": {
+    "t": "chart",
+    "title": "ECB rate, year-end",
+    "points": [
+     [
+      2022,
+      2
+     ],
+     [
+      2023,
+      4
+     ],
+     [
+      2024,
+      3
+     ],
+     [
+      2025,
+      2
+     ],
+     [
+      2026,
+      2.75
+     ]
+    ],
+    "suffix": "%",
+    "end": "2.75% now",
+    "color": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That 2% low point is what these three hikes climbed away from.",
+   "say": "That two percent low point is what these three hikes climbed away from.",
+   "scene": {
+    "t": "chart",
+    "title": "ECB rate, year-end",
+    "points": [
+     [
+      2022,
+      2
+     ],
+     [
+      2023,
+      4
+     ],
+     [
+      2024,
+      3
+     ],
+     [
+      2025,
+      2
+     ],
+     [
+      2026,
+      2.75
+     ]
+    ],
+    "suffix": "%",
+    "end": "2.75% now",
+    "color": "up",
+    "keep": true,
+    "note": {
+     "x": 2025,
+     "text": "2% low"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The Bank of England took a similar path: 5.25% at the peak, 3.75% at the end of last year, and 4% today.",
+   "say": "The Bank of England took a similar path: five and a quarter percent at the peak, three point seven five at the end of last year, and four percent today.",
+   "scene": {
+    "t": "chart",
+    "title": "UK rate, year-end",
+    "points": [
+     [
+      2022,
+      3.5
+     ],
+     [
+      2023,
+      5.25
+     ],
+     [
+      2024,
+      4.75
+     ],
+     [
+      2025,
+      3.75
+     ],
+     [
+      2026,
+      4
+     ]
+    ],
+    "suffix": "%",
+    "end": "4% now",
+    "color": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Japan is the odd one out. Its rate sat below zero through 2023, and it has been climbing slowly ever since.",
+   "say": "Japan is the odd one out. Its rate sat below zero through twenty twenty-three, and it has been climbing slowly ever since.",
+   "scene": {
+    "t": "chart",
+    "title": "Japan rate, year-end",
+    "points": [
+     [
+      2022,
+      -0.1
+     ],
+     [
+      2023,
+      -0.1
+     ],
+     [
+      2024,
+      0.25
+     ],
+     [
+      2025,
+      0.75
+     ],
+     [
+      2026,
+      1.5
+     ]
+    ],
+    "suffix": "%",
+    "end": "1.5% now",
+    "color": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Yes, below zero. Japan's banks paid a small charge to park some money at the central bank.",
+   "say": "Yes, below zero. Japan's banks paid a small charge to park some money at the central bank.",
+   "scene": {
+    "t": "chart",
+    "title": "Japan rate, year-end",
+    "points": [
+     [
+      2022,
+      -0.1
+     ],
+     [
+      2023,
+      -0.1
+     ],
+     [
+      2024,
+      0.25
+     ],
+     [
+      2025,
+      0.75
+     ],
+     [
+      2026,
+      1.5
+     ]
+    ],
+    "suffix": "%",
+    "end": "1.5% now",
+    "color": "up",
+    "keep": true,
+    "note": {
+     "x": 2023,
+     "text": "-0.1%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Negative rates ended in March 2024. So Japan went from below zero to 1.5% in under three years.",
+   "say": "Negative rates ended in March twenty twenty-four. So Japan went from below zero to one and a half percent in under three years.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Early 2024",
+     "value": "-0.1%"
+    },
+    "to": {
+     "label": "Dec 2026",
+     "value": "1.5%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And the common thread in all of this is energy, the stuff that heats homes, fills tanks and runs factories.",
+   "say": "And the common thread in all of this is energy, the stuff that heats homes, fills tanks and runs factories.",
+   "scene": {
+    "t": "hook",
+    "title": "It's [energy]",
+    "prop": "fire",
+    "label": "Energy",
+    "value": "+17.9%",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's euro area inflation each November: 10.1% in 2022, close to 2% for three years, and now back up to 3.7%.",
+   "say": "Here's euro area inflation each November: ten point one percent in twenty twenty-two, close to two percent for three years, and now back up to three point seven.",
+   "scene": {
+    "t": "chart",
+    "title": "Euro inflation, Nov",
+    "points": [
+     [
+      2022,
+      10.1
+     ],
+     [
+      2023,
+      2.4
+     ],
+     [
+      2024,
+      2.2
+     ],
+     [
+      2025,
+      2.1
+     ],
+     [
+      2026,
+      3.7
+     ]
+    ],
+    "suffix": "%",
+    "end": "3.7%",
+    "color": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's up 1.6 points in one year. Central banks hike to keep that from spreading into everything else.",
+   "say": "That's up one point six points in one year. Central banks hike to keep that from spreading into everything else.",
+   "scene": {
+    "t": "chart",
+    "title": "Euro inflation, Nov",
+    "points": [
+     [
+      2022,
+      10.1
+     ],
+     [
+      2023,
+      2.4
+     ],
+     [
+      2024,
+      2.2
+     ],
+     [
+      2025,
+      2.1
+     ],
+     [
+      2026,
+      3.7
+     ]
+    ],
+    "suffix": "%",
+    "end": "3.7%",
+    "color": "up",
+    "keep": true,
+    "note": {
+     "x": 2026,
+     "text": "+1.6"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A hike works like this. Borrowing gets more expensive, so people and businesses spend a little less.",
+   "say": "A hike works like this. Borrowing gets more expensive, so people and businesses spend a little less.",
+   "scene": {
+    "t": "list",
+    "title": "How hikes work",
+    "items": [
+     "Loans cost more",
+     "Spending slows",
+     "Prices cool",
+     "Currency firms"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Less spending takes pressure off prices, although that takes months, not days.",
+   "say": "Less spending takes pressure off prices, although that takes months, not days.",
+   "scene": {
+    "t": "list",
+    "title": "How hikes work",
+    "items": [
+     "Loans cost more",
+     "Spending slows",
+     "Prices cool",
+     "Currency firms"
+    ],
+    "reveal": 3,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And there's a side effect: higher rates can make a currency more attractive to hold. Which brings us to your dollar.",
+   "say": "And there's a side effect: higher rates can make a currency more attractive to hold. Which brings us to your dollar.",
+   "scene": {
+    "t": "list",
+    "title": "How hikes work",
+    "items": [
+     "Loans cost more",
+     "Spending slows",
+     "Prices cool",
+     "Currency firms"
+    ],
+    "reveal": 4,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 3: The dollar's big year",
+   "say": "Chapter three. The dollar's big year.",
+   "scene": {
+    "t": "chapter",
+    "n": 3,
+    "title": "The dollar's big year"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Big pools of money tend to flow toward higher interest rates, a bit like water running downhill.",
+   "say": "Big pools of money tend to flow toward higher interest rates, a bit like water running downhill.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Money flows to",
+     "higher rates"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "America still pays far more than Japan. The top of the Fed's range is 4.25%, versus Japan's 1.5%.",
+   "say": "America still pays far more than Japan. The top of the Fed's range is four and a quarter percent, versus Japan's one and a half.",
+   "scene": {
+    "t": "compare",
+    "title": "Top rates",
+    "left": {
+     "label": "US Fed",
+     "value": "4.25%",
+     "tone": "up",
+     "sub": "top of range"
+    },
+    "right": {
+     "label": "Japan",
+     "value": "1.5%",
+     "tone": "neutral",
+     "sub": "policy rate"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's a gap of almost 3 points, and Japan's central bank says the yen's moves are now a big factor in its decisions.",
+   "say": "That's a gap of almost three points, and Japan's central bank says the yen's moves are now a big factor in its decisions.",
+   "scene": {
+    "t": "compare",
+    "title": "Top rates",
+    "left": {
+     "label": "US Fed",
+     "value": "4.25%",
+     "tone": "up",
+     "sub": "top of range"
+    },
+    "right": {
+     "label": "Japan",
+     "value": "1.5%",
+     "tone": "neutral",
+     "sub": "policy rate"
+    },
+    "winner": "left",
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "You can see it in exchange rates. On New Year's Eve, one euro cost about $1.18. On Thursday, about $1.07.",
+   "say": "You can see it in exchange rates. On New Year's Eve, one euro cost about a dollar eighteen. On Thursday, about a dollar seven.",
+   "scene": {
+    "t": "compare",
+    "title": "1 euro",
+    "left": {
+     "label": "Dec 31",
+     "value": "$1.175",
+     "tone": "neutral",
+     "sub": "ECB rate"
+    },
+    "right": {
+     "label": "Dec 17",
+     "value": "$1.0711",
+     "tone": "up",
+     "sub": "ECB rate"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: $1,000 bought about 851 euros on New Year's Eve, and about 934 euros on Thursday, before any fees.",
+   "say": "Our math: a thousand dollars bought about eight hundred fifty-one euros on New Year's Eve, and about nine hundred thirty-four euros on Thursday, before any fees.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "$1,000, Dec 31",
+     "value": "€851"
+    },
+    "to": {
+     "label": "$1,000, Dec 17",
+     "value": "€934"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the almost 10% from the start of this video, using the European Central Bank's official rates.",
+   "say": "That's the almost ten percent from the start of this video, using the European Central Bank's official rates.",
+   "scene": {
+    "t": "stat",
+    "label": "Euros per dollar",
+    "value": "+9.7%",
+    "tone": "up",
+    "sub": "Our math, ECB data",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The pound slipped too. It cost about $1.35 on New Year's Eve, and about $1.28 on Thursday.",
+   "say": "The pound slipped too. It cost about a dollar thirty-five on New Year's Eve, and about a dollar twenty-eight on Thursday.",
+   "scene": {
+    "t": "compare",
+    "title": "1 pound",
+    "left": {
+     "label": "Dec 31",
+     "value": "$1.3466",
+     "tone": "neutral",
+     "sub": "via ECB data"
+    },
+    "right": {
+     "label": "Dec 17",
+     "value": "$1.2774",
+     "tone": "up",
+     "sub": "via ECB data"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And the yen? About 157 per dollar on New Year's Eve, and about 161 on Thursday.",
+   "say": "And the yen? About one hundred fifty-seven per dollar on New Year's Eve, and about one hundred sixty-one on Thursday.",
+   "scene": {
+    "t": "compare",
+    "title": "Yen per $",
+    "left": {
+     "label": "Dec 31",
+     "value": "156.67",
+     "tone": "neutral",
+     "sub": "via ECB data"
+    },
+    "right": {
+     "label": "Dec 17",
+     "value": "161.19",
+     "tone": "up",
+     "sub": "via ECB data"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So the dollar had a strong year against all three. Good news for some, bad news for others.",
+   "say": "So the dollar had a strong year against all three. Good news for some, bad news for others.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "My $ goes far!"
+     },
+     {
+      "name": "japan",
+      "mood": "sad",
+      "says": "My yen..."
+     },
+     {
+      "name": "uk",
+      "mood": "worried",
+      "says": "My pound..."
+     }
+    ],
+    "caption": "A strong-dollar year"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A strong dollar isn't simply good or bad. It depends on which side of the trade you're on.",
+   "say": "A strong dollar isn't simply good or bad. It depends on which side of the trade you're on.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Strong dollar:",
+     "good AND bad"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 4: What it means for you",
+   "say": "Chapter four. What it means for you.",
+   "scene": {
+    "t": "chapter",
+    "n": 4,
+    "title": "What it means for you"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's the scoreboard. Travelers and import buyers tend to gain, while US exporters and international funds can feel squeezed.",
+   "say": "Here's the scoreboard. Travelers and import buyers tend to gain, while US exporters and international funds can feel squeezed.",
+   "scene": {
+    "t": "split",
+    "title": "Scoreboard",
+    "left": {
+     "title": "Can gain",
+     "items": [
+      "US travelers",
+      "Import buyers"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Squeezed",
+     "items": [
+      "US exporters",
+      "Intl. funds"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Start with travel. Planning a trip to Paris, Rome or Berlin? Your dollars stretch further than at New Year's.",
+   "say": "Start with travel. Planning a trip to Paris, Rome or Berlin? Your dollars stretch further than at New Year's.",
+   "scene": {
+    "t": "hook",
+    "title": "Trip to [Europe]?",
+    "prop": "bag",
+    "label": "Trip",
+    "value": "+9.7%",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: a $3,000 budget was worth about 2,550 euros on New Year's Eve. On Thursday, about 2,800.",
+   "say": "Our math: a three thousand dollar budget was worth about twenty-five hundred fifty euros on New Year's Eve. On Thursday, about twenty-eight hundred.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "$3,000, Dec 31",
+     "value": "€2,553"
+    },
+    "to": {
+     "label": "$3,000, Dec 17",
+     "value": "€2,801"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The hotel still charges the same number of euros. You just need fewer dollars to pay the bill.",
+   "say": "The hotel still charges the same number of euros. You just need fewer dollars to pay the bill.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Same price in €,",
+     "fewer dollars"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "London and Tokyo got cheaper too. Since New Year's Eve, a dollar buys about 5% more pounds and about 3% more yen.",
+   "say": "London and Tokyo got cheaper too. Since New Year's Eve, a dollar buys about five percent more pounds and about three percent more yen.",
+   "scene": {
+    "t": "compare",
+    "title": "More per $",
+    "left": {
+     "label": "Pounds",
+     "value": "+5.4%",
+     "tone": "up",
+     "sub": "since Dec 31"
+    },
+    "right": {
+     "label": "Yen",
+     "value": "+2.9%",
+     "tone": "up",
+     "sub": "since Dec 31"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now, imports. A stronger dollar can make goods made abroad cheaper for American companies to buy.",
+   "say": "Now, imports. A stronger dollar can make goods made abroad cheaper for American companies to buy.",
+   "scene": {
+    "t": "building",
+    "kind": "customs",
+    "name": "IMPORTS",
+    "label": "Strong $",
+    "caption": "Cheaper to buy abroad"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Notice the word can. Shipping, tariffs and company pricing all get a say too.",
+   "say": "Notice the word can. Shipping, tariffs and company pricing all get a say too.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Can, not will.",
+     "Costs vary."
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The flip side is American companies selling abroad. Their goods get pricier for buyers paying in euros, pounds or yen.",
+   "say": "The flip side is American companies selling abroad. Their goods get pricier for buyers paying in euros, pounds or yen.",
+   "scene": {
+    "t": "hook",
+    "title": "Exports get [pricier]",
+    "prop": "box",
+    "label": "US goods",
+    "value": "Pricier",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And then there's your 401(k). Many retirement plans offer an international stock fund.",
+   "say": "And then there's your four oh one k. Many retirement plans offer an international stock fund.",
+   "scene": {
+    "t": "hook",
+    "title": "Your [401(k)]",
+    "prop": "pot",
+    "label": "Abroad",
+    "value": "€ ¥ £"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "When the dollar rises, foreign stocks are worth fewer dollars once they're converted back, even if their price didn't move at all.",
+   "say": "When the dollar rises, foreign stocks are worth fewer dollars once they're converted back, even if their price didn't move at all.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Same stock,",
+     "fewer dollars"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: 1,000 euros of European stock was worth about $1,175 on New Year's Eve, and about $1,071 on Thursday, at the same price.",
+   "say": "Our math: a thousand euros of European stock was worth about eleven hundred seventy-five dollars on New Year's Eve, and about one thousand seventy-one on Thursday, at the same price.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "€1,000, Dec 31",
+     "value": "$1,175"
+    },
+    "to": {
+     "label": "€1,000, Dec 17",
+     "value": "$1,071"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It works in reverse too. When the dollar weakens, the same holdings get a boost, and nobody can promise which way it goes.",
+   "say": "It works in reverse too. When the dollar weakens, the same holdings get a boost, and nobody can promise which way it goes.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Currency swings",
+     "go both ways"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Your savings and loan rates at home take their cue from the Fed and US markets, and the Fed raised rates to 4% to 4.25% on December 9.",
+   "say": "Your savings and loan rates at home take their cue from the Fed and US markets, and the Fed raised rates to four to four and a quarter percent on December ninth.",
+   "scene": {
+    "t": "building",
+    "kind": "fed",
+    "name": "FEDERAL RESERVE",
+    "label": "4-4.25%",
+    "caption": "Sets US rates"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So a hike in Tokyo or Frankfurt doesn't directly change your credit card rate or your savings yield.",
+   "say": "So a hike in Tokyo or Frankfurt doesn't directly change your credit card rate or your savings yield.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Tokyo's hike is",
+     "not your APR"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But money crosses borders all day, so these decisions still shape what your dollar buys abroad.",
+   "say": "But money crosses borders all day, so these decisions still shape what your dollar buys abroad.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "Still connected"
+     },
+     {
+      "name": "germany",
+      "mood": "worried",
+      "says": "Euro area"
+     },
+     {
+      "name": "japan",
+      "mood": "worried"
+     }
+    ],
+    "caption": "Connected markets"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In Britain, Thursday's hold spares tracker mortgage holders a higher payment for now, but savers miss out on a bump.",
+   "say": "In Britain, Thursday's hold spares tracker mortgage holders a higher payment for now, but savers miss out on a bump.",
+   "scene": {
+    "t": "split",
+    "title": "UK hold",
+    "left": {
+     "title": "Relief",
+     "items": [
+      "Tracker loans"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Missed out",
+     "items": [
+      "Savers"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In Japan it's the opposite: borrowers pay more, and savers finally earn a bit more after years near zero.",
+   "say": "In Japan it's the opposite: borrowers pay more, and savers finally earn a bit more after years near zero.",
+   "scene": {
+    "t": "split",
+    "title": "Japan hike",
+    "left": {
+     "title": "Can gain",
+     "items": [
+      "Savers"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Pay more",
+     "items": [
+      "Borrowers"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "None of this is a reason to buy or sell anything. It's just how the plumbing works.",
+   "say": "None of this is a reason to buy or sell anything. It's just how the plumbing works.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Education,",
+     "not advice"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 5: What to watch next",
+   "say": "Chapter five. What to watch next.",
+   "scene": {
+    "t": "chapter",
+    "n": 5,
+    "title": "What to watch next"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "First, the Bank of Japan meets January 21 and 22, and says it will consider a hike at every meeting.",
+   "say": "First, the Bank of Japan meets January twenty-first and twenty-second, and says it will consider a hike at every meeting.",
+   "scene": {
+    "t": "list",
+    "title": "Watch",
+    "items": [
+     "Jan 21-22: Japan",
+     "Jan 26-27: Fed",
+     "Feb 4: England",
+     "ECB's new chief"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then the Fed meets January 26 and 27, for its first decision of 2027.",
+   "say": "Then the Fed meets January twenty-sixth and twenty-seventh, for its first decision of twenty twenty-seven.",
+   "scene": {
+    "t": "list",
+    "title": "Watch",
+    "items": [
+     "Jan 21-22: Japan",
+     "Jan 26-27: Fed",
+     "Feb 4: England",
+     "ECB's new chief"
+    ],
+    "reveal": 2,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The Bank of England decides again on February 4, and it has already said a hike as soon as February is possible.",
+   "say": "The Bank of England decides again on February fourth, and it has already said a hike as soon as February is possible.",
+   "scene": {
+    "t": "list",
+    "title": "Watch",
+    "items": [
+     "Jan 21-22: Japan",
+     "Jan 26-27: Fed",
+     "Feb 4: England",
+     "ECB's new chief"
+    ],
+    "reveal": 3,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And the European Central Bank gets a new president in February, its first change at the top since 2019.",
+   "say": "And the European Central Bank gets a new president in February, its first change at the top since twenty nineteen.",
+   "scene": {
+    "t": "list",
+    "title": "Watch",
+    "items": [
+     "Jan 21-22: Japan",
+     "Jan 26-27: Fed",
+     "Feb 4: England",
+     "ECB's new chief"
+    ],
+    "reveal": 4,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Also watch the yen. At about 161 per dollar, it's near the levels where Japan stepped into the market in July.",
+   "say": "Also watch the yen. At about one hundred sixty-one per dollar, it's near the levels where Japan stepped into the market in July.",
+   "scene": {
+    "t": "stat",
+    "label": "Yen per dollar",
+    "value": "~161",
+    "tone": "neutral",
+    "sub": "Near July levels"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And watch energy prices. They lit the fuse for this whole year.",
+   "say": "And watch energy prices. They lit the fuse for this whole year.",
+   "scene": {
+    "t": "hook",
+    "title": "Watch [energy]",
+    "prop": "fire",
+    "label": "Energy",
+    "value": "Key"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "One last lesson from London: 80% odds are not a promise. A single vote flipped the result.",
+   "say": "One last lesson from London: eighty percent odds are not a promise. A single vote flipped the result.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Odds aren't",
+     "outcomes"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 6: The recap",
+   "say": "Chapter six. The recap.",
+   "scene": {
+    "t": "chapter",
+    "n": 6,
+    "title": "The recap"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Let's recap. The European Central Bank hiked to 2.75%, its third hike this year.",
+   "say": "Let's recap. The European Central Bank hiked to two point seven five percent, its third hike this year.",
+   "scene": {
+    "t": "list",
+    "title": "Recap",
+    "items": [
+     "ECB: 2.75%",
+     "UK: held at 4%",
+     "Japan: 1.5%",
+     "Strong dollar"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The Bank of England held at 4% in a 5 to 4 vote, despite about 80% odds of a hike.",
+   "say": "The Bank of England held at four percent in a five to four vote, despite about eighty percent odds of a hike.",
+   "scene": {
+    "t": "list",
+    "title": "Recap",
+    "items": [
+     "ECB: 2.75%",
+     "UK: held at 4%",
+     "Japan: 1.5%",
+     "Strong dollar"
+    ],
+    "reveal": 2,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The Bank of Japan hiked to 1.5%, its highest since 1995.",
+   "say": "The Bank of Japan hiked to one and a half percent, its highest since nineteen ninety-five.",
+   "scene": {
+    "t": "list",
+    "title": "Recap",
+    "items": [
+     "ECB: 2.75%",
+     "UK: held at 4%",
+     "Japan: 1.5%",
+     "Strong dollar"
+    ],
+    "reveal": 3,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And the dollar had a big year, buying almost 10% more euros than it did on New Year's Eve.",
+   "say": "And the dollar had a big year, buying almost ten percent more euros than it did on New Year's Eve.",
+   "scene": {
+    "t": "list",
+    "title": "Recap",
+    "items": [
+     "ECB: 2.75%",
+     "UK: held at 4%",
+     "Japan: 1.5%",
+     "Strong dollar"
+    ],
+    "reveal": 4,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The big idea: interest rate gaps help move currencies, and currencies move what your dollar buys.",
+   "say": "The big idea: interest rate gaps help move currencies, and currencies move what your dollar buys.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Rate gaps move",
+     "currencies"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And that reaches your trips, imported goods, and your 401(k).",
+   "say": "And that reaches your trips, imported goods, and your four oh one k.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Trips, imports,",
+     "your 401(k)"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "Your dollar buys almost 10% more euros this year. 3 central banks just decided",
+  "ig": "Europe hiked, Britain froze, Japan's rate hit a 31-year high. And your dollar buys almost 10% more euros than on New Year's Eve.",
+  "tiktok": "3 central banks made big calls in 2 days. Here's what it means for your dollar.",
+  "yt_desc": "In two days, three of the world's biggest central banks made big rate decisions. On Thursday, December 17, 2026, the European Central Bank raised its deposit rate to 2.75%, its third hike of 2026, and the Bank of England surprised markets by holding at 4% in a 5-4 vote after markets had priced about an 80% chance of a hike. On Friday, December 18, the Bank of Japan raised its rate to 1.5%, its highest since 1995 and its first three-hike year since 1989. We explain why inflation and energy pushed them here, why the dollar had a strong year (a dollar bought about 9.7% more euros on Dec 17 than on Dec 31, 2025, our math from ECB reference rates), and what it means for travel, imports, international funds in a 401(k), and US savings and loan rates.\n\nCHAPTERS\n\nSources: European Central Bank monetary policy decision and staff projections (Dec 17, 2026); ECB euro reference exchange rates (Dec 31, 2025 and Dec 17, 2026); Eurostat euro area inflation (Dec 17, 2026); Bank of England Monetary Policy Summary (Dec 17, 2026); Bank of Japan meeting schedule; CNBC, Reuters, Bloomberg, Euronews, Morningstar (Dec 17, 2026); Kyodo News, Nikkei Asia, WSJ (Dec 18, 2026); The Guardian (Dec 17, 2026). Currency examples are our math, before fees.\n\nNews and education, not financial advice.\n\n#centralbanks #dollar #personalfinance",
+  "tags": [
+   "central banks",
+   "ECB",
+   "Bank of England",
+   "Bank of Japan",
+   "interest rates",
+   "US dollar",
+   "exchange rates",
+   "yen",
+   "euro",
+   "personal finance"
+  ]
+ }
+}
