@@ -1,0 +1,175 @@
+{
+ "series": "ticker",
+ "header": "Two jobs, both\nwithholding?",
+ "cover": {
+  "title": "Two Jobs, Owe?",
+  "prop": "bill",
+  "label": "Tax",
+  "value": "$3,530"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Two jobs, both withholding taxes, and you can still owe thousands.",
+   "say": "Two jobs, both withholding taxes, and you can still owe thousands.",
+   "scene": {
+    "t": "hook",
+    "title": "Two Jobs, [Owe]?",
+    "prop": "bill",
+    "label": "Tax",
+    "value": "-$3,530",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's why. Each employer withholds as if its job were your only income.",
+   "say": "Here's why. Each employer withholds as if its job were your only income.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Each boss thinks",
+     "you have 1 job"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So each one subtracts the full 2026 standard deduction, $16,100, and uses the low brackets.",
+   "say": "So each one subtracts the full twenty twenty-six standard deduction, about sixteen thousand dollars, and uses the low brackets.",
+   "scene": {
+    "t": "list",
+    "title": "Each job uses",
+    "items": [
+     "Full $16,100 off",
+     "Low tax brackets"
+    ],
+    "reveal": 2,
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math, simplified, federal income tax only: two $40,000 jobs withhold about $5,240, but the real tax is about $8,770.",
+   "say": "Our math, simplified, federal income tax only: two forty-thousand-dollar jobs withhold about fifty-two hundred, but the real tax is about eighty-eight hundred.",
+   "scene": {
+    "t": "compare",
+    "title": "Our math",
+    "left": {
+     "label": "Withheld",
+     "value": "$5,240",
+     "tone": "neutral",
+     "sub": "2 jobs x $2,620"
+    },
+    "right": {
+     "label": "Owed",
+     "value": "$8,770",
+     "tone": "down",
+     "sub": "on $80,000"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's about $3,530 due at filing time. Surprise.",
+   "say": "That's about thirty-five hundred dollars due at filing time. Surprise.",
+   "scene": {
+    "t": "stat",
+    "label": "Due at filing",
+    "value": "$3,530",
+    "tone": "down",
+    "sub": "our math, fed only",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Owe $1,000 or more, and an underpayment penalty can apply too.",
+   "say": "Owe a thousand dollars or more, and an underpayment penalty can apply too.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Owe $1,000+?",
+     "Penalty risk"
+    ],
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The fix: W-4 Step 2. Check the box on both, or use the IRS estimator or worksheet.",
+   "say": "The fix: W-4 Step two. Check the box on both, or use the I R S estimator or worksheet.",
+   "scene": {
+    "t": "list",
+    "title": "W-4 Step 2",
+    "items": [
+     "Box on both W-4s",
+     "IRS estimator",
+     "Jobs worksheet"
+    ],
+    "reveal": 3,
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Bonus: two employers can withhold Social Security past the 2026 cap, $184,500, and the extra comes back on your return.",
+   "say": "Bonus: two employers can withhold Social Security past the twenty twenty-six cap, about one hundred eighty-five thousand dollars, and the extra comes back on your return.",
+   "scene": {
+    "t": "chart",
+    "title": "Social Security cap",
+    "points": [
+     [
+      2022,
+      147
+     ],
+     [
+      2023,
+      160.2
+     ],
+     [
+      2024,
+      168.6
+     ],
+     [
+      2025,
+      176.1
+     ],
+     [
+      2026,
+      184.5
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "K",
+    "end": "$184.5K",
+    "color": "up",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Not tax advice."
+   }
+  }
+ ],
+ "post": {
+  "title": "Two jobs, both withholding taxes, and you still owe?",
+  "ig": "Two jobs, both withholding taxes, and you can still owe thousands.\nEach employer withholds as if its job were your only income, so each uses the full 2026 standard deduction ($16,100 single) and the low brackets.\nOur math, simplified, federal income tax only: two $40,000 jobs withhold about $5,240, but the 2026 tax on $80,000 is about $8,770, a $3,530 gap.\nThe fix: Form W-4 Step 2 (check the box on both W-4s, the Multiple Jobs Worksheet on the higher-paying job, or the IRS Tax Withholding Estimator). Penalty safe harbor: 90% of this year's tax or 100% of last year's (110% if prior-year AGI was over $150,000).\nTwo employers withheld Social Security on more than $184,500 in 2026? The excess is a credit on your return.\nSources: IRS, SSA, Tax Foundation, NerdWallet, Credit Karma.\nEducation only, not tax advice.\nFollow @financeprostv for money explained simply.\n#taxes #w4 #taxseason #personalfinance #financeprostv",
+  "tiktok": "Two jobs, both withholding, and you still owe? Fix W-4 Step 2. Education only, not tax advice. #moneytok #personalfinance #taxes #financeprostv",
+  "yt_desc": "Each employer withholds as if its job were your only income, so two $40,000 jobs can withhold about $5,240 while the 2026 federal income tax is about $8,770 (our math, simplified; 2026 standard deduction $16,100 single, IRS). Form W-4 Step 2 fixes it, and Social Security withheld by two employers above the $184,500 2026 wage base comes back as a credit (IRS, SSA). Education only, not tax advice. #Shorts #taxes #personalfinance",
+  "tags": [
+   "two jobs taxes",
+   "w-4 step 2",
+   "multiple jobs withholding",
+   "tax bill surprise",
+   "excess social security"
+  ]
+ }
+}
