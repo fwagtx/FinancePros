@@ -1,0 +1,226 @@
+{
+ "id": "2026-12-18-morning",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Japan Rate: 1.5%\nHighest Since 1995",
+ "cover": {
+  "title": "Not Since 1989",
+  "prop": "chart-up",
+  "label": "Japan",
+  "value": "x3"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Japan just did something it hasn't done since 1989.",
+   "say": "Japan just did something it hasn't done since nineteen eighty-nine.",
+   "scene": {
+    "t": "hook",
+    "title": "Not Since [1989]",
+    "prop": "chart-up",
+    "label": "Japan",
+    "value": "3 hikes",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Overnight, the Bank of Japan raised its key rate to 1.5%, its third hike this year.",
+   "say": "Overnight, the Bank of Japan raised its key rate to one and a half percent, its third hike this year.",
+   "scene": {
+    "t": "building",
+    "kind": "fed",
+    "name": "BANK OF JAPAN",
+    "label": "rate: 1.5%",
+    "caption": "3rd hike of 2026",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Three years ago it was below zero. Then 0.25%, then 0.75%, now 1.5%.",
+   "say": "Three years ago it was below zero. Then a quarter percent, then three quarters, now one and a half.",
+   "scene": {
+    "t": "chart",
+    "title": "Japan rate, each Dec",
+    "points": [
+     [
+      2023,
+      -0.1
+     ],
+     [
+      2024,
+      0.25
+     ],
+     [
+      2025,
+      0.75
+     ],
+     [
+      2026,
+      1.5
+     ]
+    ],
+    "prefix": "",
+    "suffix": "%",
+    "end": "1.5%",
+    "color": "up",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the highest since 1995, a 31-year high.",
+   "say": "That's the highest since nineteen ninety-five, a thirty-one-year high.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "Japan rate, each Dec",
+    "points": [
+     [
+      2023,
+      -0.1
+     ],
+     [
+      2024,
+      0.25
+     ],
+     [
+      2025,
+      0.75
+     ],
+     [
+      2026,
+      1.5
+     ]
+    ],
+    "prefix": "",
+    "suffix": "%",
+    "end": "1.5%",
+    "color": "up",
+    "mood": "think",
+    "note": {
+     "x": 2026,
+     "text": "31-yr"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Why? The yen is weak, around 161 per dollar, making imports pricier.",
+   "say": "Why? The yen is weak, around a hundred sixty-one per dollar, making imports pricier.",
+   "scene": {
+    "t": "stat",
+    "label": "Yen per $1",
+    "value": "~161",
+    "tone": "down",
+    "sub": "Dec 18, 2026",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And core prices rose 2.6% in November, up from 2.2%.",
+   "say": "And core prices rose two point six percent in November, up from two point two.",
+   "scene": {
+    "t": "compare",
+    "title": "Core CPI",
+    "left": {
+     "label": "October",
+     "value": "2.2%",
+     "tone": "neutral",
+     "sub": "vs a year ago"
+    },
+    "right": {
+     "label": "November",
+     "value": "2.6%",
+     "tone": "up",
+     "sub": "vs a year ago"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For you, a dollar trades at about 161 yen. Borrowers in Japan pay more, savers earn more.",
+   "say": "For you, a dollar trades at about a hundred sixty-one yen. Borrowers in Japan pay more, savers earn more.",
+   "scene": {
+    "t": "split",
+    "title": "Who feels",
+    "left": {
+     "title": "US visitors",
+     "items": [
+      "$1 = ~161 yen",
+      "Weak yen"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "In Japan",
+     "items": [
+      "Loans cost more",
+      "Savers earn more"
+     ],
+     "tone": "down"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The Bank signaled more hikes may follow, and its governor said it'll decide meeting by meeting.",
+   "say": "The Bank signaled more hikes may follow, and its governor said it'll decide meeting by meeting.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "More hikes",
+     "on the table"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The takeaway: another country's rates can change what your dollar buys.",
+   "say": "The takeaway: another country's rates can change what your dollar buys.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "$1 = ~161 yen"
+     },
+     {
+      "name": "japan",
+      "mood": "worried",
+      "says": "Rate: 1.5%"
+     }
+    ],
+    "caption": "Rates move money"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "mood": "happy"
+   }
+  }
+ ],
+ "post": {
+  "title": "Japan just hiked rates 3 times in a year, a first since 1989",
+  "ig": "Japan just did something it hasn't done since 1989.\nOn Friday, Dec 18, 2026, the Bank of Japan raised its key rate to 1.5% from 1.25%, its third hike this year and the highest since 1995.\nThe yen is weak, around 161 per dollar, and Japan's core prices rose 2.6% in November.\nThe Bank signaled more hikes may follow, and its governor said it will decide meeting by meeting.\nSources: Kyodo News, Reuters, Bloomberg, AP, Nikkei Asia.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#interestrates #bankofjapan #yen #economy #financeprostv",
+  "tiktok": "Japan hiked rates 3 times this year, a first since 1989. Now 1.5%. Not financial advice. #moneytok #personalfinance #bankofjapan #financeprostv",
+  "yt_desc": "On Dec 18, 2026, the Bank of Japan raised its key rate to 1.5% from 1.25%, its third hike of the year, the first three-hike year since 1989, and the highest rate since 1995 (Kyodo News, Reuters, Bloomberg, AP). The yen traded around 161 per dollar, and Japan's core prices rose 2.6% in November. News and education, not financial advice. #Shorts #interestrates #bankofjapan",
+  "tags": [
+   "bank of japan",
+   "interest rates",
+   "japanese yen",
+   "rate hike",
+   "global economy"
+  ]
+ }
+}
