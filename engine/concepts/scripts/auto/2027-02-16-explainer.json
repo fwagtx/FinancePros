@@ -1,0 +1,179 @@
+{
+ "id": "2027-02-16-explainer",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "1099-NEC vs 1099-K:\nthe side hustle forms",
+ "cover": {
+  "title": "No 1099? Taxable",
+  "prop": "bill",
+  "label": "NEC trigger",
+  "value": "$2,000"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "No 1099? Side hustle money is still taxable.",
+   "say": "No ten ninety-nine? Side hustle money is still taxable.",
+   "scene": {
+    "t": "hook",
+    "title": "Still [Taxable]",
+    "prop": "bill",
+    "label": "no form",
+    "value": "taxable",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Side hustlers may get two forms, from two different places.",
+   "say": "Side hustlers may get two forms, from two different places.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "1099-NEC",
+     "1099-K"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The NEC means a business paid you $2,000 or more in 2026, up from $600.",
+   "say": "The N E C means a business paid you two thousand or more in twenty twenty-six, up from six hundred.",
+   "scene": {
+    "t": "stat",
+    "label": "1099-NEC trigger",
+    "value": "$2,000+",
+    "tone": "neutral",
+    "sub": "was $600 thru 2025",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The K comes from apps, marketplaces and card processors.",
+   "say": "The K comes from apps, marketplaces and card processors.",
+   "scene": {
+    "t": "list",
+    "title": "1099-K senders",
+    "items": [
+     "Payment apps",
+     "Marketplaces",
+     "Card processors"
+    ],
+    "reveal": 3,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For apps, it's over $20,000 and over 200 payments. The IRS planned $600; a 2025 law restored $20,000.",
+   "say": "For apps, it's over twenty thousand dollars and over two hundred payments. The IRS planned six hundred; a twenty twenty-five law restored twenty thousand.",
+   "scene": {
+    "t": "compare",
+    "title": "App 1099-K",
+    "left": {
+     "label": "IRS plan",
+     "value": "$600",
+     "tone": "down",
+     "sub": "planned for 2026"
+    },
+    "right": {
+     "label": "2025 law",
+     "value": "$20,000",
+     "tone": "up",
+     "sub": "over 200 payments"
+    },
+    "winner": "right",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's the catch: income is taxable, form or no form.",
+   "say": "Here's the catch: income is taxable, form or no form.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Form or no form:",
+     "it's income"
+    ],
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Personal payments, like gifts or paying back split rent, aren't income.",
+   "say": "Personal payments, like gifts or paying back split rent, aren't income.",
+   "scene": {
+    "t": "split",
+    "title": "Income?",
+    "left": {
+     "title": "Not income",
+     "items": [
+      "Split rent",
+      "Gifts"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Income",
+     "items": [
+      "Client work",
+      "Gig payouts"
+     ],
+     "tone": "down"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Self-employment earnings of $400 or more trigger 15.3% tax on most of your profit. Our math: $3,000 profit is about $424.",
+   "say": "Self-employment earnings of four hundred dollars or more trigger fifteen point three percent tax on most of your profit. Our math: three thousand dollars profit is about four hundred twenty-four.",
+   "scene": {
+    "t": "stat",
+    "label": "Our math: SE tax",
+    "value": "$424",
+    "tone": "down",
+    "sub": "on $3,000 profit",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Education only, not tax advice: check IRS rules for your year.",
+   "say": "Education only, not tax advice: check IRS rules for your year.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Education only",
+     "check IRS rules"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Form or not, it counts."
+   }
+  }
+ ],
+ "post": {
+  "title": "1099-NEC vs 1099-K: the forms side hustlers get",
+  "ig": "No 1099? That side hustle money is still taxable.\n1099-NEC: from a business that paid you $2,000+ in 2026 (it was $600 through 2025).\n1099-K: from payment apps, marketplaces and card processors. For apps and marketplaces, it's over $20,000 and over 200 payments, restored by a 2025 federal law after the IRS had planned lower thresholds. Card payments have no federal minimum, and some states set lower thresholds.\nIncome is taxable with or without a form. Personal payments like gifts or paying back split rent aren't income. Self-employment earnings of $400+ trigger 15.3% tax on most of your profit. Our math: $3,000 profit = about $424.\nSources: IRS, KPMG, CPA Practice Advisor, NATP, Journal of Accountancy.\nEducation only, not tax advice.\nFollow @financeprostv for money explained simply.\n#sidehustle #taxes #1099 #personalfinance #financeprostv",
+  "tiktok": "No 1099? Side hustle money is still taxable. 1099-NEC vs 1099-K explained. Education only, not tax advice. #moneytok #personalfinance #financeprostv",
+  "yt_desc": "A 1099-NEC comes from a business that paid you $2,000 or more in 2026 (up from $600), and a 1099-K comes from payment apps, marketplaces and card processors. For apps and marketplaces the federal threshold is over $20,000 and over 200 payments, restored by a 2025 federal law after the IRS had planned lower thresholds; card payments have no minimum. Income is taxable with or without a form, and self-employment earnings of $400+ trigger 15.3% tax on most of your profit. Sources: IRS, KPMG, CPA Practice Advisor, NATP, Journal of Accountancy. Education only, not tax advice. #Shorts #sidehustle #taxes",
+  "tags": [
+   "1099-NEC vs 1099-K",
+   "side hustle taxes",
+   "1099-K threshold",
+   "1099-NEC 2000 threshold",
+   "self-employment tax"
+  ]
+ }
+}
