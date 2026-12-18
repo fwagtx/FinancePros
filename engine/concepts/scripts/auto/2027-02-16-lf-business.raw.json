@@ -1,0 +1,1571 @@
+{
+ "series": "ticker",
+ "header": "How JPMorgan\nmakes money",
+ "cover": {
+  "title": "$156 Million a Day.",
+  "prop": "coins",
+  "label": "PROFIT",
+  "value": "$156M"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "JPMorgan made about $156 million a day.",
+   "say": "JPMorgan made about a hundred fifty-six million dollars a day.",
+   "scene": {
+    "t": "hook",
+    "title": "$156M a [Day]",
+    "prop": "coins",
+    "label": "PROFIT",
+    "value": "$156M",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's profit, not sales: $57.0 billion of net income in 2025, about $156M every day (our math).",
+   "say": "And that's profit, not sales. It booked about fifty-seven billion dollars of net income in twenty twenty-five, which is that much every day, by our math.",
+   "scene": {
+    "t": "stat",
+    "label": "Net income 2025",
+    "value": "$57.0B",
+    "tone": "up",
+    "sub": "10-K, FY2025"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's about $6.5 million an hour (our math).",
+   "say": "Break it down further, and that's about six and a half million dollars an hour, our math again.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Per year",
+     "value": "$57.0B"
+    },
+    "to": {
+     "label": "Per hour",
+     "value": "$6.5M"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It's the biggest bank in the US, with $4.4 trillion in assets at the end of 2025.",
+   "say": "It's the biggest bank in the United States, with about four point four trillion dollars in assets at the end of twenty twenty-five.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "Biggest US bank"
+     }
+    ],
+    "caption": "$4.4T in assets"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So how does one bank make that much? It isn't really one business. It's four.",
+   "say": "So how does one bank make that much? The short answer is that it isn't really one business. It's four.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Not one business,",
+     "but four"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Coming up: the spread, card swipes, the Wall Street side, and the risks.",
+   "say": "Coming up: the spread on your deposits, the fees on every card swipe, the Wall Street side, and the risks for you.",
+   "scene": {
+    "t": "list",
+    "title": "Coming up",
+    "items": [
+     "The spread",
+     "Card swipes",
+     "Wall Street",
+     "The risks"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 1. The biggest bank in America.",
+   "say": "Chapter one. The biggest bank in America.",
+   "scene": {
+    "t": "chapter",
+    "n": 1,
+    "title": "Biggest bank in America"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "1799: the firm traces its roots to the Manhattan Company.",
+   "say": "The story starts in seventeen ninety-nine, with the Manhattan Company, one of the old New York banks the firm traces its roots to.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "1799",
+      "what": "Manhattan Company"
+     },
+     {
+      "when": "2000",
+      "what": "Morgan meets Chase"
+     },
+     {
+      "when": "2004",
+      "what": "Buys Bank One"
+     },
+     {
+      "when": "2008",
+      "what": "Bear and WaMu"
+     },
+     {
+      "when": "2023",
+      "what": "First Republic"
+     }
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "2000: J.P. Morgan & Co. merges with Chase Manhattan.",
+   "say": "In two thousand, J P Morgan and Company merged with Chase Manhattan, and the name JPMorgan Chase was born.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "1799",
+      "what": "Manhattan Company"
+     },
+     {
+      "when": "2000",
+      "what": "Morgan meets Chase"
+     },
+     {
+      "when": "2004",
+      "what": "Buys Bank One"
+     },
+     {
+      "when": "2008",
+      "what": "Bear and WaMu"
+     },
+     {
+      "when": "2023",
+      "what": "First Republic"
+     }
+    ],
+    "reveal": 2,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "2004: it buys Bank One, a big bank based in Chicago.",
+   "say": "In two thousand four, it bought Bank One, a big bank based in Chicago, adding a large Midwest footprint.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "1799",
+      "what": "Manhattan Company"
+     },
+     {
+      "when": "2000",
+      "what": "Morgan meets Chase"
+     },
+     {
+      "when": "2004",
+      "what": "Buys Bank One"
+     },
+     {
+      "when": "2008",
+      "what": "Bear and WaMu"
+     },
+     {
+      "when": "2023",
+      "what": "First Republic"
+     }
+    ],
+    "reveal": 3,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "2008: in the financial crisis, it buys Bear Stearns and Washington Mutual's banking operations.",
+   "say": "During the two thousand eight financial crisis, it bought the investment bank Bear Stearns and the banking operations of Washington Mutual.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "1799",
+      "what": "Manhattan Company"
+     },
+     {
+      "when": "2000",
+      "what": "Morgan meets Chase"
+     },
+     {
+      "when": "2004",
+      "what": "Buys Bank One"
+     },
+     {
+      "when": "2008",
+      "what": "Bear and WaMu"
+     },
+     {
+      "when": "2023",
+      "what": "First Republic"
+     }
+    ],
+    "reveal": 4,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "May 2023: regulators seize First Republic Bank and sell most of it to JPMorgan.",
+   "say": "And in May twenty twenty-three, regulators seized First Republic Bank and sold most of it to JPMorgan.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "1799",
+      "what": "Manhattan Company"
+     },
+     {
+      "when": "2000",
+      "what": "Morgan meets Chase"
+     },
+     {
+      "when": "2004",
+      "what": "Buys Bank One"
+     },
+     {
+      "when": "2008",
+      "what": "Bear and WaMu"
+     },
+     {
+      "when": "2023",
+      "what": "First Republic"
+     }
+    ],
+    "reveal": 5,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Notice the pattern: a lot of its growth came from buying banks, sometimes in a crisis.",
+   "say": "Notice the pattern. A lot of its growth came from buying other banks, sometimes right in the middle of a crisis.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Grew by buying,",
+     "often in a crisis"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Today Chase has 5,000+ branches in 48 states and DC, the largest branch network in the US.",
+   "say": "Today, Chase has more than five thousand branches in forty-eight states and D C, the largest branch network in the country.",
+   "scene": {
+    "t": "building",
+    "kind": "store",
+    "name": "CHASE",
+    "label": "5,000+",
+    "caption": "48 states + DC"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Fed data, end of 2024: its main bank held $3.46T vs $2.59T at Bank of America.",
+   "say": "In Federal Reserve data for the end of twenty twenty-four, its main bank held about three point four six trillion dollars, versus about two point five nine trillion at Bank of America.",
+   "scene": {
+    "t": "compare",
+    "title": "Bank size",
+    "left": {
+     "label": "JPMorgan",
+     "value": "$3.46T",
+     "tone": "up",
+     "sub": "Fed, end 2024"
+    },
+    "right": {
+     "label": "BofA",
+     "value": "$2.59T",
+     "tone": "neutral",
+     "sub": "Fed, end 2024"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chase says it serves 86.6 million consumers and 7.4 million small businesses.",
+   "say": "Its consumer bank says it serves about eighty-seven million consumers and more than seven million small businesses.",
+   "scene": {
+    "t": "stat",
+    "label": "Consumers served",
+    "value": "86.6M",
+    "tone": "up",
+    "sub": "Chase, 2025"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It splits into four parts. First, Consumer & Community Banking: branches, checking, cards, home and auto loans.",
+   "say": "The company splits itself into four parts. First, Consumer and Community Banking: Chase branches, checking, credit cards, home loans and car loans.",
+   "scene": {
+    "t": "list",
+    "title": "Four engines",
+    "items": [
+     "Consumer banking",
+     "Investment bank",
+     "Asset & wealth",
+     "Corporate"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Second, the Commercial & Investment Bank: advising, trading, payments and business loans.",
+   "say": "Second, the Commercial and Investment Bank, which advises companies, trades in markets, moves payments and lends to businesses.",
+   "scene": {
+    "t": "list",
+    "title": "Four engines",
+    "items": [
+     "Consumer banking",
+     "Investment bank",
+     "Asset & wealth",
+     "Corporate"
+    ],
+    "reveal": 2,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Third, Asset & Wealth Management: investing money for a fee.",
+   "say": "Third, Asset and Wealth Management, which invests money for people and institutions and charges fees to do it.",
+   "scene": {
+    "t": "list",
+    "title": "Four engines",
+    "items": [
+     "Consumer banking",
+     "Investment bank",
+     "Asset & wealth",
+     "Corporate"
+    ],
+    "reveal": 3,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Fourth, Corporate: the bank's own cash and investment portfolio.",
+   "say": "And fourth, Corporate, which manages the bank's own cash and investment portfolio behind the scenes.",
+   "scene": {
+    "t": "list",
+    "title": "Four engines",
+    "items": [
+     "Consumer banking",
+     "Investment bank",
+     "Asset & wealth",
+     "Corporate"
+    ],
+    "reveal": 4,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "2025 revenue: consumer bank $76.0B, investment bank $78.5B.",
+   "say": "In twenty twenty-five, the consumer side brought in about seventy-six billion dollars of revenue, and the investment bank about seventy-eight and a half.",
+   "scene": {
+    "t": "compare",
+    "title": "2025 rev.",
+    "left": {
+     "label": "Consumer",
+     "value": "$76.0B",
+     "tone": "neutral",
+     "sub": "CCB"
+    },
+    "right": {
+     "label": "Inv. bank",
+     "value": "$78.5B",
+     "tone": "up",
+     "sub": "CIB"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Close on revenue, but not close on profit.",
+   "say": "So they're close on revenue. But here's the surprise: they're not close at all on profit.",
+   "scene": {
+    "t": "compare",
+    "title": "2025 rev.",
+    "left": {
+     "label": "Consumer",
+     "value": "$76.0B",
+     "tone": "neutral",
+     "sub": "CCB"
+    },
+    "right": {
+     "label": "Inv. bank",
+     "value": "$78.5B",
+     "tone": "up",
+     "sub": "CIB"
+    },
+    "keep": true,
+    "winner": "right"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The investment bank earned $27.8B, about 49% of the company's profit (our math).",
+   "say": "The investment bank earned about twenty-eight billion dollars of net income, roughly half the company's profit, by our math.",
+   "scene": {
+    "t": "stat",
+    "label": "CIB profit 2025",
+    "value": "$27.8B",
+    "tone": "up",
+    "sub": "~49%, our math"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The consumer bank earned $18.2B (~32%), and wealth management about $6.5B.",
+   "say": "The consumer bank earned about eighteen billion, roughly a third, and wealth management added about six and a half billion.",
+   "scene": {
+    "t": "stat",
+    "label": "CCB profit 2025",
+    "value": "$18.2B",
+    "tone": "up",
+    "sub": "~32%, our math"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 2. The spread machine.",
+   "say": "Chapter two. The spread machine.",
+   "scene": {
+    "t": "chapter",
+    "n": 2,
+    "title": "The spread machine"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The oldest trick in banking: borrow cheaply, mostly from depositors, and lend at a higher rate.",
+   "say": "First, the oldest trick in banking. A bank borrows money cheaply, mostly from depositors, and lends it out at a higher rate.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Borrow low,",
+     "lend high"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "At the end of 2025, JPMorgan held $2.6 trillion of deposits.",
+   "say": "At the end of twenty twenty-five, JPMorgan held about two point six trillion dollars of deposits.",
+   "scene": {
+    "t": "stat",
+    "label": "Deposits, end 2025",
+    "value": "$2.6T",
+    "tone": "up",
+    "sub": "10-K, Dec 2025"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Those deposits go into loans, bonds, and cash parked at the Federal Reserve, which pays interest too.",
+   "say": "It puts that money to work in loans, in bonds, and in cash parked at the Federal Reserve, which pays interest too.",
+   "scene": {
+    "t": "list",
+    "title": "Deposits go to",
+    "items": [
+     "Loans",
+     "Bonds",
+     "Cash at the Fed"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math, made-up round numbers: you deposit $1,000 and the bank pays you 1%, or $10 a year.",
+   "say": "Here's our math, with made-up round numbers. You deposit a thousand dollars, and the bank pays you one percent, or ten dollars a year.",
+   "scene": {
+    "t": "hook",
+    "title": "Your [deposit]",
+    "prop": "bill",
+    "label": "$1,000",
+    "value": "1%",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It lends that money at 7%, so a borrower pays $70 a year.",
+   "say": "Then it lends that money out at seven percent, so a borrower pays it seventy dollars a year.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Bank pays you",
+     "value": "$10"
+    },
+    "to": {
+     "label": "Borrower pays",
+     "value": "$70"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "$70 minus $10 = $60. That gap is the spread, and it pays for branches, staff and bad loans.",
+   "say": "Seventy minus ten leaves sixty dollars. That gap is the spread, and it pays for branches, staff, and loans that go bad.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "$70 - $10 = $60",
+     "the spread"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Across trillions of dollars, that's net interest income: interest earned minus interest paid.",
+   "say": "Do that across trillions of dollars, and you get net interest income, which is simply interest earned minus interest paid.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Interest earned",
+     "minus paid"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The spread as a % of what the bank lends and invests is the net interest margin, or NIM. In our example: 6%.",
+   "say": "That spread, as a percent of everything the bank lends and invests, is called the net interest margin, or N I M. In our example, it's six percent.",
+   "scene": {
+    "t": "stat",
+    "label": "NIM, our example",
+    "value": "6%",
+    "tone": "neutral",
+    "sub": "Made-up numbers"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In 2025, JPMorgan's net interest income was $95.4 billion.",
+   "say": "In twenty twenty-five, JPMorgan's net interest income was about ninety-five billion dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "Net interest inc.",
+    "value": "$95.4B",
+    "tone": "up",
+    "sub": "FY2025, 10-K"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's 52% of its $182.4B revenue (our math). The other 48% is fees, trading and other income.",
+   "say": "That's about fifty-two percent of its one hundred eighty-two billion dollars in revenue, by our math. The other forty-eight percent is fees, trading and other income.",
+   "scene": {
+    "t": "compare",
+    "title": "2025 mix",
+    "left": {
+     "label": "Interest",
+     "value": "52%",
+     "tone": "up",
+     "sub": "$95.4B"
+    },
+    "right": {
+     "label": "Fees & more",
+     "value": "48%",
+     "tone": "neutral",
+     "sub": "$87.0B"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Why rates matter: from March 2022 to July 2023, the Fed raised rates from near zero to a 22-year high.",
+   "say": "So why do rates matter so much? Starting in March twenty twenty-two, the Fed raised rates from near zero to a twenty-two-year high by July twenty twenty-three.",
+   "scene": {
+    "t": "news",
+    "headline": "Rates at 22-yr high",
+    "source": "CNBC, Jul 26, 2023"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Net interest income was $52.3 billion in 2021, when rates were near zero.",
+   "say": "Now watch JPMorgan's net interest income. It was about fifty-two billion dollars in twenty twenty-one, back when rates were near zero.",
+   "scene": {
+    "t": "chart",
+    "title": "Net interest, $B",
+    "points": [
+     [
+      2021,
+      52.3
+     ],
+     [
+      2022,
+      66.7
+     ],
+     [
+      2023,
+      89.3
+     ],
+     [
+      2024,
+      92.6
+     ],
+     [
+      2025,
+      95.4
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$95.4B",
+    "color": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By 2023 it was $89.3 billion, up about 71% (our math).",
+   "say": "By twenty twenty-three, it had jumped to about eighty-nine billion, up about seventy-one percent, by our math.",
+   "scene": {
+    "t": "chart",
+    "title": "Net interest, $B",
+    "points": [
+     [
+      2021,
+      52.3
+     ],
+     [
+      2022,
+      66.7
+     ],
+     [
+      2023,
+      89.3
+     ],
+     [
+      2024,
+      92.6
+     ],
+     [
+      2025,
+      95.4
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$95.4B",
+    "color": "up",
+    "keep": true,
+    "chart_note": {
+     "x": 2023,
+     "text": "+71%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And it reached $95.4 billion in 2025.",
+   "say": "And it kept climbing, to about ninety-five billion dollars in twenty twenty-five.",
+   "scene": {
+    "t": "chart",
+    "title": "Net interest, $B",
+    "points": [
+     [
+      2021,
+      52.3
+     ],
+     [
+      2022,
+      66.7
+     ],
+     [
+      2023,
+      89.3
+     ],
+     [
+      2024,
+      92.6
+     ],
+     [
+      2025,
+      95.4
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$95.4B",
+    "color": "up",
+    "keep": true,
+    "chart_note": {
+     "x": 2025,
+     "text": "$95.4B"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "When rates rise, many loan rates reset up fast, but what banks pay on lots of deposits rises slower.",
+   "say": "Why? When rates rise, many loan rates reset up quickly, but what banks pay on lots of deposits rises more slowly, so the gap widens.",
+   "scene": {
+    "t": "split",
+    "title": "Rates up",
+    "left": {
+     "title": "Loan rates",
+     "items": [
+      "Reset up fast",
+      "Earn more"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Deposit pay",
+     "items": [
+      "Rises slower",
+      "Gap widens"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It works the other way too: when rates fall, the spread can shrink.",
+   "say": "It works the other way too. When rates fall, the spread can shrink, and the bank flagged lower rates as a headwind going into twenty twenty-six.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Rates down,",
+     "spread squeezed"
+    ],
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "From 2021 to 2025, net interest income rose about 82% (our math).",
+   "say": "From twenty twenty-one to twenty twenty-five, net interest income rose about eighty-two percent, by our math. Rates did a lot of that work.",
+   "scene": {
+    "t": "hook",
+    "title": "Rates [matter]",
+    "prop": "chart-up",
+    "label": "NII",
+    "value": "+82%",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 3. Swipes, cards and fees.",
+   "say": "Chapter three. Swipes, cards and fees.",
+   "scene": {
+    "t": "chapter",
+    "n": 3,
+    "title": "Swipes, cards and fees"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Every time you tap a credit card, the store pays a hidden fee called interchange.",
+   "say": "Every time you tap a credit card, the store pays a fee you never see, called interchange.",
+   "scene": {
+    "t": "hook",
+    "title": "Every [swipe]",
+    "prop": "card",
+    "label": "SWIPE",
+    "value": "~2%"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For US credit cards it averages about 2%, and most of it goes to the bank that issued the card.",
+   "say": "For US credit cards, it averages about two percent of the purchase, and most of it goes to the bank that issued the card.",
+   "scene": {
+    "t": "stat",
+    "label": "Avg swipe fee",
+    "value": "~2%",
+    "tone": "neutral",
+    "sub": "US credit cards"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "On a $100 purchase, that's about $2 (our math), split between the issuer, network and processors.",
+   "say": "So on a hundred-dollar purchase, that's roughly two dollars, by our math, split between the issuing bank, the network and the processors.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "You buy",
+     "value": "$100"
+    },
+    "to": {
+     "label": "Swipe fee",
+     "value": "~$2"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Debit swipe fees for big banks are capped by a Fed rule. Credit card swipe fees have no federal cap.",
+   "say": "Debit card swipe fees for big banks are capped by a Federal Reserve rule, but credit card swipe fees have no federal cap.",
+   "scene": {
+    "t": "split",
+    "title": "Swipe fees",
+    "left": {
+     "title": "Debit",
+     "items": [
+      "Capped by Fed",
+      "Big banks"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Credit",
+     "items": [
+      "No federal cap",
+      "About 2%"
+     ],
+     "tone": "up"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chase debit and credit card spending: $1.94 trillion in 2025.",
+   "say": "And Chase customers swipe a lot. Debit and credit card spending hit about one point nine four trillion dollars in twenty twenty-five.",
+   "scene": {
+    "t": "stat",
+    "label": "Card spend 2025",
+    "value": "$1.94T",
+    "tone": "up",
+    "sub": "Debit + credit"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A tiny fee times a huge volume adds up, and it helps pay for the points and rewards you earn.",
+   "say": "A tiny fee times an enormous number of swipes adds up fast, and it helps pay for the rewards you earn.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Tiny fee x",
+     "huge volume"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The other big piece is interest: $247.8 billion of card loans at the end of 2025.",
+   "say": "The other big piece is interest. At the end of twenty twenty-five, Chase had about two hundred forty-eight billion dollars of card balances.",
+   "scene": {
+    "t": "stat",
+    "label": "Card loans, end 25",
+    "value": "$247.8B",
+    "tone": "up",
+    "sub": "Card Services"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Card accounts that pay interest averaged about 22% APR at US banks in 2026 (Fed data).",
+   "say": "Card accounts that carry a balance paid about twenty-two percent A P R on average at US banks in twenty twenty-six, per Federal Reserve data.",
+   "scene": {
+    "t": "hook",
+    "title": "[22%] APR",
+    "prop": "card",
+    "label": "APR",
+    "value": "22%",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: a $1,000 balance for a year at 22% costs about $220 before compounding.",
+   "say": "Our math: carry a thousand-dollar balance for a year at that rate, and you'd pay roughly two hundred twenty dollars, before compounding.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Balance",
+     "value": "$1,000"
+    },
+    "to": {
+     "label": "1 year interest",
+     "value": "~$220"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The catch: in 2025, Chase wrote off 3.31% of its card loans.",
+   "say": "The catch is that some people never pay. In twenty twenty-five, Chase wrote off about three point three percent of its card loans.",
+   "scene": {
+    "t": "stat",
+    "label": "Card charge-offs",
+    "value": "3.31%",
+    "tone": "down",
+    "sub": "FY2025, Chase",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's one reason card rates are high: interest from people who pay covers losses from people who don't.",
+   "say": "That's one reason card rates are so high. Interest from people who pay has to cover losses from people who don't.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Payers cover",
+     "the losses"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Jan 2026: Chase agreed to become the new Apple Card issuer, replacing Goldman Sachs over about 24 months, subject to approvals.",
+   "say": "In January twenty twenty-six, Chase agreed to become the new issuer of Apple Card, taking over from Goldman Sachs over about twenty-four months, subject to approvals.",
+   "scene": {
+    "t": "news",
+    "headline": "Apple Card to Chase",
+    "source": "Chase, Jan 7, 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "JPMorgan said the deal brings $20B+ of card balances; it set aside $2.2B for expected losses.",
+   "say": "JPMorgan said the deal brings over twenty billion dollars of card balances, and it set aside two point two billion for expected losses.",
+   "scene": {
+    "t": "stat",
+    "label": "Apple Card loans",
+    "value": "$20B+",
+    "tone": "up",
+    "sub": "Per JPMorgan"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Add home loans, auto loans and checking, and the consumer bank made $76.0B of revenue in 2025.",
+   "say": "Add home loans, car loans and checking, and you get the consumer bank: about seventy-six billion dollars of revenue in twenty twenty-five.",
+   "scene": {
+    "t": "list",
+    "title": "Consumer bank",
+    "items": [
+     "Cards",
+     "Home loans",
+     "Auto loans",
+     "Checking"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 4. The Wall Street side.",
+   "say": "Chapter four. The Wall Street side.",
+   "scene": {
+    "t": "chapter",
+    "n": 4,
+    "title": "The Wall Street side"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The J.P. Morgan side serves companies, governments and big investors.",
+   "say": "Now for the other half of the name. The J P Morgan side serves companies, governments and big investors.",
+   "scene": {
+    "t": "building",
+    "kind": "store",
+    "name": "J.P. MORGAN",
+    "label": "CIB",
+    "caption": "Companies + investors"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Markets revenue, trading stocks, bonds, currencies and commodities for clients: a record $35.8B in 2025.",
+   "say": "Its markets business, trading stocks, bonds, currencies and commodities, brought in a record thirty-five point eight billion dollars in twenty twenty-five.",
+   "scene": {
+    "t": "stat",
+    "label": "Markets revenue",
+    "value": "$35.8B",
+    "tone": "up",
+    "sub": "Record, FY2025"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "$22.5B came from fixed income and $13.3B from equities.",
+   "say": "About twenty-two and a half billion came from fixed income, like bonds and currencies, and about thirteen billion from stocks.",
+   "scene": {
+    "t": "compare",
+    "title": "Markets 25",
+    "left": {
+     "label": "Fixed inc.",
+     "value": "$22.5B",
+     "tone": "up",
+     "sub": "Bonds, FX"
+    },
+    "right": {
+     "label": "Equities",
+     "value": "$13.3B",
+     "tone": "up",
+     "sub": "Stocks"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Trading desks earn a small gap between buy and sell prices, plus fees and financing.",
+   "say": "Trading desks stand ready to buy and sell for clients, earning a small gap between the buying and selling price, plus fees and financing.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Buy a bit lower,",
+     "sell a bit higher"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Investment banking fees, for advising on deals and raising money: $9.7B in 2025.",
+   "say": "Then there's investment banking: advising on mergers and helping companies raise money. Those fees came to about nine point seven billion dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "IB fees 2025",
+    "value": "$9.7B",
+    "tone": "up",
+    "sub": "FY2025, 10-K"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By Dealogic's count, it ranked #1 in global investment banking fees in 2025, with 8.4% of the total.",
+   "say": "By Dealogic's count, JPMorgan ranked first in the world for investment banking fees in twenty twenty-five, with about eight percent of the total.",
+   "scene": {
+    "t": "hook",
+    "title": "Number [one]",
+    "prop": "bag",
+    "label": "FEES",
+    "value": "#1",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It also runs a big payments business, moving money for companies and earning fees on the flow.",
+   "say": "It also runs a big payments business, moving money around the world for companies and earning fees on the flow.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Payments:",
+     "fees on the flow"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Asset & Wealth Management looked after a record $7 trillion of client assets at the end of 2025.",
+   "say": "Then there's Asset and Wealth Management, which looked after a record seven trillion dollars of client assets at the end of twenty twenty-five.",
+   "scene": {
+    "t": "stat",
+    "label": "Client assets",
+    "value": "$7T",
+    "tone": "up",
+    "sub": "AWM, end 2025"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It mostly charges a percentage fee on the money it manages.",
+   "say": "It mostly charges a small percentage fee on the money it manages, so fees grow when markets rise.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Small % fee",
+     "on a huge pile"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "AWM revenue was $24.1B in 2025, a record for the 9th year in a row.",
+   "say": "That business brought in about twenty-four billion dollars of revenue in twenty twenty-five, a record for the ninth year in a row.",
+   "scene": {
+    "t": "stat",
+    "label": "AWM revenue 2025",
+    "value": "$24.1B",
+    "tone": "up",
+    "sub": "9th record year"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Two halves: Main Street brings steady interest and fees; Wall Street brings bumpier trading and deal fees.",
+   "say": "So picture two halves. Main Street brings steady interest and fees, and Wall Street brings bigger, bumpier trading and deal fees.",
+   "scene": {
+    "t": "split",
+    "title": "Two halves",
+    "left": {
+     "title": "Main Street",
+     "items": [
+      "Deposits",
+      "Cards",
+      "Loans"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Wall Street",
+     "items": [
+      "Trading",
+      "Deals",
+      "Wealth fees"
+     ],
+     "tone": "up"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Put together, net income was $48.3B in 2021 and $37.7B in 2022.",
+   "say": "Now, the profit. JPMorgan earned about forty-eight billion dollars in twenty twenty-one, then about thirty-eight billion in twenty twenty-two.",
+   "scene": {
+    "t": "chart",
+    "title": "Net income, $B",
+    "points": [
+     [
+      2021,
+      48.3
+     ],
+     [
+      2022,
+      37.7
+     ],
+     [
+      2023,
+      49.6
+     ],
+     [
+      2024,
+      58.5
+     ],
+     [
+      2025,
+      57.0
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$57.0B",
+    "color": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "2022: profit fell about 22%, even as interest income rose.",
+   "say": "That's a drop of about twenty-two percent, even in a year when interest income was rising.",
+   "scene": {
+    "t": "chart",
+    "title": "Net income, $B",
+    "points": [
+     [
+      2021,
+      48.3
+     ],
+     [
+      2022,
+      37.7
+     ],
+     [
+      2023,
+      49.6
+     ],
+     [
+      2024,
+      58.5
+     ],
+     [
+      2025,
+      57.0
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$57.0B",
+    "color": "up",
+    "keep": true,
+    "chart_note": {
+     "x": 2022,
+     "text": "-22%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "2024: a record $58.5B, helped by a one-time $7.9B gain on Visa shares.",
+   "say": "Then profit hit a record, about fifty-eight and a half billion in twenty twenty-four, helped by a one-time gain of about eight billion dollars on Visa shares.",
+   "scene": {
+    "t": "chart",
+    "title": "Net income, $B",
+    "points": [
+     [
+      2021,
+      48.3
+     ],
+     [
+      2022,
+      37.7
+     ],
+     [
+      2023,
+      49.6
+     ],
+     [
+      2024,
+      58.5
+     ],
+     [
+      2025,
+      57.0
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$57.0B",
+    "color": "up",
+    "keep": true,
+    "chart_note": {
+     "x": 2024,
+     "text": "Record"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "2025: $57.0B, slightly lower, in a year without that one-time Visa gain.",
+   "say": "In twenty twenty-five, it was about fifty-seven billion, slightly lower, in a year without that one-time Visa gain.",
+   "scene": {
+    "t": "chart",
+    "title": "Net income, $B",
+    "points": [
+     [
+      2021,
+      48.3
+     ],
+     [
+      2022,
+      37.7
+     ],
+     [
+      2023,
+      49.6
+     ],
+     [
+      2024,
+      58.5
+     ],
+     [
+      2025,
+      57.0
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$57.0B",
+    "color": "up",
+    "keep": true,
+    "chart_note": {
+     "x": 2025,
+     "text": "$57.0B"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Q3 2026, the latest confirmed quarter: net income $15.3B, with revenue up about 8% from a year earlier.",
+   "say": "And in the third quarter of twenty twenty-six, the latest we can confirm, net income was about fifteen point three billion dollars, with revenue up about eight percent.",
+   "scene": {
+    "t": "stat",
+    "label": "Net income Q3 '26",
+    "value": "$15.3B",
+    "tone": "up",
+    "sub": "8-K, Oct 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 5. The risks, and you.",
+   "say": "Chapter five. The risks, and what it means for you.",
+   "scene": {
+    "t": "chapter",
+    "n": 5,
+    "title": "The risks, and you"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Risk 1: lower rates can squeeze the spread behind about half its revenue.",
+   "say": "Now the risks. First, rates. Lower rates can squeeze the spread that's behind about half of its revenue.",
+   "scene": {
+    "t": "list",
+    "title": "Risks",
+    "items": [
+     "Lower rates",
+     "Bad loans",
+     "Market swings",
+     "Rules and caps"
+    ],
+    "reveal": 1,
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Risk 2: in a recession, more borrowers miss payments and charge-offs rise.",
+   "say": "Second, bad loans. In a recession, more people and companies miss payments, and charge-offs go up.",
+   "scene": {
+    "t": "list",
+    "title": "Risks",
+    "items": [
+     "Lower rates",
+     "Bad loans",
+     "Market swings",
+     "Rules and caps"
+    ],
+    "reveal": 2,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Risk 3: trading and deal fees can swing a lot from year to year.",
+   "say": "Third, markets. Trading and deal fees can swing a lot from one year to the next.",
+   "scene": {
+    "t": "list",
+    "title": "Risks",
+    "items": [
+     "Lower rates",
+     "Bad loans",
+     "Market swings",
+     "Rules and caps"
+    ],
+    "reveal": 3,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Risk 4: regulators set how much capital it must hold, and can cap fees like debit swipes.",
+   "say": "And fourth, rules. Regulators set how much capital it has to hold, and they can cap fees, as they already do for debit swipes.",
+   "scene": {
+    "t": "list",
+    "title": "Risks",
+    "items": [
+     "Lower rates",
+     "Bad loans",
+     "Market swings",
+     "Rules and caps"
+    ],
+    "reveal": 4,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For customers it's a trade-off: big network and rewards, partly funded by card interest and fees.",
+   "say": "For customers, it's a trade-off. You get a huge branch network and card rewards, and card interest and fees help pay for a lot of that.",
+   "scene": {
+    "t": "split",
+    "title": "For you",
+    "left": {
+     "title": "You get",
+     "items": [
+      "Big network",
+      "Card rewards"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "You pay",
+     "items": [
+      "Card interest",
+      "Account fees"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Remember the spread: a low rate on your deposits is the bank's raw material.",
+   "say": "And remember the spread. If your savings pays very little, the gap between that and what loans earn is the bank's raw material.",
+   "scene": {
+    "t": "hook",
+    "title": "Your [spread]",
+    "prop": "pot",
+    "label": "$1,000",
+    "value": "Gap",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "This isn't about banking there or owning the stock. It's about knowing which side of the spread you're on.",
+   "say": "This isn't about whether to bank there or own the stock. It's about knowing which side of the spread you're on.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Which side of the",
+     "spread are you on?"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 6. The recap.",
+   "say": "Chapter six. The recap.",
+   "scene": {
+    "t": "chapter",
+    "n": 6,
+    "title": "The recap"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "How JPMorgan makes money: the spread, card swipes and interest, trading and deals, wealth fees.",
+   "say": "So here's how JPMorgan makes money: the spread on deposits, card swipes and card interest, trading and deal fees, and fees on wealth it manages.",
+   "scene": {
+    "t": "list",
+    "title": "The recipe",
+    "items": [
+     "The spread",
+     "Card swipes",
+     "Trading & deals",
+     "Wealth fees"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In 2025, about half came from interest and about half from everything else.",
+   "say": "In twenty twenty-five, about half of its revenue came from interest, and about half from everything else.",
+   "scene": {
+    "t": "compare",
+    "title": "2025 mix",
+    "left": {
+     "label": "Interest",
+     "value": "52%",
+     "tone": "up",
+     "sub": "$95.4B"
+    },
+    "right": {
+     "label": "Fees & more",
+     "value": "48%",
+     "tone": "neutral",
+     "sub": "$87.0B"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The investment bank made about half the profit; the consumer bank about a third.",
+   "say": "The investment bank made about half of the profit, and the consumer bank about a third.",
+   "scene": {
+    "t": "split",
+    "title": "Profit",
+    "left": {
+     "title": "Inv. bank",
+     "items": [
+      "$27.8B",
+      "~49%"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Consumer",
+     "items": [
+      "$18.2B",
+      "~32%"
+     ],
+     "tone": "up"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Total: $57.0B of net income in 2025, about $156M a day (our math).",
+   "say": "All together, that's about fifty-seven billion dollars of profit in twenty twenty-five, or about a hundred fifty-six million a day.",
+   "scene": {
+    "t": "stat",
+    "label": "Net income 2025",
+    "value": "$57.0B",
+    "tone": "up",
+    "sub": "About $156M a day"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It all runs on the biggest balance sheet in US banking: $4.4 trillion.",
+   "say": "And it all runs on the biggest balance sheet in American banking, about four point four trillion dollars.",
+   "scene": {
+    "t": "hook",
+    "title": "The [biggest]",
+    "prop": "coins",
+    "label": "ASSETS",
+    "value": "$4.4T"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Next time you see a tiny savings rate or a 22% card rate, you'll know where the spread comes from.",
+   "say": "Next time you see a tiny rate on your savings, or a twenty-two percent card rate, you'll know where the spread comes from.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Now you know",
+     "the spread"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "How JPMorgan Chase Makes $156 Million a Day (Spread, Swipes and Wall Street)",
+  "ig": "JPMorgan earned about $156 million a day in 2025. Here's where that money actually comes from.",
+  "tiktok": "$57 billion of profit in 2025, about $156 million a day. Here's how America's biggest bank makes money.",
+  "yt_desc": "JPMorgan Chase earned $57.0 billion of net income in 2025, about $156 million a day by our math, at the biggest US bank by assets ($4.4 trillion at the end of 2025). This video follows the money: the 1799-to-2023 history of deals, the four business segments, the deposit-and-loan spread behind about half of its revenue (net interest income of $95.4 billion in 2025), why interest rates matter, card swipe fees and card interest, and the Wall Street side, from a record $35.8 billion in markets revenue to $7 trillion of client assets. We also cover the risks and what it means for customers, with JPMorgan's net interest income and net income from 2021 to 2025 charted.\n\nCHAPTERS\n\nSources: JPMorgan Chase 2025 Form 10-K and 2025 Annual Report (Feb 2026); JPMorgan Chase 4Q25 earnings release and supplement (Jan 13, 2026); JPMorgan Chase 10-K filings for 2021, 2022 and 2024; JPMorgan Chase 3Q26 earnings release and 8-K (Oct 13, 2026); Chase press release on Apple Card (Jan 7, 2026) and American Banker (Jan 2026); Chase media center on branches (Feb 2026); Federal Reserve data via eMarketer (end of 2024); Federal Reserve G.19 consumer credit (2026); Federal Reserve Regulation II; WalletHub and Merchants Payments Coalition on interchange; CNBC (Jul 26, 2023) on Fed rates; Fortune and PBS NewsHour (May 1, 2023) on First Republic; Financial Planning (Jan 2026) on wealth management. Calculations labeled our math are ours; the deposit example uses made-up round numbers.\n\nNews and education, not financial advice.\n\n#jpmorgan #banking #howtheymakemoney"
+ }
+}
