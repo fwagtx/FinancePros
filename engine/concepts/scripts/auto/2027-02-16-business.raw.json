@@ -1,0 +1,215 @@
+{
+ "series": "ticker",
+ "header": "How reverse mortgage\nlenders make money",
+ "cover": {
+  "title": "The Growing Loan",
+  "prop": "house",
+  "label": "Owed",
+  "value": "+97%"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "This loan can nearly double without a single monthly payment.",
+   "say": "This loan can nearly double without a single monthly payment.",
+   "scene": {
+    "t": "hook",
+    "title": "No [payments], owes more",
+    "prop": "house",
+    "label": "Owed",
+    "value": "+97%",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It's a reverse mortgage for homeowners 62 and up, mostly FHA-insured.",
+   "say": "It's a reverse mortgage for homeowners sixty-two and up, mostly F H A insured.",
+   "scene": {
+    "t": "stat",
+    "label": "Minimum age",
+    "value": "62+",
+    "tone": "neutral",
+    "sub": "FHA-insured HECM",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Lenders earn an upfront origination fee, capped at $6,000.",
+   "say": "Lenders earn an upfront origination fee, capped at six thousand dollars.",
+   "scene": {
+    "t": "list",
+    "title": "Lender income",
+    "items": [
+     "Origination fee",
+     "Interest",
+     "Servicing fee",
+     "Selling the loan"
+    ],
+    "reveal": 1,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then interest and a monthly servicing fee, both added to the balance.",
+   "say": "Then interest and a monthly servicing fee, both added to the balance.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Lender income",
+    "items": [
+     "Origination fee",
+     "Interest",
+     "Servicing fee",
+     "Selling the loan"
+    ],
+    "reveal": 3,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And they sell the loans as Ginnie Mae-backed bonds to raise cash.",
+   "say": "And they sell the loans as Ginnie Mae backed bonds to raise cash.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Lender income",
+    "items": [
+     "Origination fee",
+     "Interest",
+     "Servicing fee",
+     "Selling the loan"
+    ],
+    "reveal": 4,
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: $150,000 at a hypothetical 7% grows to about $295,000 in 10 years.",
+   "say": "Our math: a hundred fifty thousand dollars at a hypothetical seven percent grows to about two hundred ninety-five thousand in ten years.",
+   "scene": {
+    "t": "chart",
+    "title": "Owed at 7%, our math",
+    "points": [
+     [
+      0,
+      150
+     ],
+     [
+      2,
+      171.7
+     ],
+     [
+      4,
+      196.6
+     ],
+     [
+      6,
+      225.1
+     ],
+     [
+      8,
+      257.7
+     ],
+     [
+      10,
+      295.1
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "K",
+    "end": "$295K",
+    "color": "up",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Insurance, 2% upfront plus 0.5% a year, goes to FHA, not the lender.",
+   "say": "Insurance, two percent upfront plus half a percent a year, goes to F H A, not the lender.",
+   "scene": {
+    "t": "compare",
+    "title": "FHA MIP",
+    "left": {
+     "label": "Upfront",
+     "value": "2%",
+     "tone": "neutral",
+     "sub": "of home value"
+    },
+    "right": {
+     "label": "Yearly",
+     "value": "0.5%",
+     "tone": "neutral",
+     "sub": "of balance"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Why? Heirs never owe more than the home is worth; FHA covers the gap.",
+   "say": "Why? Heirs never owe more than the home is worth; F H A covers the gap.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Never owe more",
+     "than the home"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Lenders earn fees and interest; FHA takes the home-value risk. Education only, not financial advice.",
+   "say": "Lenders earn fees and interest; F H A takes the home value risk. Education only, not financial advice.",
+   "scene": {
+    "t": "split",
+    "title": "Who earns",
+    "left": {
+     "title": "Lender",
+     "items": [
+      "Fees",
+      "Interest",
+      "Loan sales"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "FHA",
+     "items": [
+      "Insurance",
+      "Covers gaps"
+     ],
+     "tone": "neutral"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Fees, interest, and a loan sale."
+   }
+  }
+ ],
+ "post": {
+  "title": "How reverse mortgage lenders make money on a growing loan",
+  "ig": "This loan can nearly double without a single monthly payment.\nMost reverse mortgages are FHA-insured HECMs for homeowners 62 and older; interest and fees are added to the balance each month.\nLenders earn an origination fee (HUD cap: greater of $2,500 or 2% of the first $200,000 plus 1% above, max $6,000), interest, a monthly servicing fee, and by selling the loans into Ginnie Mae-guaranteed HMBS.\nThe mortgage insurance (2% upfront, 0.5% a year) goes to FHA, which covers any gap: heirs never owe more than the home is worth (or 95% of appraised value).\nOur math, hypothetical: $150,000 at 7% compounding yearly = about $295,073 after 10 years. Not a forecast.\nSources: HUD, CFPB, Ginnie Mae, 24 CFR 206.27.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#howtheymakemoney #reversemortgage #retirement #business #financeprostv",
+  "tiktok": "This loan can nearly double with no monthly payments. Here's how the lenders get paid. Not financial advice. #moneytok #personalfinance #financeprostv",
+  "yt_desc": "Most reverse mortgages are FHA-insured HECMs for homeowners 62+, and lenders earn an origination fee capped at $6,000, interest and servicing fees added to the balance, and proceeds from selling the loans into Ginnie Mae-guaranteed HMBS. The 2% upfront and 0.5% annual mortgage insurance goes to FHA, which covers the gap if the loan outgrows the home. Our hypothetical math: $150,000 at 7% compounding yearly grows to about $295,073 in 10 years. Sources: HUD, CFPB, Ginnie Mae. News and education, not financial advice. #Shorts #reversemortgage #business",
+  "tags": [
+   "reverse mortgage",
+   "how they make money",
+   "HECM",
+   "home equity",
+   "retirement"
+  ]
+ }
+}
