@@ -1,0 +1,230 @@
+{
+ "id": "2026-12-19-morning",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Gas: $3.35\nLowest Since March",
+ "cover": {
+  "title": "Gas Just Dropped",
+  "prop": "chart-down",
+  "label": "Gas",
+  "value": "$3.35"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Gas just hit its lowest price since March.",
+   "say": "Gas just hit its lowest price since March.",
+   "scene": {
+    "t": "hook",
+    "title": "Lowest Since [March]",
+    "prop": "chart-down",
+    "label": "Gas",
+    "value": "$3.35",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "AAA's national average is $3.349 a gallon this morning. But there's a catch.",
+   "say": "AAA's national average is about three thirty-five a gallon this morning. But there's a catch.",
+   "scene": {
+    "t": "stat",
+    "label": "AAA gas average",
+    "value": "$3.349",
+    "tone": "down",
+    "sub": "Dec 19, 2026",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "First, the drop. Week by week, the Thursday numbers went $3.72, $3.55, $3.50, $3.46, then $3.36.",
+   "say": "First, the drop. Week by week, the Thursday numbers went three seventy-two, three fifty-five, three fifty, three forty-six, then three thirty-six.",
+   "scene": {
+    "t": "chart",
+    "title": "Gas, 5 Thursdays",
+    "points": [
+     [
+      1,
+      3.72
+     ],
+     [
+      2,
+      3.55
+     ],
+     [
+      3,
+      3.5
+     ],
+     [
+      4,
+      3.46
+     ],
+     [
+      5,
+      3.36
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "",
+    "end": "$3.36",
+    "color": "down",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's 36 cents cheaper in four weeks.",
+   "say": "That's thirty-six cents cheaper in four weeks.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "Gas, 5 Thursdays",
+    "points": [
+     [
+      1,
+      3.72
+     ],
+     [
+      2,
+      3.55
+     ],
+     [
+      3,
+      3.5
+     ],
+     [
+      4,
+      3.46
+     ],
+     [
+      5,
+      3.36
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "",
+    "end": "$3.36",
+    "color": "down",
+    "mood": "happy",
+    "note": {
+     "x": 5,
+     "text": "-36¢"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: a 15-gallon fill-up is about $50 now, versus about $56 a month ago.",
+   "say": "Our math: a fifteen-gallon fill-up is about fifty dollars now, versus about fifty-six a month ago.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Month ago",
+     "value": "$55.82"
+    },
+    "to": {
+     "label": "Today",
+     "value": "$50.24"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now the catch. A year ago, gas was $2.88. Today's price is about 47 cents higher.",
+   "say": "Now the catch. A year ago, gas was about two eighty-eight. Today's price is about forty-seven cents higher.",
+   "scene": {
+    "t": "compare",
+    "title": "Per gallon",
+    "left": {
+     "label": "Dec 2025",
+     "value": "$2.88",
+     "tone": "neutral",
+     "sub": "a year ago"
+    },
+    "right": {
+     "label": "Dec 2026",
+     "value": "$3.35",
+     "tone": "up",
+     "sub": "today"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's after a record-setting year: AAA says May, August, September, October and November set new monthly records.",
+   "say": "That's after a record-setting year: AAA says May, August, September, October and November set new monthly records.",
+   "scene": {
+    "t": "stat",
+    "label": "Monthly records",
+    "value": "5 months",
+    "tone": "down",
+    "sub": "set in 2026, AAA",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It varies a lot: on Thursday, Ohio and Oklahoma were under $3, Hawaii and California over $5.",
+   "say": "It varies a lot: on Thursday, Ohio and Oklahoma were under three dollars, Hawaii and California over five.",
+   "scene": {
+    "t": "split",
+    "title": "By state",
+    "left": {
+     "title": "Cheapest",
+     "items": [
+      "Ohio $2.71",
+      "Oklahoma $2.82"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Priciest",
+     "items": [
+      "Hawaii $5.52",
+      "California $5.15"
+     ],
+     "tone": "down"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The takeaway: cheaper than last month doesn't mean cheaper than last year.",
+   "say": "The takeaway: cheaper than last month doesn't mean cheaper than last year.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Down from Nov",
+     "Up from 2025"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "mood": "happy"
+   }
+  }
+ ],
+ "post": {
+  "title": "Gas just hit its lowest price since March. Here's the catch",
+  "ig": "Gas just hit its lowest price since March.\nAAA's national average for regular was $3.349 on Saturday, Dec 19, 2026, down from $3.72 on Nov 19.\nThat's about $50 to fill a 15-gallon tank, versus about $56 a month ago (our math).\nThe catch: a year ago it was $2.88, so gas is still about 47 cents a gallon higher, after a year when AAA says May, August, September, October and November set monthly price records.\nAAA expects 108.4 million people to take holiday road trips from Dec 23 to Jan 3.\nSources: AAA, lehighvalleylive.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#gasprices #holidaytravel #inflation #economy #financeprostv",
+  "tiktok": "Gas hit its lowest since March: $3.35. Still 47 cents above last year. Not financial advice. #moneytok #personalfinance #gasprices #financeprostv",
+  "yt_desc": "AAA's national average for regular gas was $3.349 on Dec 19, 2026, its lowest since March and down from $3.72 on Nov 19, but still about 47 cents above a year ago ($2.88). AAA expects 108.4 million people to take holiday road trips Dec 23 to Jan 3. Sources: AAA, lehighvalleylive. News and education, not financial advice. #Shorts #gasprices #holidaytravel",
+  "tags": [
+   "gas prices",
+   "aaa gas prices",
+   "holiday travel",
+   "cost of living",
+   "personal finance"
+  ]
+ }
+}
