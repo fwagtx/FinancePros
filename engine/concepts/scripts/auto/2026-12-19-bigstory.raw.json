@@ -10,64 +10,182 @@
  "lines": [
   {
    "who": "ticker",
-   "text": "6.6 million workers get a raise in 13 days.",
-   "say": "Six point six million workers get a raise in thirteen days.",
-   "scene": {"t": "hook", "title": "Raise in [13] Days", "prop": "bill", "label": "RAISE", "value": "6.6M", "mood": "shock"}
+   "text": "About 6.6 million workers get a raise in 13 days.",
+   "say": "About six point six million workers get a raise in thirteen days.",
+   "scene": {
+    "t": "hook",
+    "title": "Raise in [13] Days",
+    "prop": "bill",
+    "label": "RAISE",
+    "value": "6.6M",
+    "mood": "shock"
+   }
   },
   {
    "who": "ticker",
    "text": "That's because 16 states lift their minimum wage on January 1.",
    "say": "That's because sixteen states lift their minimum wage on January first.",
-   "scene": {"t": "stat", "label": "States raising pay", "value": "16", "tone": "up", "sub": "Jan 1, 2027 (EPI)", "mood": "up"}
+   "scene": {
+    "t": "stat",
+    "label": "States raising pay",
+    "value": "16",
+    "tone": "up",
+    "sub": "Jan 1, 2027 (EPI)",
+    "mood": "up"
+   }
   },
   {
    "who": "ticker",
    "text": "The federal minimum is still $7.25, unchanged since 2009. Washington State's new rate? $17.73.",
    "say": "The federal minimum is still seven twenty-five, unchanged since two thousand nine. Washington State's new rate? Seventeen seventy-three.",
-   "scene": {"t": "compare", "title": "Min wage", "left": {"label": "Federal", "value": "$7.25", "tone": "neutral", "sub": "since 2009"}, "right": {"label": "Washington", "value": "$17.73", "tone": "up", "sub": "Jan 1, 2027"}, "mood": "think"}
+   "scene": {
+    "t": "compare",
+    "title": "Min wage",
+    "left": {
+     "label": "Federal",
+     "value": "$7.25",
+     "tone": "neutral",
+     "sub": "since 2009"
+    },
+    "right": {
+     "label": "Washington",
+     "value": "$17.73",
+     "tone": "up",
+     "sub": "Jan 1, 2027"
+    },
+    "mood": "think"
+   }
   },
   {
    "who": "ticker",
    "text": "Next come Connecticut at $17.48 and California at $17.40.",
    "say": "Next come Connecticut at seventeen forty-eight and California at seventeen forty.",
-   "scene": {"t": "list", "title": "Jan 1 rates", "items": ["WA $17.73", "CT $17.48", "CA $17.40"], "reveal": 3, "mood": "think"}
+   "scene": {
+    "t": "list",
+    "title": "Jan 1 rates",
+    "items": [
+     "WA $17.73",
+     "CT $17.48",
+     "CA $17.40"
+    ],
+    "reveal": 3,
+    "mood": "think"
+   }
   },
   {
    "who": "ticker",
-   "text": "The biggest jump is Michigan, where the January rate went from $10.33 in 2024 to $15 in 2027.",
-   "say": "The biggest jump is Michigan, where the January rate went from about ten thirty-three in twenty twenty-four to fifteen dollars in twenty twenty-seven.",
-   "scene": {"t": "chart", "title": "Michigan, Jan 1 rate", "points": [[2024, 10.33], [2025, 10.56], [2026, 13.73], [2027, 15.0]], "prefix": "$", "end": "$15", "color": "up", "mood": "shock"}
+   "text": "Michigan has the biggest jump. Its January 1 rate was $10.33 in 2024 and hits $15 in 2027.",
+   "say": "Michigan has the biggest jump. Its January first rate was ten thirty-three in twenty twenty-four and hits fifteen dollars in twenty twenty-seven.",
+   "scene": {
+    "t": "chart",
+    "title": "Michigan Jan 1 rate",
+    "points": [
+     [
+      2024,
+      10.33
+     ],
+     [
+      2025,
+      10.56
+     ],
+     [
+      2026,
+      13.73
+     ],
+     [
+      2027,
+      15.0
+     ]
+    ],
+    "prefix": "$",
+    "end": "$15",
+    "color": "up",
+    "mood": "shock"
+   }
   },
   {
    "who": "ticker",
-   "text": "This year's step alone is $1.27 an hour, the largest of all 16 states.",
-   "say": "This year's step alone is a dollar twenty-seven an hour, the largest of all sixteen states.",
-   "scene": {"t": "chart", "keep": true, "title": "Michigan, Jan 1 rate", "points": [[2024, 10.33], [2025, 10.56], [2026, 13.73], [2027, 15.0]], "prefix": "$", "end": "$15", "color": "up", "chart_note": {"x": 2027, "text": "+$1.27"}, "mood": "up"}
+   "text": "The January step alone is $1.27 an hour, the largest of all 16 states.",
+   "say": "The January step alone is a dollar twenty-seven an hour, the largest of all sixteen states.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "Michigan Jan 1 rate",
+    "points": [
+     [
+      2024,
+      10.33
+     ],
+     [
+      2025,
+      10.56
+     ],
+     [
+      2026,
+      13.73
+     ],
+     [
+      2027,
+      15.0
+     ]
+    ],
+    "prefix": "$",
+    "end": "$15",
+    "color": "up",
+    "chart_note": {
+     "x": 2027,
+     "text": "+$1.27"
+    },
+    "mood": "up"
+   }
   },
   {
    "who": "ticker",
-   "text": "The Economic Policy Institute estimates that's about $645 more a year per affected worker.",
-   "say": "The Economic Policy Institute estimates that's about six hundred forty-five dollars more a year per affected worker.",
-   "scene": {"t": "stat", "label": "Avg raise per year", "value": "$645", "tone": "up", "sub": "EPI estimate", "mood": "happy"}
+   "text": "Across all 16 states, the Economic Policy Institute estimates the average affected worker gets about $645 more a year.",
+   "say": "Across all sixteen states, the Economic Policy Institute estimates the average affected worker gets about six hundred forty-five dollars more a year.",
+   "scene": {
+    "t": "stat",
+    "label": "Avg raise per year",
+    "value": "$645",
+    "tone": "up",
+    "sub": "EPI estimate",
+    "mood": "happy"
+   }
   },
   {
    "who": "ticker",
-   "text": "The takeaway: you get whichever is higher, federal or state, so where you work sets your floor.",
-   "say": "The takeaway: you get whichever is higher, federal or state, so where you work sets your floor.",
-   "scene": {"t": "board", "lines": ["Your floor:", "where you work"], "mood": "happy"}
+   "text": "The takeaway: you're owed the highest of the federal, state or local minimum, so where you work sets your floor.",
+   "say": "The takeaway: you're owed the highest of the federal, state or local minimum, so where you work sets your floor.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Your floor:",
+     "where you work"
+    ],
+    "mood": "happy"
+   }
   },
   {
    "who": "ticker",
    "text": "That's the money. Follow for more.",
    "say": "That's the money. Follow for more.",
-   "scene": {"t": "cta", "mood": "happy"}
+   "scene": {
+    "t": "cta",
+    "mood": "happy"
+   }
   }
  ],
  "post": {
   "title": "16 states raise the minimum wage on January 1",
-  "ig": "6.6 million workers get a raise in 13 days.\n16 states raise their minimum wage on Jan 1, 2027, lifting pay for about 6.6 million workers by about $645 a year on average (EPI estimate).\nWashington will be highest at $17.73, then Connecticut $17.48 and California $17.40.\nMichigan has the biggest jump: $13.73 to $15.00 (+$1.27). The federal minimum stays $7.25, unchanged since 2009.\nSources: Economic Policy Institute, Marketplace, Michigan LEO, US Dept. of Labor, Yahoo Finance.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#minimumwage #paycheck #money #personalfinance #financeprostv",
+  "ig": "About 6.6 million workers get a raise in 13 days.\n16 states raise their minimum wage on Jan 1, 2027, lifting pay for about 6.6 million workers by about $645 a year on average (EPI estimate).\nWashington will have the highest statewide rate at $17.73, then Connecticut $17.48 and California $17.40.\nMichigan has the biggest jump: $13.73 to $15.00 (+$1.27). The federal minimum stays $7.25, unchanged since 2009.\nSome cities and counties raise their own minimums too; workers get the highest applicable rate.\nSources: Economic Policy Institute, Marketplace, Michigan LEO, WA L&I, US Dept. of Labor.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#minimumwage #paycheck #money #personalfinance #financeprostv",
   "tiktok": "16 states raise the minimum wage Jan 1. Not financial advice. #moneytok #personalfinance #minimumwage #financeprostv",
-  "yt_desc": "Sixteen states raise their minimum wages on January 1, 2027, lifting pay for about 6.6 million workers by about $645 a year on average, per the Economic Policy Institute. Washington will be highest at $17.73, Michigan has the biggest jump to $15.00, and the federal minimum stays $7.25 (EPI, Marketplace, Michigan LEO, US Dept. of Labor). News and education, not financial advice. #Shorts #minimumwage #paycheck",
-  "tags": ["minimum wage 2027", "minimum wage increase", "michigan minimum wage", "state minimum wage", "paycheck news"]
+  "yt_desc": "Sixteen states raise their minimum wages on January 1, 2027, lifting pay for about 6.6 million workers by about $645 a year on average, per Economic Policy Institute estimates. Washington will have the highest statewide rate at $17.73, Michigan has the biggest jump to $15.00, and the federal minimum stays $7.25. Some cities and counties raise their own minimums too (EPI, Marketplace, Michigan LEO, WA L&I, US Dept. of Labor). News and education, not financial advice. #Shorts #minimumwage #paycheck",
+  "tags": [
+   "minimum wage 2027",
+   "minimum wage increase",
+   "michigan minimum wage",
+   "state minimum wage",
+   "paycheck news"
+  ]
  }
 }
