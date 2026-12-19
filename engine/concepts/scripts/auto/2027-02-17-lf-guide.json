@@ -1,0 +1,1529 @@
+{
+ "id": "2027-02-17-lf-guide",
+ "format": "landscape",
+ "series": "ticker",
+ "header": "Retirement in your\n20s and 30s",
+ "cover": {
+  "title": "The 10-Year Mistake.",
+  "prop": "pot",
+  "label": "$300",
+  "value": "-$421K"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Waiting ten years can cut your retirement money by more than half.",
+   "say": "Waiting ten years can cut your retirement money by more than half.",
+   "scene": {
+    "t": "hook",
+    "title": "Wait ten [years]",
+    "prop": "pot",
+    "label": "$300",
+    "value": "-$421K",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In this made-up example, $300 a month from 25 grows to $787,444 by 65. From 35: $365,991.",
+   "say": "In this made-up example, three hundred dollars a month from twenty-five grows to about seven hundred eighty-seven thousand by sixty-five. From thirty-five: about three hundred sixty-six thousand.",
+   "scene": {
+    "t": "compare",
+    "title": "At 65",
+    "left": {
+     "label": "Start at 25",
+     "value": "$787K",
+     "tone": "up",
+     "sub": "Hypothetical"
+    },
+    "right": {
+     "label": "Start at 35",
+     "value": "$366K",
+     "tone": "down",
+     "sub": "Hypothetical"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's a gap of $421,453, from just $36,000 more in deposits.",
+   "say": "That's a gap of about four hundred twenty-one thousand dollars, from just thirty-six thousand more in deposits.",
+   "scene": {
+    "t": "compare",
+    "title": "At 65",
+    "left": {
+     "label": "Start at 25",
+     "value": "$787K",
+     "tone": "up",
+     "sub": "Hypothetical"
+    },
+    "right": {
+     "label": "Start at 35",
+     "value": "$366K",
+     "tone": "down",
+     "sub": "Hypothetical"
+    },
+    "keep": true,
+    "winner": "left",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Those numbers use a hypothetical 7% yearly return. It's a made-up rate to show the math, not a forecast.",
+   "say": "Those numbers use a hypothetical seven percent yearly return. It's a made-up rate to show the math, not a forecast.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Hypothetical 7%",
+     "Not a forecast"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So why do ten years matter so much? Compounding, which is growth that earns more growth.",
+   "say": "So why do ten years matter so much? Compounding, which is growth that earns more growth.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Compounding =",
+     "growth on growth"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's the wild part: the first 10 years of deposits, just $36,000, grow to about $421,453 by 65 alone.",
+   "say": "Here's the wild part: the first ten years of deposits, just thirty-six thousand dollars, grow to about four hundred twenty-one thousand by sixty-five alone.",
+   "scene": {
+    "t": "stat",
+    "label": "First 10 years",
+    "value": "$421,453",
+    "tone": "up",
+    "sub": "Our math, at 7%",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Time does most of the heavy lifting, and your 20s and 30s are when you have the most of it.",
+   "say": "Time does most of the heavy lifting, and your twenties and thirties are when you have the most of it.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Time does",
+     "the heavy lifting"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The plan: build a base, grab the match, pick Roth or pre-tax, then IRAs and the new Saver's Match.",
+   "say": "The plan: build a base, grab the match, pick Roth or pre-tax, then I R As and the new Saver's Match.",
+   "scene": {
+    "t": "list",
+    "title": "The plan",
+    "items": [
+     "Build a base",
+     "Grab the match",
+     "Roth or pre-tax",
+     "IRAs + new match"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then: what goes inside the account, Social Security, the common mistakes, and a one-screen checklist.",
+   "say": "Then: what goes inside the account, Social Security, the common mistakes, and a one-screen checklist.",
+   "scene": {
+    "t": "list",
+    "title": "Then",
+    "items": [
+     "What's inside",
+     "Social Security",
+     "Common mistakes",
+     "The checklist"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Quick note: this is education only, not financial advice, and every example is made up to show the math.",
+   "say": "Quick note: this is education only, not financial advice, and every example is made up to show the math.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Education only",
+     "Not advice"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 1: Build the base",
+   "say": "Chapter one: build the base.",
+   "scene": {
+    "t": "chapter",
+    "n": 1,
+    "title": "Build the base"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Step one isn't investing at all. It's having some cash set aside for surprises, like a car repair or a lost job.",
+   "say": "Step one isn't investing at all. It's having some cash set aside for surprises, like a car repair or a lost job.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Step 1:",
+     "Cash for surprises"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Without that cash, a surprise bill tends to land on a credit card, or on your retirement savings.",
+   "say": "Without that cash, a surprise bill tends to land on a credit card, or on your retirement savings.",
+   "scene": {
+    "t": "split",
+    "title": "Cash first",
+    "left": {
+     "title": "With cash",
+     "items": [
+      "Bill gets paid",
+      "Savings untouched"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "No cash",
+     "items": [
+      "Card balance",
+      "Early withdrawal"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Taking it out early usually means income tax plus, generally, an extra 10% before 59 1/2.",
+   "say": "Taking it out early usually means income tax plus, generally, an extra ten percent before fifty-nine and a half.",
+   "scene": {
+    "t": "stat",
+    "label": "Early withdrawal",
+    "value": "+10%",
+    "tone": "down",
+    "sub": "Extra tax, pre-59½",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "There's no official magic number. The CFPB's guidance: even a small amount helps, and you can build from there.",
+   "say": "There's no official magic number. The C F P B's guidance: even a small amount helps, and you can build from there.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "No magic number",
+     "Start small"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Next, high-interest debt. In the third quarter of 2026, accounts paying card interest were charged 22.36% on average, per the Fed.",
+   "say": "Next, high-interest debt. In the third quarter of twenty twenty-six, accounts paying card interest were charged about twenty-two percent on average, per the Fed.",
+   "scene": {
+    "t": "stat",
+    "label": "Card interest rate",
+    "value": "22.36%",
+    "tone": "down",
+    "sub": "Fed, Q3 2026",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Per $1,000, that's about $224 a year in interest, versus $70 from our made-up 7% return.",
+   "say": "Per thousand dollars, that's about two hundred twenty-four dollars a year in interest, versus seventy from our made-up seven percent return.",
+   "scene": {
+    "t": "compare",
+    "title": "Per $1,000",
+    "left": {
+     "label": "Card debt",
+     "value": "~$224",
+     "tone": "down",
+     "sub": "Interest, 1 year"
+    },
+    "right": {
+     "label": "Our 7%",
+     "value": "$70",
+     "tone": "neutral",
+     "sub": "Made-up return"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So paying down a card that charges about 22% saves you that 22%, a high bar for any investment to clear.",
+   "say": "So paying down a card that charges about twenty-two percent saves you that twenty-two percent, a high bar for any investment to clear.",
+   "scene": {
+    "t": "compare",
+    "title": "Per $1,000",
+    "left": {
+     "label": "Card debt",
+     "value": "~$224",
+     "tone": "down",
+     "sub": "Interest, 1 year"
+    },
+    "right": {
+     "label": "Our 7%",
+     "value": "$70",
+     "tone": "neutral",
+     "sub": "Made-up return"
+    },
+    "keep": true,
+    "winner": "left"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the base: a cash cushion plus a plan for high-interest debt. Then the investing gets easier.",
+   "say": "That's the base: a cash cushion plus a plan for high-interest debt. Then the investing gets easier.",
+   "scene": {
+    "t": "list",
+    "title": "The base",
+    "items": [
+     "Cash cushion",
+     "Debt plan"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 2: Grab the match",
+   "say": "Chapter two: grab the match.",
+   "scene": {
+    "t": "chapter",
+    "n": 2,
+    "title": "Grab the match"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Step two happens at work. A 401(k) is an employer retirement account, funded straight from your paycheck.",
+   "say": "Step two happens at work. A four oh one k is an employer retirement account, funded straight from your paycheck.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "401(k) =",
+     "savings at work"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For 2027, the IRS lets you put in up to $25,500 of your own pay.",
+   "say": "For twenty twenty-seven, the I R S lets you put in up to twenty-five thousand, five hundred dollars of your own pay.",
+   "scene": {
+    "t": "stat",
+    "label": "2027 401(k) limit",
+    "value": "$25,500",
+    "tone": "up",
+    "sub": "IRS, Nov 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That limit rises with inflation most years. It was $19,000 in 2019, and $22,500 in 2023.",
+   "say": "That limit rises with inflation most years. It was nineteen thousand dollars in twenty nineteen, and twenty-two thousand, five hundred in twenty twenty-three.",
+   "scene": {
+    "t": "chart",
+    "title": "401(k) limit",
+    "points": [
+     [
+      2019,
+      19000
+     ],
+     [
+      2021,
+      19500
+     ],
+     [
+      2023,
+      22500
+     ],
+     [
+      2025,
+      23500
+     ],
+     [
+      2027,
+      25500
+     ]
+    ],
+    "prefix": "$",
+    "end": "$25,500",
+    "color": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The 2027 bump is $1,000. But in your 20s and 30s, the bigger deal is something else.",
+   "say": "The twenty twenty-seven bump is one thousand dollars. But in your twenties and thirties, the bigger deal is something else.",
+   "scene": {
+    "t": "chart",
+    "title": "401(k) limit",
+    "points": [
+     [
+      2019,
+      19000
+     ],
+     [
+      2021,
+      19500
+     ],
+     [
+      2023,
+      22500
+     ],
+     [
+      2025,
+      23500
+     ],
+     [
+      2027,
+      25500
+     ]
+    ],
+    "prefix": "$",
+    "end": "$25,500",
+    "color": "up",
+    "keep": true,
+    "note": {
+     "x": 2027,
+     "text": "+$1K"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It's the match. With one common formula, every $1 you put in gets 50 cents added by your employer.",
+   "say": "It's the match. With one common formula, every dollar you put in gets fifty cents added by your employer.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "You put in",
+     "value": "$1.00"
+    },
+    "to": {
+     "label": "Employer adds",
+     "value": "$0.50"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Vanguard describes this kind of formula, a 50% match on up to 6% of pay, as a typical plan design.",
+   "say": "Vanguard describes this kind of formula, a fifty percent match on up to six percent of pay, as a typical plan design.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "50% match",
+     "up to 6% of pay"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Say you earn $50,000, and your plan matches 50% of what you put in, up to 6% of pay.",
+   "say": "Say you earn fifty thousand dollars, and your plan matches fifty percent of what you put in, up to six percent of pay.",
+   "scene": {
+    "t": "stat",
+    "label": "Salary",
+    "value": "$50,000",
+    "tone": "neutral",
+    "sub": "Our example"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Put in 6%, or $3,000 a year, and your employer adds half: another $1,500.",
+   "say": "Put in six percent, or three thousand dollars a year, and your employer adds half: another fifteen hundred.",
+   "scene": {
+    "t": "compare",
+    "title": "Put in 6%",
+    "left": {
+     "label": "You",
+     "value": "$3,000",
+     "tone": "neutral",
+     "sub": "6% of $50K"
+    },
+    "right": {
+     "label": "Employer",
+     "value": "$1,500",
+     "tone": "up",
+     "sub": "Half of $3,000"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's $4,500 a year going in, or 9% of your pay, while only 6% came out of your paycheck.",
+   "say": "That's forty-five hundred dollars a year going in, or nine percent of your pay, while only six percent came out of your paycheck.",
+   "scene": {
+    "t": "stat",
+    "label": "Total saved",
+    "value": "$4,500",
+    "tone": "up",
+    "sub": "9% of pay",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now say you only put in 3%. That's $1,500 from you, and the match is just $750.",
+   "say": "Now say you only put in three percent. That's fifteen hundred dollars from you, and the match is just seven hundred fifty.",
+   "scene": {
+    "t": "compare",
+    "title": "Put in 3%",
+    "left": {
+     "label": "You",
+     "value": "$1,500",
+     "tone": "neutral",
+     "sub": "3% of $50K"
+    },
+    "right": {
+     "label": "Employer",
+     "value": "$750",
+     "tone": "down",
+     "sub": "Half the max"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's $750 of free money left on the table, every year, before it can even compound.",
+   "say": "That's seven hundred fifty dollars of free money left on the table, every year, before it can even compound.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "$750 a year",
+     "left on the table"
+    ],
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Many plans now sign you up automatically. Vanguard found 62% of those start people at 4% of pay or more.",
+   "say": "Many plans now sign you up automatically. Vanguard found sixty-two percent of those start people at four percent of pay or more.",
+   "scene": {
+    "t": "stat",
+    "label": "Start at 4%+",
+    "value": "62%",
+    "tone": "neutral",
+    "sub": "Vanguard HAS 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But a 4% default can still miss part of a 6% match, so it's worth checking your actual rate.",
+   "say": "But a four percent default can still miss part of a six percent match, so it's worth checking your actual rate.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "4% default",
+     "vs. 6% match"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For context, Vanguard found the average participant put in 7.6% of pay in 2025, or 12.1% with employer money.",
+   "say": "For context, Vanguard found the average participant put in seven point six percent of pay in twenty twenty-five, or twelve point one percent with employer money.",
+   "scene": {
+    "t": "compare",
+    "title": "Avg saving",
+    "left": {
+     "label": "Worker only",
+     "value": "7.6%",
+     "tone": "neutral",
+     "sub": "Vanguard, 2025"
+    },
+    "right": {
+     "label": "With employer",
+     "value": "12.1%",
+     "tone": "up",
+     "sub": "Vanguard, 2025"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And check two things in your plan: the match formula, and vesting, meaning how long you stay before the match is fully yours.",
+   "say": "And check two things in your plan: the match formula, and vesting, meaning how long you stay before the match is fully yours.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Check: formula",
+     "and vesting"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 3: Roth or traditional?",
+   "say": "Chapter three: Roth or traditional?",
+   "scene": {
+    "t": "chapter",
+    "n": 3,
+    "title": "Roth or traditional?"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Step three: pick a flavor. Traditional means a tax break now, taxed later. Roth means taxed now, tax-free later if you follow the rules.",
+   "say": "Step three: pick a flavor. Traditional means a tax break now, taxed later. Roth means taxed now, tax-free later if you follow the rules.",
+   "scene": {
+    "t": "split",
+    "title": "Two kinds",
+    "left": {
+     "title": "Traditional",
+     "items": [
+      "Tax break now",
+      "Taxed later"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Roth",
+     "items": [
+      "Taxed now",
+      "Tax-free later"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Those Roth rules, roughly: you're generally 59 1/2 or older, and the account has been open at least five years.",
+   "say": "Those Roth rules, roughly: you're generally fifty-nine and a half or older, and the account has been open at least five years.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Roth rules:",
+     "59½ + 5 years"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Same investments, same limits. The real difference is when you pay the tax on the money.",
+   "say": "Same investments, same limits. The real difference is when you pay the tax on the money.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Same money",
+     "different timing"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Say it's $1,000 of pay, a 22% tax rate now and later, and the money doubles.",
+   "say": "Say it's one thousand dollars of pay, a twenty-two percent tax rate now and later, and the money doubles.",
+   "scene": {
+    "t": "stat",
+    "label": "Our example",
+    "value": "$1,000",
+    "tone": "neutral",
+    "sub": "22% tax, doubles"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Traditional: the full $1,000 goes in, doubles to $2,000, and after 22% tax on the way out, you keep $1,560.",
+   "say": "Traditional: the full thousand goes in, doubles to two thousand, and after twenty-two percent tax on the way out, you keep fifteen hundred sixty.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Traditional in",
+     "value": "$1,000"
+    },
+    "to": {
+     "label": "After 22% tax",
+     "value": "$1,560"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Roth: you pay the 22% first, so $780 goes in, doubles to $1,560, and comes out tax-free.",
+   "say": "Roth: you pay the twenty-two percent first, so seven hundred eighty dollars goes in, doubles to fifteen hundred sixty, and comes out tax-free.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Roth in",
+     "value": "$780"
+    },
+    "to": {
+     "label": "Tax-free out",
+     "value": "$1,560"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Same answer, to the dollar. When your tax rate is the same both times, Roth and traditional come out even.",
+   "say": "Same answer, to the dollar. When your tax rate is the same both times, Roth and traditional come out even.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Same tax rate =",
+     "same result"
+    ],
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So it's a bet on taxes. If your rate is lower now than later, Roth wins. If it's higher now, traditional does.",
+   "say": "So it's a bet on taxes. If your rate is lower now than later, Roth wins. If it's higher now, traditional does.",
+   "scene": {
+    "t": "split",
+    "title": "Tax bet",
+    "left": {
+     "title": "Lower now",
+     "items": [
+      "Roth wins"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Higher now",
+     "items": [
+      "Traditional wins"
+     ],
+     "tone": "up"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's why Roth gets talked about so much early in a career, when income and tax rates are often at their lowest.",
+   "say": "That's why Roth gets talked about so much early in a career, when income and tax rates are often at their lowest.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Early career:",
+     "often lower rate"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Some work plans also offer a Roth 401(k), and Roth and pre-tax deferrals share one limit.",
+   "say": "Some work plans also offer a Roth four oh one k, and Roth and pre-tax deferrals share one limit.",
+   "scene": {
+    "t": "stat",
+    "label": "Work plan Roth",
+    "value": "1 limit",
+    "tone": "neutral",
+    "sub": "Roth + pre-tax"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "One catch: Roth IRAs have income limits. For 2027, the phase-out starts at $158,000 single, and $250,000 for joint filers.",
+   "say": "One catch: Roth I R As have income limits. For twenty twenty-seven, the phase-out starts at one hundred fifty-eight thousand single, and two hundred fifty thousand for joint filers.",
+   "scene": {
+    "t": "compare",
+    "title": "Roth IRA",
+    "left": {
+     "label": "Single",
+     "value": "$158K",
+     "tone": "neutral",
+     "sub": "Phase-out starts"
+    },
+    "right": {
+     "label": "Married",
+     "value": "$250K",
+     "tone": "neutral",
+     "sub": "Joint, starts"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And it doesn't have to be all or nothing. Some people split their savings between the two, to spread out the tax bet.",
+   "say": "And it doesn't have to be all or nothing. Some people split their savings between the two, to spread out the tax bet.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Can't decide?",
+     "Some split it"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 4: IRAs and the Saver's Match",
+   "say": "Chapter four: I R As and the Saver's Match.",
+   "scene": {
+    "t": "chapter",
+    "n": 4,
+    "title": "IRAs and the Saver's Match"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Step four is the IRA, an individual retirement account. You open it yourself, with or without a plan at work.",
+   "say": "Step four is the I R A, an individual retirement account. You open it yourself, with or without a plan at work.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "IRA =",
+     "your own account"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For 2027, you can put up to $7,500 into IRAs, traditional and Roth combined. That's unchanged from 2026.",
+   "say": "For twenty twenty-seven, you can put up to seventy-five hundred dollars into I R As, traditional and Roth combined. That's unchanged from twenty twenty-six.",
+   "scene": {
+    "t": "stat",
+    "label": "2027 IRA limit",
+    "value": "$7,500",
+    "tone": "neutral",
+    "sub": "IRS, Nov 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "No plan at work, or freelancing? An IRA is still open to you, as long as you have earned income.",
+   "say": "No plan at work, or freelancing? An I R A is still open to you, as long as you have earned income.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "No 401(k)?",
+     "IRA still works"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now something new: the Saver's Match, created by a 2022 federal law, starts with 2027 contributions.",
+   "say": "Now something new: the Saver's Match, created by a twenty twenty-two federal law, starts with twenty twenty-seven contributions.",
+   "scene": {
+    "t": "news",
+    "headline": "Saver's Match: 2027",
+    "source": "IRS, December 2026",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "If you qualify, the government matches half of the first $2,000 you save, so up to $1,000 per person a year.",
+   "say": "If you qualify, the government matches half of the first two thousand dollars you save, so up to one thousand per person a year.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "You save",
+     "value": "$2,000"
+    },
+    "to": {
+     "label": "Match adds",
+     "value": "$1,000"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The full match goes to single filers earning up to $20,500, and joint filers up to $41,000.",
+   "say": "The full match goes to single filers earning up to twenty thousand, five hundred dollars, and joint filers up to forty-one thousand.",
+   "scene": {
+    "t": "compare",
+    "title": "Full match",
+    "left": {
+     "label": "Single",
+     "value": "$20,500",
+     "tone": "up",
+     "sub": "Income up to"
+    },
+    "right": {
+     "label": "Married",
+     "value": "$41,000",
+     "tone": "up",
+     "sub": "Joint, up to"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Above that it shrinks, and it disappears at $35,500 for single filers and $71,000 for joint filers.",
+   "say": "Above that it shrinks, and it disappears at thirty-five thousand, five hundred dollars for single filers and seventy-one thousand for joint filers.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "No match at",
+     "$35,500 / $71,000"
+    ],
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Say you're single, earn $20,000, and put $2,000 into an IRA. The match adds $1,000.",
+   "say": "Say you're single, earn twenty thousand dollars, and put two thousand into an I R A. The match adds one thousand.",
+   "scene": {
+    "t": "compare",
+    "title": "Earns $20K",
+    "left": {
+     "label": "You put in",
+     "value": "$2,000",
+     "tone": "neutral",
+     "sub": "Our example"
+    },
+    "right": {
+     "label": "Match adds",
+     "value": "$1,000",
+     "tone": "up",
+     "sub": "50%, 2027"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "To qualify, you generally need to be 18 or older, not a full-time student, and not claimed as someone's dependent.",
+   "say": "To qualify, you generally need to be eighteen or older, not a full-time student, and not claimed as someone's dependent.",
+   "scene": {
+    "t": "list",
+    "title": "Saver's Match",
+    "items": [
+     "Age 18+",
+     "Not a student",
+     "Not a dependent",
+     "Form 8880-A"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "You claim it on Form 8880-A with your 2027 return, filed in 2028, and it's deposited into a retirement account, even if you owe no tax.",
+   "say": "You claim it on Form eighty-eight eighty A with your twenty twenty-seven return, filed in twenty twenty-eight, and it's deposited into a retirement account, even if you owe no tax.",
+   "scene": {
+    "t": "list",
+    "title": "Saver's Match",
+    "items": [
+     "Age 18+",
+     "Not a student",
+     "Not a dependent",
+     "Form 8880-A"
+    ],
+    "reveal": 4,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It replaces the old Saver's Credit for retirement savings, a tax credit that only helped people who owed tax.",
+   "say": "It replaces the old Saver's Credit for retirement savings, a tax credit that only helped people who owed tax.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Old Saver's Credit",
+     "now replaced"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 5: Inside the account",
+   "say": "Chapter five: inside the account.",
+   "scene": {
+    "t": "chapter",
+    "n": 5,
+    "title": "Inside the account"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Step five: a 401(k) or IRA is just a box, and you choose what goes inside.",
+   "say": "Step five: a four oh one k or I R A is just a box, and you choose what goes inside.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Account = a box",
+     "Pick what's in it"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Money sitting in cash inside the box doesn't get the kind of growth our hypothetical examples assumed.",
+   "say": "Money sitting in cash inside the box doesn't get the kind of growth our hypothetical examples assumed.",
+   "scene": {
+    "t": "stat",
+    "label": "Cash in the box",
+    "value": "Idle",
+    "tone": "down",
+    "sub": "Check your choice"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "An index fund owns a slice of a whole market. A target-date fund mixes stocks and bonds and gets more cautious over time.",
+   "say": "An index fund owns a slice of a whole market. A target-date fund mixes stocks and bonds and gets more cautious over time.",
+   "scene": {
+    "t": "split",
+    "title": "Two ideas",
+    "left": {
+     "title": "Index fund",
+     "items": [
+      "Whole market",
+      "Often low-cost"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Target-date",
+     "items": [
+      "Stocks + bonds",
+      "Shifts with age"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Target-date funds usually have a year in the name, roughly when the saver plans to retire.",
+   "say": "Target-date funds usually have a year in the name, roughly when the saver plans to retire.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "One fund,",
+     "a year in the name"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And fees matter. They're taken every year, so they compound against you, just like returns compound for you.",
+   "say": "And fees matter. They're taken every year, so they compound against you, just like returns compound for you.",
+   "scene": {
+    "t": "stat",
+    "label": "Yearly fees",
+    "value": "Compound",
+    "tone": "down",
+    "sub": "Against you"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "We're not naming funds or picking anything. These are concepts, so your plan's menu makes sense.",
+   "say": "We're not naming funds or picking anything. These are concepts, so your plan's menu makes sense.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "No picks.",
+     "Just concepts."
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now, Social Security. In January 2027, the average retired worker is expected to get about $2,170 a month, per the SSA.",
+   "say": "Now, Social Security. In January twenty twenty-seven, the average retired worker is expected to get about twenty-one hundred seventy dollars a month, per the S S A.",
+   "scene": {
+    "t": "stat",
+    "label": "Avg retiree check",
+    "value": "$2,170",
+    "tone": "neutral",
+    "sub": "SSA, Jan 2027"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's about $26,040 a year. It helps a lot, but it isn't built to cover everything.",
+   "say": "That's about twenty-six thousand dollars a year. It helps a lot, but it isn't built to cover everything.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Per month",
+     "value": "$2,170"
+    },
+    "to": {
+     "label": "Per year",
+     "value": "$26,040"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "On average, Social Security replaces about 40% of what people earned before retiring, according to the SSA.",
+   "say": "On average, Social Security replaces about forty percent of what people earned before retiring, according to the S S A.",
+   "scene": {
+    "t": "stat",
+    "label": "Replaces about",
+    "value": "40%",
+    "tone": "neutral",
+    "sub": "Of past earnings"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And if you were born in 1960 or later, your full retirement age is 67. That covers everyone in their 20s and 30s.",
+   "say": "And if you were born in nineteen sixty or later, your full retirement age is sixty-seven. That covers everyone in their twenties and thirties.",
+   "scene": {
+    "t": "stat",
+    "label": "Full benefit age",
+    "value": "67",
+    "tone": "neutral",
+    "sub": "Born 1960 or later"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So your own savings are there to fill the gap between that check and the life you actually want.",
+   "say": "So your own savings are there to fill the gap between that check and the life you actually want.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Savings fill",
+     "the gap"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "How much is enough? Fidelity's rule of thumb says aim for 1 times your salary saved by age 30.",
+   "say": "How much is enough? Fidelity's rule of thumb says aim for one times your salary saved by age thirty.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "30",
+      "1x salary"
+     ],
+     [
+      "40",
+      "3x salary"
+     ],
+     [
+      "50",
+      "6x salary"
+     ],
+     [
+      "67",
+      "10x salary"
+     ]
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then 3 times your salary by 40, and 6 times by 50.",
+   "say": "Then three times your salary by forty, and six times by fifty.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "30",
+      "1x salary"
+     ],
+     [
+      "40",
+      "3x salary"
+     ],
+     [
+      "50",
+      "6x salary"
+     ],
+     [
+      "67",
+      "10x salary"
+     ]
+    ],
+    "reveal": 3,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And 10 times your salary by 67. Fidelity's guideline assumes saving 15% of pay a year, match included, starting at 25.",
+   "say": "And ten times your salary by sixty-seven. Fidelity's guideline assumes saving fifteen percent of pay a year, match included, starting at twenty-five.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "30",
+      "1x salary"
+     ],
+     [
+      "40",
+      "3x salary"
+     ],
+     [
+      "50",
+      "6x salary"
+     ],
+     [
+      "67",
+      "10x salary"
+     ]
+    ],
+    "reveal": 4,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It's a guideline, not a grade, and in our math, every year you start sooner counts.",
+   "say": "It's a guideline, not a grade, and in our math, every year you start sooner counts.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "A guideline,",
+     "not a grade"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 6: Mistakes and the checklist",
+   "say": "Chapter six: mistakes and the checklist.",
+   "scene": {
+    "t": "chapter",
+    "n": 6,
+    "title": "Mistakes and the checklist"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Step six is dodging the mistakes that cost the most. Mistake one is waiting to start.",
+   "say": "Step six is dodging the mistakes that cost the most. Mistake one is waiting to start.",
+   "scene": {
+    "t": "list",
+    "title": "Big mistakes",
+    "items": [
+     "Waiting to start",
+     "Skipping match",
+     "Cashing out",
+     "Ignoring 22%"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's our hypothetical $300 a month from 25, at a made-up 7%. It's flat early, then steep later.",
+   "say": "Here's our hypothetical three hundred dollars a month from twenty-five, at a made-up seven percent. It's flat early, then steep later.",
+   "scene": {
+    "t": "chart",
+    "title": "Start at 25",
+    "points": [
+     [
+      25,
+      0
+     ],
+     [
+      35,
+      51925
+     ],
+     [
+      45,
+      156278
+     ],
+     [
+      55,
+      365991
+     ],
+     [
+      65,
+      787444
+     ]
+    ],
+    "prefix": "$",
+    "end": "$787,444",
+    "color": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By 65 it's $787,444, and more than half of that shows up in the last ten years.",
+   "say": "By sixty-five it's about seven hundred eighty-seven thousand dollars, and more than half of that shows up in the last ten years.",
+   "scene": {
+    "t": "chart",
+    "title": "Start at 25",
+    "points": [
+     [
+      25,
+      0
+     ],
+     [
+      35,
+      51925
+     ],
+     [
+      45,
+      156278
+     ],
+     [
+      55,
+      365991
+     ],
+     [
+      65,
+      787444
+     ]
+    ],
+    "prefix": "$",
+    "end": "$787,444",
+    "color": "up",
+    "keep": true,
+    "mood": "shock",
+    "note": {
+     "x": 65,
+     "text": "$787K"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now the same $300 a month from 35. Same rate, same habit, but it runs out of time at $365,991.",
+   "say": "Now the same three hundred a month from thirty-five. Same rate, same habit, but it runs out of time at about three hundred sixty-six thousand.",
+   "scene": {
+    "t": "chart",
+    "title": "Start at 35",
+    "points": [
+     [
+      35,
+      0
+     ],
+     [
+      45,
+      51925
+     ],
+     [
+      55,
+      156278
+     ],
+     [
+      65,
+      365991
+     ]
+    ],
+    "prefix": "$",
+    "end": "$365,991",
+    "color": "down"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Ten years of waiting cut the final number by more than half. That's the gap from the very start of this video.",
+   "say": "Ten years of waiting cut the final number by more than half. That's the gap from the very start of this video.",
+   "scene": {
+    "t": "chart",
+    "title": "Start at 35",
+    "points": [
+     [
+      35,
+      0
+     ],
+     [
+      45,
+      51925
+     ],
+     [
+      55,
+      156278
+     ],
+     [
+      65,
+      365991
+     ]
+    ],
+    "prefix": "$",
+    "end": "$365,991",
+    "color": "down",
+    "keep": true,
+    "note": {
+     "x": 65,
+     "text": "$366K"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Mistake two is not putting in enough to get the full match, which in our example left $750 a year behind.",
+   "say": "Mistake two is not putting in enough to get the full match, which in our example left seven hundred fifty dollars a year behind.",
+   "scene": {
+    "t": "list",
+    "title": "Big mistakes",
+    "items": [
+     "Waiting to start",
+     "Skipping match",
+     "Cashing out",
+     "Ignoring 22%"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Mistake three is cashing out a 401(k) when changing jobs: income tax, possibly that 10% extra, and a reset compounding clock.",
+   "say": "Mistake three is cashing out a four oh one k when changing jobs: income tax, possibly that ten percent extra, and a reset compounding clock.",
+   "scene": {
+    "t": "list",
+    "title": "Big mistakes",
+    "items": [
+     "Waiting to start",
+     "Skipping match",
+     "Cashing out",
+     "Ignoring 22%"
+    ],
+    "reveal": 3,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And mistake four is investing while carrying 22% card debt, which can quietly eat whatever the investments earn.",
+   "say": "And mistake four is investing while carrying twenty-two percent card debt, which can quietly eat whatever the investments earn.",
+   "scene": {
+    "t": "list",
+    "title": "Big mistakes",
+    "items": [
+     "Waiting to start",
+     "Skipping match",
+     "Cashing out",
+     "Ignoring 22%"
+    ],
+    "reveal": 4,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's the whole guide on one screen: a cash cushion, a plan for card debt, the full match, and Roth, pre-tax, or both.",
+   "say": "Here's the whole guide on one screen: a cash cushion, a plan for card debt, the full match, and Roth, pre-tax, or both.",
+   "scene": {
+    "t": "list",
+    "title": "Checklist 1",
+    "items": [
+     "Cash cushion",
+     "Card debt plan",
+     "Get full match",
+     "Roth or pre-tax"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then IRA room, the Saver's Match, money that's actually invested, and Fidelity's guideline.",
+   "say": "Then I R A room, the Saver's Match, money that's actually invested, and Fidelity's guideline.",
+   "scene": {
+    "t": "list",
+    "title": "Checklist 2",
+    "items": [
+     "IRA room",
+     "Saver's Match?",
+     "Stay invested",
+     "Fidelity check"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The key limits for 2027: $25,500 for a 401(k), and $7,500 for IRAs.",
+   "say": "The key limits for twenty twenty-seven: twenty-five thousand, five hundred for a four oh one k, and seventy-five hundred for I R As.",
+   "scene": {
+    "t": "compare",
+    "title": "2027 caps",
+    "left": {
+     "label": "401(k)",
+     "value": "$25,500",
+     "tone": "neutral",
+     "sub": "Your own pay"
+    },
+    "right": {
+     "label": "IRA",
+     "value": "$7,500",
+     "tone": "neutral",
+     "sub": "Trad + Roth"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "You don't need a perfect plan. In our math, starting small and early beat starting ten years late by more than double.",
+   "say": "You don't need a perfect plan. In our math, starting small and early beat starting ten years late by more than double.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Start small.",
+     "Start early."
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Remember, this is education only, not financial advice. Your plan's documents and IRS.gov have the final word.",
+   "say": "Remember, this is education only, not financial advice. Your plan's documents and I R S dot gov have the final word.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Education only,",
+     "not advice"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "Waiting 10 years can cut your retirement money by more than half. A step-by-step plan for your 20s and 30s",
+  "ig": "Waiting 10 years can cut your retirement money by more than half. The step-by-step plan for your 20s and 30s, with 2027 limits.",
+  "tiktok": "Waiting 10 years can cut your retirement money by more than half. Here's the math and the 2027 rules.",
+  "yt_desc": "Waiting 10 years can cut your retirement money by more than half. In our hypothetical math, $300 a month at a made-up 7% return grows to $787,444 by 65 if you start at 25, but $365,991 if you start at 35. This step-by-step guide covers building a cash cushion and handling high-interest debt, how an employer 401(k) match works (with a $50,000 salary example), Roth versus traditional with exact math, the 2027 limits ($25,500 for 401(k)s, $7,500 for IRAs), and the new federal Saver's Match that starts with 2027 contributions. It also covers index and target-date funds as concepts, Social Security's role, Fidelity's savings guideline, the most common mistakes and a one-screen checklist. All returns shown are hypothetical, not forecasts.\n\nCHAPTERS\n\nSources: IRS IR-2026-136 and Notice 2026-66 (Nov 12, 2026); IRS Saver's Match page and IRS reminder (Dec 2026); IRS annual 401(k) limit notices 2019-2027; SSA 2027 COLA fact sheet (Oct 14, 2026); SSA retirement age page; SSA Bulletin on replacement rates; Vanguard How America Saves 2026 (June 16, 2026); Fidelity Viewpoints savings guideline; Federal Reserve G.19 (Nov 6, 2026); CFPB; CPA Practice Advisor, PlanSponsor and 401(k) Specialist (Nov-Dec 2026).\n\nNews and education, not financial advice.\n\n#retirement #401k #personalfinance",
+  "tags": [
+   "how to plan for retirement",
+   "retirement in your 20s",
+   "retirement in your 30s",
+   "401k limit 2027",
+   "IRA limit 2027",
+   "Saver's Match 2027",
+   "Roth vs traditional",
+   "compound interest",
+   "employer match"
+  ]
+ }
+}
