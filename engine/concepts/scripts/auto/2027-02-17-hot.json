@@ -1,0 +1,165 @@
+{
+ "id": "2027-02-17-hot",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "No income tax\nvs high tax",
+ "cover": {
+  "title": "No Tax, No Bill?",
+  "prop": "bill",
+  "label": "Tax",
+  "value": "$0?"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "No state income tax doesn't mean no state taxes.",
+   "say": "No state income tax doesn't mean no state taxes.",
+   "scene": {
+    "t": "hook",
+    "title": "No Income [Tax]?",
+    "prop": "bill",
+    "label": "Tax",
+    "value": "$0?",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Face-off. In 2026, 9 states don't tax wages, including Texas and Florida.",
+   "say": "Face-off. In twenty twenty-six, nine states don't tax wages, including Texas and Florida.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "9 states:",
+     "no wage tax"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "California's top income tax rate is 13.3%, but only on income over $1 million.",
+   "say": "California's top income tax rate is thirteen point three percent, but only on income over a million dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "CA top rate",
+    "value": "13.3%",
+    "tone": "down",
+    "sub": "income over $1M",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Counting all state and local taxes, the Tax Foundation says New Yorkers paid 15.9% of income in 2022. Texans, 8.6%.",
+   "say": "Counting all state and local taxes, the Tax Foundation says New Yorkers paid fifteen point nine percent of income in twenty twenty-two. Texans, eight point six.",
+   "scene": {
+    "t": "compare",
+    "title": "Tax burden",
+    "left": {
+     "label": "New York",
+     "value": "15.9%",
+     "tone": "down",
+     "sub": "Tax Fdn, 2022"
+    },
+    "right": {
+     "label": "Texas",
+     "value": "8.6%",
+     "tone": "up",
+     "sub": "Tax Fdn, 2022"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But Texas leans on property tax: 1.40% effective, per the Tax Foundation, double California's 0.70%.",
+   "say": "But Texas leans on property tax: one point four percent effective, per the Tax Foundation, double California's point seven.",
+   "scene": {
+    "t": "compare",
+    "title": "Home tax",
+    "left": {
+     "label": "Texas",
+     "value": "1.40%",
+     "tone": "down",
+     "sub": "Tax Fdn, 2024"
+    },
+    "right": {
+     "label": "California",
+     "value": "0.70%",
+     "tone": "up",
+     "sub": "Tax Fdn, 2024"
+    },
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our simple math: same $400,000 home, about $5,600 a year in Texas, $2,800 in California. Real bills vary.",
+   "say": "Our simple math: same four hundred thousand dollar home, about fifty-six hundred a year in Texas, twenty-eight hundred in California. Real bills vary.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "CA, $400K (est.)",
+     "value": "$2,800"
+    },
+    "to": {
+     "label": "TX, $400K (est.)",
+     "value": "$5,600"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Your total depends on what you earn, your home's value, and what you spend.",
+   "say": "Your total depends on what you earn, your home's value, and what you spend.",
+   "scene": {
+    "t": "list",
+    "title": "Your total",
+    "items": [
+     "What you earn",
+     "Your home value",
+     "What you spend"
+    ],
+    "reveal": 3,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "No income tax isn't no taxes. Education only, not tax advice.",
+   "say": "No income tax isn't no taxes. Education only, not tax advice.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "No income tax",
+     "is not no tax"
+    ],
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Education only, not tax advice."
+   }
+  }
+ ],
+ "post": {
+  "title": "No income tax state vs high-tax state: who pays more?",
+  "ig": "No state income tax doesn't mean no state taxes.\nIn 2026, 9 states don't tax wages, including Texas and Florida (8 have no individual income tax; Washington taxes only capital gains). California's top income tax rate is 13.3% (12.3% + 1% on income over $1 million).\nTotal state-local tax burden in 2022, as a share of state income/net product (Tax Foundation): New York 15.9%, California 13.5%, Texas 8.6%, U.S. average 11.2%.\nThe trade-off: Texas's effective property tax rate is 1.40% vs California's 0.70% (Tax Foundation, 2024 data). Our simplified math: a $400,000 home pays about $5,600 a year in Texas vs $2,800 in California. Real bills vary by county, exemptions (like Texas homestead) and California's Prop 13 assessed values.\nSources: Tax Foundation, Kiplinger, NerdWallet.\nEducation only, not tax advice.\nFollow @financeprostv for money explained simply.\n#taxes #statetaxes #propertytax #personalfinance #financeprostv",
+  "tiktok": "No income tax doesn't mean no taxes. Texas vs California, face-off. Education only, not tax advice. #moneytok #personalfinance #taxes #financeprostv",
+  "yt_desc": "Nine states don't tax wages in 2026, but the Tax Foundation's 2022 data puts total state-local tax burdens at 15.9% in New York and 8.6% in Texas. Texas's effective property tax rate (1.40%) is double California's (0.70%; Tax Foundation, 2024 data), so a $400,000 home pays about $5,600 vs $2,800 a year (our simplified math; real bills vary by county, exemptions and Prop 13). Sources: Tax Foundation, Kiplinger, NerdWallet. Education only, not tax advice. #Shorts #taxes #personalfinance",
+  "tags": [
+   "no income tax states",
+   "texas vs california taxes",
+   "state tax burden",
+   "property tax by state",
+   "state income tax"
+  ]
+ }
+}
