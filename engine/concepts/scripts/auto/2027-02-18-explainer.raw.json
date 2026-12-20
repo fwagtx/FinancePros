@@ -1,0 +1,180 @@
+{
+ "series": "ticker",
+ "header": "The debt ceiling,\nexplained",
+ "cover": {
+  "title": "America's Limit",
+  "prop": "card",
+  "label": "USA",
+  "value": "$41.1T"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "America has a credit limit: $41.1 trillion.",
+   "say": "America has a credit limit: forty-one point one trillion dollars.",
+   "scene": {
+    "t": "hook",
+    "title": "America's [Credit] Limit",
+    "prop": "card",
+    "label": "USA",
+    "value": "$41.1T",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It caps borrowing for bills Congress already approved, not new spending.",
+   "say": "It caps borrowing for bills Congress already approved, not new spending.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Cap on borrowing",
+     "for past bills"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Total federal debt grew from about $14.8T in 2011 to about $40.2T in 2026 (each Sept. 30).",
+   "say": "Total federal debt grew from almost fifteen trillion in twenty eleven to about forty trillion by twenty twenty-six.",
+   "scene": {
+    "t": "chart",
+    "title": "US debt, trillions",
+    "points": [
+     [2011, 14.79],
+     [2014, 17.82],
+     [2017, 20.24],
+     [2020, 26.95],
+     [2023, 33.17],
+     [2026, 40.17]
+    ],
+    "prefix": "$",
+    "suffix": "T",
+    "end": "$40.2T",
+    "color": "down",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "As of Oct 30, 2026, only about $777 billion of room remained.",
+   "say": "As of October thirtieth, twenty twenty-six, only about seven hundred seventy-seven billion of room remained.",
+   "scene": {
+    "t": "stat",
+    "label": "Room left",
+    "value": "$777B",
+    "tone": "down",
+    "sub": "as of Oct 30, 2026",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The Bipartisan Policy Center expected it'd be hit in February or March 2027.",
+   "say": "The Bipartisan Policy Center expected it'd be hit in February or March twenty twenty-seven.",
+   "scene": {
+    "t": "news",
+    "headline": "Likely Feb-Mar 2027",
+    "source": "Bipartisan Policy Center, Nov 18, 2026",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Once it's hit, Treasury uses extraordinary measures, legal accounting moves, to keep paying.",
+   "say": "Once it's hit, Treasury uses extraordinary measures, legal accounting moves, to keep paying.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {"when": "Step 1", "what": "Limit reached"},
+     {"when": "Step 2", "what": "Accounting moves"},
+     {"when": "Step 3", "what": "Cash runs low"},
+     {"when": "X-date", "what": "Bills at risk"}
+    ],
+    "reveal": 2,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "When those run out, that's the X-date: bills can't all be paid.",
+   "say": "When those run out, that's the X-date: bills can't all be paid.",
+   "scene": {
+    "t": "timeline",
+    "keep": true,
+    "events": [
+     {"when": "Step 1", "what": "Limit reached"},
+     {"when": "Step 2", "what": "Accounting moves"},
+     {"when": "Step 3", "what": "Cash runs low"},
+     {"when": "X-date", "what": "Bills at risk"}
+    ],
+    "reveal": 4,
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Since 1960, it's been raised, extended or revised 78 times. The US has never defaulted.",
+   "say": "Since nineteen sixty, it's been raised, extended or revised seventy-eight times. The US has never defaulted.",
+   "scene": {
+    "t": "stat",
+    "label": "Changes since 1960",
+    "value": "78",
+    "tone": "neutral",
+    "sub": "per US Treasury",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "If it ever did, the Bipartisan Policy Center warns mortgage, car loan and credit card rates could rise.",
+   "say": "If it ever did, the Bipartisan Policy Center warns mortgage, car loan and credit card rates could rise.",
+   "scene": {
+    "t": "list",
+    "title": "Could rise",
+    "items": [
+     "Mortgage rates",
+     "Car loan rates",
+     "Card rates"
+    ],
+    "reveal": 3,
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Education only, not financial advice.",
+   "say": "Education only, not financial advice.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Education only"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "A cap on paying old bills."
+   }
+  }
+ ],
+ "post": {
+  "title": "The $41.1 trillion debt ceiling, explained simply",
+  "ig": "America has a credit limit: $41.1 trillion.\nThe debt limit caps how much the Treasury can borrow to pay bills Congress already approved. It doesn't authorize new spending. A 2025 law raised it by $5 trillion to $41.1 trillion.\nAs of Oct 30, 2026, debt subject to the limit was $40.33 trillion, leaving about $777 billion of room. In Nov 2026, the Bipartisan Policy Center estimated the limit would most likely be reached in Feb or March 2027.\nAfter that, Treasury uses extraordinary measures until the X-date, when it can't pay every bill on time. Since 1960 the limit has been raised, extended or revised 78 times (Treasury), and the US has never defaulted.\nSources: US Treasury, Congressional Research Service, Bipartisan Policy Center, National Taxpayers Union, Reuters.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#debtceiling #nationaldebt #economy #personalfinance #financeprostv",
+  "tiktok": "America has a $41.1T credit limit. Here's what happens if it's hit. Not financial advice. #moneytok #personalfinance #debtceiling #financeprostv",
+  "yt_desc": "The debt limit caps how much the US Treasury can borrow to pay bills Congress already approved; a 2025 law set it at $41.1 trillion. As of Oct 30, 2026, about $777 billion of room remained, and the Bipartisan Policy Center estimated in Nov 2026 that it would most likely be reached in Feb or March 2027, after which Treasury uses extraordinary measures until the X-date. Since 1960 it has been raised, extended or revised 78 times (US Treasury), and the US has never defaulted. Sources: US Treasury, CRS, Bipartisan Policy Center, NTU, Reuters. News and education, not financial advice. #Shorts #debtceiling #nationaldebt",
+  "tags": [
+   "debt ceiling explained",
+   "what is the debt limit",
+   "X-date debt ceiling",
+   "extraordinary measures Treasury",
+   "national debt 2026"
+  ]
+ }
+}
