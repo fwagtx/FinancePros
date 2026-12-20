@@ -1,0 +1,201 @@
+{
+ "id": "2026-12-20-bigstory",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Inflation Check\nLands Dec 23",
+ "cover": {
+  "title": "The Fed's Number",
+  "prop": "tag",
+  "label": "PCE",
+  "value": "Dec 23"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Two days before Christmas, the Fed's favorite inflation number drops.",
+   "say": "Two days before Christmas, the Fed's favorite inflation number drops.",
+   "scene": {
+    "t": "hook",
+    "title": "The Fed's [Favorite] Number",
+    "prop": "tag",
+    "label": "PCE",
+    "value": "Dec 23",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It's called core PCE. Economists polled by Reuters on Dec. 18 expect it up about 3.3% from a year earlier.",
+   "say": "It's called core P C E. Economists polled by Reuters on December eighteenth expect it up about three point three percent from a year earlier.",
+   "scene": {
+    "t": "stat",
+    "label": "Core PCE, Nov est.",
+    "value": "3.3%",
+    "tone": "down",
+    "sub": "Reuters poll 12/18",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That strips out food and energy. It was 3% in July and August, 3.1% in September, 3.3% in October.",
+   "say": "That strips out food and energy. It was three percent in July and August, three point one in September, three point three in October.",
+   "scene": {
+    "t": "chart",
+    "title": "Core PCE, Jul-Oct",
+    "points": [
+     [
+      7,
+      3.0
+     ],
+     [
+      8,
+      3.0
+     ],
+     [
+      9,
+      3.1
+     ],
+     [
+      10,
+      3.3
+     ]
+    ],
+    "suffix": "%",
+    "end": "3.3%",
+    "color": "down",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "October was a one-year high, and hotter than expected.",
+   "say": "October was a one-year high, and hotter than expected.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "Core PCE, Jul-Oct",
+    "points": [
+     [
+      7,
+      3.0
+     ],
+     [
+      8,
+      3.0
+     ],
+     [
+      9,
+      3.1
+     ],
+     [
+      10,
+      3.3
+     ]
+    ],
+    "suffix": "%",
+    "end": "3.3%",
+    "color": "down",
+    "mood": "shock",
+    "note": {
+     "x": 10,
+     "text": "1yr hi"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The Fed's goal is 2%, so that's well above target.",
+   "say": "The Fed's goal is two percent, so that's well above target.",
+   "scene": {
+    "t": "compare",
+    "title": "Inflation",
+    "left": {
+     "label": "Fed goal",
+     "value": "2%",
+     "tone": "neutral",
+     "sub": "target"
+    },
+    "right": {
+     "label": "Oct core",
+     "value": "3.3%",
+     "tone": "down",
+     "sub": "BEA"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Same morning brings the third read on summer growth, last estimated at a 4.3% pace.",
+   "say": "Same morning brings the third read on summer growth, last estimated at a four point three percent pace.",
+   "scene": {
+    "t": "stat",
+    "label": "Q3 GDP growth",
+    "value": "4.3%",
+    "tone": "up",
+    "sub": "2nd estimate, BEA",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then a short week: stocks close at 1 PM Eastern Christmas Eve, and stay shut Christmas Day.",
+   "say": "Then a short week: stocks close at one PM Eastern Christmas Eve, and stay shut Christmas Day.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "Dec 23",
+      "PCE + GDP"
+     ],
+     [
+      "Dec 24",
+      "1 PM close"
+     ],
+     [
+      "Dec 25",
+      "Closed"
+     ]
+    ],
+    "reveal": 3,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The takeaway: compare your raise to inflation. If your pay grew slower than prices, your money buys less.",
+   "say": "The takeaway: compare your raise to inflation. If your pay grew slower than prices, your money buys less.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Raise < prices",
+     "= you buy less"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "mood": "happy"
+   }
+  }
+ ],
+ "post": {
+  "title": "The Fed's favorite inflation gauge drops Dec 23",
+  "ig": "Two days before Christmas, the Fed's favorite inflation number drops.\nNovember PCE inflation is out Wed, Dec 23. Economists polled by Reuters (Dec 18) expect core prices up about 3.3% from a year earlier.\nCore PCE was 3.0% in July and August, 3.1% in September and 3.3% in October, the highest in a year. The Fed's goal is 2%.\nThe same morning brings the third Q3 GDP estimate; the last one showed 4.3% growth, the fastest in three years.\nStocks close at 1 PM ET on Dec 24 and are closed Dec 25.\nSources: BEA, Reuters, Fox Business, NYSE.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#inflation #pce #economy #personalfinance #financeprostv",
+  "tiktok": "The Fed's favorite inflation number drops Dec 23. Not financial advice. #moneytok #personalfinance #inflation #financeprostv",
+  "yt_desc": "November PCE inflation, the Fed's favored gauge, comes out Wednesday, December 23, 2026, and economists polled by Reuters on Dec. 18 expect core prices up about 3.3% from a year earlier, after 3.3% in October, the highest in a year. The third Q3 GDP estimate lands the same morning after a 4.3% second estimate, and stocks close at 1 PM ET on Christmas Eve (BEA, Reuters, Fox Business, NYSE). News and education, not financial advice. #Shorts #inflation #economy",
+  "tags": [
+   "pce inflation",
+   "core pce",
+   "inflation december 2026",
+   "q3 gdp",
+   "stock market christmas hours"
+  ]
+ }
+}
