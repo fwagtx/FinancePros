@@ -2,10 +2,10 @@
  "series": "ticker",
  "header": "WORLD MONEY",
  "cover": {
-  "title": "Did This Tariff Break Trade?",
+  "title": "What Did This Tariff Do?",
   "prop": "customs",
   "label": "1930",
-  "value": "-66%"
+  "value": "20,000"
  },
  "lines": [
   {
@@ -218,12 +218,12 @@
   },
   {
    "who": "ticker",
-   "text": "Bloomberg explained in April 2025 that the importer pays directly, and that the cost can be passed on to buyers through higher prices.",
-   "say": "Bloomberg explained in April twenty twenty-five that the importer pays directly, and that the cost can be passed on to buyers through higher prices.",
+   "text": "Bloomberg's 2025 explainer on how tariffs work says the importer pays directly, and that the cost can be passed on to buyers through higher prices.",
+   "say": "Bloomberg's twenty twenty-five explainer on how tariffs work says the importer pays directly, and that the cost can be passed on to buyers through higher prices.",
    "scene": {
     "t": "news",
     "headline": "Who pays tariffs?",
-    "source": "Bloomberg, Apr 8, 2025"
+    "source": "Bloomberg QuickTake, 2025"
    }
   },
   {
@@ -373,12 +373,14 @@
   },
   {
    "who": "ticker",
-   "text": "As the State Department's historians put it, a bill meant to provide relief for farmers became a means to raise tariffs in all sectors of the economy.",
-   "say": "As the State Department's historians put it, a bill meant to provide relief for farmers became a means to raise tariffs in all sectors of the economy.",
+   "text": "As the State Department's historians describe it, a bill meant to help farmers turned into higher tariffs across the whole economy.",
+   "say": "As the State Department's historians describe it, a bill meant to help farmers turned into higher tariffs across the whole economy.",
    "scene": {
-    "t": "quote",
-    "text": "A bill meant to provide relief for farmers became a means to raise tariffs in all sectors of the economy.",
-    "source": "US State Dept, Office of the Historian"
+    "t": "board",
+    "lines": [
+     "Farm relief bill",
+     "-> all sectors"
+    ]
    }
   },
   {
@@ -423,12 +425,12 @@
   },
   {
    "who": "ticker",
-   "text": "In the end, more than 1,250 signed. They asked for a veto. They didn't get one.",
-   "say": "In the end, more than twelve hundred fifty signed. They asked for a veto. They didn't get one.",
+   "text": "It didn't work. The final votes came the next month.",
+   "say": "It didn't work. The final votes came the next month.",
    "scene": {
     "t": "board",
     "lines": [
-     "Later: 1,250+"
+     "No veto"
     ]
    }
   },
@@ -581,12 +583,12 @@
   },
   {
    "who": "ticker",
-   "text": "Other countries didn't wait for the final vote. By September 1929, 23 trading partners had sent formal protests.",
-   "say": "Other countries didn't wait for the final vote. By September nineteen twenty-nine, twenty-three trading partners had sent formal protests.",
+   "text": "Other countries didn't wait for the final vote. By September 1929, more than 20 trading partners had sent formal protests.",
+   "say": "Other countries didn't wait for the final vote. By September nineteen twenty-nine, more than twenty trading partners had sent formal protests.",
    "scene": {
     "t": "stat",
     "label": "Formal protests",
-    "value": "23",
+    "value": "20+",
     "tone": "down",
     "sub": "By Sept 1929"
    }
@@ -630,14 +632,14 @@
   },
   {
    "who": "ticker",
-   "text": "Those 16 products made up about 30% of everything the US sold to Canada.",
-   "say": "Those sixteen products made up about thirty percent of everything the US sold to Canada.",
+   "text": "By one common estimate, those 16 products made up about 30% of everything the US sold to Canada.",
+   "say": "By one common estimate, those sixteen products made up about thirty percent of everything the US sold to Canada.",
    "scene": {
     "t": "stat",
     "label": "US exports hit",
-    "value": "30%",
+    "value": "~30%",
     "tone": "down",
-    "sub": "To Canada, 1930"
+    "sub": "To Canada, est."
    }
   },
   {
@@ -1082,47 +1084,38 @@
   },
   {
    "who": "ticker",
-   "text": "But volume had already dropped 15% in the year before the tariff took effect. The Depression was already biting.",
-   "say": "But volume had already dropped fifteen percent in the year before the tariff took effect. The Depression was already biting.",
-   "scene": {
-    "t": "compare",
-    "title": "Volume",
-    "left": {
-     "label": "Year before",
-     "value": "-15%",
-     "tone": "down",
-     "sub": "Mid-1929 to 1930"
-    },
-    "right": {
-     "label": "2 yrs after",
-     "value": "-40%+",
-     "tone": "down",
-     "sub": "Mid-1930 to 1932"
-    }
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "His estimate: the law's rate hikes raised duties by about 20% on average, so import prices rose only about 5% to 6% relative to everything else.",
-   "say": "His estimate: the law's rate hikes raised duties by about twenty percent on average, so import prices rose only about five to six percent relative to everything else.",
+   "text": "But trade was already sliding before the law took effect. The Depression was already biting.",
+   "say": "But trade was already sliding before the law took effect. The Depression was already biting.",
    "scene": {
     "t": "board",
     "lines": [
-     "Import prices",
-     "up ~5-6%"
+     "Slide began",
+     "before the law"
     ]
    }
   },
   {
    "who": "ticker",
-   "text": "So by itself, Smoot-Hawley explains about 7% of that 40% drop, Irwin estimated.",
-   "say": "So by itself, Smoot-Hawley explains about seven percent of that forty percent drop, Irwin estimated.",
+   "text": "His estimate: the law's higher duties, by themselves, cut imports by about 4% to 8%, holding everything else equal.",
+   "say": "His estimate: the law's higher duties, by themselves, cut imports by about four to eight percent, holding everything else equal.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Law alone:",
+     "imports -4 to 8%"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's a real effect, but it's small next to a drop of more than 40%.",
+   "say": "That's a real effect, but it's small next to a drop of more than forty percent.",
    "scene": {
     "t": "stat",
     "label": "Law alone",
-    "value": "~7%",
+    "value": "-4-8%",
     "tone": "neutral",
-    "sub": "Share of the drop"
+    "sub": "Imports, Irwin"
    }
   },
   {
@@ -1196,42 +1189,41 @@
   },
   {
    "who": "ticker",
-   "text": "And prices really did crash. Irwin notes US import prices fell 45% between mid-1930 and the third quarter of 1932.",
-   "say": "And prices really did crash. Irwin notes US import prices fell forty-five percent between mid nineteen thirty and the third quarter of nineteen thirty-two.",
+   "text": "And prices really did crash in the early 1930s, so those flat duties weighed more and more.",
+   "say": "And prices really did crash in the early nineteen-thirties, so those flat duties weighed more and more.",
    "scene": {
-    "t": "stat",
-    "label": "US import prices",
-    "value": "-45%",
-    "tone": "down",
-    "sub": "Q2 1930-Q3 1932",
-    "mood": "shock"
+    "t": "board",
+    "lines": [
+     "Prices crash,",
+     "flat duties bite"
+    ]
    }
   },
   {
    "who": "ticker",
-   "text": "Add that deflation effect, and the higher tariff explains about 22% of the import drop. That's nearly a quarter.",
-   "say": "Add that deflation effect, and the higher tariff explains about twenty-two percent of the import drop. That's nearly a quarter.",
+   "text": "Irwin found that deflation effect cut imports another 8% to 10%. Together, the higher effective tariff explains nearly a quarter of the import drop.",
+   "say": "Irwin found that deflation effect cut imports another eight to ten percent. Together, the higher effective tariff explains nearly a quarter of the import drop.",
    "scene": {
     "t": "compare",
-    "title": "Drop share",
+    "title": "Import cut",
     "left": {
      "label": "Law alone",
-     "value": "~7%",
+     "value": "-4-8%",
      "tone": "neutral",
      "sub": "Irwin estimate"
     },
     "right": {
-     "label": "+ deflation",
-     "value": "~22%",
+     "label": "Deflation",
+     "value": "-8-10%",
      "tone": "down",
-     "sub": "Irwin estimate"
+     "sub": "Extra, Irwin"
     }
    }
   },
   {
    "who": "ticker",
-   "text": "By that estimate, roughly three quarters came from the Depression itself: falling incomes, falling prices, and falling demand.",
-   "say": "By that estimate, roughly three quarters came from the Depression itself: falling incomes, falling prices, and falling demand.",
+   "text": "By that estimate, roughly three quarters came from other forces, mostly the Depression itself: falling incomes and falling demand.",
+   "say": "By that estimate, roughly three quarters came from other forces, mostly the Depression itself: falling incomes and falling demand.",
    "scene": {
     "t": "board",
     "lines": [
@@ -1587,8 +1579,8 @@
   },
   {
    "who": "ticker",
-   "text": "Irwin estimates the higher tariff explains nearly a quarter of the import drop. The Depression did most of the rest.",
-   "say": "Irwin estimates the higher tariff explains nearly a quarter of the import drop. The Depression did most of the rest.",
+   "text": "Irwin estimates the higher effective tariff, deflation included, explains nearly a quarter of the import drop. The Depression did most of the rest.",
+   "say": "Irwin estimates the higher effective tariff, deflation included, explains nearly a quarter of the import drop. The Depression did most of the rest.",
    "scene": {
     "t": "list",
     "keep": true,
@@ -1651,9 +1643,9 @@
  ],
  "post": {
   "title": "Smoot-Hawley raised tariffs on 20,000+ goods in 1930. How much did it really hurt trade?",
-  "ig": "In 1930, one law raised tariffs on over 20,000 goods. Then world trade fell about 66%. Was it the tariff?",
+  "ig": "In 1930, one law raised tariffs on over 20,000 goods. World trade fell about 66% by 1934. How much was the tariff?",
   "tiktok": "One 1930 law raised tariffs on 20,000+ goods. What economists found about the trade collapse that followed.",
-  "yt_desc": "The Tariff Act of 1930, better known as Smoot-Hawley, raised US tariffs on over 20,000 imported goods, and the average duty on dutiable imports reached 59.1% by 1932. This video explains what a tariff is and who pays it, how a farm-relief bill grew into a broad tariff increase, how Canada, Britain and others retaliated, and how US exports fell about 69% from 1929 to 1932 while world trade fell some 66% from 1929 to 1934. We walk through economist Douglas Irwin's estimates, which find the tariff explains only part of the collapse, show how falling prices pushed flat per-unit duties higher, and cover what came next: the 1934 Reciprocal Trade Agreements Act and the GATT in 1947.\n\nCHAPTERS\n\nSources: US State Department Office of the Historian, Protectionism in the Interwar Period and New Deal Trade Policy (RTAA 1934); Douglas A. Irwin, The Smoot-Hawley Tariff: A Quantitative Assessment, NBER Working Paper 5509 (1996) and Review of Economics and Statistics (1998); Mitchener, O'Rourke and Wandschneider, The Smoot-Hawley Trade War, Economic Journal (2022); NBER Macrohistory Database export and import series via FRED, St. Louis Fed (accessed December 2026); US Census Bureau, Historical Statistics of the United States; UK Parliament Hansard, Import Duties (February 4, 1932); Bloomberg, How Tariffs Work (April 8, 2025).\n\nNews and education, not financial advice.\n\n#SmootHawley #tariffs #economichistory",
+  "yt_desc": "The Tariff Act of 1930, better known as Smoot-Hawley, raised US tariffs on over 20,000 imported goods, and the average duty on dutiable imports reached 59.1% by 1932. This video explains what a tariff is and who pays it, how a farm-relief bill grew into a broad tariff increase, how Canada, Britain and others retaliated, and how US exports fell about 69% from 1929 to 1932 while world trade fell some 66% from 1929 to 1934. We walk through economist Douglas Irwin's estimates, which find the higher tariff explains only part of the collapse, nearly a quarter of the US import drop once deflation is included, show how falling prices pushed flat per-unit duties higher, and cover what came next: the 1934 Reciprocal Trade Agreements Act and the GATT in 1947.\n\nCHAPTERS\n\nSources: US State Department Office of the Historian, Protectionism in the Interwar Period and New Deal Trade Policy (RTAA 1934); Douglas A. Irwin, The Smoot-Hawley Tariff: A Quantitative Assessment, NBER Working Paper 5509 (1996) and Review of Economics and Statistics (1998); Mitchener, O'Rourke and Wandschneider, The Smoot-Hawley Trade War, Economic Journal (2022); NBER Macrohistory Database export and import series via FRED, St. Louis Fed (accessed December 2026); US Census Bureau, Historical Statistics of the United States; UK Parliament Hansard, Import Duties (February 4, 1932); Bloomberg QuickTake, How Tariffs Work (2025).\n\nNews and education, not financial advice.\n\n#SmootHawley #tariffs #economichistory",
   "tags": [
    "Smoot-Hawley",
    "Tariff Act of 1930",
