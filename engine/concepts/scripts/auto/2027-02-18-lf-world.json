@@ -1,0 +1,1662 @@
+{
+ "id": "2027-02-18-lf-world",
+ "format": "landscape",
+ "series": "ticker",
+ "header": "WORLD MONEY",
+ "cover": {
+  "title": "What Did This Tariff Do?",
+  "prop": "customs",
+  "label": "1930",
+  "value": "20,000"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "One 1930 law raised tariffs on over 20,000 goods.",
+   "say": "One nineteen-thirty law raised tariffs on over twenty thousand goods.",
+   "scene": {
+    "t": "hook",
+    "title": "[20,000] goods taxed",
+    "prop": "customs",
+    "label": "1930",
+    "value": "20,000+",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By 1932, American exports were down about 69% from their 1929 level.",
+   "say": "By nineteen thirty-two, American exports were down about sixty-nine percent from their nineteen twenty-nine level.",
+   "scene": {
+    "t": "stat",
+    "label": "US exports 1929-32",
+    "value": "-69.3%",
+    "tone": "down",
+    "sub": "NBER data via FRED",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So did one tariff wreck world trade? The real answer is more surprising than the legend.",
+   "say": "So did one tariff wreck world trade? The real answer is more surprising than the legend.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "worried",
+      "says": "Was it me?"
+     },
+     {
+      "name": "canada",
+      "mood": "angry",
+      "says": "Partly, eh"
+     },
+     {
+      "name": "uk",
+      "mood": "worried",
+      "says": "It's complicated"
+     }
+    ],
+    "caption": "The 1930s trade fight"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Tariffs are back in the news, and this 1930 law keeps coming up in the argument.",
+   "say": "Tariffs are back in the news, and this nineteen-thirty law keeps coming up in the argument.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Tariffs are back",
+     "in the news"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Its official name is the Tariff Act of 1930. Most people just call it Smoot-Hawley.",
+   "say": "Its official name is the Tariff Act of nineteen thirty. Most people just call it Smoot-Hawley.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Tariff Act of 1930",
+     "aka Smoot-Hawley"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's the twist: its famous peak rate, about 59%, wasn't set by Congress alone. Falling prices did part of the work.",
+   "say": "Here's the twist: its famous peak rate, about fifty-nine percent, wasn't set by Congress alone. Falling prices did part of the work.",
+   "scene": {
+    "t": "stat",
+    "label": "Peak tariff, 1932",
+    "value": "59.1%",
+    "tone": "down",
+    "sub": "On dutiable goods",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And when economists measured it, the tariff explained only part of trade's collapse. We'll see how big a part.",
+   "say": "And when economists measured it, the tariff explained only part of trade's collapse. We'll see how big a part.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Only part",
+     "of the collapse"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's the plan: what a tariff is, what this law did, how the world hit back, and what the numbers really show.",
+   "say": "Here's the plan: what a tariff is, what this law did, how the world hit back, and what the numbers really show.",
+   "scene": {
+    "t": "list",
+    "title": "The plan",
+    "items": [
+     "Tariffs 101",
+     "The 1930 law",
+     "The payback",
+     "The real math"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Quick note: this is economic history and education, not financial advice.",
+   "say": "Quick note: this is economic history and education, not financial advice.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Education only,",
+     "not advice"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 1: Tariffs 101.",
+   "say": "Chapter one: tariffs one-oh-one.",
+   "scene": {
+    "t": "chapter",
+    "n": 1,
+    "title": "Tariffs 101"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A tariff is simply a tax on goods that come into a country from somewhere else.",
+   "say": "A tariff is simply a tax on goods that come into a country from somewhere else.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Tariff =",
+     "a tax on imports"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It gets collected at the border, when the goods clear customs.",
+   "say": "It gets collected at the border, when the goods clear customs.",
+   "scene": {
+    "t": "building",
+    "kind": "customs",
+    "name": "US CUSTOMS",
+    "label": "Duty due",
+    "caption": "Paid at the border"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So who pays it? The importer, meaning the business bringing the goods in, writes the check to customs.",
+   "say": "So who pays it? The importer, meaning the business bringing the goods in, writes the check to customs.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "The importer",
+     "pays the duty"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's a simple example, using our own math. A $10 import with a 50% duty means $5 to customs, so it costs $15 to bring in.",
+   "say": "Here's a simple example, using our own math. A ten-dollar import with a fifty percent duty means five dollars to customs, so it costs fifteen dollars to bring in.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Import, no duty",
+     "value": "$10"
+    },
+    "to": {
+     "label": "With 50% duty",
+     "value": "$15"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Does the shopper end up paying that extra $5? It depends on how much of it the importer passes on in prices.",
+   "say": "Does the shopper end up paying that extra five dollars? It depends on how much of it the importer passes on in prices.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "worried",
+      "says": "Who pays the $5?"
+     }
+    ],
+    "caption": "Importer pays first"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Bloomberg's 2025 explainer on how tariffs work says the importer pays directly, and that the cost can be passed on to buyers through higher prices.",
+   "say": "Bloomberg's twenty twenty-five explainer on how tariffs work says the importer pays directly, and that the cost can be passed on to buyers through higher prices.",
+   "scene": {
+    "t": "news",
+    "headline": "Who pays tariffs?",
+    "source": "Bloomberg QuickTake, 2025"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "There are two kinds of tariffs. An ad valorem tariff is a percentage of the price, like 20%.",
+   "say": "There are two kinds of tariffs. An ad valorem tariff is a percentage of the price, like twenty percent.",
+   "scene": {
+    "t": "split",
+    "title": "Two kinds",
+    "left": {
+     "title": "Ad valorem",
+     "items": [
+      "% of price",
+      "Moves with price"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Specific",
+     "items": [
+      "Flat amount",
+      "Per unit"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A specific tariff is a flat amount per unit, like 10 cents a pound, no matter what the goods cost.",
+   "say": "A specific tariff is a flat amount per unit, like ten cents a pound, no matter what the goods cost.",
+   "scene": {
+    "t": "split",
+    "keep": true,
+    "title": "Two kinds",
+    "left": {
+     "title": "Ad valorem",
+     "items": [
+      "% of price",
+      "Moves with price"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Specific",
+     "items": [
+      "Flat amount",
+      "Per unit"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Remember that difference. It turns out to matter a lot in this story.",
+   "say": "Remember that difference. It turns out to matter a lot in this story.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Remember this."
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 2: A farm bill grows.",
+   "say": "Chapter two: a farm bill grows.",
+   "scene": {
+    "t": "chapter",
+    "n": 2,
+    "title": "A farm bill grows"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "America already had high tariffs. A 1922 law had pushed rates back up, after a brief stretch of lower ones.",
+   "say": "America already had high tariffs. A nineteen twenty-two law had pushed rates back up, after a brief stretch of lower ones.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "1922: rates up"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then, in the late 1920s, American farmers were struggling, because crop prices kept falling.",
+   "say": "Then, in the late nineteen-twenties, American farmers were struggling, because crop prices kept falling.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "sad",
+      "says": "Crop prices down"
+     }
+    ],
+    "caption": "The late 1920s farm slump"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Europe's farms had recovered from World War One, and the world was growing more food than buyers wanted.",
+   "say": "Europe's farms had recovered from World War One, and the world was growing more food than buyers wanted.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "germany",
+      "mood": "happy",
+      "says": "Our farms are back"
+     },
+     {
+      "name": "us",
+      "mood": "worried",
+      "says": "Too much wheat"
+     }
+    ],
+    "caption": "Too much food, low prices"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The first plan was narrow: help farmers by raising tariffs on farm imports.",
+   "say": "The first plan was narrow: help farmers by raising tariffs on farm imports.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Plan: protect",
+     "farm goods"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But once Congress started rewriting rates, requests for protection flooded in from industry groups.",
+   "say": "But once Congress started rewriting rates, requests for protection flooded in from industry groups.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Requests flood in"
+    ],
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "As the State Department's historians describe it, a bill meant to help farmers turned into higher tariffs across the whole economy.",
+   "say": "As the State Department's historians describe it, a bill meant to help farmers turned into higher tariffs across the whole economy.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Farm relief bill",
+     "-> all sectors"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The House passed its first version in May 1929, months before the stock market crash that October.",
+   "say": "The House passed its first version in May nineteen twenty-nine, months before the stock market crash that October.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "1929",
+      "House bill"
+     ],
+     [
+      "1930",
+      "Signed into law"
+     ],
+     [
+      "1934",
+      "Trade deals act"
+     ],
+     [
+      "1947",
+      "GATT signed"
+     ]
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then something unusual happened. In May 1930, 1,028 economists signed a petition asking the president to veto the bill.",
+   "say": "Then something unusual happened. In May nineteen thirty, one thousand twenty-eight economists signed a petition asking the president to veto the bill.",
+   "scene": {
+    "t": "stat",
+    "label": "Economists opposed",
+    "value": "1,028",
+    "tone": "neutral",
+    "sub": "Petition, May 1930",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It didn't work. The final votes came the next month.",
+   "say": "It didn't work. The final votes came the next month.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "No veto"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The House approved the final bill on June 14, 1930, by 222 votes to 153.",
+   "say": "The House approved the final bill on June fourteenth, nineteen thirty, by two hundred twenty-two votes to one hundred fifty-three.",
+   "scene": {
+    "t": "compare",
+    "title": "House vote",
+    "left": {
+     "label": "Yes",
+     "value": "222",
+     "tone": "neutral",
+     "sub": "June 14, 1930"
+    },
+    "right": {
+     "label": "No",
+     "value": "153",
+     "tone": "neutral",
+     "sub": "June 14, 1930"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Three days later, on June 17, 1930, the president signed it. Tariffs went up on over 20,000 imported goods.",
+   "say": "Three days later, on June seventeenth, nineteen thirty, the president signed it. Tariffs went up on over twenty thousand imported goods.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "1929",
+      "House bill"
+     ],
+     [
+      "1930",
+      "Signed into law"
+     ],
+     [
+      "1934",
+      "Trade deals act"
+     ],
+     [
+      "1947",
+      "GATT signed"
+     ]
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "How high did rates go? On goods that carried a duty, the average tariff was about 40% in 1929.",
+   "say": "How high did rates go? On goods that carried a duty, the average tariff was about forty percent in nineteen twenty-nine.",
+   "scene": {
+    "t": "compare",
+    "title": "Avg duty",
+    "left": {
+     "label": "1929",
+     "value": "40.1%",
+     "tone": "neutral",
+     "sub": "Dutiable imports"
+    },
+    "right": {
+     "label": "1932",
+     "value": "59.1%",
+     "tone": "down",
+     "sub": "Dutiable imports"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By 1932 it hit about 59%, the second-highest on record, behind only 1830.",
+   "say": "By nineteen thirty-two it hit about fifty-nine percent, the second-highest on record, behind only eighteen thirty.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "right",
+    "title": "Avg duty",
+    "left": {
+     "label": "1929",
+     "value": "40.1%",
+     "tone": "neutral",
+     "sub": "Dutiable imports"
+    },
+    "right": {
+     "label": "1932",
+     "value": "59.1%",
+     "tone": "down",
+     "sub": "Dutiable imports"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's 19 percentage points higher, or about 47% more, by our math.",
+   "say": "That's nineteen percentage points higher, or about forty-seven percent more, by our math.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "59.1 - 40.1",
+     "= 19 points"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But careful: most imports carried no duty at all. In 1933, 63% of imports came in duty-free.",
+   "say": "But careful: most imports carried no duty at all. In nineteen thirty-three, sixty-three percent of imports came in duty-free.",
+   "scene": {
+    "t": "stat",
+    "label": "Duty-free imports",
+    "value": "63%",
+    "tone": "up",
+    "sub": "Share in 1933"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Counting every import, free or not, the average tariff rose from 13.5% in 1929 to a peak of 19.8% in 1933.",
+   "say": "Counting every import, free or not, the average tariff rose from thirteen point five percent in nineteen twenty-nine to a peak of nineteen point eight percent in nineteen thirty-three.",
+   "scene": {
+    "t": "compare",
+    "title": "All goods",
+    "left": {
+     "label": "1929",
+     "value": "13.5%",
+     "tone": "neutral",
+     "sub": "Free + dutiable"
+    },
+    "right": {
+     "label": "1933",
+     "value": "19.8%",
+     "tone": "down",
+     "sub": "Free + dutiable"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 3: The world hits back.",
+   "say": "Chapter three: the world hits back.",
+   "scene": {
+    "t": "chapter",
+    "n": 3,
+    "title": "The world hits back"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Other countries didn't wait for the final vote. By September 1929, more than 20 trading partners had sent formal protests.",
+   "say": "Other countries didn't wait for the final vote. By September nineteen twenty-nine, more than twenty trading partners had sent formal protests.",
+   "scene": {
+    "t": "stat",
+    "label": "Formal protests",
+    "value": "20+",
+    "tone": "down",
+    "sub": "By Sept 1929"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Europe had another worry. The State Department notes the 1922 tariff had already made it harder for Europeans to earn dollars to pay war debts.",
+   "say": "Europe had another worry. The State Department notes the nineteen twenty-two tariff had already made it harder for Europeans to earn dollars to pay war debts.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "uk",
+      "mood": "worried",
+      "says": "We need dollars"
+     }
+    ],
+    "caption": "War debts, paid in dollars"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Canada moved first. In May 1930, before the bill was even signed, it put new tariffs on 16 products.",
+   "say": "Canada moved first. In May nineteen thirty, before the bill was even signed, it put new tariffs on sixteen products.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "canada",
+      "mood": "angry",
+      "says": "16 new tariffs"
+     },
+     {
+      "name": "us",
+      "mood": "worried",
+      "says": "Wait, what?"
+     }
+    ],
+    "caption": "Canada, May 1930"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By one common estimate, those 16 products made up about 30% of everything the US sold to Canada.",
+   "say": "By one common estimate, those sixteen products made up about thirty percent of everything the US sold to Canada.",
+   "scene": {
+    "t": "stat",
+    "label": "US exports hit",
+    "value": "~30%",
+    "tone": "down",
+    "sub": "To Canada, est."
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Britain shifted too. In February 1932, its government proposed a general 10% duty on most imports.",
+   "say": "Britain shifted too. In February nineteen thirty-two, its government proposed a general ten percent duty on most imports.",
+   "scene": {
+    "t": "stat",
+    "label": "UK general duty",
+    "value": "10%",
+    "tone": "down",
+    "sub": "Proposed Feb 1932"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That summer, an empire conference in Ottawa set up trade preferences between Britain and partners like Canada.",
+   "say": "That summer, an empire conference in Ottawa set up trade preferences between Britain and partners like Canada.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "canada",
+      "mood": "happy",
+      "says": "Hello, Britain"
+     },
+     {
+      "name": "uk",
+      "mood": "happy",
+      "says": "Welcome, friend"
+     }
+    ],
+    "caption": "Ottawa, summer 1932"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The list of countries that retaliated was long: Mexico, Cuba, France, Italy, Spain, Switzerland, Argentina, Australia and New Zealand.",
+   "say": "The list of countries that retaliated was long: Mexico, Cuba, France, Italy, Spain, Switzerland, Argentina, Australia and New Zealand.",
+   "scene": {
+    "t": "list",
+    "title": "Retaliators",
+    "items": [
+     "Mexico, Cuba",
+     "France, Italy",
+     "Spain, Argentina",
+     "Australia, NZ"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Mexico, America's southern neighbor, was right there on that list.",
+   "say": "Mexico, America's southern neighbor, was right there on that list.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "mexico",
+      "mood": "angry",
+      "says": "Two can play"
+     },
+     {
+      "name": "us",
+      "mood": "worried",
+      "says": "Uh oh"
+     }
+    ],
+    "caption": "Retaliation spreads"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Germany took a different path, leaning on clearing deals, where two countries settle trade through special accounts instead of swapping currency freely.",
+   "say": "Germany took a different path, leaning on clearing deals, where two countries settle trade through special accounts instead of swapping currency freely.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "germany",
+      "mood": "worried",
+      "says": "Let's clear it"
+     }
+    ],
+    "caption": "Trade by accounts"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So how much did all that payback cost? A 2022 study in the Economic Journal tried to measure it.",
+   "say": "So how much did all that payback cost? A twenty twenty-two study in the Economic Journal tried to measure it.",
+   "scene": {
+    "t": "news",
+    "headline": "Trade war measured",
+    "source": "Economic Journal, 2022"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It found that countries that retaliated cut their imports from the US by an average of 28% to 32%.",
+   "say": "It found that countries that retaliated cut their imports from the US by an average of twenty-eight to thirty-two percent.",
+   "scene": {
+    "t": "compare",
+    "title": "From US",
+    "left": {
+     "label": "Retaliators",
+     "value": "-28-32%",
+     "tone": "down",
+     "sub": "Avg import cut"
+    },
+    "right": {
+     "label": "Protesters",
+     "value": "-15-23%",
+     "tone": "down",
+     "sub": "Avg import cut"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Even countries that only protested cut theirs by 15% to 23%.",
+   "say": "Even countries that only protested cut theirs by fifteen to twenty-three percent.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "title": "From US",
+    "left": {
+     "label": "Retaliators",
+     "value": "-28-32%",
+     "tone": "down",
+     "sub": "Avg import cut"
+    },
+    "right": {
+     "label": "Protesters",
+     "value": "-15-23%",
+     "tone": "down",
+     "sub": "Avg import cut"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In other words, the backlash reached well beyond the countries that officially hit back with tariffs.",
+   "say": "In other words, the backlash reached well beyond the countries that officially hit back with tariffs.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Backlash went",
+     "beyond tariffs"
+    ],
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 4: Trade falls off a cliff.",
+   "say": "Chapter four: trade falls off a cliff.",
+   "scene": {
+    "t": "chapter",
+    "n": 4,
+    "title": "Trade falls off a cliff"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here are total US exports, year by year. In 1929, America sold about $5.2 billion of goods abroad.",
+   "say": "Here are total US exports, year by year. In nineteen twenty-nine, America sold about five point two billion dollars of goods abroad.",
+   "scene": {
+    "t": "chart",
+    "title": "US exports ($B)",
+    "points": [
+     [
+      1929,
+      5.24
+     ],
+     [
+      1930,
+      3.84
+     ],
+     [
+      1931,
+      2.42
+     ],
+     [
+      1932,
+      1.61
+     ],
+     [
+      1933,
+      1.68
+     ],
+     [
+      1934,
+      2.13
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$2.13B",
+    "color": "down"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By 1932, that was down to about $1.6 billion. That's a 69% drop, by our math.",
+   "say": "By nineteen thirty-two, that was down to about one point six billion dollars. That's a sixty-nine percent drop, by our math.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "US exports ($B)",
+    "points": [
+     [
+      1929,
+      5.24
+     ],
+     [
+      1930,
+      3.84
+     ],
+     [
+      1931,
+      2.42
+     ],
+     [
+      1932,
+      1.61
+     ],
+     [
+      1933,
+      1.68
+     ],
+     [
+      1934,
+      2.13
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$2.13B",
+    "color": "down",
+    "note": {
+     "x": 1932,
+     "text": "-69%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Notice the slide was already underway in 1930: exports fell about 27% that year alone, by our math, and kept falling until 1932.",
+   "say": "Notice the slide was already underway in nineteen thirty: exports fell about twenty-seven percent that year alone, by our math, and kept falling until nineteen thirty-two.",
+   "scene": {
+    "t": "stat",
+    "label": "US exports, 1930",
+    "value": "-26.7%",
+    "tone": "down",
+    "sub": "vs 1929, our math"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Imports tell the same story. They fell from about $4.4 billion in 1929 to about $1.3 billion in 1932.",
+   "say": "Imports tell the same story. They fell from about four point four billion dollars in nineteen twenty-nine to about one point three billion in nineteen thirty-two.",
+   "scene": {
+    "t": "chart",
+    "title": "US imports ($B)",
+    "points": [
+     [
+      1929,
+      4.4
+     ],
+     [
+      1930,
+      3.06
+     ],
+     [
+      1931,
+      2.09
+     ],
+     [
+      1932,
+      1.32
+     ],
+     [
+      1933,
+      1.45
+     ],
+     [
+      1934,
+      1.66
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$1.66B",
+    "color": "down"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's a drop of about 70%, by our math. Both lines hit bottom in 1932.",
+   "say": "That's a drop of about seventy percent, by our math. Both lines hit bottom in nineteen thirty-two.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "US imports ($B)",
+    "points": [
+     [
+      1929,
+      4.4
+     ],
+     [
+      1930,
+      3.06
+     ],
+     [
+      1931,
+      2.09
+     ],
+     [
+      1932,
+      1.32
+     ],
+     [
+      1933,
+      1.45
+     ],
+     [
+      1934,
+      1.66
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$1.66B",
+    "color": "down",
+    "note": {
+     "x": 1932,
+     "text": "-70%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Trade with Europe sank too. US imports from Europe fell from $1,334 million in 1929 to just $390 million in 1932.",
+   "say": "Trade with Europe sank too. US imports from Europe fell from about one point three billion dollars in nineteen twenty-nine to just three hundred ninety million in nineteen thirty-two.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "From Europe, 1929",
+     "value": "$1,334M"
+    },
+    "to": {
+     "label": "From Europe, 1932",
+     "value": "$390M"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And US exports to Europe fell from $2,341 million to $784 million, down about two-thirds.",
+   "say": "And US exports to Europe fell from about two point three billion dollars to seven hundred eighty-four million, down about two-thirds.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "sad",
+      "says": "Who's buying?"
+     },
+     {
+      "name": "germany",
+      "mood": "sad",
+      "says": "Not us"
+     },
+     {
+      "name": "uk",
+      "mood": "sad",
+      "says": "Can't afford it"
+     }
+    ],
+    "caption": "Exports to Europe: -67%"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now zoom out to the whole planet. The State Department's historians say world trade fell by some 66% between 1929 and 1934.",
+   "say": "Now zoom out to the whole planet. The State Department's historians say world trade fell by some sixty-six percent between nineteen twenty-nine and nineteen thirty-four.",
+   "scene": {
+    "t": "hook",
+    "title": "World trade [-66%]",
+    "prop": "chart-down",
+    "label": "1934",
+    "value": "-66%",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Two-thirds of world trade, gone in five years. So how much of that was really Smoot-Hawley?",
+   "say": "Two-thirds of world trade, gone in five years. So how much of that was really Smoot-Hawley?",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "How much was",
+     "the tariff?"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 5: How much was the tariff?",
+   "say": "Chapter five: how much was the tariff?",
+   "scene": {
+    "t": "chapter",
+    "n": 5,
+    "title": "How much was the tariff?"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "One of the most careful answers comes from economist Douglas Irwin, in a study published in 1998.",
+   "say": "One of the most careful answers comes from economist Douglas Irwin, in a study published in nineteen ninety-eight.",
+   "scene": {
+    "t": "news",
+    "headline": "Tariff, measured",
+    "source": "Irwin, REStat 1998 (NBER)"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "He found US import volume fell more than 40% in the two years after June 1930.",
+   "say": "He found US import volume fell more than forty percent in the two years after June nineteen thirty.",
+   "scene": {
+    "t": "stat",
+    "label": "US import volume",
+    "value": "-40%+",
+    "tone": "down",
+    "sub": "Mid-1930 to 1932"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But trade was already sliding before the law took effect. The Depression was already biting.",
+   "say": "But trade was already sliding before the law took effect. The Depression was already biting.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Slide began",
+     "before the law"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "His estimate: the law's higher duties, by themselves, cut imports by about 4% to 8%, holding everything else equal.",
+   "say": "His estimate: the law's higher duties, by themselves, cut imports by about four to eight percent, holding everything else equal.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Law alone:",
+     "imports -4 to 8%"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's a real effect, but it's small next to a drop of more than 40%.",
+   "say": "That's a real effect, but it's small next to a drop of more than forty percent.",
+   "scene": {
+    "t": "stat",
+    "label": "Law alone",
+    "value": "-4-8%",
+    "tone": "neutral",
+    "sub": "Imports, Irwin"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now, remember the two kinds of tariffs? Many Smoot-Hawley duties were specific: flat cents per unit.",
+   "say": "Now, remember the two kinds of tariffs? Many Smoot-Hawley duties were specific: flat cents per unit.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Many duties =",
+     "flat cents"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Watch what happens when prices fall. In our simple example, a 10 cent duty on a 50 cent item is a 20% tariff.",
+   "say": "Watch what happens when prices fall. In our simple example, a ten cent duty on a fifty cent item is a twenty percent tariff.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "10¢ on 50¢",
+     "= 20% tariff"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now the price crashes to 25 cents, but the duty stays at 10 cents. Suddenly it's a 40% tariff.",
+   "say": "Now the price crashes to twenty-five cents, but the duty stays at ten cents. Suddenly, it's a forty percent tariff.",
+   "scene": {
+    "t": "compare",
+    "title": "10¢ duty",
+    "left": {
+     "label": "Item at 50¢",
+     "value": "20%",
+     "tone": "neutral",
+     "sub": "10 / 50"
+    },
+    "right": {
+     "label": "Item at 25¢",
+     "value": "40%",
+     "tone": "down",
+     "sub": "10 / 25"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Same law, double the rate. That's how deflation quietly pushed the 1932 average up toward 59%.",
+   "say": "Same law, double the rate. That's how deflation quietly pushed the nineteen thirty-two average up toward fifty-nine percent.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "right",
+    "title": "10¢ duty",
+    "left": {
+     "label": "Item at 50¢",
+     "value": "20%",
+     "tone": "neutral",
+     "sub": "10 / 50"
+    },
+    "right": {
+     "label": "Item at 25¢",
+     "value": "40%",
+     "tone": "down",
+     "sub": "10 / 25"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And prices really did crash in the early 1930s, so those flat duties weighed more and more.",
+   "say": "And prices really did crash in the early nineteen-thirties, so those flat duties weighed more and more.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Prices crash,",
+     "flat duties bite"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Irwin found that deflation effect cut imports another 8% to 10%. Together, the higher effective tariff explains nearly a quarter of the import drop.",
+   "say": "Irwin found that deflation effect cut imports another eight to ten percent. Together, the higher effective tariff explains nearly a quarter of the import drop.",
+   "scene": {
+    "t": "compare",
+    "title": "Import cut",
+    "left": {
+     "label": "Law alone",
+     "value": "-4-8%",
+     "tone": "neutral",
+     "sub": "Irwin estimate"
+    },
+    "right": {
+     "label": "Deflation",
+     "value": "-8-10%",
+     "tone": "down",
+     "sub": "Extra, Irwin"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By that estimate, roughly three quarters came from other forces, mostly the Depression itself: falling incomes and falling demand.",
+   "say": "By that estimate, roughly three quarters came from other forces, mostly the Depression itself: falling incomes and falling demand.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Most of it:",
+     "the Depression"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So the careful answer is this: the tariff wasn't the main cause of the collapse, but by these estimates it made the drop in trade bigger.",
+   "say": "So the careful answer is this: the tariff wasn't the main cause of the collapse, but by these estimates it made the drop in trade bigger.",
+   "scene": {
+    "t": "split",
+    "title": "Verdict",
+    "left": {
+     "title": "Main cause",
+     "items": [
+      "Depression",
+      "Falling incomes"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Add-on",
+     "items": [
+      "Tariff hikes",
+      "Retaliation"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Historians still argue about the details. As the State Department puts it, scholars disagree over the extent of protection actually afforded by the Smoot-Hawley tariff.",
+   "say": "Historians still argue about the details. As the State Department puts it, scholars disagree over the extent of protection actually afforded by the Smoot-Hawley tariff.",
+   "scene": {
+    "t": "quote",
+    "text": "Scholars disagree over the extent of protection actually afforded by the Smoot-Hawley tariff.",
+    "source": "US State Dept, Office of the Historian"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "What nobody disputes is the reputation. The same historians say it quickly became a symbol of beggar-thy-neighbor policies.",
+   "say": "What nobody disputes is the reputation. The same historians say it quickly became a symbol of beggar thy neighbor policies.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Beggar-thy-",
+     "neighbor"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Beggar-thy-neighbor means trying to help your own economy at your trading partners' expense, which invites them to do the same.",
+   "say": "Beggar thy neighbor means trying to help your own economy at your trading partners' expense, which invites them to do the same.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "uk",
+      "mood": "happy",
+      "says": "Me first"
+     },
+     {
+      "name": "germany",
+      "mood": "angry",
+      "says": "Then me too"
+     },
+     {
+      "name": "canada",
+      "mood": "angry",
+      "says": "Same here"
+     }
+    ],
+    "caption": "Everyone trades less"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 6: What came next.",
+   "say": "Chapter six: what came next.",
+   "scene": {
+    "t": "chapter",
+    "n": 6,
+    "title": "What came next"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The State Department's historians call Smoot-Hawley the end of the line for high tariffs in 20th century American trade policy.",
+   "say": "The State Department's historians call Smoot-Hawley the end of the line for high tariffs in twentieth century American trade policy.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "End of the line",
+     "for high tariffs"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "On June 12, 1934, the Reciprocal Trade Agreements Act was signed into law.",
+   "say": "On June twelfth, nineteen thirty-four, the Reciprocal Trade Agreements Act was signed into law.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "1929",
+      "House bill"
+     ],
+     [
+      "1930",
+      "Signed into law"
+     ],
+     [
+      "1934",
+      "Trade deals act"
+     ],
+     [
+      "1947",
+      "GATT signed"
+     ]
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It let the president negotiate deals with other countries to cut US tariffs, by up to 50% of existing rates.",
+   "say": "It let the president negotiate deals with other countries to cut US tariffs, by up to fifty percent of existing rates.",
+   "scene": {
+    "t": "stat",
+    "label": "Max tariff cut",
+    "value": "50%",
+    "tone": "up",
+    "sub": "1934 trade act"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The idea was reciprocity: I lower my tariff on your goods if you lower yours on mine.",
+   "say": "The idea was reciprocity: I lower my tariff on your goods if you lower yours on mine.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "I'll cut mine"
+     },
+     {
+      "name": "canada",
+      "mood": "happy",
+      "says": "Deal, me too"
+     }
+    ],
+    "caption": "Reciprocal deals"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "After World War Two, the idea went global. In October 1947, 23 countries signed the General Agreement on Tariffs and Trade, or GATT, in Geneva.",
+   "say": "After World War Two, the idea went global. In October nineteen forty-seven, twenty-three countries signed the General Agreement on Tariffs and Trade, or GATT, in Geneva.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "1929",
+      "House bill"
+     ],
+     [
+      "1930",
+      "Signed into law"
+     ],
+     [
+      "1934",
+      "Trade deals act"
+     ],
+     [
+      "1947",
+      "GATT signed"
+     ]
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "GATT became the framework for cutting tariffs step by step for about half a century, until the World Trade Organization took over in 1995.",
+   "say": "GATT became the framework for cutting tariffs step by step for about half a century, until the World Trade Organization took over in nineteen ninety-five.",
+   "scene": {
+    "t": "stat",
+    "label": "GATT signers, 1947",
+    "value": "23",
+    "tone": "up",
+    "sub": "Geneva, Oct 30"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So how does this reach an American's wallet? Through that same customs desk.",
+   "say": "So how does this reach an American's wallet? Through that same customs desk.",
+   "scene": {
+    "t": "building",
+    "kind": "customs",
+    "name": "US CUSTOMS",
+    "label": "Duty paid",
+    "caption": "Where every tariff starts"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "First, a tariff raises the cost of an import for the business bringing it in.",
+   "say": "First, a tariff raises the cost of an import for the business bringing it in.",
+   "scene": {
+    "t": "list",
+    "title": "Wallet path",
+    "items": [
+     "Importer pays",
+     "Prices may rise",
+     "Partners respond",
+     "Exports affected"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Second, some of that cost can show up in store prices, depending on how much gets passed on.",
+   "say": "Second, some of that cost can show up in store prices, depending on how much gets passed on.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Wallet path",
+    "items": [
+     "Importer pays",
+     "Prices may rise",
+     "Partners respond",
+     "Exports affected"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Third, other countries can respond with tariffs of their own, as many did in the 1930s.",
+   "say": "Third, other countries can respond with tariffs of their own, as many did in the nineteen-thirties.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Wallet path",
+    "items": [
+     "Importer pays",
+     "Prices may rise",
+     "Partners respond",
+     "Exports affected"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And fourth, that can hit American exporters, which is exactly what the export numbers showed in the early 1930s.",
+   "say": "And fourth, that can hit American exporters, which is exactly what the export numbers showed in the early nineteen-thirties.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Wallet path",
+    "items": [
+     "Importer pays",
+     "Prices may rise",
+     "Partners respond",
+     "Exports affected"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's why this history still matters. Knowing what the 1930 law actually did helps you follow any tariff debate.",
+   "say": "That's why this history still matters. Knowing what the nineteen-thirty law actually did helps you follow any tariff debate.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Know the history,",
+     "follow the debate"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 7: The recap.",
+   "say": "Chapter seven: the recap.",
+   "scene": {
+    "t": "chapter",
+    "n": 7,
+    "title": "The recap"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A tariff is a tax on imports. The importer pays it at the border, and some of the cost can pass on to shoppers.",
+   "say": "A tariff is a tax on imports. The importer pays it at the border, and some of the cost can pass on to shoppers.",
+   "scene": {
+    "t": "list",
+    "title": "Recap",
+    "items": [
+     "Tax on imports",
+     "20,000+ goods",
+     "World hit back",
+     "Depression led"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Smoot-Hawley, signed June 17, 1930, raised tariffs on over 20,000 goods. The average duty on dutiable imports hit about 59% by 1932.",
+   "say": "Smoot-Hawley, signed June seventeenth, nineteen thirty, raised tariffs on over twenty thousand goods. The average duty on dutiable imports hit about fifty-nine percent by nineteen thirty-two.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Recap",
+    "items": [
+     "Tax on imports",
+     "20,000+ goods",
+     "World hit back",
+     "Depression led"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Canada, Mexico and many others answered with tariffs of their own, and US exports fell about 69% from 1929 to 1932.",
+   "say": "Canada, Mexico and many others answered with tariffs of their own, and US exports fell about sixty-nine percent from nineteen twenty-nine to nineteen thirty-two.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Recap",
+    "items": [
+     "Tax on imports",
+     "20,000+ goods",
+     "World hit back",
+     "Depression led"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Irwin estimates the higher effective tariff, deflation included, explains nearly a quarter of the import drop. The Depression did most of the rest.",
+   "say": "Irwin estimates the higher effective tariff, deflation included, explains nearly a quarter of the import drop. The Depression did most of the rest.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Recap",
+    "items": [
+     "Tax on imports",
+     "20,000+ goods",
+     "World hit back",
+     "Depression led"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then came the 1934 trade act and GATT in 1947, and tariffs were cut step by step for decades.",
+   "say": "Then came the nineteen thirty-four trade act and GATT in nineteen forty-seven, and tariffs were cut step by step for decades.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "Lower tariffs"
+     },
+     {
+      "name": "uk",
+      "mood": "happy",
+      "says": "Trade again"
+     },
+     {
+      "name": "japan",
+      "mood": "happy",
+      "says": "Count me in"
+     }
+    ],
+    "caption": "After 1934: tariff cuts"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Education only: this is economic history, not financial advice.",
+   "say": "Education only: this is economic history, not financial advice.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Education only"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "World Money, one story at a time"
+   }
+  }
+ ],
+ "post": {
+  "title": "Smoot-Hawley raised tariffs on 20,000+ goods in 1930. How much did it really hurt trade?",
+  "ig": "In 1930, one law raised tariffs on over 20,000 goods. World trade fell about 66% by 1934. How much was the tariff?",
+  "tiktok": "One 1930 law raised tariffs on 20,000+ goods. What economists found about the trade collapse that followed.",
+  "yt_desc": "The Tariff Act of 1930, better known as Smoot-Hawley, raised US tariffs on over 20,000 imported goods, and the average duty on dutiable imports reached 59.1% by 1932. This video explains what a tariff is and who pays it, how a farm-relief bill grew into a broad tariff increase, how Canada, Britain and others retaliated, and how US exports fell about 69% from 1929 to 1932 while world trade fell some 66% from 1929 to 1934. We walk through economist Douglas Irwin's estimates, which find the higher tariff explains only part of the collapse, nearly a quarter of the US import drop once deflation is included, show how falling prices pushed flat per-unit duties higher, and cover what came next: the 1934 Reciprocal Trade Agreements Act and the GATT in 1947.\n\nCHAPTERS\n\nSources: US State Department Office of the Historian, Protectionism in the Interwar Period and New Deal Trade Policy (RTAA 1934); Douglas A. Irwin, The Smoot-Hawley Tariff: A Quantitative Assessment, NBER Working Paper 5509 (1996) and Review of Economics and Statistics (1998); Mitchener, O'Rourke and Wandschneider, The Smoot-Hawley Trade War, Economic Journal (2022); NBER Macrohistory Database export and import series via FRED, St. Louis Fed (accessed December 2026); US Census Bureau, Historical Statistics of the United States; UK Parliament Hansard, Import Duties (February 4, 1932); Bloomberg QuickTake, How Tariffs Work (2025).\n\nNews and education, not financial advice.\n\n#SmootHawley #tariffs #economichistory",
+  "tags": [
+   "Smoot-Hawley",
+   "Tariff Act of 1930",
+   "tariffs",
+   "Great Depression",
+   "world trade",
+   "economic history",
+   "GATT",
+   "trade policy"
+  ]
+ }
+}
