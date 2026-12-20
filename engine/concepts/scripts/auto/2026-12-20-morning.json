@@ -1,0 +1,240 @@
+{
+ "id": "2026-12-20-morning",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Social Security +3.6%\nMinus Medicare",
+ "cover": {
+  "title": "The 3.6% Raise",
+  "prop": "bill",
+  "label": "SS",
+  "value": "+3.6%"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Social Security gets a raise next month. Medicare takes a bite.",
+   "say": "Social Security gets a raise next month. Medicare takes a bite.",
+   "scene": {
+    "t": "hook",
+    "title": "Raise, Then [Bite]",
+    "prop": "bill",
+    "label": "SS",
+    "value": "+3.6%",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The raise is 3.6%, and it lands in January checks.",
+   "say": "The raise is three point six percent, and it lands in January checks.",
+   "scene": {
+    "t": "stat",
+    "label": "2027 COLA",
+    "value": "3.6%",
+    "tone": "up",
+    "sub": "SSA, Oct 14, 2026",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The cost-of-living adjustment tracks inflation. It hit 8.7% for 2023, then cooled to 2.8% this year.",
+   "say": "The cost-of-living adjustment tracks inflation. It hit eight point seven for 2023, then cooled to two point eight this year.",
+   "scene": {
+    "t": "chart",
+    "title": "COLA by year",
+    "points": [
+     [
+      2022,
+      5.9
+     ],
+     [
+      2023,
+      8.7
+     ],
+     [
+      2024,
+      3.2
+     ],
+     [
+      2025,
+      2.5
+     ],
+     [
+      2026,
+      2.8
+     ],
+     [
+      2027,
+      3.6
+     ]
+    ],
+    "prefix": "",
+    "suffix": "%",
+    "end": "3.6%",
+    "color": "up",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So 3.6% is the biggest raise since 2023.",
+   "say": "So three point six is the biggest raise since 2023.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "COLA by year",
+    "points": [
+     [
+      2022,
+      5.9
+     ],
+     [
+      2023,
+      8.7
+     ],
+     [
+      2024,
+      3.2
+     ],
+     [
+      2025,
+      2.5
+     ],
+     [
+      2026,
+      2.8
+     ],
+     [
+      2027,
+      3.6
+     ]
+    ],
+    "prefix": "",
+    "suffix": "%",
+    "end": "3.6%",
+    "color": "up",
+    "mood": "up",
+    "note": {
+     "x": 2027,
+     "text": "+3.6%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The average retired worker goes from $2,095 a month to about $2,170, up $75.",
+   "say": "The average retired worker goes from twenty ninety-five a month to about twenty-one seventy, up seventy-five.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "2026 avg",
+     "value": "$2,095"
+    },
+    "to": {
+     "label": "2027 avg",
+     "value": "$2,170"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The bite: Medicare's standard Part B premium, deducted from most checks, goes from $202.90 to $209.40.",
+   "say": "The bite: Medicare's standard Part B premium, deducted from most checks, goes from two oh two ninety to two oh nine forty.",
+   "scene": {
+    "t": "compare",
+    "title": "Part B/mo",
+    "left": {
+     "label": "2026",
+     "value": "$202.90",
+     "tone": "neutral",
+     "sub": "standard"
+    },
+    "right": {
+     "label": "2027",
+     "value": "$209.40",
+     "tone": "down",
+     "sub": "+$6.50"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: the average retired worker nets about $68.50 more monthly.",
+   "say": "Our math: the average retired worker nets about sixty-eight fifty more monthly.",
+   "scene": {
+    "t": "stat",
+    "label": "Net raise",
+    "value": "$68.50",
+    "tone": "up",
+    "sub": "our math",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "SSI, and benefits paid on the 3rd, arrive December 31. Others follow January 13, 20 or 27.",
+   "say": "SSI, and benefits paid on the third, arrive December thirty-first. Others follow January thirteenth, twentieth or twenty-seventh.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "Dec 31",
+      "SSI + 3rd-paid"
+     ],
+     [
+      "Jan 13",
+      "Bday 1st-10th"
+     ],
+     [
+      "Jan 20",
+      "Bday 11th-20th"
+     ],
+     [
+      "Jan 27",
+      "Bday 21st-31st"
+     ]
+    ],
+    "reveal": 4,
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Takeaway: the headline is 3.6%, but your bank sees the net.",
+   "say": "Takeaway: the headline is three point six, but your bank sees the net.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Headline: +3.6%",
+     "Net: ~$68.50"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "mood": "happy"
+   }
+  }
+ ],
+ "post": {
+  "title": "Social Security's 3.6% raise, and the Medicare bite",
+  "ig": "Social Security gets a raise next month. Medicare takes a bite.\nThe 2027 COLA is 3.6%, announced by SSA on Oct 14, 2026: the biggest since 2023's 8.7%.\nThe average retired worker goes from $2,095 to about $2,170 a month (SSA estimates), $75 more.\nMedicare's standard Part B premium rises from $202.90 to $209.40 on Jan 1 and is deducted from most beneficiaries' checks, so the average retired worker nets about $68.50 more (our math). Higher earners pay more for Part B (IRMAA).\nSSI, and benefits normally paid on the 3rd, arrive Dec 31; most other Social Security payments follow Jan 13, 20 or 27 by birthday.\nSources: SSA, CMS, Newsweek, AARP, Journal of Accountancy.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#socialsecurity #cola #medicare #retirement #financeprostv",
+  "tiktok": "Social Security +3.6% in January. Standard Part B takes $6.50. Not financial advice. #moneytok #personalfinance #socialsecurity #financeprostv",
+  "yt_desc": "The 2027 Social Security COLA is 3.6%, lifting the average retired worker's benefit from $2,095 to about $2,170 a month (SSA estimates). Medicare's standard Part B premium rises from $202.90 to $209.40 (higher earners pay more), leaving about $68.50 net (our math). SSI, and benefits normally paid on the 3rd, arrive Dec 31; most other checks follow Jan 13, 20 or 27. Sources: SSA, CMS, Newsweek, AARP. News and education, not financial advice. #Shorts #socialsecurity #retirement",
+  "tags": [
+   "social security",
+   "cola 2027",
+   "medicare part b",
+   "retirement",
+   "personal finance"
+  ]
+ }
+}
