@@ -1,0 +1,224 @@
+{
+ "series": "ticker",
+ "header": "Bid No. 4 for Imperial\nTakeover Premiums",
+ "cover": {
+  "title": "Said No 3 Times",
+  "prop": "bag",
+  "label": "CASH",
+  "value": "£38.50"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "This company said no to three buyout offers in five days.",
+   "say": "This company said no to three buyout offers in five days.",
+   "scene": {
+    "t": "hook",
+    "title": "Said No [Three] Times",
+    "prop": "bag",
+    "label": "CASH",
+    "value": "x3",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Monday, Marlboro maker Altria and Japan Tobacco made bid four for Imperial Brands.",
+   "say": "Monday, Marlboro maker Altria and Japan Tobacco made bid four for Imperial Brands.",
+   "scene": {
+    "t": "news",
+    "headline": "Bid No. 4: Imperial",
+    "source": "Altria release, Dec 21, 2026",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "An American and a Japanese giant teaming up to buy a British one, for up to about $38 billion.",
+   "say": "An American and a Japanese giant teaming up to buy a British one, for up to about thirty-eight billion dollars.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "£38.50 a share!"
+     },
+     {
+      "name": "japan",
+      "mood": "happy",
+      "says": "Bid No. 4!"
+     },
+     {
+      "name": "uk",
+      "mood": "worried",
+      "says": "We'll think..."
+     }
+    ],
+    "caption": "Up to ~$38B (Reuters)"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Bid one, December 12, was £36.40 a share. Every no pushed it up, to £38.50.",
+   "say": "Bid one, December twelfth, was thirty-six pounds forty a share. Every no pushed it up, to thirty-eight fifty.",
+   "scene": {
+    "t": "chart",
+    "title": "Cash bid per share",
+    "points": [
+     [
+      1,
+      36.4
+     ],
+     [
+      2,
+      37.4
+     ],
+     [
+      3,
+      38.0
+     ],
+     [
+      4,
+      38.5
+     ]
+    ],
+    "prefix": "£",
+    "suffix": "",
+    "end": "£38.50",
+    "color": "up",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's £2.10 more a share in nine days.",
+   "say": "That's two pounds ten more a share in nine days.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "Cash bid per share",
+    "points": [
+     [
+      1,
+      36.4
+     ],
+     [
+      2,
+      37.4
+     ],
+     [
+      3,
+      38.0
+     ],
+     [
+      4,
+      38.5
+     ]
+    ],
+    "prefix": "£",
+    "suffix": "",
+    "end": "£38.50",
+    "color": "up",
+    "chart_note": {
+     "x": 4,
+     "text": "+£2.10"
+    },
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Before talks went public, Imperial traded at £30.30. This offer is about 27% higher.",
+   "say": "Before talks went public, Imperial traded at thirty pounds thirty. This offer is about twenty-seven percent higher.",
+   "scene": {
+    "t": "compare",
+    "title": "Per share",
+    "left": {
+     "label": "Nov 25",
+     "value": "£30.30",
+     "tone": "neutral",
+     "sub": "stock price"
+    },
+    "right": {
+     "label": "Bid #4",
+     "value": "£38.50",
+     "tone": "up",
+     "sub": "+27%"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That gap is a takeover premium: extra cash to get shareholders to sell.",
+   "say": "That gap is a takeover premium: extra cash to get shareholders to sell.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Takeover premium",
+     "= extra cash"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By 5 p.m. London time Christmas Eve, UK rules say: firm offer or walk away.",
+   "say": "By five p.m. London time Christmas Eve, UK rules say: firm offer or walk away.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "Dec 12",
+      "what": "Bid 1: £36.40"
+     },
+     {
+      "when": "Dec 21",
+      "what": "Bid 4: £38.50"
+     },
+     {
+      "when": "Dec 24",
+      "what": "Bid or walk away"
+     }
+    ],
+    "reveal": 3,
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Imperial says it's weighing it. Takeaway: until an offer is firm, it's just a proposal.",
+   "say": "Imperial says it's weighing it. Takeaway: until an offer is firm, it's just a proposal.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Proposal ≠ deal"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "mood": "happy"
+   }
+  }
+ ],
+ "post": {
+  "title": "Imperial Brands said no 3 times. Now bid No. 4 is in",
+  "ig": "This company said no to three buyout offers in five days.\nEarly Monday, Dec 21, Altria and Japan Tobacco made a fourth proposal for UK-listed Imperial Brands: £38.50 a share in cash, up to £39.77 with dividends.\nThe first proposal on Dec 12 was £36.40, so the cash price is up £2.10 a share in nine days. Reuters puts the bid at up to £29.87 billion (about $38 billion).\nThe cash offer is a 27.1% premium to Imperial's £30.30 close on Nov 25. Imperial says it is considering it, and under UK rules the buyers must make a firm offer or walk away by 5 p.m. London time on Dec 24.\nSources: Altria (Business Wire), Reuters, Dow Jones, Stockanalysis.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#takeover #stocks #investing #mergers #financeprostv",
+  "tiktok": "3 nos in 5 days. Now bid No. 4 for Imperial Brands: £38.50 a share. Not financial advice. #moneytok #personalfinance #stocks #financeprostv",
+  "yt_desc": "Altria and Japan Tobacco made a fourth proposal for Imperial Brands on Dec 21, 2026: £38.50 a share in cash (up to £39.77 with dividends), up from £36.40 on Dec 12, after three rejections. The cash offer is a 27.1% premium to Imperial's Nov 25 price, and UK rules set a Dec 24, 5 p.m. London deadline for a firm offer. Sources: Altria release, Reuters. News and education, not financial advice. #Shorts #investing #stocks",
+  "tags": [
+   "imperial brands",
+   "altria",
+   "japan tobacco",
+   "takeover premium",
+   "stock market news"
+  ]
+ }
+}
