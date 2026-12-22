@@ -1,0 +1,193 @@
+{
+ "id": "2027-02-20-explainer",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Points devaluation,\nexplained",
+ "cover": {
+  "title": "Points Shrink",
+  "prop": "card",
+  "label": "PTS",
+  "value": "-40%"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Your points can lose 40% without you spending one.",
+   "say": "Your points can lose forty percent without you spending one.",
+   "scene": {
+    "t": "hook",
+    "title": "Points [Shrink]",
+    "prop": "card",
+    "label": "PTS",
+    "value": "-40%",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It's called devaluation: the program raises the points needed for the same reward.",
+   "say": "It's called devaluation: the program raises the points needed for the same reward.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Same reward,",
+     "more points"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Example: Hyatt announced a new award chart Feb. 25, 2026, effective May 20.",
+   "say": "Example: Hyatt announced a new award chart February twenty-fifth, twenty twenty-six, effective May twentieth.",
+   "scene": {
+    "t": "news",
+    "headline": "Hyatt: new chart",
+    "source": "Hyatt, Feb 25, 2026",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Its priciest standard night, Category 8 peak, was 45,000 points from 2022 to 2025. The new top tier: 75,000.",
+   "say": "Its priciest standard night, Category 8 peak, was forty-five thousand points from twenty twenty-two to twenty twenty-five. The new top tier: seventy-five thousand.",
+   "scene": {
+    "t": "chart",
+    "title": "Hyatt Cat 8 max, pts",
+    "points": [
+     [
+      2022,
+      45
+     ],
+     [
+      2023,
+      45
+     ],
+     [
+      2024,
+      45
+     ],
+     [
+      2025,
+      45
+     ],
+     [
+      2026,
+      75
+     ]
+    ],
+    "suffix": "K",
+    "end": "75K",
+    "color": "down",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's up to 67% more points, same hotel.",
+   "say": "That's up to sixty-seven percent more points, same hotel.",
+   "scene": {
+    "t": "stat",
+    "label": "Top-tier jump",
+    "value": "+67%",
+    "tone": "down",
+    "sub": "Category 8, 2026",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: 45,000 points saved for a top-priced night now cover 60% of it.",
+   "say": "Our math: forty-five thousand points saved for a top-priced night now cover sixty percent of it.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "2025 top night",
+     "value": "45K pts"
+    },
+    "to": {
+     "label": "2026 coverage",
+     "value": "60%"
+    },
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In 2023, the CFPB got over 1,200 card rewards complaints, devaluation among them.",
+   "say": "In twenty twenty-three, the C F P B got over twelve hundred card rewards complaints, devaluation among them.",
+   "scene": {
+    "t": "stat",
+    "label": "Rewards complaints",
+    "value": "1,200+",
+    "tone": "down",
+    "sub": "CFPB, 2023",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Points aren't cash. The program sets their price, and rules can change.",
+   "say": "Points aren't cash. The program sets their price, and rules can change.",
+   "scene": {
+    "t": "list",
+    "title": "Points are...",
+    "items": [
+     "Not cash",
+     "Program-priced",
+     "Changeable"
+    ],
+    "reveal": 3,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Some people redeem sooner for a known price; others save for bigger trips and accept that risk.",
+   "say": "Some people redeem sooner for a known price; others save for bigger trips and accept that risk.",
+   "scene": {
+    "t": "split",
+    "title": "Tradeoffs",
+    "left": {
+     "title": "Use sooner",
+     "items": [
+      "Known price",
+      "Smaller trips"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Save longer",
+     "items": [
+      "Bigger goals",
+      "Price can rise"
+     ],
+     "tone": "neutral"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Points aren't cash."
+   }
+  }
+ ],
+ "post": {
+  "title": "How your rewards points quietly lose value",
+  "ig": "Your points can lose 40% without you spending one.\nDevaluation means a program raises the points needed for the same reward.\nHyatt announced a new award chart on Feb 25, 2026; from May 20, 2026, its top Category 8 standard-room price went from 45,000 (old peak) to 75,000 points a night (new Top tier), up to about 67% more.\nOur math: 45,000 points saved for a top-priced night now cover 60% of it.\nIn 2023, the CFPB received over 1,200 complaints about credit card rewards; devaluation was one of the main themes.\nSources: Hyatt, NerdWallet, One Mile at a Time, The Points Guy, CFPB (May 2024).\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#creditcardrewards #travelpoints #loyaltyprograms #personalfinance #financeprostv",
+  "tiktok": "Your points can lose 40% without you spending one. Not financial advice. #moneytok #personalfinance #creditcardrewards #financeprostv",
+  "yt_desc": "Loyalty points devaluation is when a program raises the points needed for the same reward. Hyatt announced a new award chart on Feb 25, 2026; from May 20, 2026, its top Category 8 standard-room price went from 45,000 (old peak) to 75,000 points a night (new Top tier), up to about 67% more, so 45,000 saved points now cover 60% of a top-priced night (our math). In 2023 the CFPB received over 1,200 credit card rewards complaints, with devaluation a key theme. Sources: Hyatt, NerdWallet, One Mile at a Time, The Points Guy, CFPB. News and education, not financial advice. #Shorts #creditcardrewards #travelpoints",
+  "tags": [
+   "points devaluation explained",
+   "loyalty points lose value",
+   "Hyatt award chart 2026",
+   "credit card rewards CFPB",
+   "how rewards points work"
+  ]
+ }
+}
