@@ -1,0 +1,73 @@
+{
+ "series": "ticker",
+ "header": "Consumer Confidence\nDrops 10 Points",
+ "cover": {
+  "title": "Gloom Is Back",
+  "prop": "chart-down",
+  "label": "Mood",
+  "value": "-10.2"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Americans' confidence in the economy just fell more than 10 points.",
+   "say": "Americans' confidence in the economy just fell more than ten points.",
+   "scene": {"t": "hook", "title": "Confidence [Drops]", "prop": "chart-down", "label": "Mood", "value": "-10.2", "mood": "shock"}
+  },
+  {
+   "who": "ticker",
+   "text": "The Conference Board's index fell to 92.2 this month, down from 102.4 in November.",
+   "say": "The Conference Board's index fell to ninety-two point two this month, down from one hundred two point four in November.",
+   "scene": {"t": "stat", "label": "Confidence index", "value": "92.2", "tone": "down", "sub": "Conf. Board, 12/22", "mood": "worried"}
+  },
+  {
+   "who": "ticker",
+   "text": "The ride: 84.2 in September, 91.9 in October, a jump to 102.4, and now right back down.",
+   "say": "The ride: about eighty-four in September, about ninety-two in October, a jump past one hundred, and now right back down.",
+   "scene": {"t": "chart", "title": "Confidence, 2026", "points": [[9, 84.2], [10, 91.9], [11, 102.4], [12, 92.2]], "end": "92.2", "color": "down", "mood": "think"}
+  },
+  {
+   "who": "ticker",
+   "text": "Economists polled by Reuters expected about 102, so this missed by almost 10 points.",
+   "say": "Economists polled by Reuters expected about one hundred two, so this missed by almost ten points.",
+   "scene": {"t": "compare", "title": "Forecast", "left": {"label": "Expected", "value": "102.0", "tone": "neutral", "sub": "Reuters poll"}, "right": {"label": "Actual", "value": "92.2", "tone": "down", "sub": "December"}, "mood": "shock"}
+  },
+  {
+   "who": "ticker",
+   "text": "The part economists watch most, the expectations index, sank to 73.8.",
+   "say": "The part economists watch most, the expectations index, sank to seventy-three point eight.",
+   "scene": {"t": "stat", "label": "Expectations index", "value": "73.8", "tone": "down", "sub": "down 9.2 points", "mood": "worried"}
+  },
+  {
+   "who": "ticker",
+   "text": "The Conference Board says readings below 80 can signal a recession ahead.",
+   "say": "The Conference Board says readings below eighty can signal a recession ahead.",
+   "scene": {"t": "board", "lines": ["Below 80", "= warning sign"], "mood": "think"}
+  },
+  {
+   "who": "ticker",
+   "text": "Why the gloom? Its economist pointed to stock losses, expected Fed rate hikes, sticky inflation and job worries.",
+   "say": "Why the gloom? Its economist pointed to stock losses, expected Fed rate hikes, sticky inflation and job worries.",
+   "scene": {"t": "list", "title": "Why so gloomy", "items": ["Stock losses", "Rate hikes", "Sticky inflation", "Job worries"], "reveal": 4, "mood": "think"}
+  },
+  {
+   "who": "ticker",
+   "text": "The takeaway: it's a mood survey, not a recession, and one economist calls it a bounce after November's spike. Watch jobs data next.",
+   "say": "The takeaway: it's a mood survey, not a recession, and one economist calls it a bounce after November's spike. Watch jobs data next.",
+   "scene": {"t": "board", "lines": ["Mood, not data", "Watch jobs"], "mood": "happy"}
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {"t": "cta", "mood": "happy"}
+  }
+ ],
+ "post": {
+  "title": "Consumer confidence just fell 10 points in one month",
+  "ig": "Americans' confidence in the economy just fell more than 10 points.\nThe Conference Board's index dropped to 92.2 in December 2026 from a revised 102.4 in November. Economists polled by Reuters expected 102.0.\nThe expectations index sank 9.2 points to 73.8, below the 80 line the Conference Board says can signal a recession.\nCited reasons: stock losses, expected Fed rate hikes, sticky inflation and job worries.\nSources: The Conference Board, Reuters, AP, Quartz.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#consumerconfidence #economy #recession #personalfinance #financeprostv",
+  "tiktok": "Consumer confidence just fell 10 points in a month. Not financial advice. #moneytok #personalfinance #economy #financeprostv",
+  "yt_desc": "The Conference Board's consumer confidence index fell 10.2 points to 92.2 in December 2026, from a revised 102.4 in November, missing the 102.0 Reuters forecast. The expectations index fell to 73.8, below the 80 level the Conference Board links to recession risk (The Conference Board, Reuters, AP). News and education, not financial advice. #Shorts #economy #consumerconfidence",
+  "tags": ["consumer confidence", "conference board", "recession signal", "us economy", "expectations index"]
+ }
+}
