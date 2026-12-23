@@ -1,0 +1,196 @@
+{
+  "series": "ticker",
+  "header": "Breaking your\nlease early",
+  "cover": {
+    "title": "Breaking a Lease",
+    "prop": "house",
+    "label": "RENT",
+    "value": "$6,000"
+  },
+  "lines": [
+    {
+      "who": "ticker",
+      "text": "Break your lease early, and you could owe $6,000.",
+      "say": "Break your lease early, and you could owe six thousand dollars.",
+      "scene": {
+        "t": "hook",
+        "title": "Break the [Lease]",
+        "prop": "house",
+        "label": "RENT",
+        "value": "$6,000",
+        "mood": "shock"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Moving out doesn't stop rent. You generally owe it until the lease ends or it's re-rented.",
+      "say": "Moving out doesn't stop rent. You generally owe it until the lease ends or it's re-rented.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Rent still due",
+          "till re-rented"
+        ],
+        "mood": "worried"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Our hypothetical math: $1,500 a month, 4 months left, is $6,000. A 2-month fee? $3,000.",
+      "say": "Our hypothetical math: fifteen hundred a month, four months left, is six thousand. A two-month fee? Three thousand.",
+      "scene": {
+        "t": "compare",
+        "title": "Our math",
+        "left": {
+          "label": "4 months left",
+          "value": "$6,000",
+          "tone": "down",
+          "sub": "$1,500 x 4"
+        },
+        "right": {
+          "label": "2-month fee",
+          "value": "$3,000",
+          "tone": "neutral",
+          "sub": "$1,500 x 2"
+        },
+        "mood": "think"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Many leases set a fee like that, often 1 to 2 months' rent.",
+      "say": "Many leases set a fee like that, often one to two months' rent.",
+      "scene": {
+        "t": "stat",
+        "label": "Typical break fee",
+        "value": "1-2 mo.",
+        "tone": "neutral",
+        "sub": "of rent, per lease",
+        "mood": "think"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Many states, like Texas and New York, make landlords try to re-rent. Florida lets them wait.",
+      "say": "Many states, like Texas and New York, make landlords try to re-rent. Florida lets them wait.",
+      "scene": {
+        "t": "split",
+        "title": "Re-rent?",
+        "left": {
+          "title": "Must try",
+          "items": [
+            "Texas",
+            "New York"
+          ],
+          "tone": "up"
+        },
+        "right": {
+          "title": "Can wait",
+          "items": [
+            "Florida"
+          ],
+          "tone": "down"
+        },
+        "mood": "think"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Empty units are more common, too: US rental vacancy hit 7.1% in 2025.",
+      "say": "Empty units are more common, too: US rental vacancy hit seven point one percent in twenty twenty-five.",
+      "scene": {
+        "t": "chart",
+        "title": "US rental vacancy",
+        "points": [
+          [
+            2022,
+            5.8
+          ],
+          [
+            2023,
+            6.5
+          ],
+          [
+            2024,
+            6.8
+          ],
+          [
+            2025,
+            7.1
+          ]
+        ],
+        "suffix": "%",
+        "end": "7.1%",
+        "color": "up",
+        "mood": "worried"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Skip out, and you can lose your deposit, land in collections, and hurt your credit.",
+      "say": "Skip out, and you can lose your deposit, land in collections, and hurt your credit.",
+      "scene": {
+        "t": "list",
+        "title": "If you skip out",
+        "items": [
+          "Lose deposit",
+          "Collections",
+          "Credit hit"
+        ],
+        "reveal": 3,
+        "mood": "sad"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Active-duty military (SCRA) and, in many states, domestic violence survivors get legal protections.",
+      "say": "Active-duty military and, in many states, domestic violence survivors get legal protections.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Military: SCRA",
+          "DV survivors"
+        ],
+        "mood": "up"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "So read the clause, ask about subletting, and give written notice. Rules vary by state.",
+      "say": "So read the clause, ask about subletting, and give written notice. Rules vary by state.",
+      "scene": {
+        "t": "list",
+        "title": "Your move",
+        "items": [
+          "Read the clause",
+          "Ask to sublet",
+          "Written notice"
+        ],
+        "reveal": 3,
+        "mood": "happy"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "That's the money. Follow for more.",
+      "say": "That's the money. Follow for more.",
+      "scene": {
+        "t": "cta",
+        "tagline": "News and education, not financial advice."
+      }
+    }
+  ],
+  "post": {
+    "title": "What breaking your apartment lease early can really cost",
+    "ig": "Breaking your lease early doesn't stop the rent.\nYou generally owe rent until the lease ends or the unit is re-rented. Our hypothetical math: $1,500/month x 4 months left = $6,000, versus a 2-month break fee of $3,000.\nMany states (like Texas and New York) require landlords to try to re-rent; Florida lets a landlord wait and charge rent as it comes due. Lease-break fees are often 1-2 months' rent.\nUnpaid rent can come out of your deposit and go to collections. Active-duty military (SCRA) and, in many states, domestic violence survivors have protections. Rules vary by state; check your lease and local law.\nSources: Nolo, Tex. Prop. Code 91.006, N.Y. RPL 227-e, Fla. Stat. 83.595, DOJ (SCRA), CFPB, Census HVS.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#renting #apartmentlife #tenantrights #personalfinance #financeprostv",
+    "tiktok": "Breaking your lease early can cost every month left. Here's what happens. Not financial advice. #moneytok #personalfinance #renting #financeprostv",
+    "yt_desc": "Breaking an apartment lease early usually means you still owe rent until the lease ends or the unit is re-rented. Many states, like Texas and New York, require landlords to try to re-rent, while Florida lets a landlord wait; lease-break fees are often one to two months' rent, and the US rental vacancy rate rose from 5.8% in 2022 to 7.1% in 2025 (Census). Rules vary by state; sources: Nolo, state statutes, DOJ (SCRA), CFPB, Census HVS. News and education, not financial advice. #Shorts #renting #tenantrights",
+    "tags": [
+      "breaking a lease",
+      "lease early termination fee",
+      "tenant rights",
+      "duty to mitigate",
+      "renting tips"
+    ]
+  }
+}
