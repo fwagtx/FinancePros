@@ -1,0 +1,200 @@
+{
+ "series": "ticker",
+ "header": "HELOC vs loan vs refi,\nexplained",
+ "cover": {
+  "title": "Tap Your Home?",
+  "prop": "house",
+  "label": "LOANS",
+  "value": "3 ways"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "3 ways to borrow against your home. One rewrites your whole mortgage.",
+   "say": "Three ways to borrow against your home. One rewrites your whole mortgage.",
+   "scene": {
+    "t": "hook",
+    "title": "Tap Your [Home]",
+    "prop": "house",
+    "label": "LOANS",
+    "value": "3 ways",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A HELOC is a credit line, usually variable; a home equity loan's a lump sum, usually fixed.",
+   "say": "A HELOC is a credit line, usually variable; a home equity loan's a lump sum, usually fixed.",
+   "scene": {
+    "t": "compare",
+    "title": "2nd loans",
+    "left": {
+     "label": "HELOC",
+     "value": "Line",
+     "tone": "neutral",
+     "sub": "Usually variable"
+    },
+    "right": {
+     "label": "Equity loan",
+     "value": "Lump",
+     "tone": "neutral",
+     "sub": "Usually fixed"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A cash-out refinance replaces your whole mortgage with a bigger one.",
+   "say": "A cash-out refinance replaces your whole mortgage with a bigger one.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Cash-out refi =",
+     "bigger loan"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Freddie Mac's 30-year average was about 3% in 2021, about 6.6% in 2026.",
+   "say": "Freddie Mac's thirty-year average was about three percent in twenty twenty-one, about six point six percent in twenty twenty-six.",
+   "scene": {
+    "t": "chart",
+    "title": "30-yr mortgage, avg",
+    "points": [
+     [
+      2019,
+      3.94
+     ],
+     [
+      2020,
+      3.11
+     ],
+     [
+      2021,
+      2.96
+     ],
+     [
+      2022,
+      5.34
+     ],
+     [
+      2023,
+      6.81
+     ],
+     [
+      2024,
+      6.72
+     ],
+     [
+      2025,
+      6.6
+     ],
+     [
+      2026,
+      6.61
+     ]
+    ],
+    "suffix": "%",
+    "end": "6.6%",
+    "color": "up",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math, hypothetical: $300,000 at 3% costs about $9,000 a year. At 7%, about $21,000.",
+   "say": "Our math, hypothetical: three hundred thousand dollars at three percent costs about nine thousand a year. At seven percent, about twenty-one thousand.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "$300K at 3%",
+     "value": "$9K/yr"
+    },
+    "to": {
+     "label": "$300K at 7%",
+     "value": "$21K/yr"
+    },
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's $12,000 more a year, before closing costs of often 2% to 5%.",
+   "say": "That's twelve thousand more a year, before closing costs of often two to five percent.",
+   "scene": {
+    "t": "stat",
+    "label": "Extra interest/yr",
+    "value": "+$12,000",
+    "tone": "down",
+    "sub": "Our math, simple",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "All three use your home as collateral. Interest is deductible only if the money buys, builds or substantially improves it.",
+   "say": "All three use your home as collateral. Interest is deductible only if the money buys, builds or substantially improves it.",
+   "scene": {
+    "t": "list",
+    "title": "All three:",
+    "items": [
+     "Home at risk",
+     "Deduct: home use"
+    ],
+    "reveal": 2,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It depends: keep your first rate and add a loan, or replace it with a bigger one.",
+   "say": "It depends: keep your first rate and add a loan, or replace it with a bigger one.",
+   "scene": {
+    "t": "split",
+    "title": "Tradeoffs",
+    "left": {
+     "title": "HELOC/loan",
+     "items": [
+      "Keeps 1st rate",
+      "2nd payment"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Cash-out",
+     "items": [
+      "One payment",
+      "Resets rate"
+     ],
+     "tone": "neutral"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Know what you're resetting."
+   }
+  }
+ ],
+ "post": {
+  "title": "HELOC vs home equity loan vs cash-out refi, explained",
+  "ig": "3 ways to borrow against your home. One rewrites your whole mortgage.\nA HELOC is a credit line, usually variable-rate; a home equity loan is a lump sum, usually fixed. Both are second loans on top of your mortgage (CFPB).\nA cash-out refinance replaces your mortgage with a bigger one. Freddie Mac's 30-year average was about 2.96% in 2021 and 6.61% in 2026.\nOur math (hypothetical): $300,000 at 3% is about $9,000 a year in interest; at 7% it's about $21,000, or $12,000 more, before closing costs of often 2%-5%.\nAll three use your home as collateral; lenders often cap total borrowing near 80%-85% of its value; interest is deductible only if the money buys, builds or substantially improves the home (IRS).\nSources: CFPB, Freddie Mac/FRED, Bankrate, NerdWallet, IRS.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#heloc #homeequity #mortgage #personalfinance #financeprostv",
+  "tiktok": "3 ways to borrow against your home. One rewrites your mortgage. Not financial advice. #moneytok #personalfinance #heloc #financeprostv",
+  "yt_desc": "A HELOC is a credit line and a home equity loan is a lump sum, both second loans on your home; a cash-out refinance replaces your whole mortgage with a bigger one (CFPB). Freddie Mac's 30-year average was about 3% in 2021 and 6.6% in 2026, so our hypothetical math shows refinancing $300,000 from 3% to 7% adds about $12,000 a year in interest, before closing costs of often 2%-5% (Bankrate, NerdWallet). Interest is deductible only if the money buys, builds or substantially improves the home (IRS). News and education, not financial advice. #Shorts #heloc #homeequity",
+  "tags": [
+   "HELOC vs home equity loan",
+   "cash-out refinance explained",
+   "home equity explained",
+   "HELOC vs cash-out refi",
+   "how to borrow against your home"
+  ]
+ }
+}
