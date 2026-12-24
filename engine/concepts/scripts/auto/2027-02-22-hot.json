@@ -1,0 +1,191 @@
+{
+ "id": "2027-02-22-hot",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Remote vs office:\nthe real cost",
+ "cover": {
+  "title": "Office vs Remote",
+  "prop": "car",
+  "label": "9-5",
+  "value": "$7,248"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Your office job could cost you over $7,000 a year.",
+   "say": "Your office job could cost you over seven thousand dollars a year.",
+   "scene": {
+    "t": "hook",
+    "title": "The [Office] Bill",
+    "prop": "car",
+    "label": "9-5",
+    "value": "$7,000+",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Remote versus office job. We'll count the drive and lunch.",
+   "say": "Remote versus office job. We'll count the drive and lunch.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Remote vs office",
+     "drive + lunch"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The IRS business mileage rate hit 76¢ a mile in July 2026, up from 65.5¢ in 2023.",
+   "say": "The IRS business mileage rate hit seventy-six cents a mile in July twenty twenty-six, up from sixty-five and a half in twenty twenty-three.",
+   "scene": {
+    "t": "chart",
+    "title": "IRS rate, cents/mi",
+    "points": [
+     [
+      2023,
+      65.5
+     ],
+     [
+      2024,
+      67
+     ],
+     [
+      2025,
+      70
+     ],
+     [
+      2026,
+      76
+     ]
+    ],
+    "suffix": "¢",
+    "end": "76¢ (Jul)",
+    "color": "up",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our hypothetical math, using that rate as a rough car cost: 20 miles round trip, 240 days, is $3,648. $15 lunches add $3,600.",
+   "say": "Our hypothetical math, using that rate as a rough car cost: twenty miles round trip, two hundred forty days, is three thousand six hundred forty-eight dollars. Fifteen-dollar lunches add thirty-six hundred.",
+   "scene": {
+    "t": "compare",
+    "title": "Our math",
+    "left": {
+     "label": "Driving",
+     "value": "$3,648",
+     "tone": "down",
+     "sub": "4,800 mi x 76¢"
+    },
+    "right": {
+     "label": "Lunches",
+     "value": "$3,600",
+     "tone": "down",
+     "sub": "$15 x 240 days"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's $7,248, plus about 218 hours a year at the 2024 average commute.",
+   "say": "That's seven thousand two hundred forty-eight dollars, plus about two hundred eighteen hours a year at the twenty twenty-four average commute.",
+   "scene": {
+    "t": "stat",
+    "label": "Our yearly total",
+    "value": "$7,248",
+    "tone": "down",
+    "sub": "+218 hrs commuting",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Owl Labs' 2025 survey found office days cost about $55, versus $18 remote.",
+   "say": "Owl Labs' twenty twenty-five survey found office days cost about fifty-five dollars, versus eighteen remote.",
+   "scene": {
+    "t": "compare",
+    "title": "Per day",
+    "left": {
+     "label": "Office",
+     "value": "$55",
+     "tone": "down",
+     "sub": "Owl Labs, 2025"
+    },
+    "right": {
+     "label": "Remote",
+     "value": "$18",
+     "tone": "up",
+     "sub": "Owl Labs, 2025"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Remote isn't free: power and internet bills can rise, and pay can differ.",
+   "say": "Remote isn't free: power and internet bills can rise, and pay can differ.",
+   "scene": {
+    "t": "split",
+    "title": "Remote?",
+    "left": {
+     "title": "Costs",
+     "items": [
+      "Power bill",
+      "Internet"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Pay",
+     "items": [
+      "Can differ",
+      "By job"
+     ],
+     "tone": "neutral"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Commuting isn't tax-deductible, either. It depends on your situation.",
+   "say": "Commuting isn't tax-deductible, either. It depends on your situation.",
+   "scene": {
+    "t": "list",
+    "title": "Remember",
+    "items": [
+     "No tax deduction",
+     "Depends on you"
+    ],
+    "reveal": 2,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "News and education, not financial advice."
+   }
+  }
+ ],
+ "post": {
+  "title": "Remote vs office job: what the commute and lunches cost",
+  "ig": "Your office job could cost you over $7,000 a year.\nOur hypothetical math: a 20-mile round trip x 240 days = 4,800 miles x 76 cents (the IRS business mileage rate from July 1, 2026, used as a rough car-cost proxy; it's a business allowance, not your exact cost) = $3,648. Add $15 lunches x 240 days = $3,600. Total: $7,248.\nThe average one-way commute was 27.2 minutes in 2024 (Census ACS 1-year), about 218 hours a year in our example.\nOwl Labs' 2025 survey found office days cost workers about $55 vs about $18 for remote days (self-reported). Remote work can raise power and internet bills, pay can differ, and commuting isn't tax-deductible. It depends on your situation.\nSources: IRS Notice 2026-10 and Announcement 2026-11, Census ACS, Owl Labs 2025 State of Hybrid Work, IRS Pub 463.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#remotework #commute #returntooffice #personalfinance #financeprostv",
+  "tiktok": "Remote vs office: our hypothetical math says the drive and lunches could top $7,000 a year. #moneytok #personalfinance #remotework #financeprostv",
+  "yt_desc": "Our hypothetical math: a 20-mile round trip, 240 days a year, at the IRS business mileage rate of 76 cents a mile (from July 1, 2026, used as a rough car-cost proxy) is $3,648, and $15 lunches add $3,600, for $7,248 a year. The average one-way commute was 27.2 minutes in 2024 (Census ACS), and Owl Labs (2025) found office days cost about $55 versus $18 remote; remote work has its own costs, pay can differ, and commuting isn't tax-deductible. It depends on your situation. Sources: IRS, Census ACS, Owl Labs. News and education, not financial advice. #Shorts #remotework #commute",
+  "tags": [
+   "remote vs office",
+   "cost of commuting",
+   "return to office cost",
+   "IRS mileage rate",
+   "work from home savings"
+  ]
+ }
+}
