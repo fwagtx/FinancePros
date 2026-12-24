@@ -1,0 +1,194 @@
+{
+ "series": "acorn",
+ "header": "Acorn Economics\nHow a mortgage works",
+ "cover": {
+  "title": "Mortgage Acorns",
+  "prop": "house",
+  "label": "LOAN",
+  "value": "$729K"
+ },
+ "lines": [
+  {
+   "who": "nutty",
+   "text": "Squirrel borrows $300,000. Pays back about $729,000.",
+   "say": "Squirrel borrows three hundred thousand dollars. Pays back about seven twenty-nine thousand.",
+   "scene": {
+    "t": "hook",
+    "title": "Borrow, then [pay]",
+    "prop": "house",
+    "label": "LOAN",
+    "value": "$729K",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Our math, hypothetical: 30 years at 7.15%, Freddie Mac's average on Dec 17, 2026.",
+   "say": "Our math, hypothetical: thirty years at seven point one five percent, Freddie Mac's average on December seventeenth, twenty twenty-six.",
+   "scene": {
+    "t": "stat",
+    "label": "30-yr fixed avg",
+    "value": "7.15%",
+    "tone": "neutral",
+    "sub": "Freddie Mac 12/17",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Each payment is principal, the loan, plus interest, the loan's rent.",
+   "say": "Each payment is principal, the loan, plus interest, the loan's rent.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Principal",
+     "+ interest"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Payment 1: about $2,026. $1,788 is interest. $239 is house.",
+   "say": "Payment one: about two thousand twenty-six dollars. Seventeen eighty-eight is interest. Two thirty-nine is house.",
+   "scene": {
+    "t": "compare",
+    "title": "Payment 1",
+    "left": {
+     "label": "Interest",
+     "value": "$1,788",
+     "tone": "down",
+     "sub": "rent on loan"
+    },
+    "right": {
+     "label": "Principal",
+     "value": "$239",
+     "tone": "up",
+     "sub": "pays down loan"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "88% interest. Squirrel mostly pays rent on acorns.",
+   "say": "Eighty-eight percent interest. Squirrel mostly pays rent on acorns.",
+   "scene": {
+    "t": "squirrel",
+    "kind": "think",
+    "caption": "Mostly interest",
+    "value": "88%",
+    "label": "RENT",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "That's amortization. Principal finally wins the split in year 21.",
+   "say": "That's amortization. Principal finally wins the split in year twenty-one.",
+   "scene": {
+    "t": "squirrel",
+    "kind": "wait",
+    "caption": "Year 21",
+    "label": "LOAN",
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Rates swing: Freddie Mac's yearly average went from 3.11% in 2020 to 6.6% in 2025.",
+   "say": "Rates swing: Freddie Mac's yearly average went from about three point one percent in twenty twenty to six point six in twenty twenty-five.",
+   "scene": {
+    "t": "chart",
+    "title": "30-yr rate, avg",
+    "points": [
+     [
+      2005,
+      5.87
+     ],
+     [
+      2010,
+      4.69
+     ],
+     [
+      2015,
+      3.85
+     ],
+     [
+      2020,
+      3.11
+     ],
+     [
+      2025,
+      6.6
+     ]
+    ],
+    "suffix": "%",
+    "end": "6.6%",
+    "color": "up",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Our math: a 15-year at 6.55%? About $172,000 in interest, not $429,000.",
+   "say": "Our math: a fifteen-year at six point five five percent? About a hundred seventy-two thousand in interest, not four twenty-nine.",
+   "scene": {
+    "t": "compare",
+    "title": "Our math",
+    "left": {
+     "label": "30-year",
+     "value": "$429K",
+     "tone": "down",
+     "sub": "$2,026/mo"
+    },
+    "right": {
+     "label": "15-year",
+     "value": "$172K",
+     "tone": "up",
+     "sub": "$2,622/mo"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Add taxes and insurance, often held in escrow: that's PITI.",
+   "say": "Add taxes and insurance, often held in escrow: that's P I T I.",
+   "scene": {
+    "t": "list",
+    "title": "PITI",
+    "items": [
+     "Principal",
+     "Interest",
+     "Taxes",
+     "Insurance"
+    ],
+    "reveal": 4,
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Squirrel explained mortgages. Squirrel would like one follow.",
+   "say": "Squirrel explained mortgages. Squirrel would like one follow.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Rent on borrowed acorns"
+   }
+  }
+ ],
+ "post": {
+  "title": "Borrow $300,000, pay back $729,000: how a mortgage works",
+  "ig": "Borrow $300,000, pay back about $729,000. Here's how a mortgage works.\nOur math, hypothetical: $300,000, 30-year fixed at 7.15% (Freddie Mac average, Dec 17, 2026) = $2,026.22 a month in principal and interest; $429,439 in total interest.\nPayment 1: $1,787.50 interest (88%), $238.72 principal. That's amortization; principal doesn't outrun interest until year 21.\nOur math: a 15-year at 6.55% (same survey) = $2,621.58 a month and $171,884 in interest.\nMany payments also include property taxes and insurance through escrow (PITI).\nSources: Freddie Mac PMMS; FRED; CFPB.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#acorneconomics #mortgage #homebuying #personalfinance #financeprostv",
+  "tiktok": "Borrow $300K, pay back $729K: how a mortgage works. Not financial advice. #moneytok #personalfinance #mortgage #financeprostv",
+  "yt_desc": "Our hypothetical math: a $300,000 30-year fixed mortgage at 7.15% (Freddie Mac's average as of Dec 17, 2026) costs $2,026 a month in principal and interest and about $429,000 in total interest; 88% of the first payment is interest. A 15-year at 6.55% costs $2,622 a month and about $172,000 in interest. Sources: Freddie Mac PMMS, FRED, CFPB. News and education, not financial advice. #Shorts #mortgage #personalfinance",
+  "tags": [
+   "how a mortgage works",
+   "mortgage amortization",
+   "PITI escrow",
+   "15 vs 30 year mortgage",
+   "acorn economics"
+  ]
+ }
+}
