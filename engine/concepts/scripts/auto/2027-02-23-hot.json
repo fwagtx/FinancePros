@@ -1,0 +1,192 @@
+{
+ "id": "2027-02-23-hot",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Why Broadway\ntickets cost so much",
+ "cover": {
+  "title": "Why $131 Seats?",
+  "prop": "tag",
+  "label": "SEAT",
+  "value": "$131"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Broadway tickets average about $131. Most musicals lose money.",
+   "say": "Broadway tickets average about a hundred thirty-one dollars. Most musicals lose money.",
+   "scene": {
+    "t": "hook",
+    "title": "The [$131] Seat",
+    "prop": "tag",
+    "label": "SEAT",
+    "value": "$131",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the Broadway League's 2025-26 average, up from about $103 a decade earlier.",
+   "say": "That's the Broadway League's average for twenty twenty-five to twenty-six, up from about a hundred three a decade earlier.",
+   "scene": {
+    "t": "chart",
+    "title": "Avg ticket by season",
+    "points": [
+     [
+      2016,
+      103.11
+     ],
+     [
+      2018,
+      123.07
+     ],
+     [
+      2020,
+      121.99
+     ],
+     [
+      2022,
+      125.63
+     ],
+     [
+      2024,
+      125.27
+     ],
+     [
+      2026,
+      131.09
+     ]
+    ],
+    "prefix": "$",
+    "end": "$131",
+    "color": "up",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Why? Many newer musicals cost about $900,000 a week to run.",
+   "say": "Why? Many newer musicals cost about nine hundred thousand dollars a week to run.",
+   "scene": {
+    "t": "stat",
+    "label": "Weekly cost to run",
+    "value": "$900K",
+    "tone": "down",
+    "sub": "Variety, 2025",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our hypothetical math: 1,500 seats, 8 shows, 90% full. That's $83.33 a ticket to cover one week.",
+   "say": "Our hypothetical math: fifteen hundred seats, eight shows, ninety percent full. That's about eighty-three dollars a ticket to cover one week.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "1,500x8x90%=10,800",
+     "$900K/10.8K=$83.33"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's before repaying an upfront cost of over $25 million.",
+   "say": "That's before repaying an upfront cost of over twenty-five million dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "Cost to open",
+    "value": "$25M+",
+    "tone": "down",
+    "sub": "CNN, Dec 2025",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Old rule: 1 in 5 shows paid investors back. The League now says about 1 in 10.",
+   "say": "Old rule: one in five shows paid investors back. The League now says about one in ten.",
+   "scene": {
+    "t": "compare",
+    "title": "Pays back",
+    "left": {
+     "label": "Old rule",
+     "value": "1 in 5",
+     "tone": "neutral",
+     "sub": "Rule of thumb"
+    },
+    "right": {
+     "label": "Now",
+     "value": "1 in 10",
+     "tone": "down",
+     "sub": "League, 2025"
+    },
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The twist? Adjusted for inflation, that $103 was about $140, so tickets got cheaper.",
+   "say": "The twist? Adjusted for inflation, that hundred three dollars was about a hundred forty, so tickets got cheaper.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "2015-16, in 2025 $",
+     "value": "$140"
+    },
+    "to": {
+     "label": "2025-26",
+     "value": "$131"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Prime seats cost more, but lotteries and rush often run $30 to $50, and discount booths offer up to 50% off.",
+   "say": "Prime seats cost more, but lotteries and rush often run thirty to fifty dollars, and discount booths offer up to half off.",
+   "scene": {
+    "t": "split",
+    "title": "Seats",
+    "left": {
+     "title": "Premium",
+     "items": [
+      "Best rows",
+      "Priced by demand"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Cheaper",
+     "items": [
+      "Lottery, rush",
+      "TKTS: up to 50%"
+     ],
+     "tone": "up"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "News and education, not financial advice."
+   }
+  }
+ ],
+ "post": {
+  "title": "Why a Broadway ticket costs $131 and shows still lose money",
+  "ig": "Broadway tickets average about $131, and most musicals still lose money.\nThe Broadway League's average paid admission was $131.09 in the 2025-26 season, up from $103.11 in 2015-16 (the 2019-20 and 2021-22 seasons were shortened by COVID).\nMany newer musicals cost about $900,000 a week to run (Variety, 2025), and theater rent is often 6-7% of the gross. Our hypothetical math: 1,500 seats x 8 shows x 90% full = 10,800 tickets; $900,000 / 10,800 = $83.33 a ticket just to cover one week's running costs, before repaying an upfront cost that can top $25 million (CNN, Dec 2025).\nThe old rule of thumb: about 1 in 5 shows pays investors back; the League said in 2025 that only about 1 in 10 shows does now (CNN). Adjusted for inflation, the 2015-16 average was about $140 (CNN), so the average ticket got cheaper. Lotteries and rush often run $30-$50; TKTS offers up to 50% off same-day seats.\nSources: Broadway League season statistics, Variety, CNN, Loeb & Loeb, TDF.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#broadway #theater #ticketprices #personalfinance #financeprostv",
+  "tiktok": "Broadway tickets average $131, yet most musicals lose money. Not financial advice. #moneytok #personalfinance #broadway #financeprostv",
+  "yt_desc": "The Broadway League's average paid admission was $131.09 in 2025-26, up from $103.11 in 2015-16, yet many newer musicals cost about $900,000 a week to run (Variety, 2025) and can cost over $25 million to open (CNN, 2025). Our hypothetical math: $900,000 / 10,800 tickets = $83.33 a seat just to cover one week's running costs; the League said in 2025 that only about 1 in 10 shows pays investors back, and adjusted for inflation the 2015-16 average was about $140. Lotteries and rush often run $30-$50 and TKTS offers up to 50% off. News and education, not financial advice. #Shorts #broadway #personalfinance",
+  "tags": [
+   "broadway ticket prices",
+   "why are broadway tickets expensive",
+   "broadway economics",
+   "tkts discount",
+   "broadway lottery rush"
+  ]
+ }
+}
