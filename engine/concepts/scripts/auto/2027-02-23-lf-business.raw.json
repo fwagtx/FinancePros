@@ -1,0 +1,1531 @@
+{
+ "series": "ticker",
+ "header": "How Reddit\nmakes money",
+ "cover": {
+  "title": "Your Daily 6.5¢.",
+  "prop": "coins",
+  "label": "YOU",
+  "value": "6.5¢"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Reddit makes about 6.5¢ a day off you (our math).",
+   "say": "Reddit makes about six and a half cents a day off you.",
+   "scene": {
+    "t": "hook",
+    "title": "6.5¢ a [Day]",
+    "prop": "coins",
+    "label": "YOU",
+    "value": "6.5¢",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: $5.98 per daily user in Q4 2025, spread over 92 days.",
+   "say": "That's our math: about five ninety-eight per daily user at the end of twenty twenty-five, spread over ninety-two days.",
+   "scene": {
+    "t": "stat",
+    "label": "Per user, Q4 2025",
+    "value": "$5.98",
+    "tone": "up",
+    "sub": "ARPU, 10-K FY2025"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "An average of 121.4 million daily visitors in Q4 2025.",
+   "say": "In the last three months of twenty twenty-five, an average of about a hundred twenty-one million people visited Reddit each day.",
+   "scene": {
+    "t": "stat",
+    "label": "Daily uniques",
+    "value": "121.4M",
+    "tone": "up",
+    "sub": "Q4 2025, 10-K"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Tiny amounts times huge crowds: $2.2 billion of revenue in 2025.",
+   "say": "Multiply tiny amounts by a huge crowd, and you get about two point two billion dollars of revenue in twenty twenty-five.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Per user, per day",
+     "value": "6.5¢"
+    },
+    "to": {
+     "label": "2025 revenue",
+     "value": "$2.2B"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The twist: you write the content, and unpaid volunteers keep it in order.",
+   "say": "And here's the twist. You write the content, and unpaid volunteers keep it in order.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "You write it,",
+     "volunteers run it"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Ads: about 94% of 2025 revenue. Other, mostly licensing: about 6% (our math).",
+   "say": "Everyone says Reddit's big business is selling your posts to A I. But in twenty twenty-five, ads were about ninety-four percent of revenue, and everything else about six, by our math.",
+   "scene": {
+    "t": "compare",
+    "title": "2025 mix",
+    "left": {
+     "label": "Ads",
+     "value": "94%",
+     "tone": "up",
+     "sub": "$2.1B"
+    },
+    "right": {
+     "label": "Other",
+     "value": "6%",
+     "tone": "neutral",
+     "sub": "$140M, licensing"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So where does the real money come from, and what could break it?",
+   "say": "So where does the real money come from, and what could break it? Let's follow the money.",
+   "scene": {
+    "t": "list",
+    "title": "Coming up",
+    "items": [
+     "The ad machine",
+     "Your value",
+     "Selling data",
+     "The Google problem"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 1: From forum to Wall Street.",
+   "say": "Chapter one. From forum to Wall Street.",
+   "scene": {
+    "t": "chapter",
+    "n": 1,
+    "title": "From forum to Wall Street"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Reddit started in 2005 as a simple link-sharing site.",
+   "say": "Reddit started in two thousand five as a simple site where people shared links and voted on them.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "2005",
+      "what": "Reddit founded"
+     },
+     {
+      "when": "2023",
+      "what": "API price fight"
+     },
+     {
+      "when": "2024",
+      "what": "IPO on NYSE"
+     },
+     {
+      "when": "2025",
+      "what": "Profitable year"
+     }
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It grew into 100,000+ active communities, called subreddits (10-K FY2025).",
+   "say": "It grew into more than a hundred thousand active communities, called subreddits, on everything from cooking to car repair.",
+   "scene": {
+    "t": "building",
+    "kind": "store",
+    "name": "REDDIT",
+    "label": "100K+",
+    "caption": "Active communities"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Volunteer moderators enforce each community's rules: 55,000+ active daily (Sept 2023).",
+   "say": "Here's the unusual part. Each community sets its own rules, and unpaid volunteer moderators enforce them, over fifty-five thousand active daily in September twenty twenty-three.",
+   "scene": {
+    "t": "stat",
+    "label": "Daily active mods",
+    "value": "55,000+",
+    "tone": "neutral",
+    "sub": "Sept 2023, S-1"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Reddit had 2,555 employees at the end of 2025.",
+   "say": "Compare that with Reddit's paid staff: about two thousand five hundred fifty-five employees at the end of twenty twenty-five.",
+   "scene": {
+    "t": "compare",
+    "title": "Who works",
+    "left": {
+     "label": "Volunteer",
+     "value": "55K+",
+     "tone": "up",
+     "sub": "Mods, Sept 2023"
+    },
+    "right": {
+     "label": "Staff",
+     "value": "2,555",
+     "tone": "neutral",
+     "sub": "End of 2025"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By our math, volunteers outnumber staff more than 20 to 1 (55,000+ vs 2,555).",
+   "say": "Using those two numbers, the volunteers outnumber the staff more than twenty to one, by our math.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "left",
+    "title": "Who works",
+    "left": {
+     "label": "Volunteer",
+     "value": "55K+",
+     "tone": "up",
+     "sub": "Mods, Sept 2023"
+    },
+    "right": {
+     "label": "Staff",
+     "value": "2,555",
+     "tone": "neutral",
+     "sub": "End of 2025"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "June 2023: thousands of subreddits went dark over new data-access fees.",
+   "say": "And those volunteers have power. In June twenty twenty-three, thousands of subreddits went dark to protest new fees for access to Reddit's data.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "2005",
+      "what": "Reddit founded"
+     },
+     {
+      "when": "2023",
+      "what": "API price fight"
+     },
+     {
+      "when": "2024",
+      "what": "IPO on NYSE"
+     },
+     {
+      "when": "2025",
+      "what": "Profitable year"
+     }
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In March 2024, Reddit listed on the New York Stock Exchange at $34 a share.",
+   "say": "In March twenty twenty-four, Reddit went public on the New York Stock Exchange at thirty-four dollars a share.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "2005",
+      "what": "Reddit founded"
+     },
+     {
+      "when": "2023",
+      "what": "API price fight"
+     },
+     {
+      "when": "2024",
+      "what": "IPO on NYSE"
+     },
+     {
+      "when": "2025",
+      "what": "Profitable year"
+     }
+    ],
+    "reveal": 3,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And 2025 was its first full year of profit.",
+   "say": "And twenty twenty-five became its first full year in the black. We'll see how in a minute.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "2005",
+      "what": "Reddit founded"
+     },
+     {
+      "when": "2023",
+      "what": "API price fight"
+     },
+     {
+      "when": "2024",
+      "what": "IPO on NYSE"
+     },
+     {
+      "when": "2025",
+      "what": "Profitable year"
+     }
+    ],
+    "reveal": 4,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "First, look at the growth. Revenue was $484.9 million in 2021.",
+   "say": "But first, the growth. In twenty twenty-one, Reddit brought in about four hundred eighty-five million dollars of revenue.",
+   "scene": {
+    "t": "chart",
+    "title": "Revenue, $B",
+    "points": [
+     [
+      2021,
+      0.48
+     ],
+     [
+      2022,
+      0.67
+     ],
+     [
+      2023,
+      0.8
+     ],
+     [
+      2024,
+      1.3
+     ],
+     [
+      2025,
+      2.2
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$2.2B",
+    "color": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By 2023 it was $804.0 million, up just 21% that year.",
+   "say": "Then growth cooled. By twenty twenty-three, revenue was about eight hundred four million dollars, up just twenty-one percent that year.",
+   "scene": {
+    "t": "chart",
+    "title": "Revenue, $B",
+    "points": [
+     [
+      2021,
+      0.48
+     ],
+     [
+      2022,
+      0.67
+     ],
+     [
+      2023,
+      0.8
+     ],
+     [
+      2024,
+      1.3
+     ],
+     [
+      2025,
+      2.2
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$2.2B",
+    "color": "up",
+    "keep": true,
+    "chart_note": {
+     "x": 2023,
+     "text": "+21%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then it took off: $1.30 billion in 2024 and $2.20 billion in 2025.",
+   "say": "Then it took off, to about one point three billion dollars in twenty twenty-four and about two point two billion in twenty twenty-five.",
+   "scene": {
+    "t": "chart",
+    "title": "Revenue, $B",
+    "points": [
+     [
+      2021,
+      0.48
+     ],
+     [
+      2022,
+      0.67
+     ],
+     [
+      2023,
+      0.8
+     ],
+     [
+      2024,
+      1.3
+     ],
+     [
+      2025,
+      2.2
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$2.2B",
+    "color": "up",
+    "keep": true,
+    "chart_note": {
+     "x": 2025,
+     "text": "+69%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's about 4.5 times 2021's revenue in four years (our math).",
+   "say": "That's about four and a half times twenty twenty-one's revenue in four years, by our math.",
+   "scene": {
+    "t": "hook",
+    "title": "Four [years]",
+    "prop": "chart-up",
+    "label": "REV",
+    "value": "x4.5",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 2: The ad machine.",
+   "say": "Chapter two. The ad machine.",
+   "scene": {
+    "t": "chapter",
+    "n": 2,
+    "title": "The ad machine"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Ads are the main business: $2.1 billion in 2025, up 74%.",
+   "say": "Let's start with what pays the bills. Ads brought in about two point one billion dollars in twenty twenty-five, up seventy-four percent.",
+   "scene": {
+    "t": "stat",
+    "label": "Ad revenue 2025",
+    "value": "$2.1B",
+    "tone": "up",
+    "sub": "+74%, 10-K FY2025"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Advertisers pay per click, per 1,000 views, per video view, or a fixed fee.",
+   "say": "Advertisers pay per click, per thousand times an ad is shown, per video view, or a flat fee.",
+   "scene": {
+    "t": "list",
+    "title": "Ways to pay",
+    "items": [
+     "Per click",
+     "Per 1,000 views",
+     "Per video view",
+     "Fixed fee"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Reddit targets by community and interest, not by who you are.",
+   "say": "What's different is how Reddit aims those ads: mostly by which communities you visit and what you read, not who you are.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Ads aim at what",
+     "you're into"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Someone in a hiking subreddit is a great audience for boots.",
+   "say": "Think about it. Someone reading a long thread about hiking boots is basically raising a hand for boot ads.",
+   "scene": {
+    "t": "hook",
+    "title": "High [intent]",
+    "prop": "tag",
+    "label": "ADS",
+    "value": "Boots?",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Reddit says it's a place people research purchases.",
+   "say": "That's Reddit's pitch to advertisers. People come to research what to buy, and they trust real people's opinions.",
+   "scene": {
+    "t": "split",
+    "title": "The pitch",
+    "left": {
+     "title": "Users",
+     "items": [
+      "Ask real people",
+      "Research buys"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Brands",
+     "items": [
+      "Reach the intent",
+      "Pay per result"
+     ],
+     "tone": "up"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Gross margin in 2025: 91.2%.",
+   "say": "And serving ads is cheap. Reddit's gross margin was about ninety-one percent in twenty twenty-five.",
+   "scene": {
+    "t": "stat",
+    "label": "Gross margin 2025",
+    "value": "91.2%",
+    "tone": "up",
+    "sub": "10-K FY2025"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For years, it still lost money. Net loss: $158.6M in 2022.",
+   "say": "Even so, for years Reddit lost money. In twenty twenty-two, it lost about a hundred fifty-nine million dollars.",
+   "scene": {
+    "t": "chart",
+    "title": "Net income, $B",
+    "points": [
+     [
+      2022,
+      -0.16
+     ],
+     [
+      2023,
+      -0.09
+     ],
+     [
+      2024,
+      -0.48
+     ],
+     [
+      2025,
+      0.53
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$0.53B",
+    "color": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "2024's loss of $484.3M was mostly stock pay tied to the IPO.",
+   "say": "The twenty twenty-four loss looks scary, about four hundred eighty-four million dollars, but it was largely stock-based pay booked around the I P O.",
+   "scene": {
+    "t": "chart",
+    "title": "Net income, $B",
+    "points": [
+     [
+      2022,
+      -0.16
+     ],
+     [
+      2023,
+      -0.09
+     ],
+     [
+      2024,
+      -0.48
+     ],
+     [
+      2025,
+      0.53
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$0.53B",
+    "color": "up",
+    "keep": true,
+    "chart_note": {
+     "x": 2024,
+     "text": "IPO"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then 2025: a $529.7 million profit, 24% of revenue.",
+   "say": "Then came twenty twenty-five, with a profit of about five hundred thirty million dollars, roughly twenty-four cents of every revenue dollar.",
+   "scene": {
+    "t": "chart",
+    "title": "Net income, $B",
+    "points": [
+     [
+      2022,
+      -0.16
+     ],
+     [
+      2023,
+      -0.09
+     ],
+     [
+      2024,
+      -0.48
+     ],
+     [
+      2025,
+      0.53
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$0.53B",
+    "color": "up",
+    "keep": true,
+    "chart_note": {
+     "x": 2025,
+     "text": "+$530M"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Its first-ever profitable quarter came in Q3 2024: $29.9 million.",
+   "say": "The turn started a bit earlier. In the third quarter of twenty twenty-four, Reddit posted its first profitable quarter, about thirty million dollars.",
+   "scene": {
+    "t": "news",
+    "headline": "Reddit turns a profit",
+    "source": "Reddit Q3 2024 results"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "2025: revenue up 69% while operating expenses dipped to $1.6B (from $1.7B).",
+   "say": "So how did it flip? In twenty twenty-five, revenue jumped sixty-nine percent while operating expenses dipped to about one point six billion dollars.",
+   "scene": {
+    "t": "compare",
+    "title": "2025 vs 24",
+    "left": {
+     "label": "Revenue",
+     "value": "+69%",
+     "tone": "up",
+     "sub": "$2.2B"
+    },
+    "right": {
+     "label": "Op. costs",
+     "value": "$1.6B",
+     "tone": "down",
+     "sub": "From $1.7B"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Operating leverage: similar costs, many more ads sold, so most new revenue becomes profit.",
+   "say": "That's operating leverage. Roughly the same costs, a lot more ads sold, so most of the new revenue becomes profit.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "More sales,",
+     "similar costs"
+    ],
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 3: What one user is worth.",
+   "say": "Chapter three. What one user is worth.",
+   "scene": {
+    "t": "chapter",
+    "n": 3,
+    "title": "What one user is worth"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Reddit tracks ARPU: quarterly revenue divided by average daily users.",
+   "say": "Reddit tracks a number called A R P U, average revenue per unique: the quarter's revenue divided by average daily users.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "ARPU = revenue",
+     "/ daily users"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math, Q4 2025: $725.6M / 121.4M users = $5.98.",
+   "say": "Let's do it ourselves. Seven hundred twenty-five point six million dollars, divided by a hundred twenty-one point four million users, is about five ninety-eight.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "$725.6M / 121.4M",
+     "= $5.98"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That matches Reddit's reported ARPU of $5.98.",
+   "say": "That matches the five dollars and ninety-eight cents Reddit reported for the end of twenty twenty-five.",
+   "scene": {
+    "t": "stat",
+    "label": "ARPU, Q4 2025",
+    "value": "$5.98",
+    "tone": "up",
+    "sub": "Reported, 10-K"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Spread over 92 days: about 6.5 cents a day (our math).",
+   "say": "Spread that over the quarter's ninety-two days, and you get about six and a half cents a day. That's our opening number.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Per quarter",
+     "value": "$5.98"
+    },
+    "to": {
+     "label": "Per day",
+     "value": "6.5¢"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But where you live changes your price a lot.",
+   "say": "But where you live changes what you're worth to Reddit, a lot.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "Worth the most"
+     }
+    ],
+    "caption": "Location matters"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Q4 2025 ARPU: US $10.79 vs international $2.31.",
+   "say": "At the end of twenty twenty-five, a US user brought in about ten seventy-nine for the quarter, and an international user about two thirty-one.",
+   "scene": {
+    "t": "compare",
+    "title": "ARPU Q4 25",
+    "left": {
+     "label": "US",
+     "value": "$10.79",
+     "tone": "up",
+     "sub": "Per user"
+    },
+    "right": {
+     "label": "Intl",
+     "value": "$2.31",
+     "tone": "down",
+     "sub": "Per user"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A US user was worth about 4.7 times as much (our math).",
+   "say": "So an American user was worth about four point seven times as much, by our math.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "left",
+    "title": "ARPU Q4 25",
+    "left": {
+     "label": "US",
+     "value": "$10.79",
+     "tone": "up",
+     "sub": "Per user"
+    },
+    "right": {
+     "label": "Intl",
+     "value": "$2.31",
+     "tone": "down",
+     "sub": "Per user"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By Q3 2026: US $13.82 vs international $2.43.",
+   "say": "And the gap widened. By the third quarter of twenty twenty-six, it was about thirteen eighty-two versus two forty-three.",
+   "scene": {
+    "t": "stat",
+    "label": "US ARPU, Q3 2026",
+    "value": "$13.82",
+    "tone": "up",
+    "sub": "Intl: $2.43"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Second split: logged-in users vs logged-out visitors.",
+   "say": "There's a second split that matters even more: people who log in, and people who just show up and read.",
+   "scene": {
+    "t": "split",
+    "title": "2 crowds",
+    "left": {
+     "title": "Members",
+     "items": [
+      "Have accounts",
+      "Use the app"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Visitors",
+     "items": [
+      "Come from search",
+      "Read and leave"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Q4 2025: 50.7M logged-in vs 70.7M logged-out daily users.",
+   "say": "At the end of twenty twenty-five, about fifty-one million daily users were logged in, and about seventy-one million were not.",
+   "scene": {
+    "t": "compare",
+    "title": "Q4 users",
+    "left": {
+     "label": "Logged in",
+     "value": "50.7M",
+     "tone": "up",
+     "sub": "Daily, 10-K"
+    },
+    "right": {
+     "label": "Logged out",
+     "value": "70.7M",
+     "tone": "neutral",
+     "sub": "Daily, 10-K"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Most logged-out visitors arrive from search engines.",
+   "say": "Reddit's filing says visitors who come from search engines are generally not logged in. Remember that.",
+   "scene": {
+    "t": "hook",
+    "title": "From [search]",
+    "prop": "paper",
+    "label": "WEB",
+    "value": "No login",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Logged-in and app users drive over 80% of monetization.",
+   "say": "Reddit also says logged-in and app users drive over eighty percent of its monetization. They're the ones who really pay.",
+   "scene": {
+    "t": "stat",
+    "label": "Logged-in + app",
+    "value": "80%+",
+    "tone": "up",
+    "sub": "Of monetization"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 4: Selling the conversation.",
+   "say": "Chapter four. Selling the conversation.",
+   "scene": {
+    "t": "chapter",
+    "n": 4,
+    "title": "Selling the conversation"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now the AI part. Reddit holds over 27 billion posts and comments.",
+   "say": "Now for the part everyone talks about. By the third quarter of twenty twenty-six, Reddit held more than twenty-seven billion posts and comments.",
+   "scene": {
+    "t": "stat",
+    "label": "Posts + comments",
+    "value": "27B+",
+    "tone": "up",
+    "sub": "Q3 2026 letter"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's real human conversation, which AI companies want.",
+   "say": "That's years of real people explaining and recommending things, exactly the human conversation A I companies want.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Human talk =",
+     "AI training food"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Reddit calls it content licensing: paid access to its data.",
+   "say": "So Reddit rents it out. It calls this content licensing: customers pay for the right to access Reddit's content for a set period.",
+   "scene": {
+    "t": "hook",
+    "title": "Rent the [data]",
+    "prop": "box",
+    "label": "DATA",
+    "value": "$$$"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In January 2024, it signed licensing deals worth $203.0 million total, over 2-3 years.",
+   "say": "Its IPO filing disclosed licensing deals from January twenty twenty-four worth about two hundred three million dollars combined, over two to three years.",
+   "scene": {
+    "t": "stat",
+    "label": "Licensing deals",
+    "value": "$203.0M",
+    "tone": "up",
+    "sub": "Jan 2024, 2-3 yrs"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Google: about $60 million a year, as reported by Reuters (Feb 2024).",
+   "say": "The best-known buyer is Google. Reuters reported in February twenty twenty-four that the deal is worth about sixty million dollars a year.",
+   "scene": {
+    "t": "news",
+    "headline": "Google deal: ~$60M/yr",
+    "source": "Reuters, Feb 2024 (reported)"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "May 2024: OpenAI deal to bring Reddit content into ChatGPT. Terms not disclosed.",
+   "say": "Then in May twenty twenty-four, OpenAI signed a partnership to bring Reddit content into ChatGPT, with the money never disclosed.",
+   "scene": {
+    "t": "split",
+    "title": "AI deals",
+    "left": {
+     "title": "Google",
+     "items": [
+      "Feb 2024",
+      "~$60M/yr, reported"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "OpenAI",
+     "items": [
+      "May 2024",
+      "Terms private"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "All this lands in 'Other revenue': $140 million in 2025.",
+   "say": "All this lands in a line called other revenue: about a hundred forty million dollars in twenty twenty-five, up twenty-two percent.",
+   "scene": {
+    "t": "stat",
+    "label": "Other revenue 2025",
+    "value": "$140M",
+    "tone": "up",
+    "sub": "+22%, 10-K FY2025"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Other revenue is mostly licensing; subscriptions are 'not material'.",
+   "say": "It also includes things like Reddit Premium, but Reddit says those aren't material, so it's mostly licensing.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Other revenue =",
+     "mostly licensing"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Google's reported $60M is about 2.7% of 2025 revenue (our math).",
+   "say": "For perspective, that reported sixty million dollars is about two point seven percent of Reddit's twenty twenty-five revenue, by our math.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Google, reported",
+     "value": "$60M"
+    },
+    "to": {
+     "label": "Of 2025 revenue",
+     "value": "~2.7%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Q3 2026: other revenue $48M vs ads $847M.",
+   "say": "And it stayed small. In the third quarter of twenty twenty-six, other revenue was about forty-eight million dollars, versus about eight hundred forty-seven million from ads.",
+   "scene": {
+    "t": "compare",
+    "title": "Q3 2026",
+    "left": {
+     "label": "Ads",
+     "value": "$847M",
+     "tone": "up",
+     "sub": "+54%"
+    },
+    "right": {
+     "label": "Other",
+     "value": "$48M",
+     "tone": "neutral",
+     "sub": "+35%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Why it matters: it doesn't depend on the ad market.",
+   "say": "So why does everyone care? Because it doesn't depend on the ad market, and it earns money from content Reddit already has.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Small slice,",
+     "not ad-driven"
+    ],
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Dec 17, 2026: Reddit said its Google deal is entering a final 120-day period.",
+   "say": "And it's a live story. On December seventeenth, twenty twenty-six, Reddit said its Google deal was entering a final hundred-twenty-day period.",
+   "scene": {
+    "t": "news",
+    "headline": "Google deal: 120 days",
+    "source": "Reddit blog, Dec 17, 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Google keeps paying during that window; talks are ongoing.",
+   "say": "Reddit said the terms stay in effect during that window, Google keeps paying, and talks are ongoing.",
+   "scene": {
+    "t": "quote",
+    "text": "The terms of the agreement remain in effect during that window, and Google will continue to pay Reddit.",
+    "source": "Reddit blog, Dec 17, 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 5: The Google problem.",
+   "say": "Chapter five. The Google problem.",
+   "scene": {
+    "t": "chapter",
+    "n": 5,
+    "title": "The Google problem"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Remember the logged-out visitors from search? In 2026, that pipe started shrinking.",
+   "say": "Remember those logged-out visitors from search? In twenty twenty-six, that pipe started shrinking.",
+   "scene": {
+    "t": "hook",
+    "title": "The [pipe]",
+    "prop": "chart-down",
+    "label": "WEB",
+    "value": "Down",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Google's AI answers mean fewer people click through to Reddit.",
+   "say": "When Google's A I answers a question right on the results page, fewer people click through to the Reddit thread behind it.",
+   "scene": {
+    "t": "split",
+    "title": "Search",
+    "left": {
+     "title": "Before",
+     "items": [
+      "Search",
+      "Click Reddit"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "With AI",
+     "items": [
+      "Search",
+      "AI answers"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Q3 2026: US daily users fell 2% year over year, to 50.7 million.",
+   "say": "In the third quarter of twenty twenty-six, US daily users fell about two percent from a year earlier, to roughly fifty-one million.",
+   "scene": {
+    "t": "stat",
+    "label": "US daily uniques",
+    "value": "50.7M",
+    "tone": "down",
+    "sub": "Q3 2026, -2% YoY",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "International users grew 24%; global daily users held at 130.3 million.",
+   "say": "International users grew twenty-four percent, so the global total still held at about a hundred thirty million a day.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "sad",
+      "says": "US users -2%"
+     }
+    ],
+    "caption": "Intl users +24%"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Reddit: search referrals fell by over 1 million a week in October 2026.",
+   "say": "Then Reddit gave a blunt warning: in October twenty twenty-six, search traffic dropped by more than a million referrals a week, on average.",
+   "scene": {
+    "t": "quote",
+    "text": "During October, we have seen that search traffic has dropped by more than 1 million referrals on average per week.",
+    "source": "Reddit shareholder letter, Oct 29, 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Reddit warned Q4 daily users could fall by a low-double-digit percentage; shares had their biggest one-day drop (Reuters).",
+   "say": "It said that if the trend held, daily users could fall by a low double-digit percentage in the fourth quarter. The shares had their biggest single-day drop, Reuters reported.",
+   "scene": {
+    "t": "news",
+    "headline": "Reddit traffic warning",
+    "source": "Reuters, Oct 30, 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Revenue still grew 53% to $895 million that quarter.",
+   "say": "The strange part? That same quarter, revenue still grew fifty-three percent, to about eight hundred ninety-five million dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "Revenue, Q3 2026",
+    "value": "$895M",
+    "tone": "up",
+    "sub": "+53% YoY"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Reddit: higher ad prices and more impressions drove growth.",
+   "say": "Reddit said higher ad prices and more ads shown drove that growth, even with fewer US visitors.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Fewer visitors,",
+     "more per visitor"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Reddit's plan: make Reddit a destination, not a search result.",
+   "say": "So Reddit's plan is to become a place people go to directly, not just a search result. It has three moves.",
+   "scene": {
+    "t": "list",
+    "title": "The plan",
+    "items": [
+     "Reddit Answers",
+     "Push the app",
+     "Logged-in only"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Reddit Answers: its own AI search. 80M+ people searched Reddit weekly in Q4 2025.",
+   "say": "First, Reddit Answers, its own A I search tool. Over eighty million people searched Reddit every week at the end of twenty twenty-five.",
+   "scene": {
+    "t": "list",
+    "title": "The plan",
+    "items": [
+     "Reddit Answers",
+     "Push the app",
+     "Logged-in only"
+    ],
+    "reveal": 1,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Second: turn mobile web visitors into app users.",
+   "say": "Second, push more mobile web visitors into the app, where people stick around longer.",
+   "scene": {
+    "t": "list",
+    "title": "The plan",
+    "items": [
+     "Reddit Answers",
+     "Push the app",
+     "Logged-in only"
+    ],
+    "reveal": 2,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Third: move toward a logged-in-only Reddit, testing outside the US first.",
+   "say": "And third, the big one: a shift toward a logged-in-only Reddit, starting with tests in some markets outside the US.",
+   "scene": {
+    "t": "list",
+    "title": "The plan",
+    "items": [
+     "Reddit Answers",
+     "Push the app",
+     "Logged-in only"
+    ],
+    "reveal": 3,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Its reasons: better ad signals, more engagement, and protecting its data.",
+   "say": "Its reasons tie everything together: better ad signals, more engagement, and protecting access to the data A I companies pay for.",
+   "scene": {
+    "t": "split",
+    "title": "Logins",
+    "left": {
+     "title": "Upside",
+     "items": [
+      "Better ad data",
+      "Protect the data"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Risk",
+     "items": [
+      "Casual readers",
+      "may leave"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 6: Risks, you, and the recap.",
+   "say": "Chapter six. The risks, what it means for you, and the recap.",
+   "scene": {
+    "t": "chapter",
+    "n": 6,
+    "title": "Risks, you, and the recap"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Risk 1: dependence on Google for traffic.",
+   "say": "So, the risks. First, traffic. A big chunk of visitors still arrive through a door that Google controls.",
+   "scene": {
+    "t": "list",
+    "title": "Risks",
+    "items": [
+     "Google traffic",
+     "Ad slowdowns",
+     "Volunteer mods",
+     "Data deal renewals"
+    ],
+    "reveal": 1,
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Risk 2: ad spending swings with the economy.",
+   "say": "Second, ads. Reddit's filing notes ad budgets swing with the economy, and the first quarter is usually weaker than the holiday quarter.",
+   "scene": {
+    "t": "list",
+    "title": "Risks",
+    "items": [
+     "Google traffic",
+     "Ad slowdowns",
+     "Volunteer mods",
+     "Data deal renewals"
+    ],
+    "reveal": 2,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Risk 3: it relies on unpaid moderators acting in good faith.",
+   "say": "Third, the volunteers. Reddit says its business relies on moderators acting in good faith, and the blackout showed they can push back.",
+   "scene": {
+    "t": "list",
+    "title": "Risks",
+    "items": [
+     "Google traffic",
+     "Ad slowdowns",
+     "Volunteer mods",
+     "Data deal renewals"
+    ],
+    "reveal": 3,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Risk 4: licensing deals are early and must be renewed.",
+   "say": "And fourth, the data deals. Reddit has said licensing is early and may not become a lasting business, and contracts come up for renewal.",
+   "scene": {
+    "t": "list",
+    "title": "Risks",
+    "items": [
+     "Google traffic",
+     "Ad slowdowns",
+     "Volunteer mods",
+     "Data deal renewals"
+    ],
+    "reveal": 4,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For you: Reddit is free because you're both the audience and the content.",
+   "say": "What does this mean for you? Reddit is free because you play two roles: you're the audience for the ads, and you're the content that gets licensed.",
+   "scene": {
+    "t": "split",
+    "title": "Your role",
+    "left": {
+     "title": "Audience",
+     "items": [
+      "See the ads",
+      "Click and buy"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Content",
+     "items": [
+      "Write posts",
+      "Train AI"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Your comment can feed an AI model; the license fee goes to Reddit.",
+   "say": "When your helpful comment feeds an A I model, the license fee goes to Reddit, not to you. That's the trade for a free site.",
+   "scene": {
+    "t": "hook",
+    "title": "Who gets [paid]",
+    "prop": "paper",
+    "label": "POST",
+    "value": "$0",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Logged-in-only Reddit would mean more account sign-ins and better ad data.",
+   "say": "And if Reddit goes logged-in-only, reading may require an account, which gives Reddit better data for its ads.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Free site,",
+     "you're the product"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Not about owning the stock: it's about knowing the trade you make when you scroll.",
+   "say": "None of this is about whether to own the stock. It's about knowing the trade you make every time you scroll.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Know the trade",
+     "when you scroll"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Reddit's recipe: ads, data licensing, free content, search traffic.",
+   "say": "So let's recap. Sell ads against free, user-written content, rent that content to A I companies, and get visitors from search.",
+   "scene": {
+    "t": "list",
+    "title": "The recipe",
+    "items": [
+     "Ads",
+     "Data licensing",
+     "Free content",
+     "Search traffic"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "2025: $2.2B revenue, about 94% ads, about 6% other (our math).",
+   "say": "In twenty twenty-five, that made about two point two billion dollars, roughly ninety-four percent from ads and six percent from everything else.",
+   "scene": {
+    "t": "compare",
+    "title": "2025 mix",
+    "left": {
+     "label": "Ads",
+     "value": "94%",
+     "tone": "up",
+     "sub": "$2.1B"
+    },
+    "right": {
+     "label": "Other",
+     "value": "6%",
+     "tone": "neutral",
+     "sub": "$140M, licensing"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And its first full-year profit: $529.7 million.",
+   "say": "It also earned its first full-year profit, about five hundred thirty million dollars, two decades after it started.",
+   "scene": {
+    "t": "stat",
+    "label": "Net income 2025",
+    "value": "$529.7M",
+    "tone": "up",
+    "sub": "10-K FY2025"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The AI headlines are real, but ads are still the engine.",
+   "say": "The A I headlines are real, but they're the side dish. Ads are the main course, and both need people showing up.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "AI is the side,",
+     "ads are the meal"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Each daily user: about 6.5 cents a day (our math, Q4 2025).",
+   "say": "And it all comes down to you, the daily visitor, worth about six and a half cents a day at the end of twenty twenty-five, by our math.",
+   "scene": {
+    "t": "hook",
+    "title": "6.5¢ a [Day]",
+    "prop": "coins",
+    "label": "YOU",
+    "value": "6.5¢",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "News and education, not financial advice.",
+   "say": "Now you know what your scrolling is worth. This is news and education, not financial advice.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "News + education,",
+     "not advice"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "How Reddit Makes Money: Ads, AI Data Deals and the 6.5 Cents a Day You're Worth",
+  "ig": "Reddit made about 6.5 cents a day from each daily user in late 2025 (our math). Here's how the business really works.",
+  "tiktok": "Everyone says Reddit sells your posts to AI. In 2025, that was about 6% of its revenue. Here's the rest.",
+  "yt_desc": "Reddit earned $2.2 billion of revenue in 2025 and its first full-year profit, $529.7 million, but most of that money still came from ads, not from selling data to AI. This video follows the money: the history from a 2005 link site to a 2024 IPO, the volunteer moderators who run its 100,000+ communities, how its ad machine works, what one user is worth (about $5.98 a quarter, or roughly 6.5 cents a day, in Q4 2025 by our math), the data-licensing deals with Google and OpenAI, and why Google's AI search answers became its biggest risk in 2026, with revenue and net income charted from its filings.\n\nCHAPTERS\n\nSources: Reddit Form 10-K for fiscal 2025 (Feb 6, 2026) and fiscal 2024 (Feb 13, 2025); Reddit Q4 2025 results (Feb 5, 2026); Reddit Q3 2024 results (Oct 29, 2024); Reddit Q3 2026 results and letter to shareholders (Oct 29, 2026); Reddit IPO prospectus and S-1 filings (2022-2024), SEC EDGAR; Reddit blog, Data Licensing Update (Dec 17, 2026); Reuters (Feb 2024) on the Google deal, reported at about $60 million a year; OpenAI (May 16, 2024); Reuters (Oct 30, 2026) on search traffic; CNBC (Mar 21, 2024) on the IPO; AP and The Verge (June 2023) on the subreddit blackout. Quarterly figures are the latest available when this video was made. Calculations labeled our math are ours.\n\nNews and education, not financial advice.\n\n#reddit #howtheymakemoney #business",
+  "tags": [
+   "reddit",
+   "how reddit makes money",
+   "reddit ai data",
+   "data licensing",
+   "reddit ads",
+   "business explained"
+  ]
+ }
+}
