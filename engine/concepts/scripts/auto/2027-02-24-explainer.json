@@ -1,0 +1,199 @@
+{
+ "id": "2027-02-24-explainer",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Lifestyle creep:\nwhy raises vanish",
+ "cover": {
+  "title": "Where Raises Go",
+  "prop": "bill",
+  "label": "$5K",
+  "value": "$293"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "A $5,000 raise can shrink to about $293 a month.",
+   "say": "A five-grand raise can shrink to about two hundred ninety-three a month.",
+   "scene": {
+    "t": "hook",
+    "title": "Raise [Shrinks]",
+    "prop": "bill",
+    "label": "$5K",
+    "value": "$293/mo",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Hypothetical math: in the 22% federal bracket for 2027, minus 7.65% payroll tax, that leaves $3,517.50 a year.",
+   "say": "Hypothetical math: in the twenty-two percent federal bracket for twenty twenty-seven, minus seven point six five percent payroll tax, that leaves about thirty-five hundred a year.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Raise",
+     "value": "$5,000"
+    },
+    "to": {
+     "label": "Take-home",
+     "value": "$3,517.50"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's about $293 a month. Say a car upgrade adds $300 a month.",
+   "say": "That's about two hundred ninety-three a month. Say a car upgrade adds three hundred a month.",
+   "scene": {
+    "t": "compare",
+    "title": "Per month",
+    "left": {
+     "label": "Raise",
+     "value": "+$293",
+     "tone": "up",
+     "sub": "take-home"
+    },
+    "right": {
+     "label": "Bigger car",
+     "value": "-$300",
+     "tone": "down",
+     "sub": "hypothetical"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The car wins. Raise gone, and then some.",
+   "say": "The car wins. Raise gone, and then some.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "right",
+    "title": "Per month",
+    "left": {
+     "label": "Raise",
+     "value": "+$293",
+     "tone": "up",
+     "sub": "take-home"
+    },
+    "right": {
+     "label": "Bigger car",
+     "value": "-$300",
+     "tone": "down",
+     "sub": "hypothetical"
+    },
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's lifestyle creep: pay goes up, and spending quietly follows.",
+   "say": "That's lifestyle creep: pay goes up, and spending quietly follows.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Lifestyle creep",
+     "spend follows"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Average household spending rose from $66,928 in 2021 to $81,905 in 2025, BLS says.",
+   "say": "Average household spending rose from about sixty-seven thousand in twenty twenty-one to about eighty-two thousand in twenty twenty-five, B L S says.",
+   "scene": {
+    "t": "chart",
+    "title": "Avg yearly spending",
+    "points": [
+     [
+      2021,
+      66928
+     ],
+     [
+      2022,
+      72973
+     ],
+     [
+      2023,
+      77158
+     ],
+     [
+      2024,
+      78527
+     ],
+     [
+      2025,
+      81905
+     ]
+    ],
+    "prefix": "$",
+    "end": "$81,905",
+    "color": "up",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Six figures isn't a cure: 41% earning $100,000 to $250,000 say they live paycheck to paycheck, a 2026 CNBC survey found.",
+   "say": "Six figures isn't a cure: forty-one percent earning one hundred to two hundred fifty thousand say they live paycheck to paycheck, a twenty twenty-six C N B C survey found.",
+   "scene": {
+    "t": "stat",
+    "label": "Earn $100K-$250K",
+    "value": "41%",
+    "tone": "down",
+    "sub": "CNBC survey, 2026",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "One common habit: auto-send part of each raise to savings.",
+   "say": "One common habit: auto-send part of each raise to savings.",
+   "scene": {
+    "t": "split",
+    "title": "A raise",
+    "left": {
+     "title": "Creep",
+     "items": [
+      "Spend it all",
+      "Bigger bills"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Plan",
+     "items": [
+      "Auto-save part",
+      "Spend the rest"
+     ],
+     "tone": "up"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Not financial advice."
+   }
+  }
+ ],
+ "post": {
+  "title": "Why a $5,000 raise can feel like $293 a month",
+  "ig": "A $5,000 raise can shrink to about $293 a month.\nOur hypothetical math: in the 22% federal bracket for 2027 (single, taxable income over $52,025), minus 7.65% payroll tax, a $5,000 raise leaves $3,517.50 a year, about $293 a month, before any state tax. A car payment that's $300 more a month eats all of it.\nAverage household spending rose from $66,928 in 2021 to $81,905 in 2025 (BLS Consumer Expenditure Surveys).\n41% of people earning $100,000 to $250,000 say they live paycheck to paycheck (CNBC/SurveyMonkey, 2026).\nOne common habit: automate part of each raise into savings before it hits checking.\nSources: IRS (2027 tax brackets), IRS Publication 15, BLS, CNBC/SurveyMonkey, PYMNTS.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#lifestylecreep #raise #budgeting #personalfinance #financeprostv",
+  "tiktok": "A $5,000 raise can shrink to about $293 a month. Not financial advice. #moneytok #personalfinance #lifestylecreep #financeprostv",
+  "yt_desc": "In our hypothetical math, a $5,000 raise taxed at the 22% federal bracket for 2027 (IRS) plus 7.65% payroll tax leaves $3,517.50 a year, about $293 a month, and a car payment $300 a month higher eats all of it. Average household spending rose from $66,928 in 2021 to $81,905 in 2025 (BLS Consumer Expenditure Surveys), and 41% of people earning $100,000 to $250,000 say they live paycheck to paycheck (CNBC/SurveyMonkey, 2026). One common habit is automating part of each raise into savings. News and education, not financial advice. #Shorts #lifestylecreep #personalfinance",
+  "tags": [
+   "lifestyle creep",
+   "lifestyle inflation explained",
+   "where does my raise go",
+   "take home pay raise",
+   "paycheck to paycheck"
+  ]
+ }
+}
