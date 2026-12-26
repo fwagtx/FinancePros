@@ -1,0 +1,218 @@
+{
+ "series": "ticker",
+ "header": "Gas Had Its 2nd\nPriciest Year",
+ "cover": {
+  "title": "2nd-Priciest Gas",
+  "prop": "car",
+  "label": "GAS",
+  "value": "No. 2"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Gas just had its second-priciest year on record.",
+   "say": "Gas just had its second-priciest year on record.",
+   "scene": {
+    "t": "hook",
+    "title": "Gas Year [No. 2]",
+    "prop": "car",
+    "label": "GAS",
+    "value": "No. 2",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "This Christmas Eve, AAA's national average was $3.35, 50 cents above last year's $2.85.",
+   "say": "This Christmas Eve, triple A's national average was three thirty-five, fifty cents above last year's two eighty-five.",
+   "scene": {
+    "t": "compare",
+    "title": "Xmas Eve",
+    "left": {
+     "label": "2025",
+     "value": "$2.85",
+     "tone": "neutral",
+     "sub": "Per gallon"
+    },
+    "right": {
+     "label": "2026",
+     "value": "$3.35",
+     "tone": "down",
+     "sub": "+50 cents"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "EIA data: about $3.95 in 2022, down to $3.10 last year, then $3.86 this year through November (our math).",
+   "say": "Federal data: about three ninety-five in twenty twenty-two, down to about three ten last year, then about three eighty-six this year, by our math.",
+   "scene": {
+    "t": "chart",
+    "title": "US gas, yearly avg",
+    "points": [
+     [
+      2022,
+      3.95
+     ],
+     [
+      2023,
+      3.52
+     ],
+     [
+      2024,
+      3.3
+     ],
+     [
+      2025,
+      3.1
+     ],
+     [
+      2026,
+      3.86
+     ]
+    ],
+    "prefix": "$",
+    "end": "$3.86",
+    "color": "up",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's second only to 2022 in EIA records back to 1992, before inflation.",
+   "say": "That's second only to twenty twenty-two in records back to nineteen ninety-two, before inflation.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "chart_note": {
+     "x": 2026,
+     "text": "No. 2"
+    },
+    "points": [
+     [
+      2022,
+      3.95
+     ],
+     [
+      2023,
+      3.52
+     ],
+     [
+      2024,
+      3.3
+     ],
+     [
+      2025,
+      3.1
+     ],
+     [
+      2026,
+      3.86
+     ]
+    ],
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Why? Reuters says a Middle East war has oil on track to gain at least 40% this year.",
+   "say": "Why? Reuters says a Middle East war has oil on track to gain at least forty percent this year.",
+   "scene": {
+    "t": "news",
+    "headline": "Oil set for 40% gain",
+    "source": "Reuters, Dec 24, 2026",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: a 12-gallon fill-up went from about $34 last Christmas to about $40 now.",
+   "say": "Our math: a twelve-gallon fill-up went from about thirty-four dollars last Christmas to about forty now.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Xmas 2025",
+     "value": "$34.20"
+    },
+    "to": {
+     "label": "Xmas 2026",
+     "value": "$40.20"
+    },
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Some relief: AAA says summer gas topped $4.",
+   "say": "Some relief: triple A says summer gas topped four dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "Summer gas, AAA",
+    "value": "$4+",
+    "tone": "down",
+    "sub": "Now: $3.35",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Takeaway: down from summer isn't the same as cheap, and your budget feels the gap.",
+   "say": "Takeaway: down from summer isn't the same as cheap, and your budget feels the gap.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Down from summer",
+     "Not cheap yet"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Markets reopen Monday; AAA reports again January 7.",
+   "say": "Markets reopen Monday; triple A reports again January seventh.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "Dec 24",
+      "what": "Gas: $3.35"
+     },
+     {
+      "when": "Dec 28",
+      "what": "Markets reopen"
+     },
+     {
+      "when": "Jan 7",
+      "what": "AAA report"
+     }
+    ],
+    "reveal": 3,
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "mood": "happy"
+   }
+  }
+ ],
+ "post": {
+  "title": "2026 was gas's second-priciest year on record",
+  "ig": "Gas just had its second-priciest year on record.\nAAA's national average this Christmas Eve was $3.35 a gallon, 50 cents more than last year's $2.85. Summer prices topped $4.\nEIA data: $3.95 in 2022, down to $3.10 in 2025, then about $3.86 in 2026 through November (our math). AAA puts 2026 at $3.84 so far, 12 cents from 2022's record.\nOil is on track for at least a 40% gain this year amid a Middle East war, per Reuters. Our math: a 12-gallon fill-up costs about $6 more than last Christmas.\nSources: AAA (Dec 24, 2026), EIA (Dec 22, 2026), Reuters (Dec 24, 2026).\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#gasprices #oilprices #budgeting #moneytips #financeprostv",
+  "tiktok": "Gas just had its 2nd-priciest year on record. News and education, not financial advice. #moneytok #personalfinance #gasprices #financeprostv",
+  "yt_desc": "AAA says the national average gas price this Christmas Eve was $3.35, 50 cents above last year, and 2026 is 12 cents from 2022's record year. EIA data shows gas fell from $3.95 in 2022 to $3.10 in 2025, then averaged about $3.86 in 2026 through November (our math), as oil headed for at least a 40% annual gain, per Reuters. Sources: AAA, EIA, Reuters. News and education, not financial advice. #Shorts #gasprices #personalfinance",
+  "tags": [
+   "gas prices",
+   "gas prices 2026",
+   "christmas gas prices",
+   "oil prices",
+   "cost of living"
+  ]
+ }
+}
