@@ -1,0 +1,1635 @@
+{
+ "id": "2027-02-24-lf-guide",
+ "format": "landscape",
+ "series": "ticker",
+ "header": "Buy T-bills and\nI bonds direct",
+ "cover": {
+  "title": "Broker Optional.",
+  "prop": "bill",
+  "label": "USA",
+  "value": "$100"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "You don't need a broker to buy Treasury bills.",
+   "say": "You don't need a broker to buy Treasury bills.",
+   "scene": {
+    "t": "hook",
+    "title": "No [broker]",
+    "prop": "bill",
+    "label": "USA",
+    "value": "$100",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The government sells them to you directly, starting at $100, and I bonds start at just $25.",
+   "say": "The government sells them to you directly, starting at one hundred dollars, and I bonds start at just twenty-five dollars.",
+   "scene": {
+    "t": "compare",
+    "title": "Buy direct",
+    "left": {
+     "label": "T-bills",
+     "value": "$100",
+     "tone": "neutral",
+     "sub": "Minimum"
+    },
+    "right": {
+     "label": "I bonds",
+     "value": "$25",
+     "tone": "neutral",
+     "sub": "Minimum"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And here's the surprise: I bonds issued from November 2026 through April 2027 lock in a 1.40% fixed rate.",
+   "say": "And here's the surprise: I bonds issued from November twenty twenty-six through April twenty twenty-seven lock in a one point four percent fixed rate.",
+   "scene": {
+    "t": "stat",
+    "label": "I bond fixed rate",
+    "value": "1.40%",
+    "tone": "up",
+    "sub": "Nov 2026-Apr 2027",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the highest fixed rate the Treasury has set since November 2006, when it was also 1.40%.",
+   "say": "That's the highest fixed rate the Treasury has set since November two thousand six, when it was also one point four percent.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Highest since",
+     "November 2006"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And that fixed part never changes for the life of the bond, which can be up to 30 years.",
+   "say": "And that fixed part never changes for the life of the bond, which can be up to thirty years.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Fixed for life,",
+     "up to 30 years"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So in this guide: opening a TreasuryDirect account, how T-bills work, and buying one, step by step.",
+   "say": "So in this guide: opening a TreasuryDirect account, how T-bills work, and buying one, step by step.",
+   "scene": {
+    "t": "list",
+    "title": "The guide",
+    "items": [
+     "Open an account",
+     "How T-bills work",
+     "Buy a bill"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then how I bonds work, their rules, the common mistakes, and a one-screen checklist.",
+   "say": "Then how I bonds work, their rules, the common mistakes, and a one-screen checklist.",
+   "scene": {
+    "t": "list",
+    "title": "Then",
+    "items": [
+     "How I bonds work",
+     "The I bond rules",
+     "Mistakes + checklist"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Quick note: this is news and education, not financial advice.",
+   "say": "Quick note: this is news and education, not financial advice.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "News + education",
+     "Not advice"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 1: Open the account",
+   "say": "Chapter one: open the account.",
+   "scene": {
+    "t": "chapter",
+    "n": 1,
+    "title": "Open the account"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Everything starts at TreasuryDirect, the Treasury's own website for buying bills, notes, bonds and savings bonds.",
+   "say": "Everything starts at TreasuryDirect, the Treasury's own website for buying bills, notes, bonds and savings bonds.",
+   "scene": {
+    "t": "building",
+    "kind": "fed",
+    "name": "US TREASURY",
+    "label": "Direct",
+    "caption": "TreasuryDirect.gov"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "To open an account, you need to be at least 18 years old, with a valid Social Security number.",
+   "say": "To open an account, you need to be at least eighteen years old, with a valid Social Security number.",
+   "scene": {
+    "t": "list",
+    "title": "You need",
+    "items": [
+     "Age 18+",
+     "Valid SSN",
+     "US address",
+     "US bank account"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "You also need a US address of record, plus a checking or savings account at a US bank.",
+   "say": "You also need a US address of record, plus a checking or savings account at a US bank.",
+   "scene": {
+    "t": "list",
+    "title": "You need",
+    "items": [
+     "Age 18+",
+     "Valid SSN",
+     "US address",
+     "US bank account"
+    ],
+    "reveal": 4,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Add an email address. That bank account is where purchases come from and where your money goes back.",
+   "say": "Add an email address. That bank account is where purchases come from and where your money goes back.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Bank account =",
+     "money in and out"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "One big change: since October 28, 2026, ID.me is the only way to log in to TreasuryDirect.",
+   "say": "One big change: since October twenty-eighth, twenty twenty-six, I D dot me is the only way to log in to TreasuryDirect.",
+   "scene": {
+    "t": "news",
+    "headline": "ID.me login required",
+    "source": "TreasuryDirect, Oct 2026",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "ID.me is an identity check. Kiplinger reports it needs your Social Security number, a photo ID, and maybe a selfie.",
+   "say": "I D dot me is an identity check. Kiplinger reports it needs your Social Security number, a photo I D, and maybe a selfie.",
+   "scene": {
+    "t": "list",
+    "title": "ID.me check",
+    "items": [
+     "Your SSN",
+     "A photo ID",
+     "Maybe a selfie"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Without it, your money stays safe, but you can't log in, make new purchases, or set up new reinvestments online.",
+   "say": "Without it, your money stays safe, but you can't log in, make new purchases, or set up new reinvestments online.",
+   "scene": {
+    "t": "split",
+    "title": "No ID.me?",
+    "left": {
+     "title": "Still OK",
+     "items": [
+      "Your money",
+      "Old reinvestments"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Blocked",
+     "items": [
+      "Logging in",
+      "New buys online"
+     ],
+     "tone": "down"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Your tax forms live online too. Without ID.me, you'd have to call and have them mailed.",
+   "say": "Your tax forms live online too. Without I D dot me, you'd have to call and have them mailed.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Tax forms are",
+     "online too"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Inside, two tabs do most of the work: Buy Direct to purchase, and Current Holdings to see what you own.",
+   "say": "Inside, two tabs do most of the work: Buy Direct to purchase, and Current Holdings to see what you own.",
+   "scene": {
+    "t": "compare",
+    "title": "Two tabs",
+    "left": {
+     "label": "Buy Direct",
+     "value": "Buy",
+     "tone": "neutral",
+     "sub": "Purchases"
+    },
+    "right": {
+     "label": "Holdings",
+     "value": "Track",
+     "tone": "neutral",
+     "sub": "What you own"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "With the account open, the next question is simple: what are you actually buying?",
+   "say": "With the account open, the next question is simple: what are you actually buying?",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Account open.",
+     "Now, the bill"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 2: How T-bills work",
+   "say": "Chapter two: how T-bills work.",
+   "scene": {
+    "t": "chapter",
+    "n": 2,
+    "title": "How T-bills work"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A Treasury bill is a short-term loan to the US government, repaid on a set date.",
+   "say": "A Treasury bill is a short-term loan to the US government, repaid on a set date.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "T-bill =",
+     "short loan to US"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "TreasuryDirect sells bills in seven terms: 4, 6, 8, 13, 17, 26 and 52 weeks.",
+   "say": "TreasuryDirect sells bills in seven terms: four, six, eight, thirteen, seventeen, twenty-six and fifty-two weeks.",
+   "scene": {
+    "t": "list",
+    "title": "Bill terms",
+    "items": [
+     "4, 6 or 8 weeks",
+     "13 or 17 weeks",
+     "26 weeks",
+     "52 weeks"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The 52-week bill is auctioned every four weeks. The other six terms are auctioned every week.",
+   "say": "The fifty-two-week bill is auctioned every four weeks. The other six terms are auctioned every week.",
+   "scene": {
+    "t": "compare",
+    "title": "Auctions",
+    "left": {
+     "label": "4-26 weeks",
+     "value": "Weekly",
+     "tone": "neutral",
+     "sub": "Six terms"
+    },
+    "right": {
+     "label": "52 weeks",
+     "value": "Every 4",
+     "tone": "neutral",
+     "sub": "Weeks"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The minimum is $100, and you buy in $100 steps, up to $10 million per auction.",
+   "say": "The minimum is one hundred dollars, and you buy in hundred-dollar steps, up to ten million dollars per auction.",
+   "scene": {
+    "t": "stat",
+    "label": "Minimum buy",
+    "value": "$100",
+    "tone": "neutral",
+    "sub": "In $100 steps"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's the twist: bills don't send you interest along the way. Instead, you buy them at a discount.",
+   "say": "Here's the twist: bills don't send you interest along the way. Instead, you buy them at a discount.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "No interest checks",
+     "Bought at discount"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For example, you might pay about $978 for a $1,000 bill, then get the full $1,000 at maturity. The gap is your interest.",
+   "say": "For example, you might pay about nine hundred seventy-eight dollars for a thousand-dollar bill, then get the full thousand at maturity. The gap is your interest.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Example: pay",
+     "value": "~$978"
+    },
+    "to": {
+     "label": "At maturity",
+     "value": "$1,000"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That price gets set at an auction, where big investors bid competitively, naming the rate they'll accept.",
+   "say": "That price gets set at an auction, where big investors bid competitively, naming the rate they'll accept.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Price is set",
+     "at auction"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In TreasuryDirect, you place a noncompetitive bid instead. You don't name a rate; you accept whatever the auction sets.",
+   "say": "In TreasuryDirect, you place a noncompetitive bid instead. You don't name a rate; you accept whatever the auction sets.",
+   "scene": {
+    "t": "split",
+    "title": "Two bids",
+    "left": {
+     "title": "Compete",
+     "items": [
+      "Name your rate",
+      "May get less"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Noncomp",
+     "items": [
+      "Take auction rate",
+      "Full amount"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The upside, in TreasuryDirect's words: you are guaranteed to get the security you want in the amount you want.",
+   "say": "The upside, in TreasuryDirect's words: you are guaranteed to get the security you want in the amount you want.",
+   "scene": {
+    "t": "quote",
+    "text": "You are guaranteed to get the security you want in the amount you want.",
+    "source": "TreasuryDirect.gov"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So what have auctions paid? Here's the 13-week bill's high rate at the first auction of each January.",
+   "say": "So what have auctions paid? Here's the thirteen-week bill's high rate at the first auction of each January.",
+   "scene": {
+    "t": "chart",
+    "title": "13-week bill rate",
+    "points": [
+     [
+      2021,
+      0.09
+     ],
+     [
+      2022,
+      0.09
+     ],
+     [
+      2023,
+      4.41
+     ],
+     [
+      2024,
+      5.245
+     ],
+     [
+      2025,
+      4.205
+     ],
+     [
+      2026,
+      3.54
+     ]
+    ],
+    "suffix": "%",
+    "end": "3.54%",
+    "color": "down"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In January 2021, it was just 0.09%. That's basically zero, and it stayed there into 2022.",
+   "say": "In January twenty twenty-one, it was just nine hundredths of a percent. That's basically zero, and it stayed there into twenty twenty-two.",
+   "scene": {
+    "t": "chart",
+    "title": "13-week bill rate",
+    "points": [
+     [
+      2021,
+      0.09
+     ],
+     [
+      2022,
+      0.09
+     ],
+     [
+      2023,
+      4.41
+     ],
+     [
+      2024,
+      5.245
+     ],
+     [
+      2025,
+      4.205
+     ],
+     [
+      2026,
+      3.54
+     ]
+    ],
+    "suffix": "%",
+    "end": "3.54%",
+    "color": "down",
+    "keep": true,
+    "note": {
+     "x": 2021,
+     "text": "0.09%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By January 2024, it hit 5.245%, before easing to 3.54% in January 2026.",
+   "say": "By January twenty twenty-four, it hit about five and a quarter percent, before easing to about three and a half percent in January twenty twenty-six.",
+   "scene": {
+    "t": "chart",
+    "title": "13-week bill rate",
+    "points": [
+     [
+      2021,
+      0.09
+     ],
+     [
+      2022,
+      0.09
+     ],
+     [
+      2023,
+      4.41
+     ],
+     [
+      2024,
+      5.245
+     ],
+     [
+      2025,
+      4.205
+     ],
+     [
+      2026,
+      3.54
+     ]
+    ],
+    "suffix": "%",
+    "end": "3.54%",
+    "color": "down",
+    "keep": true,
+    "mood": "shock",
+    "note": {
+     "x": 2024,
+     "text": "5.245%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Rates move with the market. On December 24, 2026, the 13-week bill closed at 4.34%, per the Treasury.",
+   "say": "Rates move with the market. On December twenty-fourth, twenty twenty-six, the thirteen-week bill closed at about four point three percent, per the Treasury.",
+   "scene": {
+    "t": "stat",
+    "label": "13-week bill",
+    "value": "4.34%",
+    "tone": "neutral",
+    "sub": "Treasury, 12/24/26"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's past data, not a forecast. Nobody knows where the next auction lands, and we're not guessing.",
+   "say": "That's past data, not a forecast. Nobody knows where the next auction lands, and we're not guessing.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Past data,",
+     "not a forecast"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 3: Buy a bill, step by step",
+   "say": "Chapter three: buy a bill, step by step.",
+   "scene": {
+    "t": "chapter",
+    "n": 3,
+    "title": "Buy a bill, step by step"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Step one: log in, open Buy Direct, choose Bills, then pick the term and the amount.",
+   "say": "Step one: log in, open Buy Direct, choose Bills, then pick the term and the amount.",
+   "scene": {
+    "t": "list",
+    "title": "Buying a bill",
+    "items": [
+     "Open Buy Direct",
+     "Pick term + amount",
+     "Pick auction date",
+     "Fund before issue"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Step two: pick the auction date. You won't know your rate yet, because the auction hasn't happened.",
+   "say": "Step two: pick the auction date. You won't know your rate yet, because the auction hasn't happened.",
+   "scene": {
+    "t": "list",
+    "title": "Buying a bill",
+    "items": [
+     "Open Buy Direct",
+     "Pick term + amount",
+     "Pick auction date",
+     "Fund before issue"
+    ],
+    "reveal": 3,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Step three: results post after 5 PM Eastern on auction day, so have the money in your bank before the issue date.",
+   "say": "Step three: results post after five p m Eastern on auction day, so have the money in your bank before the issue date.",
+   "scene": {
+    "t": "list",
+    "title": "Buying a bill",
+    "items": [
+     "Open Buy Direct",
+     "Pick term + amount",
+     "Pick auction date",
+     "Fund before issue"
+    ],
+    "reveal": 4,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now a worked example. The purchase is hypothetical, but the rate is real: the 26-week auction on October 13, 2026.",
+   "say": "Now a worked example. The purchase is hypothetical, but the rate is real: the twenty-six-week auction on October thirteenth, twenty twenty-six.",
+   "scene": {
+    "t": "stat",
+    "label": "26-week auction",
+    "value": "4.200%",
+    "tone": "neutral",
+    "sub": "Oct 13, 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That auction's high discount rate was 4.2%. Say you bought a $1,000 bill there. It runs 182 days.",
+   "say": "That auction's high discount rate was four point two percent. Say you bought a thousand-dollar bill there. It runs one hundred eighty-two days.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "$1,000 bill",
+     "182 days at 4.2%"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Bills use a 360-day year, so the discount is 4.2% times 182 over 360, or about 2.123%.",
+   "say": "Bills use a three-hundred-sixty-day year, so the discount is four point two percent, times one eighty-two over three sixty, or about two point one two percent.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "4.2% x 182/360",
+     "= 2.123%"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In our math, you'd pay $978.77, and get $1,000 back on April 15, 2027.",
+   "say": "In our math, you'd pay nine hundred seventy-eight dollars and seventy-seven cents, and get one thousand dollars back on April fifteenth, twenty twenty-seven.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Pay Oct 15",
+     "value": "$978.77"
+    },
+    "to": {
+     "label": "Get Apr 15",
+     "value": "$1,000"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Your interest: $21.23, in our math, paid all at once when the bill matures.",
+   "say": "Your interest: twenty-one dollars and twenty-three cents, in our math, paid all at once when the bill matures.",
+   "scene": {
+    "t": "stat",
+    "label": "Interest earned",
+    "value": "$21.23",
+    "tone": "up",
+    "sub": "Our math",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now notice: that auction lists a 4.2% discount rate, but also a 4.351% investment rate.",
+   "say": "Now notice: that auction lists a four point two percent discount rate, but also a four point three five one percent investment rate.",
+   "scene": {
+    "t": "compare",
+    "title": "Two rates",
+    "left": {
+     "label": "Discount",
+     "value": "4.200%",
+     "tone": "neutral",
+     "sub": "Price math"
+    },
+    "right": {
+     "label": "Investment",
+     "value": "4.351%",
+     "tone": "up",
+     "sub": "On what you paid"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The investment rate is higher because it's based on what you actually paid, so it's closer to how savings yields are quoted.",
+   "say": "The investment rate is higher because it's based on what you actually paid, so it's closer to how savings yields are quoted.",
+   "scene": {
+    "t": "compare",
+    "title": "Two rates",
+    "left": {
+     "label": "Discount",
+     "value": "4.200%",
+     "tone": "neutral",
+     "sub": "Price math"
+    },
+    "right": {
+     "label": "Investment",
+     "value": "4.351%",
+     "tone": "up",
+     "sub": "On what you paid"
+    },
+    "keep": true,
+    "winner": "right"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Want to keep rolling? You can schedule reinvestments into the same term, using the maturing bill's money.",
+   "say": "Want to keep rolling? You can schedule reinvestments into the same term, using the maturing bill's money.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Reinvest =",
+     "same term again"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Bills can be set to reinvest for up to two years. For a 13-week bill, that's up to 7 reinvestments.",
+   "say": "Bills can be set to reinvest for up to two years. For a thirteen-week bill, that's up to seven reinvestments.",
+   "scene": {
+    "t": "stat",
+    "label": "13-week reinvests",
+    "value": "Up to 7",
+    "tone": "neutral",
+    "sub": "Two-year max"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "You can change or cancel one as long as it's more than four business days before the next auction.",
+   "say": "You can change or cancel one as long as it's more than four business days before the next auction.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Window closes 4",
+     "business days out"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Next, taxes. Bill interest is subject to federal income tax, but it's exempt from state and local income tax.",
+   "say": "Next, taxes. Bill interest is subject to federal income tax, but it's exempt from state and local income tax.",
+   "scene": {
+    "t": "compare",
+    "title": "Bill tax",
+    "left": {
+     "label": "Federal",
+     "value": "Taxed",
+     "tone": "down",
+     "sub": "Income tax"
+    },
+    "right": {
+     "label": "State, local",
+     "value": "Exempt",
+     "tone": "up",
+     "sub": "Income tax"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "One more rule: a new bill you buy in TreasuryDirect must be held at least 45 calendar days before you can sell or transfer it.",
+   "say": "One more rule: a new bill you buy in TreasuryDirect must be held at least forty-five calendar days before you can sell or transfer it.",
+   "scene": {
+    "t": "stat",
+    "label": "Minimum hold",
+    "value": "45 days",
+    "tone": "down",
+    "sub": "Before transfer"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So a 4- or 6-week bill bought there can't be sold early at all. Each one matures before the 45 days are up.",
+   "say": "So a four- or six-week bill bought there can't be sold early at all. Each one matures before the forty-five days are up.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "4- or 6-week bill:",
+     "hold to maturity"
+    ],
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "To sell any bill early, you first transfer it to a bank, broker or dealer.",
+   "say": "To sell any bill early, you first transfer it to a bank, broker or dealer.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Sell early?",
+     "Transfer it out"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the main difference at a brokerage, which can place either kind of bid and sell before maturity without a transfer.",
+   "say": "That's the main difference at a brokerage, which can place either kind of bid and sell before maturity without a transfer.",
+   "scene": {
+    "t": "split",
+    "title": "Where?",
+    "left": {
+     "title": "Direct",
+     "items": [
+      "Government site",
+      "Non-comp bids only",
+      "45-day hold"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Broker",
+     "items": [
+      "Both bid types",
+      "Sell before maturity",
+      "Fees vary by firm"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Broker rules and fees vary by firm. Either way, it's the same Treasury bill. I bonds work differently.",
+   "say": "Broker rules and fees vary by firm. Either way, it's the same Treasury bill. I bonds work differently.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Same bill,",
+     "different door"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 4: How I bonds work",
+   "say": "Chapter four: how I bonds work.",
+   "scene": {
+    "t": "chapter",
+    "n": 4,
+    "title": "How I bonds work"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "I bonds are savings bonds, not bills, and brokers don't sell them. Electronic I bonds come only from TreasuryDirect.",
+   "say": "I bonds are savings bonds, not bills, and brokers don't sell them. Electronic I bonds come only from TreasuryDirect.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "I bonds only at",
+     "TreasuryDirect"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Their rate has two parts: a fixed rate that never changes, and an inflation rate that resets every 6 months.",
+   "say": "Their rate has two parts: a fixed rate that never changes, and an inflation rate that resets every six months.",
+   "scene": {
+    "t": "split",
+    "title": "Two parts",
+    "left": {
+     "title": "Fixed",
+     "items": [
+      "Never changes",
+      "Set when issued"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Inflation",
+     "items": [
+      "Resets every 6 months",
+      "Tracks CPI-U"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The Treasury sets both twice a year, every May 1 and November 1.",
+   "say": "The Treasury sets both twice a year, every May first and November first.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Set May 1",
+     "and November 1"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The inflation part is 2.04% for six months, based on how much the CPI-U rose from March to September 2026.",
+   "say": "The inflation part is two point zero four percent for six months, based on how much the C P I U rose from March to September twenty twenty-six.",
+   "scene": {
+    "t": "stat",
+    "label": "6-month inflation",
+    "value": "2.04%",
+    "tone": "neutral",
+    "sub": "CPI-U, Mar-Sep '26"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then the Treasury combines them with a formula: the fixed rate, plus twice the inflation rate, plus a tiny cross term.",
+   "say": "Then the Treasury combines them with a formula: the fixed rate, plus twice the inflation rate, plus a tiny cross term.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "1.40% + 2 x 2.04%",
+     "+ 1.40% x 2.04%"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For bonds bought through April 2027, that works out to a composite rate of 5.51% a year, for the first six months.",
+   "say": "For bonds bought through April twenty twenty-seven, that works out to a composite rate of five point five one percent a year, for the first six months.",
+   "scene": {
+    "t": "stat",
+    "label": "Composite rate",
+    "value": "5.51%",
+    "tone": "up",
+    "sub": "Nov 2026-Apr 2027",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's the fixed rate the Treasury set each November since 2020. It sat at zero in both 2020 and 2021.",
+   "say": "Here's the fixed rate the Treasury set each November since twenty twenty. It sat at zero in both twenty twenty and twenty twenty-one.",
+   "scene": {
+    "t": "chart",
+    "title": "I bond fixed rate",
+    "points": [
+     [
+      2020,
+      0
+     ],
+     [
+      2021,
+      0
+     ],
+     [
+      2022,
+      0.4
+     ],
+     [
+      2023,
+      1.3
+     ],
+     [
+      2024,
+      1.2
+     ],
+     [
+      2025,
+      0.9
+     ],
+     [
+      2026,
+      1.4
+     ]
+    ],
+    "suffix": "%",
+    "end": "1.40%",
+    "color": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then it climbed to 1.30% in 2023, dipped, and reached 1.40% in November 2026.",
+   "say": "Then it climbed to one point three percent in twenty twenty-three, dipped, and reached one point four percent in November twenty twenty-six.",
+   "scene": {
+    "t": "chart",
+    "title": "I bond fixed rate",
+    "points": [
+     [
+      2020,
+      0
+     ],
+     [
+      2021,
+      0
+     ],
+     [
+      2022,
+      0.4
+     ],
+     [
+      2023,
+      1.3
+     ],
+     [
+      2024,
+      1.2
+     ],
+     [
+      2025,
+      0.9
+     ],
+     [
+      2026,
+      1.4
+     ]
+    ],
+    "suffix": "%",
+    "end": "1.40%",
+    "color": "up",
+    "keep": true,
+    "note": {
+     "x": 2026,
+     "text": "1.40%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Why it matters: the fixed rate is roughly what the bond earns above inflation, for as long as you hold it.",
+   "say": "Why it matters: the fixed rate is roughly what the bond earns above inflation, for as long as you hold it.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Fixed rate =",
+     "above inflation"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "One perk: I bonds earn interest from the first day of the month you buy them, even late in the month.",
+   "say": "One perk: I bonds earn interest from the first day of the month you buy them, even late in the month.",
+   "scene": {
+    "t": "stat",
+    "label": "Interest starts",
+    "value": "Day 1",
+    "tone": "up",
+    "sub": "Of purchase month",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 5: The I bond rules",
+   "say": "Chapter five: the I bond rules.",
+   "scene": {
+    "t": "chapter",
+    "n": 5,
+    "title": "The I bond rules"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Rule one is the limit. Each Social Security number can buy up to $10,000 in electronic I bonds per calendar year.",
+   "say": "Rule one is the limit. Each Social Security number can buy up to ten thousand dollars in electronic I bonds per calendar year.",
+   "scene": {
+    "t": "stat",
+    "label": "Yearly I bond max",
+    "value": "$10,000",
+    "tone": "neutral",
+    "sub": "Per SSN, per year"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "There used to be a way to buy extra paper I bonds with your tax refund.",
+   "say": "There used to be a way to buy extra paper I bonds with your tax refund.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Paper via refund?",
+     "Not anymore"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That ended January 1, 2025. The IRS form for it, Form 8888, now only splits a refund between accounts.",
+   "say": "That ended January first, twenty twenty-five. The I R S form for it, Form eighty-eight eighty-eight, now only splits a refund between accounts.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "2010",
+      "Refund option"
+     ],
+     [
+      "1/1/25",
+      "Option ends"
+     ],
+     [
+      "2027",
+      "$10K, online"
+     ]
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Rule two: you can't cash an I bond at all for the first 12 months.",
+   "say": "Rule two: you can't cash an I bond at all for the first twelve months.",
+   "scene": {
+    "t": "stat",
+    "label": "Locked for",
+    "value": "12 months",
+    "tone": "down",
+    "sub": "No cashing out"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Rule three: cash it in before five years, and you give up the last three months of interest.",
+   "say": "Rule three: cash it in before five years, and you give up the last three months of interest.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Before 5 years:",
+     "lose 3 months"
+    ],
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "TreasuryDirect's own example: cash in after 18 months, and you get the first 15 months of interest.",
+   "say": "TreasuryDirect's own example: cash in after eighteen months, and you get the first fifteen months of interest.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Held",
+     "value": "18 mo"
+    },
+    "to": {
+     "label": "Interest paid",
+     "value": "15 mo"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So: locked for a year, a 3-month penalty until year five, then no penalty, and interest stops at 30 years.",
+   "say": "So: locked for a year, a three-month penalty until year five, then no penalty, and interest stops at thirty years.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "0-1 yr",
+      "Locked"
+     ],
+     [
+      "1-5 yr",
+      "3-month penalty"
+     ],
+     [
+      "5+ yr",
+      "No penalty"
+     ],
+     [
+      "30 yr",
+      "Stops earning"
+     ]
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Rule four is taxes. Like bills, I bond interest is taxed federally but free of state and local income tax.",
+   "say": "Rule four is taxes. Like bills, I bond interest is taxed federally but free of state and local income tax.",
+   "scene": {
+    "t": "compare",
+    "title": "I bond tax",
+    "left": {
+     "label": "Federal",
+     "value": "Taxed",
+     "tone": "down",
+     "sub": "Income tax"
+    },
+    "right": {
+     "label": "State, local",
+     "value": "Exempt",
+     "tone": "up",
+     "sub": "Income tax"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The difference: you can report the interest every year, or wait and report it all when you cash the bond.",
+   "say": "The difference: you can report the interest every year, or wait and report it all when you cash the bond.",
+   "scene": {
+    "t": "split",
+    "title": "Report it",
+    "left": {
+     "title": "Yearly",
+     "items": [
+      "Tax as it grows"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Cash-in",
+     "items": [
+      "Defer until then"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "There's also an education tax break, with strict rules: the owner must be 24 or older at issue, and income limits apply.",
+   "say": "There's also an education tax break, with strict rules: the owner must be twenty-four or older at issue, and income limits apply.",
+   "scene": {
+    "t": "list",
+    "title": "Education",
+    "items": [
+     "Owner 24+ at issue",
+     "Income under IRS cap",
+     "Same-year expenses",
+     "IRS Form 8815"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "You also have to cash the bonds and pay the costs in the same tax year, using IRS Form 8815.",
+   "say": "You also have to cash the bonds and pay the costs in the same tax year, using I R S Form eighty-eight fifteen.",
+   "scene": {
+    "t": "list",
+    "title": "Education",
+    "items": [
+     "Owner 24+ at issue",
+     "Income under IRS cap",
+     "Same-year expenses",
+     "IRS Form 8815"
+    ],
+    "reveal": 4,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That age rule surprises parents: a bond registered in a child's name won't qualify, even years later.",
+   "say": "That age rule surprises parents: a bond registered in a child's name won't qualify, even years later.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Child as owner?",
+     "No tax break"
+    ],
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Rule five is gifts. You can buy an I bond as a gift, but you and the recipient both need TreasuryDirect accounts.",
+   "say": "Rule five is gifts. You can buy an I bond as a gift, but you and the recipient both need TreasuryDirect accounts.",
+   "scene": {
+    "t": "list",
+    "title": "Gift bonds",
+    "items": [
+     "Both need accounts",
+     "Hold 5 business days",
+     "Counts for recipient"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "You'll need their name, Social Security number and account number, and you hold the gift at least five business days.",
+   "say": "You'll need their name, Social Security number and account number, and you hold the gift at least five business days.",
+   "scene": {
+    "t": "list",
+    "title": "Gift bonds",
+    "items": [
+     "Both need accounts",
+     "Hold 5 business days",
+     "Counts for recipient"
+    ],
+    "reveal": 2,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And the catch: a gift doesn't use your $10,000 limit. It counts toward the recipient's limit when it's delivered.",
+   "say": "And the catch: a gift doesn't use your ten thousand dollar limit. It counts toward the recipient's limit when it's delivered.",
+   "scene": {
+    "t": "list",
+    "title": "Gift bonds",
+    "items": [
+     "Both need accounts",
+     "Hold 5 business days",
+     "Counts for recipient"
+    ],
+    "reveal": 3,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 6: Mistakes and the checklist",
+   "say": "Chapter six: mistakes and the checklist.",
+   "scene": {
+    "t": "chapter",
+    "n": 6,
+    "title": "Mistakes and the checklist"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Mistake one: putting off ID.me. Without it, you can't log in or buy anything online.",
+   "say": "Mistake one: putting off I D dot me. Without it, you can't log in or buy anything online.",
+   "scene": {
+    "t": "list",
+    "title": "Mistakes",
+    "items": [
+     "Putting off ID.me",
+     "Closing linked bank",
+     "Missing reinvest window",
+     "Gift limit surprise"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Mistake two: closing your linked bank account before updating TreasuryDirect. Maturing bills pay into it.",
+   "say": "Mistake two: closing your linked bank account before updating TreasuryDirect. Maturing bills pay into it.",
+   "scene": {
+    "t": "list",
+    "title": "Mistakes",
+    "items": [
+     "Putting off ID.me",
+     "Closing linked bank",
+     "Missing reinvest window",
+     "Gift limit surprise"
+    ],
+    "reveal": 2,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And fixes by mail can be slow. In October 2026, Kiplinger reported some paper requests taking months to process.",
+   "say": "And fixes by mail can be slow. In October twenty twenty-six, Kiplinger reported some paper requests taking months to process.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Update bank first,",
+     "then close old"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Mistake three: missing the reinvestment window, which closes four business days before the auction.",
+   "say": "Mistake three: missing the reinvestment window, which closes four business days before the auction.",
+   "scene": {
+    "t": "list",
+    "title": "Mistakes",
+    "items": [
+     "Putting off ID.me",
+     "Closing linked bank",
+     "Missing reinvest window",
+     "Gift limit surprise"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Mistake four: forgetting that a gift counts toward the recipient's $10,000 yearly limit, not yours.",
+   "say": "Mistake four: forgetting that a gift counts toward the recipient's ten thousand dollar yearly limit, not yours.",
+   "scene": {
+    "t": "list",
+    "title": "Mistakes",
+    "items": [
+     "Putting off ID.me",
+     "Closing linked bank",
+     "Missing reinvest window",
+     "Gift limit surprise"
+    ],
+    "reveal": 4,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A few more: expecting to know your bill's rate when you order it. It's only set at the auction.",
+   "say": "A few more: expecting to know your bill's rate when you order it. It's only set at the auction.",
+   "scene": {
+    "t": "list",
+    "title": "More mistakes",
+    "items": [
+     "Expecting a set rate",
+     "Cashing in too soon",
+     "Mixing up rates"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Counting on I bond money in the first year. You can't cash it for the first twelve months.",
+   "say": "Counting on I bond money in the first year. You can't cash it for the first twelve months.",
+   "scene": {
+    "t": "list",
+    "title": "More mistakes",
+    "items": [
+     "Expecting a set rate",
+     "Cashing in too soon",
+     "Mixing up rates"
+    ],
+    "reveal": 2,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And comparing a bill's discount rate with a bank's yield. The investment rate is the closer match.",
+   "say": "And comparing a bill's discount rate with a bank's yield. The investment rate is the closer match.",
+   "scene": {
+    "t": "list",
+    "title": "More mistakes",
+    "items": [
+     "Expecting a set rate",
+     "Cashing in too soon",
+     "Mixing up rates"
+    ],
+    "reveal": 3,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here are the trade-offs. Bills run weeks to a year, and the rate is locked at the auction.",
+   "say": "Here are the trade-offs. Bills run weeks to a year, and the rate is locked at the auction.",
+   "scene": {
+    "t": "split",
+    "title": "Trade-offs",
+    "left": {
+     "title": "T-bills",
+     "items": [
+      "4 to 52 weeks",
+      "Rate set at auction",
+      "From $100"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "I bonds",
+     "items": [
+      "Tracks inflation",
+      "1-year lock",
+      "$10K a year"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "I bonds follow inflation and can earn for decades, but lock up for a year and cap at $10,000 a year.",
+   "say": "I bonds follow inflation and can earn for decades, but lock up for a year and cap at ten thousand dollars a year.",
+   "scene": {
+    "t": "split",
+    "title": "Trade-offs",
+    "left": {
+     "title": "T-bills",
+     "items": [
+      "4 to 52 weeks",
+      "Rate set at auction",
+      "From $100"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "I bonds",
+     "items": [
+      "Tracks inflation",
+      "1-year lock",
+      "$10K a year"
+     ],
+     "tone": "neutral"
+    },
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The checklist, part one: your SSN, US address and bank account, ID.me set up, a bill term, and a reinvestment choice.",
+   "say": "The checklist, part one: your Social Security number, US address and bank account, I D dot me set up, a bill term, and a reinvestment choice.",
+   "scene": {
+    "t": "list",
+    "title": "Checklist 1",
+    "items": [
+     "SSN, address, bank",
+     "ID.me set up",
+     "Pick a bill term",
+     "Reinvest or not"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Part two, for I bonds: the $10,000 yearly limit, the 12-month lock, the 3-month penalty before year five, and the gift rules.",
+   "say": "Part two, for I bonds: the ten thousand dollar yearly limit, the twelve-month lock, the three-month penalty before year five, and the gift rules.",
+   "scene": {
+    "t": "list",
+    "title": "Checklist 2",
+    "items": [
+     "$10K yearly limit",
+     "12-month lock",
+     "3-month penalty",
+     "Gift box rules"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "One date to know: the next new I bond rates take effect May 1, 2027.",
+   "say": "One date to know: the next new I bond rates take effect May first, twenty twenty-seven.",
+   "scene": {
+    "t": "stat",
+    "label": "Next I bond rates",
+    "value": "May 1",
+    "tone": "neutral",
+    "sub": "2027, per Treasury"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Remember, this is news and education, not financial advice. TreasuryDirect.gov has the official rules.",
+   "say": "Remember, this is news and education, not financial advice. TreasuryDirect dot gov has the official rules.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "News + education,",
+     "not advice"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "How to buy Treasury bills and I bonds directly from the government (no broker needed)",
+  "ig": "You don't need a broker to buy Treasury bills. The step-by-step guide to TreasuryDirect, T-bills and I bonds.",
+  "tiktok": "You don't need a broker to buy Treasury bills. Here's how TreasuryDirect works, with real auction math.",
+  "yt_desc": "You don't need a broker to buy Treasury bills: the government sells them directly on TreasuryDirect from $100, and I bonds from $25. This step-by-step guide covers opening an account (including the ID.me login required since October 28, 2026), the seven bill terms, how noncompetitive bids and discount pricing work, and a worked example using the real October 13, 2026 26-week auction rate: a hypothetical $1,000 bill bought for $978.77, earning $21.23 in our math. It also explains the I bond rate for bonds issued November 2026 through April 2027 (5.51% composite, 1.40% fixed, the highest fixed rate since November 2006), the $10,000 yearly limit, the 12-month lock, the 3-month penalty, taxes, the education exclusion, gift rules, the brokerage alternative, common mistakes and a one-screen checklist. Past rates are not a forecast.\n\nCHAPTERS\n\nSources: TreasuryDirect (Treasury Bills, Buying, Reinvesting, Selling, I bonds, I bond rates, gifts, higher education, ID.me FAQ, tax-refund bond FAQ; accessed Dec 2026); Bureau of the Fiscal Service rate release (Nov 2, 2026); Treasury Fiscal Data auction results (2021-Oct 2026) and I bond rates dataset; U.S. Treasury Daily Bill Rates (Dec 24, 2026); IRS Form 8888 instructions (Nov 2026) and Form 8815; 31 CFR 363.11; Kiplinger (Oct 22, 2026); Tipswatch (Sept-Oct 2026).\n\nNews and education, not financial advice.\n\n#treasurybills #ibonds #personalfinance",
+  "tags": [
+   "how to buy treasury bills",
+   "TreasuryDirect",
+   "I bonds",
+   "I bond rate 2027",
+   "T-bills explained",
+   "TreasuryDirect ID.me",
+   "treasury auction",
+   "savings bonds",
+   "how to buy I bonds"
+  ]
+ }
+}
