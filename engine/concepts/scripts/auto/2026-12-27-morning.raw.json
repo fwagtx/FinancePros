@@ -2,7 +2,7 @@
  "series": "ticker",
  "header": "Lab Diamonds Now\nUp to 95% Cheaper",
  "cover": {
-  "title": "95% Cheaper Gems",
+  "title": "Up To 95% Less",
   "prop": "tag",
   "label": "LAB",
   "value": "-95%"
@@ -10,8 +10,8 @@
  "lines": [
   {
    "who": "ticker",
-   "text": "Lab-grown diamonds now cost up to 95% less than mined ones.",
-   "say": "Lab-grown diamonds now cost up to ninety-five percent less than mined ones.",
+   "text": "Lab-grown diamonds can cost up to 95% less than mined ones.",
+   "say": "Lab-grown diamonds can cost up to ninety-five percent less than mined ones.",
    "scene": {
     "t": "hook",
     "title": "Lab [Diamonds]",
@@ -23,8 +23,8 @@
   },
   {
    "who": "ticker",
-   "text": "A decade ago, they were only about 10% cheaper. So what changed?",
-   "say": "A decade ago, they were only about ten percent cheaper. So what changed?",
+   "text": "That's one analyst's estimate. A decade ago, the gap was only about 10%. So what changed?",
+   "say": "That's one analyst's estimate. A decade ago, the gap was only about ten percent. So what changed?",
    "scene": {
     "t": "compare",
     "title": "Lab gap",
@@ -45,8 +45,8 @@
   },
   {
    "who": "ticker",
-   "text": "China. Reuters says it now holds about 63% of the world's capacity to grow them.",
-   "say": "China. Reuters says it now holds about sixty-three percent of the world's capacity to grow them.",
+   "text": "China. Reuters reports it now holds about 63% of the world's capacity to grow them.",
+   "say": "China. Reuters reports it now holds about sixty-three percent of the world's capacity to grow them.",
    "scene": {
     "t": "news",
     "headline": "China holds 63% of lab-diamond capacity",
@@ -56,79 +56,43 @@
   },
   {
    "who": "ticker",
-   "text": "Mined diamonds fell too. De Beers' average rough price went from $154 a carat to just $84.",
-   "say": "Mined diamonds fell too. De Beers' average rough price went from a hundred fifty-four dollars a carat to just eighty-four.",
+   "text": "Mined diamonds fell too. De Beers' average selling price dropped from $154 a carat to $84.",
+   "say": "Mined diamonds fell too. De Beers' average selling price dropped from a hundred fifty-four dollars a carat to eighty-four.",
    "scene": {
-    "t": "chart",
-    "title": "De Beers $ per carat",
-    "points": [
-     [
-      1,
-      154
-     ],
-     [
-      2,
-      106
-     ],
-     [
-      3,
-      101
-     ],
-     [
-      4,
-      110
-     ],
-     [
-      5,
-      84
-     ]
-    ],
-    "prefix": "$",
-    "end": "$84",
-    "color": "down",
+    "t": "compare",
+    "title": "De Beers",
+    "left": {
+     "label": "Q3 2025",
+     "value": "$154",
+     "tone": "neutral",
+     "sub": "per carat"
+    },
+    "right": {
+     "label": "Q3 2026",
+     "value": "$84",
+     "tone": "down",
+     "sub": "per carat"
+    },
     "mood": "worried"
    }
   },
   {
    "who": "ticker",
-   "text": "That's a 45% drop in one year, according to the company's own October report.",
-   "say": "That's a forty-five percent drop in one year, according to the company's own October report.",
+   "text": "That's a 45% drop from a year earlier, per De Beers' October report.",
+   "say": "That's a forty-five percent drop from a year earlier, per De Beers' October report.",
    "scene": {
-    "t": "chart",
-    "keep": true,
-    "chart_note": {
-     "x": 5,
-     "text": "-45% in a year"
-    },
-    "points": [
-     [
-      1,
-      154
-     ],
-     [
-      2,
-      106
-     ],
-     [
-      3,
-      101
-     ],
-     [
-      4,
-      110
-     ],
-     [
-      5,
-      84
-     ]
-    ],
+    "t": "stat",
+    "label": "De Beers avg price",
+    "value": "-45%",
+    "tone": "down",
+    "sub": "Q3 2026 vs Q3 2025",
     "mood": "shock"
    }
   },
   {
    "who": "ticker",
-   "text": "Shoppers noticed: 61% of 2025 engagement rings had a lab-grown center stone, per The Knot.",
-   "say": "Shoppers noticed. Sixty-one percent of engagement rings sold in twenty twenty-five had a lab-grown center stone, per The Knot.",
+   "text": "Shoppers noticed: 61% of couples The Knot surveyed chose a lab-grown center stone in 2025.",
+   "say": "Shoppers noticed. Sixty-one percent of couples The Knot surveyed chose a lab-grown center stone in twenty twenty-five.",
    "scene": {
     "t": "stat",
     "label": "Lab-grown rings",
@@ -145,20 +109,20 @@
    "scene": {
     "t": "money",
     "from": {
-     "label": "You paid",
+     "label": "Example: paid",
      "value": "$1"
     },
     "to": {
      "label": "Resale",
-     "value": "about 50¢"
+     "value": "~50¢"
     },
     "mood": "sad"
    }
   },
   {
    "who": "ticker",
-   "text": "Takeaway: a diamond's price tag is not its resale value, so think gift, not savings account.",
-   "say": "Takeaway: a diamond's price tag is not its resale value, so think gift, not savings account.",
+   "text": "Takeaway: a diamond's price tag is not its resale value, so it's more of a gift than an investment.",
+   "say": "Takeaway: a diamond's price tag is not its resale value, so it's more of a gift than an investment.",
    "scene": {
     "t": "board",
     "lines": [
@@ -180,9 +144,9 @@
  ],
  "post": {
   "title": "Lab-grown diamonds now cost up to 95% less than mined ones",
-  "ig": "Lab-grown diamonds now cost up to 95% less than mined ones.\nA decade ago the gap was about 10%. China now holds about 63% of global lab-grown production capacity, per Reuters.\nMined prices fell too: De Beers' average rough price dropped from $154 a carat in Q3 2025 to $84 in Q3 2026, down 45%.\n61% of 2025 engagement rings had a lab-grown center stone (The Knot). An industry analyst told Marketplace a natural diamond may resell for about half what you paid.\nSources: Reuters (Dec 26, 2026), De Beers Q3 2026 report (Oct 20, 2026), CNBC (Sep 26, 2026), Marketplace (Jul 30, 2026).\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#diamonds #labgrowndiamonds #engagementring #moneytips #financeprostv",
-  "tiktok": "Lab-grown diamonds now cost up to 95% less than mined ones. Not financial advice. #moneytok #personalfinance #diamonds #financeprostv",
-  "yt_desc": "Lab-grown diamonds now sell at a 90% to 95% discount to mined stones, up from about 10% a decade ago, as China builds about 63% of global capacity, Reuters reports. De Beers' own Q3 2026 report shows its average rough price fell 45% in a year, from $154 to $84 a carat, and The Knot says 61% of 2025 engagement rings used lab-grown center stones. Sources: Reuters, De Beers, CNBC, Marketplace. News and education, not financial advice. #Shorts #diamonds #personalfinance",
+  "ig": "Lab-grown diamonds can now cost up to 95% less than mined ones, one industry analyst told Reuters.\nA decade ago the gap was about 10%. China now holds about 63% of global lab-grown production capacity, per a Chinese research institute cited by Reuters.\nMined prices fell too: De Beers' average selling price dropped from $154 a carat in Q3 2025 to $84 in Q3 2026, down 45%.\n61% of couples in The Knot's 2026 Real Weddings Study chose a lab-grown center stone in 2025. An industry analyst told Marketplace a natural diamond may resell for about half what you paid.\nSources: Reuters (Dec 26, 2026), De Beers Q3 2026 production report (Oct 20, 2026), CNBC (Sep 26, 2026), Marketplace (Jul 30, 2026).\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#diamonds #labgrowndiamonds #engagementring #moneytips #financeprostv",
+  "tiktok": "Lab-grown diamonds can cost up to 95% less than mined ones, an analyst says. Not financial advice. #moneytok #personalfinance #diamonds #financeprostv",
+  "yt_desc": "Lab-grown diamonds now sell at a 90% to 95% discount to mined stones, up from about 10% a decade ago, according to an industry analyst cited by Reuters, and China holds about 63% of global lab-grown capacity. De Beers' Q3 2026 production report shows its average selling price fell 45% in a year, from $154 to $84 a carat, and The Knot's 2026 Real Weddings Study found 61% of couples chose a lab-grown center stone in 2025. Sources: Reuters, De Beers, CNBC, Marketplace. News and education, not financial advice. #Shorts #diamonds #personalfinance",
   "tags": [
    "lab grown diamonds",
    "diamond prices",
