@@ -1,0 +1,212 @@
+{
+ "series": "ticker",
+ "header": "Debit card stolen?\nThe law's clock",
+ "cover": {
+  "title": "Number Stolen?",
+  "prop": "card",
+  "label": "***",
+  "value": "$0"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Thief has your debit card number? You may owe exactly $0.",
+   "say": "Thief has your debit card number? You may owe exactly zero.",
+   "scene": {
+    "t": "hook",
+    "title": "You Owe [$0]?",
+    "prop": "card",
+    "label": "$0",
+    "value": "60 days",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Card still in your wallet? Report within 60 days of the statement, and you owe nothing.",
+   "say": "Card still in your wallet? Report within sixty days of the statement, and you owe nothing.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Number only: $0",
+     "Within 60 days"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Card itself stolen? Report within 2 business days: $50, max.",
+   "say": "Card itself stolen? Report within two business days: fifty dollars, max.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "2 days",
+      "what": "Up to $50"
+     },
+     {
+      "when": "Later",
+      "what": "Up to $500"
+     },
+     {
+      "when": "Day 60",
+      "what": "No limit"
+     }
+    ],
+    "reveal": 1,
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "After that, up to $500. Past 60 days, no limit.",
+   "say": "After that, up to five hundred. Past sixty days, no limit.",
+   "scene": {
+    "t": "timeline",
+    "keep": true,
+    "reveal": 3,
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Hypothetical: $1,200 stolen, reported within 2 business days, means at least $1,150 back.",
+   "say": "Hypothetical: twelve hundred stolen, reported within two business days, means at least eleven hundred fifty back.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Stolen",
+     "value": "$1,200"
+    },
+    "to": {
+     "label": "Back, at least",
+     "value": "$1,150"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The bank gets 10 business days to investigate, or up to 45, even 90, with a temporary credit.",
+   "say": "The bank gets ten business days to investigate, or up to forty-five, even ninety, with a temporary credit.",
+   "scene": {
+    "t": "list",
+    "title": "The bank's clock",
+    "items": [
+     "10 business days",
+     "45 with temp credit",
+     "90: new, POS, foreign"
+    ],
+    "reveal": 3,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Until then, that cash is gone, so bills can bounce.",
+   "say": "Until then, that cash is gone, so bills can bounce.",
+   "scene": {
+    "t": "stat",
+    "label": "While you wait",
+    "value": "Bounces",
+    "tone": "down",
+    "sub": "plus possible fees",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Visa and Mastercard add zero liability, with exceptions.",
+   "say": "Visa and Mastercard add zero liability, with exceptions.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Zero liability*",
+     "*exceptions"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Fraud losses reported to the FTC hit $15.9 billion in 2025, up from $8.8 billion in 2022.",
+   "say": "Fraud losses reported to the F T C hit fifteen point nine billion in twenty twenty-five, up from eight point eight in twenty twenty-two.",
+   "scene": {
+    "t": "chart",
+    "title": "FTC fraud losses",
+    "points": [
+     [
+      2022,
+      8.8
+     ],
+     [
+      2023,
+      10.0
+     ],
+     [
+      2024,
+      12.5
+     ],
+     [
+      2025,
+      15.9
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$15.9B",
+    "color": "up",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Check statements often and report anything odd fast.",
+   "say": "Check statements often and report anything odd fast.",
+   "scene": {
+    "t": "split",
+    "title": "The clock",
+    "left": {
+     "title": "Slow",
+     "items": [
+      "Bigger bill",
+      "Fewer rights"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Fast",
+     "items": [
+      "$0 to $50",
+      "Money back"
+     ],
+     "tone": "up"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Not financial advice."
+   }
+  }
+ ],
+ "post": {
+  "title": "Someone stole your debit card number. Here's the law's clock",
+  "ig": "Thief has your debit card number? You may owe exactly $0.\nUnder Regulation E, if your card wasn't lost or stolen, you owe $0 for unauthorized charges you report within 60 days after the statement is sent.\nCard itself stolen? Report within 2 business days: max $50. Later: up to $500. Past 60 days from the statement: later charges can be unlimited.\nBanks get 10 business days to investigate, up to 45 days with a provisional credit, and 90 for new accounts, point-of-sale and foreign transactions.\nReported fraud losses to the FTC: $8.8B in 2022 to $15.9B in 2025. Our hypothetical math: $1,200 stolen, reported in 2 business days, at least $1,150 back.\nSources: CFPB, 12 CFR 1005.6 and 1005.11, FTC, Visa, Mastercard.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#debitcard #fraud #scamalert #personalfinance #financeprostv",
+  "tiktok": "Stolen debit card number? You may owe $0, if you beat the clock. Not financial advice. #moneytok #personalfinance #scamalert #financeprostv",
+  "yt_desc": "Under federal Regulation E (12 CFR 1005.6), if only your debit card number was stolen, you owe $0 for unauthorized charges reported within 60 days after the statement is sent; if the card itself is stolen, liability is capped at $50 if reported within 2 business days, $500 after that, and can be unlimited after 60 days. Banks have 10 business days to investigate, up to 45 days with a provisional credit, or 90 for new accounts, point-of-sale and foreign transactions (12 CFR 1005.11), and reported fraud losses to the FTC rose from $8.8 billion in 2022 to $15.9 billion in 2025. Sources: CFPB, FTC, Visa, Mastercard. News and education, not financial advice. #Shorts #debitcard #scamalert",
+  "tags": [
+   "debit card fraud",
+   "stolen debit card",
+   "regulation e",
+   "debit card number stolen",
+   "fraud liability"
+  ]
+ }
+}
