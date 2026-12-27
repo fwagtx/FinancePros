@@ -1,0 +1,1712 @@
+{
+ "id": "2027-02-25-lf-world",
+ "format": "landscape",
+ "series": "ticker",
+ "header": "WORLD MONEY",
+ "cover": {
+  "title": "Who Owns Cobalt?",
+  "prop": "box",
+  "label": "Co",
+  "value": "73%"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "One country mines nearly three-quarters of the world's cobalt.",
+   "say": "One country mines nearly three-quarters of the world's cobalt.",
+   "scene": {
+    "t": "hook",
+    "title": "[Congo's] 73%",
+    "prop": "box",
+    "label": "Co",
+    "value": "73%",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And twice since 2025, it has halted cobalt exports.",
+   "say": "And twice since twenty twenty-five, it has halted cobalt exports.",
+   "scene": {
+    "t": "stat",
+    "label": "Congo export halts",
+    "value": "2",
+    "tone": "down",
+    "sub": "Feb 2025, Nov 2026",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That country is the Democratic Republic of the Congo, and the metal sits in your phone's battery.",
+   "say": "That country is the Democratic Republic of the Congo, and the metal sits in your phone's battery.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "DR Congo",
+     "+ your battery"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's the twist. China mines less than 1% of the world's cobalt.",
+   "say": "Here's the twist. China mines less than one percent of the world's cobalt.",
+   "scene": {
+    "t": "stat",
+    "label": "China's mine share",
+    "value": "<1%",
+    "tone": "neutral",
+    "sub": "2025, USGS",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Yet China refines about three-quarters of it. Congo digs, and China cooks.",
+   "say": "Yet China refines about three-quarters of it. Congo digs, and China cooks.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "china",
+      "mood": "happy",
+      "says": "I refine 76%"
+     }
+    ],
+    "caption": "Mines <1%, refines most"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So who really controls the metal in your pocket, and why does its price swing so wildly?",
+   "say": "So who really controls the metal in your pocket, and why does its price swing so wildly?",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Who controls",
+     "the metal?"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's the plan: what cobalt does, why Congo, China's role, the export halts, the human cost, and the cobalt-free battery.",
+   "say": "Here's the plan: what cobalt does, why Congo, China's role, the export halts, the human cost, and the cobalt-free battery.",
+   "scene": {
+    "t": "list",
+    "title": "The plan",
+    "items": [
+     "Battery 101",
+     "Why Congo",
+     "China's role",
+     "The off switch"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Quick note: this is news and education, not financial advice.",
+   "say": "Quick note: this is news and education, not financial advice.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "News + education,",
+     "not advice"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 1: Battery 101.",
+   "say": "Chapter one: battery one-oh-one.",
+   "scene": {
+    "t": "chapter",
+    "n": 1,
+    "title": "Battery 101"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A lithium-ion battery moves lithium back and forth between two sides, and one side is called the cathode.",
+   "say": "A lithium-ion battery moves lithium back and forth between two sides, and one side is called the cathode.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Two sides: one is",
+     "the cathode"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In many batteries, cobalt sits in that cathode. It helps pack in a lot of energy and keeps the battery stable.",
+   "say": "In many batteries, cobalt sits in that cathode. It helps pack in a lot of energy and keeps the battery stable.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Cobalt = energy",
+     "+ stability"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Phones mostly use a chemistry called lithium cobalt oxide. Many electric cars use nickel and cobalt together.",
+   "say": "Phones mostly use a chemistry called lithium cobalt oxide. Many electric cars use nickel and cobalt together.",
+   "scene": {
+    "t": "split",
+    "title": "Two recipes",
+    "left": {
+     "title": "Phones",
+     "items": [
+      "Lithium cobalt",
+      "oxide (LCO)"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Many EVs",
+     "items": [
+      "Nickel + cobalt",
+      "(NCM, NCA)"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So how much cobalt is in your phone? Estimates put a smartphone battery at about 5 to 10 grams.",
+   "say": "So how much cobalt is in your phone? Estimates put a smartphone battery at about five to ten grams.",
+   "scene": {
+    "t": "stat",
+    "label": "Cobalt per phone",
+    "value": "5-10 g",
+    "tone": "neutral",
+    "sub": "Estimate, WaPo"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's roughly the weight of two to four pennies. Not much at all.",
+   "say": "That's roughly the weight of two to four pennies. Not much at all.",
+   "scene": {
+    "t": "hook",
+    "title": "A few [pennies]",
+    "prop": "coins",
+    "label": "10g",
+    "value": "5-10 g"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "An electric car battery is a different story. One estimate says it can hold up to 15,000 grams, or 15 kilograms.",
+   "say": "An electric car battery is a different story. One estimate says it can hold up to fifteen thousand grams, or fifteen kilograms.",
+   "scene": {
+    "t": "compare",
+    "title": "Cobalt",
+    "left": {
+     "label": "Phone",
+     "value": "5-10 g",
+     "tone": "neutral",
+     "sub": "Estimate"
+    },
+    "right": {
+     "label": "EV",
+     "value": "15 kg",
+     "tone": "down",
+     "sub": "Up to, estimate"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By our math, that's as much cobalt as about 1,500 phones, at 10 grams each.",
+   "say": "By our math, that's as much cobalt as about fifteen hundred phones, at ten grams each.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "right",
+    "title": "Cobalt",
+    "left": {
+     "label": "Phone",
+     "value": "5-10 g",
+     "tone": "neutral",
+     "sub": "Estimate"
+    },
+    "right": {
+     "label": "EV",
+     "value": "15 kg",
+     "tone": "down",
+     "sub": "Up to, estimate"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "These are estimates, and they vary a lot by model. Carmakers have been cutting cobalt out of their recipes for years.",
+   "say": "These are estimates, and they vary a lot by model. Carmakers have been cutting cobalt out of their recipes for years.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Estimates vary",
+     "by model"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Add it all up and the world used about 276,000 tonnes of cobalt in 2025, according to the Cobalt Institute.",
+   "say": "Add it all up and the world used about two hundred seventy-six thousand tonnes of cobalt in twenty twenty-five, according to the Cobalt Institute.",
+   "scene": {
+    "t": "stat",
+    "label": "World demand 2025",
+    "value": "276,000 t",
+    "tone": "up",
+    "sub": "Cobalt Institute"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Electric vehicles were the biggest slice, at 39%. Phones, laptops and other portable electronics came second.",
+   "say": "Electric vehicles were the biggest slice, at thirty-nine percent. Phones, laptops and other portable electronics came second.",
+   "scene": {
+    "t": "list",
+    "title": "Who uses it",
+    "items": [
+     "EVs: 39%",
+     "Portables: 2nd",
+     "Jet engine alloys"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Cobalt also goes into superalloys for jet engines. In the US, that's actually the biggest use, about half.",
+   "say": "Cobalt also goes into superalloys for jet engines. In the US, that's actually the biggest use, about half.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Who uses it",
+    "items": [
+     "EVs: 39%",
+     "Portables: 2nd",
+     "Jet engine alloys"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 2: Why Congo?",
+   "say": "Chapter two: why Congo?",
+   "scene": {
+    "t": "chapter",
+    "n": 2,
+    "title": "Why Congo?"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The US Geological Survey says the world mined about 310,000 tonnes of cobalt in 2025.",
+   "say": "The US Geological Survey says the world mined about three hundred ten thousand tonnes of cobalt in twenty twenty-five.",
+   "scene": {
+    "t": "stat",
+    "label": "World mine output",
+    "value": "310,000 t",
+    "tone": "neutral",
+    "sub": "2025, USGS est."
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Congo alone mined about 230,000 tonnes of that, or roughly 73%.",
+   "say": "Congo alone mined about two hundred thirty thousand tonnes of that, or roughly seventy-three percent.",
+   "scene": {
+    "t": "compare",
+    "title": "Mine share",
+    "left": {
+     "label": "Congo",
+     "value": "73%",
+     "tone": "up",
+     "sub": "230,000 t"
+    },
+    "right": {
+     "label": "Indonesia",
+     "value": "14%",
+     "tone": "neutral",
+     "sub": "44,000 t"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Indonesia was a distant second at about 14%. Everyone else together made up the rest.",
+   "say": "Indonesia was a distant second at about fourteen percent. Everyone else together made up the rest.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "left",
+    "title": "Mine share",
+    "left": {
+     "label": "Congo",
+     "value": "73%",
+     "tone": "up",
+     "sub": "230,000 t"
+    },
+    "right": {
+     "label": "Indonesia",
+     "value": "14%",
+     "tone": "neutral",
+     "sub": "44,000 t"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Congo also sits on about half of the world's known reserves: 6 million tonnes out of 12 million.",
+   "say": "Congo also sits on about half of the world's known reserves: six million tonnes out of twelve million.",
+   "scene": {
+    "t": "stat",
+    "label": "Congo's reserves",
+    "value": "50%",
+    "tone": "up",
+    "sub": "6M of 12M t, USGS"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Why there? Congo's southern copper belt holds rich copper deposits that come with cobalt mixed in.",
+   "say": "Why there? Congo's southern copper belt holds rich copper deposits that come with cobalt mixed in.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Copper belt",
+     "+ cobalt inside"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the strange part about cobalt. Most of it is a by-product, dug up mainly because miners want copper or nickel.",
+   "say": "That's the strange part about cobalt. Most of it is a by-product, dug up mainly because miners want copper or nickel.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Cobalt is mostly",
+     "a by-product"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 3: China in the middle.",
+   "say": "Chapter three: China in the middle.",
+   "scene": {
+    "t": "chapter",
+    "n": 3,
+    "title": "China in the middle"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Cobalt doesn't leave Congo ready to use. It mostly leaves as a partly processed material, such as cobalt hydroxide.",
+   "say": "Cobalt doesn't leave Congo ready to use. It mostly leaves as a partly processed material, such as cobalt hydroxide.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Leaves Congo as",
+     "hydroxide"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then it has to be refined into battery-grade chemicals or metal. And that step mostly happens in China.",
+   "say": "Then it has to be refined into battery-grade chemicals or metal. And that step mostly happens in China.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "china",
+      "mood": "happy",
+      "says": "Send it here"
+     }
+    ],
+    "caption": "The refining step"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The International Energy Agency says China made about 76% of the world's refined cobalt in 2025.",
+   "say": "The International Energy Agency says China made about seventy-six percent of the world's refined cobalt in twenty twenty-five.",
+   "scene": {
+    "t": "stat",
+    "label": "China refining",
+    "value": "76%",
+    "tone": "up",
+    "sub": "2025, IEA"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The Cobalt Institute's estimate is even higher, at 79%. Either way, it's roughly three out of every four tonnes or more.",
+   "say": "The Cobalt Institute's estimate is even higher, at seventy-nine percent. Either way, it's roughly three out of every four tonnes or more.",
+   "scene": {
+    "t": "compare",
+    "title": "Refining",
+    "left": {
+     "label": "IEA",
+     "value": "76%",
+     "tone": "up",
+     "sub": "China, 2025"
+    },
+    "right": {
+     "label": "Cobalt Inst",
+     "value": "79%",
+     "tone": "up",
+     "sub": "China, 2025"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Remember, China's own mines produced only about 2,000 tonnes in 2025. By our math, that's under 1% of world output.",
+   "say": "Remember, China's own mines produced only about two thousand tonnes in twenty twenty-five. By our math, that's under one percent of world output.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "2,000 / 310,000",
+     "= 0.6%"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But Chinese companies also own big pieces of Congo's mines.",
+   "say": "But Chinese companies also own big pieces of Congo's mines.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "china",
+      "mood": "happy",
+      "says": "We own mines too"
+     }
+    ],
+    "caption": "Owners, not just refiners"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The largest cobalt producer in the world is a Chinese company, CMOC. It runs Congo's two biggest cobalt mines.",
+   "say": "The largest cobalt producer in the world is a Chinese company, C M O C. It runs Congo's two biggest cobalt mines.",
+   "scene": {
+    "t": "news",
+    "headline": "Chinese miner leads world cobalt output",
+    "source": "Cobalt Institute, May 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "CMOC reported producing about 117,500 tonnes of cobalt in 2025.",
+   "say": "C M O C reported producing about one hundred seventeen thousand five hundred tonnes of cobalt in twenty twenty-five.",
+   "scene": {
+    "t": "stat",
+    "label": "CMOC cobalt 2025",
+    "value": "117,500 t",
+    "tone": "up",
+    "sub": "Company report"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Other big operators in Congo include Glencore, based in Switzerland, and ERG, which has its roots in Kazakhstan.",
+   "say": "Other big operators in Congo include Glencore, based in Switzerland, and E R G, which has its roots in Kazakhstan.",
+   "scene": {
+    "t": "list",
+    "title": "Big operators",
+    "items": [
+     "CMOC (China)",
+     "Glencore (Swiss)",
+     "ERG (Kazakh)"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So the path looks like this: dug in Congo, refined mostly in China, then made into cathodes and battery cells, mostly in Asia.",
+   "say": "So the path looks like this: dug in Congo, refined mostly in China, then made into cathodes and battery cells, mostly in Asia.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "1",
+      "Dug in Congo"
+     ],
+     [
+      "2",
+      "Refined in China"
+     ],
+     [
+      "3",
+      "Battery cells"
+     ],
+     [
+      "4",
+      "Your phone"
+     ]
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And finally, into the phones, laptops and cars sold all over the world, including in the US.",
+   "say": "And finally, into the phones, laptops and cars sold all over the world, including in the US.",
+   "scene": {
+    "t": "timeline",
+    "keep": true,
+    "events": [
+     [
+      "1",
+      "Dug in Congo"
+     ],
+     [
+      "2",
+      "Refined in China"
+     ],
+     [
+      "3",
+      "Battery cells"
+     ],
+     [
+      "4",
+      "Your phone"
+     ]
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 4: The off switch.",
+   "say": "Chapter four: the off switch.",
+   "scene": {
+    "t": "chapter",
+    "n": 4,
+    "title": "The off switch"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's the average price of refined cobalt in the US, year by year, from the USGS. In 2018 it averaged about $37 a pound.",
+   "say": "Here's the average price of refined cobalt in the US, year by year, from the USGS. In twenty eighteen it averaged about thirty-seven dollars a pound.",
+   "scene": {
+    "t": "chart",
+    "title": "Cobalt, $ per lb",
+    "points": [
+     [
+      2018,
+      37.43
+     ],
+     [
+      2019,
+      16.95
+     ],
+     [
+      2020,
+      15.7
+     ],
+     [
+      2021,
+      24.21
+     ],
+     [
+      2022,
+      30.78
+     ],
+     [
+      2023,
+      17.2
+     ],
+     [
+      2024,
+      16.77
+     ],
+     [
+      2025,
+      21
+     ]
+    ],
+    "prefix": "$",
+    "end": "$21",
+    "color": "down"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Two years later, in 2020, it averaged under $16. That's a drop of about 58%, by our math.",
+   "say": "Two years later, in twenty twenty, it averaged under sixteen dollars. That's a drop of about fifty-eight percent, by our math.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "Cobalt, $ per lb",
+    "points": [
+     [
+      2018,
+      37.43
+     ],
+     [
+      2019,
+      16.95
+     ],
+     [
+      2020,
+      15.7
+     ],
+     [
+      2021,
+      24.21
+     ],
+     [
+      2022,
+      30.78
+     ],
+     [
+      2023,
+      17.2
+     ],
+     [
+      2024,
+      16.77
+     ],
+     [
+      2025,
+      21
+     ]
+    ],
+    "prefix": "$",
+    "end": "$21",
+    "color": "down",
+    "note": {
+     "x": 2020,
+     "text": "-58%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It bounced to about $31 in 2022, then slid to around $17 in 2023 and 2024 as supply surged.",
+   "say": "It bounced to about thirty-one dollars in twenty twenty-two, then slid to around seventeen dollars in twenty twenty-three and twenty twenty-four as supply surged.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "Cobalt, $ per lb",
+    "points": [
+     [
+      2018,
+      37.43
+     ],
+     [
+      2019,
+      16.95
+     ],
+     [
+      2020,
+      15.7
+     ],
+     [
+      2021,
+      24.21
+     ],
+     [
+      2022,
+      30.78
+     ],
+     [
+      2023,
+      17.2
+     ],
+     [
+      2024,
+      16.77
+     ],
+     [
+      2025,
+      21
+     ]
+    ],
+    "prefix": "$",
+    "end": "$21",
+    "color": "down",
+    "note": {
+     "x": 2022,
+     "text": "$30.78"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By early 2025, Reuters reported prices at a nine-year low, around $10 a pound on some benchmarks.",
+   "say": "By early twenty twenty-five, Reuters reported prices at a nine-year low, around ten dollars a pound on some benchmarks.",
+   "scene": {
+    "t": "news",
+    "headline": "Cobalt prices hit nine-year low",
+    "source": "Reuters, 2025"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Low prices hurt Congo directly, because the mining royalties it collects depend on the value of the metal.",
+   "say": "Low prices hurt Congo directly, because the mining royalties it collects depend on the value of the metal.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Low price =",
+     "low tax revenue"
+    ],
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So on February 22, 2025, Congo's government banned all cobalt exports for four months.",
+   "say": "So on February twenty-second, twenty twenty-five, Congo's government banned all cobalt exports for four months.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "Feb 25",
+      "Export ban"
+     ],
+     [
+      "Jun 25",
+      "Ban extended"
+     ],
+     [
+      "Oct 25",
+      "Quotas start"
+     ],
+     [
+      "Nov 26",
+      "Exports halted"
+     ]
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The ban was run by Congo's strategic minerals regulator, a state agency set up to oversee these metals.",
+   "say": "The ban was run by Congo's strategic minerals regulator, a state agency set up to oversee these metals.",
+   "scene": {
+    "t": "building",
+    "kind": "customs",
+    "name": "ARECOMS",
+    "label": "Exports: 0",
+    "caption": "Congo's minerals regulator"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In June 2025, the regulator extended the ban by another three months.",
+   "say": "In June twenty twenty-five, the regulator extended the ban by another three months.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "Feb 25",
+      "Export ban"
+     ],
+     [
+      "Jun 25",
+      "Ban extended"
+     ],
+     [
+      "Oct 25",
+      "Quotas start"
+     ],
+     [
+      "Nov 26",
+      "Exports halted"
+     ]
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then on October 16, 2025, it swapped the ban for quotas, a cap on how much each company may ship.",
+   "say": "Then on October sixteenth, twenty twenty-five, it swapped the ban for quotas, a cap on how much each company may ship.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "Feb 25",
+      "Export ban"
+     ],
+     [
+      "Jun 25",
+      "Ban extended"
+     ],
+     [
+      "Oct 25",
+      "Quotas start"
+     ],
+     [
+      "Nov 26",
+      "Exports halted"
+     ]
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The USGS says the cap was up to 96,600 tonnes a year for 2026 and 2027.",
+   "say": "The USGS says the cap was up to ninety-six thousand six hundred tonnes a year for twenty twenty-six and twenty twenty-seven.",
+   "scene": {
+    "t": "stat",
+    "label": "Yearly export cap",
+    "value": "96,600 t",
+    "tone": "down",
+    "sub": "2026 and 2027"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That yearly cap includes 9,600 tonnes set aside for Congo's own strategic reserve.",
+   "say": "That yearly cap includes nine thousand six hundred tonnes set aside for Congo's own strategic reserve.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "9,600 t to",
+     "national reserve"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Compare that with the 230,000 tonnes Congo mined in 2025. By our math, the cap is about 42% of one year's output.",
+   "say": "Compare that with the two hundred thirty thousand tonnes Congo mined in twenty twenty-five. By our math, the cap is about forty-two percent of one year's output.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Mined, 2025",
+     "value": "230,000 t"
+    },
+    "to": {
+     "label": "Yearly cap",
+     "value": "96,600 t"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The IEA says cobalt prices rose by around 130% between January 2025 and April 2026, largely because of Congo's restrictions.",
+   "say": "The I E A says cobalt prices rose by around one hundred thirty percent between January twenty twenty-five and April twenty twenty-six, largely because of Congo's restrictions.",
+   "scene": {
+    "t": "stat",
+    "label": "Cobalt price rise",
+    "value": "~130%",
+    "tone": "up",
+    "sub": "Jan 2025-Apr 2026",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "On the USGS chart, the 2025 average climbed back to about $21 a pound, up about 25% from 2024, by our math.",
+   "say": "On the USGS chart, the twenty twenty-five average climbed back to about twenty-one dollars a pound, up about twenty-five percent from twenty twenty-four, by our math.",
+   "scene": {
+    "t": "chart",
+    "title": "Cobalt, $ per lb",
+    "points": [
+     [
+      2018,
+      37.43
+     ],
+     [
+      2019,
+      16.95
+     ],
+     [
+      2020,
+      15.7
+     ],
+     [
+      2021,
+      24.21
+     ],
+     [
+      2022,
+      30.78
+     ],
+     [
+      2023,
+      17.2
+     ],
+     [
+      2024,
+      16.77
+     ],
+     [
+      2025,
+      21
+     ]
+    ],
+    "prefix": "$",
+    "end": "$21",
+    "color": "up",
+    "note": {
+     "x": 2025,
+     "text": "+25%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Here's a twist. The Cobalt Institute says that with Congo's exports capped, Indonesia's 2025 supply was bigger than Congo's exports.",
+   "say": "Here's a twist. The Cobalt Institute says that with Congo's exports capped, Indonesia's twenty twenty-five supply was bigger than Congo's exports.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Indonesia beat",
+     "Congo's exports"
+    ],
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Buyers outside Congo felt it too. The USGS says supply worries likely helped push US cobalt imports to about 14,000 tonnes in 2025, from 10,800 the year before.",
+   "say": "Buyers outside Congo felt it too. The USGS says supply worries likely helped push US cobalt imports to about fourteen thousand tonnes in twenty twenty-five, from ten thousand eight hundred the year before.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "worried",
+      "says": "Stock up!"
+     }
+    ],
+    "caption": "US imports: 14,000 t"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then, in 2026, quota cobalt kept flowing and prices slid again. S&P Global Platts data show cobalt hydroxide fell roughly 40% from its spring 2026 peak.",
+   "say": "Then, in twenty twenty-six, quota cobalt kept flowing and prices slid again. S and P Global Platts data show cobalt hydroxide fell roughly forty percent from its spring twenty twenty-six peak.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "2026: hydroxide",
+     "down ~40%"
+    ],
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So on November 23, 2026, the regulator announced it would halt all cobalt exports from November 30, until further notice.",
+   "say": "So on November twenty-third, twenty twenty-six, the regulator announced it would halt all cobalt exports from November thirtieth, until further notice.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "Feb 25",
+      "Export ban"
+     ],
+     [
+      "Jun 25",
+      "Ban extended"
+     ],
+     [
+      "Oct 25",
+      "Quotas start"
+     ],
+     [
+      "Nov 26",
+      "Exports halted"
+     ]
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The halt took effect on November 30. The regulator said it covers industrial and hand-dug mines alike, with a review about four months later.",
+   "say": "The halt took effect on November 30. The regulator said it covers industrial and hand-dug mines alike, with a review about four months later.",
+   "scene": {
+    "t": "news",
+    "headline": "Congo halts cobalt exports again",
+    "source": "Reuters, Nov 23, 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Its stated goal: fix oversupply, weak prices and rising stockpiles. That's the off switch, and Congo has now used it twice.",
+   "say": "Its stated goal: fix oversupply, weak prices and rising stockpiles. That's the off switch, and Congo has now used it twice.",
+   "scene": {
+    "t": "building",
+    "kind": "customs",
+    "name": "ARECOMS",
+    "label": "Halt",
+    "caption": "From Nov 30, 2026"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 5: The hand-dug mines.",
+   "say": "Chapter five: the hand-dug mines.",
+   "scene": {
+    "t": "chapter",
+    "n": 5,
+    "title": "The hand-dug mines"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Most of Congo's cobalt comes from big industrial mines, with trucks, machines and processing plants.",
+   "say": "Most of Congo's cobalt comes from big industrial mines, with trucks, machines and processing plants.",
+   "scene": {
+    "t": "split",
+    "title": "Two ways",
+    "left": {
+     "title": "Industry",
+     "items": [
+      "Big companies",
+      "Machines"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Artisanal",
+     "items": [
+      "Hand tools",
+      "Informal"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But some is artisanal: dug by hand, by individuals or small groups, often with basic tools and little safety gear.",
+   "say": "But some is artisanal: dug by hand, by individuals or small groups, often with basic tools and little safety gear.",
+   "scene": {
+    "t": "split",
+    "keep": true,
+    "title": "Two ways",
+    "left": {
+     "title": "Industry",
+     "items": [
+      "Big companies",
+      "Machines"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Artisanal",
+     "items": [
+      "Hand tools",
+      "Informal"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "This is where cobalt's most serious problems have been documented, so let's stick carefully to what the reports say.",
+   "say": "This is where cobalt's most serious problems have been documented, so let's stick carefully to what the reports say.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "What the reports",
+     "say"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "UNICEF estimated that in 2014, about 40,000 children worked in mines across southern Congo, many of them mining cobalt.",
+   "say": "UNICEF estimated that in twenty fourteen, about forty thousand children worked in mines across southern Congo, many of them mining cobalt.",
+   "scene": {
+    "t": "stat",
+    "label": "Children in mines",
+    "value": "~40,000",
+    "tone": "down",
+    "sub": "UNICEF est., 2014",
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In January 2016, Amnesty International published a report documenting child labor in artisanal cobalt mining in Congo.",
+   "say": "In January twenty sixteen, Amnesty International published a report documenting child labor in artisanal cobalt mining in Congo.",
+   "scene": {
+    "t": "news",
+    "headline": "Report links child labor to battery cobalt",
+    "source": "Amnesty International, Jan 2016"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The US Department of Labor also lists cobalt ore from Congo among goods produced with child labor and with forced labor.",
+   "say": "The US Department of Labor also lists cobalt ore from Congo among goods produced with child labor and with forced labor.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "US labor list:",
+     "Congo cobalt ore"
+    ],
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Benchmark estimated hand-digging at only 1.8% of world supply at the end of 2024, when prices were very low.",
+   "say": "Benchmark estimated hand-digging at only one point eight percent of world supply at the end of twenty twenty-four, when prices were very low.",
+   "scene": {
+    "t": "stat",
+    "label": "Artisanal share",
+    "value": "1.8%",
+    "tone": "neutral",
+    "sub": "End 2024, est."
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "When prices rise, more people return to hand-dug sites, because the work pays more.",
+   "say": "When prices rise, more people return to hand-dug sites, because the work pays more.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Higher price =",
+     "more hand-digging"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Congo has tried to formalize it. A state company has exclusive rights to buy artisanal cobalt, under a monthly quota of 470 tonnes.",
+   "say": "Congo has tried to formalize it. A state company has exclusive rights to buy artisanal cobalt, under a monthly quota of four hundred seventy tonnes.",
+   "scene": {
+    "t": "stat",
+    "label": "Artisanal quota",
+    "value": "470 t",
+    "tone": "neutral",
+    "sub": "Per month, 2025"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Hand-dug cobalt is a small share of supply, but for the people doing the digging, the risks are very real.",
+   "say": "Hand-dug cobalt is a small share of supply, but for the people doing the digging, the risks are very real.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Small share,",
+     "real risks"
+    ],
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 6: Cobalt-free batteries, and your wallet.",
+   "say": "Chapter six: cobalt-free batteries, and your wallet.",
+   "scene": {
+    "t": "chapter",
+    "n": 6,
+    "title": "Cobalt-free, and your wallet"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Battery makers have a way around all this: a chemistry called LFP, short for lithium iron phosphate. It uses no cobalt at all.",
+   "say": "Battery makers have a way around all this: a chemistry called L F P, short for lithium iron phosphate. It uses no cobalt at all.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "LFP = lithium",
+     "iron phosphate"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "LFP batteries usually store less energy for their weight, but they're cheaper and long-lasting.",
+   "say": "L F P batteries usually store less energy for their weight, but they're cheaper and long-lasting.",
+   "scene": {
+    "t": "split",
+    "title": "LFP",
+    "left": {
+     "title": "Pros",
+     "items": [
+      "No cobalt",
+      "Cheaper"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Cons",
+     "items": [
+      "Less energy",
+      "Heavier"
+     ],
+     "tone": "down"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The IEA says LFP made up nearly half of the global electric car battery market in 2024.",
+   "say": "The I E A says L F P made up nearly half of the global electric car battery market in twenty twenty-four.",
+   "scene": {
+    "t": "compare",
+    "title": "LFP share",
+    "left": {
+     "label": "2024",
+     "value": "~50%",
+     "tone": "up",
+     "sub": "EV batteries"
+    },
+    "right": {
+     "label": "2025",
+     "value": "55%+",
+     "tone": "up",
+     "sub": "EV batteries"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In 2025, it passed 55% of electric car batteries worldwide, led by China.",
+   "say": "In twenty twenty-five, it passed fifty-five percent of electric car batteries worldwide, led by China.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "right",
+    "title": "LFP share",
+    "left": {
+     "label": "2024",
+     "value": "~50%",
+     "tone": "up",
+     "sub": "EV batteries"
+    },
+    "right": {
+     "label": "2025",
+     "value": "55%+",
+     "tone": "up",
+     "sub": "EV batteries"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Cobalt-heavy batteries are still common in Europe and North America, which drove about half of cobalt battery demand in 2025.",
+   "say": "Cobalt-heavy batteries are still common in Europe and North America, which drove about half of cobalt battery demand in twenty twenty-five.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "germany",
+      "mood": "happy",
+      "says": "Still on cobalt"
+     },
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "Us too"
+     },
+     {
+      "name": "china",
+      "mood": "happy",
+      "says": "Mostly LFP"
+     }
+    ],
+    "caption": "Different recipes"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now, your wallet. Here's a worked example using our own math, for a hypothetical phone with 10 grams of cobalt.",
+   "say": "Now, your wallet. Here's a worked example using our own math, for a hypothetical phone with ten grams of cobalt.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Our math:",
+     "a 10 g phone"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A pound is about 454 grams. At the 2025 average of $21 a pound, 10 grams of cobalt is worth about 46 cents.",
+   "say": "A pound is about four hundred fifty-four grams. At the twenty twenty-five average of twenty-one dollars a pound, ten grams of cobalt is worth about forty-six cents.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "10 / 453.6 x $21",
+     "= about $0.46"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Even at the 2018 average of about $37 a pound, it's about 83 cents. A price swing barely touches a phone's sticker price.",
+   "say": "Even at the twenty eighteen average of about thirty-seven dollars a pound, it's about eighty-three cents. A price swing barely touches a phone's sticker price.",
+   "scene": {
+    "t": "compare",
+    "title": "10 g Co",
+    "left": {
+     "label": "At $21/lb",
+     "value": "$0.46",
+     "tone": "neutral",
+     "sub": "2025 avg"
+    },
+    "right": {
+     "label": "At $37/lb",
+     "value": "$0.83",
+     "tone": "neutral",
+     "sub": "2018 avg"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Now a hypothetical car battery at the top estimate, 15 kilograms of cobalt. At $21 a pound, that's about $694 of cobalt, by our math.",
+   "say": "Now a hypothetical car battery at the top estimate, fifteen kilograms of cobalt. At twenty-one dollars a pound, that's about six hundred ninety-four dollars of cobalt, by our math.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Phone, 10 g",
+     "value": "$0.46"
+    },
+    "to": {
+     "label": "EV, 15 kg",
+     "value": "$694"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's why carmakers, not phone makers, feel cobalt's swings the most, and it's one reason many have moved to LFP.",
+   "say": "That's why carmakers, not phone makers, feel cobalt's swings the most, and it's one reason many have moved to L F P.",
+   "scene": {
+    "t": "list",
+    "title": "Your wallet",
+    "items": [
+     "Phones: cents",
+     "EVs: hundreds",
+     "US imports 79%"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The US is exposed in another way. By USGS figures, net imports covered 64% of US cobalt use in 2018, and 79% in 2025.",
+   "say": "The US is exposed in another way. By USGS figures, net imports covered sixty-four percent of US cobalt use in twenty eighteen, and seventy-nine percent in twenty twenty-five.",
+   "scene": {
+    "t": "chart",
+    "title": "US import reliance",
+    "points": [
+     [
+      2018,
+      64
+     ],
+     [
+      2019,
+      78
+     ],
+     [
+      2020,
+      76
+     ],
+     [
+      2021,
+      73
+     ],
+     [
+      2022,
+      73
+     ],
+     [
+      2023,
+      69
+     ],
+     [
+      2024,
+      74
+     ],
+     [
+      2025,
+      79
+     ]
+    ],
+    "suffix": "%",
+    "end": "79%",
+    "color": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "America mined only about 300 tonnes in 2025, as a by-product at one nickel-copper mine in Michigan.",
+   "say": "America mined only about three hundred tonnes in twenty twenty-five, as a by-product at one nickel-copper mine in Michigan.",
+   "scene": {
+    "t": "chart",
+    "keep": true,
+    "title": "US import reliance",
+    "points": [
+     [
+      2018,
+      64
+     ],
+     [
+      2019,
+      78
+     ],
+     [
+      2020,
+      76
+     ],
+     [
+      2021,
+      73
+     ],
+     [
+      2022,
+      73
+     ],
+     [
+      2023,
+      69
+     ],
+     [
+      2024,
+      74
+     ],
+     [
+      2025,
+      79
+     ]
+    ],
+    "suffix": "%",
+    "end": "79%",
+    "color": "up",
+    "note": {
+     "x": 2025,
+     "text": "79%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Its refined cobalt comes mostly from places like Norway, Finland, Canada and Japan, and some of the raw material behind it starts in Congo.",
+   "say": "Its refined cobalt comes mostly from places like Norway, Finland, Canada and Japan, and some of the raw material behind it starts in Congo.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "canada",
+      "mood": "happy",
+      "says": "14% from me"
+     },
+     {
+      "name": "japan",
+      "mood": "happy",
+      "says": "14% from me"
+     },
+     {
+      "name": "us",
+      "mood": "worried",
+      "says": "79% imported"
+     }
+    ],
+    "caption": "US import sources, 2021-24"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And cobalt matters beyond batteries, in jet engines and defense. That's why governments now watch this tiny market closely.",
+   "say": "And cobalt matters beyond batteries, in jet engines and defense. That's why governments now watch this tiny market closely.",
+   "scene": {
+    "t": "list",
+    "title": "Your wallet",
+    "items": [
+     "Phones: cents",
+     "EVs: hundreds",
+     "US imports 79%"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 7: The recap.",
+   "say": "Chapter seven: the recap.",
+   "scene": {
+    "t": "chapter",
+    "n": 7,
+    "title": "The recap"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Cobalt sits in many battery cathodes. A phone holds an estimated 5 to 10 grams, and an EV battery up to about 15 kilograms.",
+   "say": "Cobalt sits in many battery cathodes. A phone holds an estimated five to ten grams, and an E V battery up to about fifteen kilograms.",
+   "scene": {
+    "t": "list",
+    "title": "Recap",
+    "items": [
+     "Congo mines 73%",
+     "China refines it",
+     "Bans move prices",
+     "LFP skips cobalt"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Congo mined about 73% of the world's cobalt in 2025, mostly as a by-product of copper.",
+   "say": "Congo mined about seventy-three percent of the world's cobalt in twenty twenty-five, mostly as a by-product of copper.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Recap",
+    "items": [
+     "Congo mines 73%",
+     "China refines it",
+     "Bans move prices",
+     "LFP skips cobalt"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "China mines under 1% but refines about three-quarters or more, and a Chinese company is the world's biggest cobalt producer.",
+   "say": "China mines under one percent but refines about three-quarters or more, and a Chinese company is the world's biggest cobalt producer.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Recap",
+    "items": [
+     "Congo mines 73%",
+     "China refines it",
+     "Bans move prices",
+     "LFP skips cobalt"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Congo's 2025 ban, its quotas, and the halt announced for November 30, 2026 show one country moving a world price.",
+   "say": "Congo's twenty twenty-five ban, its quotas, and the halt announced for November thirtieth, twenty twenty-six show one country moving a world price.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "title": "Recap",
+    "items": [
+     "Congo mines 73%",
+     "China refines it",
+     "Bans move prices",
+     "LFP skips cobalt"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Hand-dug mining is a small, price-sensitive share of supply, and reports from UNICEF, Amnesty and the US Labor Department document child labor in it.",
+   "say": "Hand-dug mining is a small, price-sensitive share of supply, and reports from UNICEF, Amnesty and the US Labor Department document child labor in it.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Hand-dug: small",
+     "share, real harm"
+    ],
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And cobalt-free LFP batteries passed 55% of electric car batteries in 2025, so a growing share of batteries need no cobalt at all.",
+   "say": "And cobalt-free L F P batteries passed fifty-five percent of electric car batteries in twenty twenty-five, so a growing share of batteries need no cobalt at all.",
+   "scene": {
+    "t": "list",
+    "title": "Recap",
+    "items": [
+     "Congo mines 73%",
+     "China refines it",
+     "Bans move prices",
+     "LFP skips cobalt"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So next time your phone dies at 2%, remember: a few grams of cobalt, most likely from Congo's copper belt, are doing the work.",
+   "say": "So next time your phone dies at two percent, remember: a few grams of cobalt, most likely from Congo's copper belt, are doing the work.",
+   "scene": {
+    "t": "hook",
+    "title": "A few [grams]",
+    "prop": "box",
+    "label": "Co",
+    "value": "5-10 g",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "This is news and education, not financial advice.",
+   "say": "This is news and education, not financial advice.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "News and education"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "World Money, one story at a time"
+   }
+  }
+ ],
+ "post": {
+  "title": "Congo mines 73% of the world's cobalt. So why does China refine most of it?",
+  "ig": "Congo mines about 73% of the world's cobalt, the metal in your phone battery. China mines under 1% but refines most of it. Here's how that works.",
+  "tiktok": "Congo mines about 73% of the world's cobalt. China mines under 1%, yet refines most of it. Here's why.",
+  "yt_desc": "The Democratic Republic of the Congo mined an estimated 73% of the world's cobalt in 2025, the metal inside many phone and electric car batteries. This video explains what cobalt does in a battery and how much is in a phone versus an EV, why Congo dominates, and why China, which mines under 1% of the world's cobalt, refines about three-quarters of it. We walk through Congo's February 2025 export ban, the quota system that replaced it in October 2025, what happened to prices, and the halt announced for November 30, 2026. We also cover documented problems in hand-dug mining, the shift to cobalt-free LFP batteries, and a worked example of what cobalt price swings mean for a phone and an EV battery.\n\nCHAPTERS\n\nSources: USGS Mineral Commodity Summaries 2026 and 2023 (Cobalt); Cobalt Institute, Cobalt Market Report 2025 (May 2026); IEA Global Critical Minerals Outlook 2025 and 2026; IEA Global EV Outlook 2025 and 2026; Reuters (June 21, 2025; Sept 21, 2025; Nov 23, 2026); S&P Global Commodity Insights / Platts (Sept 2026; Nov 23-24, 2026); CMOC Group 2025 Annual Report; Washington Post, The Cobalt Pipeline (2016); Amnesty International, This Is What We Die For (Jan 2016), citing UNICEF (2014); US Department of Labor, List of Goods Produced by Child Labor or Forced Labor (2026).\n\nNews and education, not financial advice.\n\n#cobalt #Congo #batteries",
+  "tags": [
+   "cobalt",
+   "Congo",
+   "DRC",
+   "batteries",
+   "lithium-ion",
+   "LFP",
+   "critical minerals",
+   "China",
+   "electric vehicles",
+   "world economy"
+  ]
+ }
+}
