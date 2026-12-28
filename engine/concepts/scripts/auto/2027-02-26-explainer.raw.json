@@ -1,0 +1,268 @@
+{
+ "series": "ticker",
+ "header": "Automatic investing:\nthe lazy squirrel",
+ "cover": {
+  "title": "Mind the Gap",
+  "prop": "chart-down",
+  "label": "8.7%",
+  "value": "-1.2"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Fund investors earned less than the very funds they owned.",
+   "say": "Fund investors earned less than the very funds they owned.",
+   "scene": {
+    "t": "hook",
+    "title": "Mind the [Gap]",
+    "prop": "chart-down",
+    "label": "8.7%",
+    "value": "-1.2pts",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Over the decade to 2025, funds returned 9.9% yearly; investors' average dollar earned 8.7% (Morningstar).",
+   "say": "Over the decade to twenty twenty-five, funds returned nine point nine percent yearly; investors' average dollar earned eight point seven.",
+   "scene": {
+    "t": "compare",
+    "title": "2016-2025",
+    "left": {
+     "label": "Funds",
+     "value": "9.9%",
+     "tone": "up",
+     "sub": "per year"
+    },
+    "right": {
+     "label": "Investors",
+     "value": "8.7%",
+     "tone": "down",
+     "sub": "per year"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That 1.2-point gap comes from timing: buying after gains, selling after drops.",
+   "say": "That one point two point gap comes from timing: buying after gains, selling after drops.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Gap: 1.2 pts/yr",
+     "= bad timing"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Automatic investing skips the guessing, like a lazy squirrel saving the same amount every payday.",
+   "say": "Automatic investing skips the guessing, like a lazy squirrel saving the same amount every payday.",
+   "scene": {
+    "t": "split",
+    "title": "Two habits",
+    "left": {
+     "title": "Timing",
+     "items": [
+      "Buy after gains",
+      "Sell after drops"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Autopilot",
+     "items": [
+      "Same amount",
+      "Every payday"
+     ],
+     "tone": "up"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Vanguard plans using automatic enrollment rose from 10% in 2006 to 61% in 2025.",
+   "say": "Vanguard plans using automatic enrollment rose from ten percent in two thousand six to sixty-one percent in twenty twenty-five.",
+   "scene": {
+    "t": "chart",
+    "title": "Auto-enroll plans",
+    "points": [
+     [
+      2006,
+      10
+     ],
+     [
+      2007,
+      15
+     ],
+     [
+      2008,
+      20
+     ],
+     [
+      2009,
+      24
+     ],
+     [
+      2010,
+      27
+     ],
+     [
+      2011,
+      29
+     ],
+     [
+      2012,
+      32
+     ],
+     [
+      2013,
+      34
+     ],
+     [
+      2014,
+      36
+     ],
+     [
+      2015,
+      41
+     ],
+     [
+      2016,
+      45
+     ],
+     [
+      2017,
+      46
+     ],
+     [
+      2018,
+      48
+     ],
+     [
+      2019,
+      50
+     ],
+     [
+      2020,
+      54
+     ],
+     [
+      2021,
+      56
+     ],
+     [
+      2022,
+      58
+     ],
+     [
+      2023,
+      59
+     ],
+     [
+      2024,
+      61
+     ],
+     [
+      2025,
+      61
+     ]
+    ],
+    "suffix": "%",
+    "end": "61%",
+    "color": "up",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Defaults stick: in 2025, 94% joined auto-enroll plans, versus 64% with sign-up.",
+   "say": "Defaults stick: in twenty twenty-five, ninety-four percent joined auto-enroll plans, versus sixty-four percent with sign-up.",
+   "scene": {
+    "t": "compare",
+    "title": "Joined",
+    "left": {
+     "label": "Auto",
+     "value": "94%",
+     "tone": "up",
+     "sub": "Vanguard, 2025"
+    },
+    "right": {
+     "label": "Sign up",
+     "value": "64%",
+     "tone": "down",
+     "sub": "Vanguard, 2025"
+    },
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The catch: Vanguard found lump sums beat dollar-cost averaging about 2/3 of the time.",
+   "say": "The catch: Vanguard found lump sums beat dollar-cost averaging about two-thirds of the time.",
+   "scene": {
+    "t": "stat",
+    "label": "Lump sum beat DCA",
+    "value": "2/3",
+    "tone": "neutral",
+    "sub": "of the time",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So automatic investing wins mostly on behavior, not math.",
+   "say": "So automatic investing wins mostly on behavior, not math.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Wins on behavior",
+     "not on math"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Hypothetical math: $200 a month for 10 years is $24,000, before returns.",
+   "say": "Hypothetical math: two hundred dollars a month for ten years is twenty-four thousand dollars, before returns.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Each month",
+     "value": "$200"
+    },
+    "to": {
+     "label": "After 10 years",
+     "value": "$24,000"
+    },
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Not financial advice."
+   }
+  }
+ ],
+ "post": {
+  "title": "Why fund investors earned less than their own funds",
+  "ig": "Fund investors earned less than the very funds they owned.\nOver the 10 years through 2025, US funds returned 9.9% a year, but the average dollar invested in them earned 8.7%, a 1.2-point gap Morningstar ties to buying and selling at the wrong times (Mind the Gap 2026).\nBy year-end 2025, 61% of Vanguard plans used automatic enrollment, up from 10% in 2006, and participation was 94% in those plans versus 64% in voluntary ones.\nThe honest catch: Vanguard found investing a lump sum all at once beat dollar-cost averaging about two-thirds of the time. Automatic investing wins mostly on behavior, not math. Our hypothetical math: $200 a month for 10 years is $24,000 contributed, before any returns.\nSources: Morningstar Mind the Gap 2026, Vanguard How America Saves 2026, Vanguard lump-sum vs cost-averaging research.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#investing #autoinvesting #401k #personalfinance #financeprostv",
+  "tiktok": "Fund investors earned less than the funds they owned. Not financial advice. #moneytok #personalfinance #investing #financeprostv",
+  "yt_desc": "Morningstar's Mind the Gap 2026 study found US funds returned 9.9% a year over the 10 years through 2025, while the average dollar invested in them earned 8.7%, a 1.2-point gap tied to the timing of purchases and sales. Vanguard's How America Saves 2026 reports 61% of its plans used automatic enrollment at year-end 2025 (10% in 2006), with 94% participation versus 64% in voluntary plans, while Vanguard research also found lump-sum investing beat dollar-cost averaging about two-thirds of the time, so automatic investing wins mostly on behavior, not math. Our hypothetical math: $200 a month for 10 years is $24,000 contributed, before any returns. News and education, not financial advice. #Shorts #investing #personalfinance",
+  "tags": [
+   "automatic investing",
+   "dollar cost averaging",
+   "behavior gap",
+   "automatic enrollment 401k",
+   "investor return gap"
+  ]
+ }
+}
