@@ -1,0 +1,191 @@
+{
+ "id": "2027-02-27-hot",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Why is a graphics card\nso expensive?",
+ "cover": {
+  "title": "Why $6,000+?",
+  "prop": "tag",
+  "label": "$2K",
+  "value": "x3+"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "In December 2026, a $1,999 graphics card cost over $6,000.",
+   "say": "In December twenty twenty-six, a nineteen-ninety-nine graphics card cost over six grand.",
+   "scene": {
+    "t": "hook",
+    "title": "Why [$6,000+]?",
+    "prop": "tag",
+    "label": "$2K",
+    "value": "x3+",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's Nvidia's RTX 5090, launched in January 2025 at $1,999. Its cheapest US listings in late December 2026 topped $6,000.",
+   "say": "That's Nvidia's R T X fifty ninety, launched at nineteen ninety-nine. Its cheapest US listings in late December twenty twenty-six topped six thousand.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "List price",
+     "value": "$1,999"
+    },
+    "to": {
+     "label": "Late Dec 2026",
+     "value": "$6,000+"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: $6,000 / $1,999 is about 3, so more than 3 times list.",
+   "say": "Our math: that's more than three times list.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "$6,000 / $1,999",
+     "= about 3.0x",
+     "so: over 3x"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Follow the chips. Nvidia's data center revenue went from $10.6 billion in fiscal 2022 to $193.7 billion in fiscal 2026.",
+   "say": "Follow the chips. Nvidia's data center revenue went from about eleven billion in fiscal twenty twenty-two to about one ninety-four billion in fiscal twenty twenty-six.",
+   "scene": {
+    "t": "chart",
+    "title": "Nvidia data center",
+    "points": [
+     [
+      2022,
+      10.6
+     ],
+     [
+      2023,
+      15.0
+     ],
+     [
+      2024,
+      47.5
+     ],
+     [
+      2025,
+      115.2
+     ],
+     [
+      2026,
+      193.7
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$193.7B",
+    "color": "up",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Gaming made just $16 billion that year, about 7% of revenue.",
+   "say": "Gaming made just sixteen billion that year, about seven percent of revenue.",
+   "scene": {
+    "t": "compare",
+    "title": "FY2026",
+    "left": {
+     "label": "Gaming",
+     "value": "$16.0B",
+     "tone": "down",
+     "sub": "about 7%"
+    },
+    "right": {
+     "label": "Data center",
+     "value": "$193.7B",
+     "tone": "up",
+     "sub": "about 90%"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Memory got pricey too. TrendForce says DRAM contract prices jumped about 93% to 98% in the first quarter of 2026.",
+   "say": "Memory got pricey too. TrendForce says DRAM contract prices jumped about ninety-three to ninety-eight percent in the first quarter of twenty twenty-six.",
+   "scene": {
+    "t": "stat",
+    "label": "DRAM prices, 1Q26",
+    "value": "+93-98%",
+    "tone": "down",
+    "sub": "QoQ, TrendForce",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Memory makers put servers first, so PC memory costs more.",
+   "say": "Memory makers put servers first, so PC memory costs more.",
+   "scene": {
+    "t": "list",
+    "title": "Where memory goes",
+    "items": [
+     "Servers come first",
+     "PC memory gets pricier",
+     "Gaming supply tight"
+    ],
+    "reveal": 3,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Nvidia's fiscal 2026 annual report flagged supply constraints as a headwind to gaming.",
+   "say": "Nvidia's annual report flagged supply constraints as a headwind to gaming.",
+   "scene": {
+    "t": "news",
+    "headline": "Nvidia: supply constraints a headwind to gaming",
+    "source": "Nvidia 10-K, fiscal 2026",
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The sticker is Nvidia's price. Scarcity sets the store price.",
+   "say": "The sticker is Nvidia's price. Scarcity sets the store price.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Sticker: Nvidia",
+     "Store: supply"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Follow the chips."
+   }
+  }
+ ],
+ "post": {
+  "title": "Why a $1,999 graphics card cost over $6,000 in Dec 2026",
+  "ig": "In December 2026, a $1,999 graphics card cost over $6,000.\nNvidia's RTX 5090 launched in January 2025 at a $1,999 list price; the cheapest US store listings in late December 2026 were over $6,000, more than 3x list (our math).\nNvidia's data center revenue grew from $10.6B in fiscal 2022 to $193.7B in fiscal 2026, while gaming was $16.0B, about 7% of revenue. Its fiscal 2026 annual report said it expects supply constraints to be a headwind to gaming.\nTrendForce says conventional DRAM contract prices rose about 93% to 98% quarter over quarter in Q1 2026 as memory makers prioritized server memory.\nSources: Nvidia earnings releases and FY2026 10-K, TrendForce, Tom's Hardware, GameGPU, TechPowerUp.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#gpu #nvidia #pcgaming #inflation #financeprostv",
+  "tiktok": "In Dec 2026 a $1,999 graphics card cost over $6,000. Here's why. Not financial advice. #moneytok #personalfinance #gpu #pcgaming #financeprostv",
+  "yt_desc": "Nvidia's RTX 5090 launched at $1,999, but the cheapest US store listings in late December 2026 were over $6,000, more than 3 times list. Nvidia's data center revenue grew from $10.6 billion in fiscal 2022 to $193.7 billion in fiscal 2026 while gaming was $16.0 billion, and TrendForce says DRAM contract prices rose about 93% to 98% in Q1 2026 as memory makers prioritized server memory (sources: Nvidia releases and FY2026 10-K, TrendForce, Tom's Hardware, GameGPU). News and education, not financial advice. #Shorts #gpu #nvidia",
+  "tags": [
+   "why are graphics cards so expensive",
+   "rtx 5090 price",
+   "gpu prices 2026",
+   "memory shortage",
+   "nvidia data center revenue"
+  ]
+ }
+}
