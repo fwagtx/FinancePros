@@ -1,0 +1,190 @@
+{
+ "series": "ticker",
+ "header": "Mortgage Rates Up\na Point in a Year",
+ "cover": {
+  "title": "Same Loan, More",
+  "prop": "house",
+  "label": "30Y",
+  "value": "+$273"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Same loan, $273 more a month than last year.",
+   "say": "Same loan, two hundred seventy-three dollars more a month than last year.",
+   "scene": {
+    "t": "hook",
+    "title": "Pay [More] Now",
+    "prop": "house",
+    "label": "30Y",
+    "value": "+$273",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Freddie Mac's average 30-year rate hit 7.21% on December 24, versus 6.18% a year earlier.",
+   "say": "Freddie Mac's average thirty-year rate hit seven point two one percent on December twenty-fourth, versus six point one eight a year earlier.",
+   "scene": {
+    "t": "compare",
+    "title": "30-yr rate",
+    "left": {
+     "label": "Dec 2025",
+     "value": "6.18%",
+     "tone": "neutral",
+     "sub": "Freddie Mac"
+    },
+    "right": {
+     "label": "Dec 2026",
+     "value": "7.21%",
+     "tone": "down",
+     "sub": "Freddie Mac"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "On a $400,000 loan, that's $2,445 a month becoming $2,718, principal and interest, by our math.",
+   "say": "On a four hundred thousand dollar loan, that's twenty-four forty-five a month becoming twenty-seven eighteen, by our math.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "At 6.18%",
+     "value": "$2,445"
+    },
+    "to": {
+     "label": "At 7.21%",
+     "value": "$2,718"
+    },
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Each late December: 3.11% in 2021, now 7.21%, the highest of the six.",
+   "say": "Each late December: three point one one percent in twenty twenty-one, now seven point two one, the highest of the six.",
+   "scene": {
+    "t": "chart",
+    "title": "30-yr rate, late Dec",
+    "points": [
+     [
+      2021,
+      3.11
+     ],
+     [
+      2022,
+      6.42
+     ],
+     [
+      2023,
+      6.61
+     ],
+     [
+      2024,
+      6.85
+     ],
+     [
+      2025,
+      6.18
+     ],
+     [
+      2026,
+      7.21
+     ]
+    ],
+    "suffix": "%",
+    "end": "7.21%",
+    "color": "down",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The Fed started 2026 at 3.5% to 3.75%, then hiked twice.",
+   "say": "The Fed started twenty twenty-six at three and a half to three and three-quarters percent, then hiked twice.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "Jan",
+      "what": "At 3.50-3.75%"
+     },
+     {
+      "when": "Sep 16",
+      "what": "Hike to 3.75-4%"
+     },
+     {
+      "when": "Oct 28",
+      "what": "Hold"
+     },
+     {
+      "when": "Dec 9",
+      "what": "Hike to 4-4.25%"
+     }
+    ],
+    "reveal": 4,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But mortgages track long-term bond yields, not the Fed directly, and those climbed too.",
+   "say": "But mortgages track long-term bond yields, not the Fed directly, and those climbed too.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Mortgages follow",
+     "bond yields"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Wednesday at 2 PM Eastern, the Fed releases its December meeting minutes.",
+   "say": "Wednesday at two PM Eastern, the Fed releases its December meeting minutes.",
+   "scene": {
+    "t": "news",
+    "headline": "Fed December minutes due Wednesday, 2 PM ET",
+    "source": "Federal Reserve, Dec 30, 2026",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Shopping for a loan? Rates vary by lender, so compare a few quotes.",
+   "say": "Shopping for a loan? Rates vary by lender, so compare a few quotes.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Compare quotes",
+     "from lenders"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "mood": "happy"
+   }
+  }
+ ],
+ "post": {
+  "title": "Same mortgage, $273 more a month than a year ago",
+  "ig": "Same loan, about $273 more a month than last year.\nFreddie Mac's average 30-year mortgage rate was 7.21% on Dec 24, 2026, up from 6.18% a year earlier.\nOn a $400,000 loan, that's about $2,445 a month becoming $2,718 (principal and interest, our math).\nThe Fed raised rates on Sept 16 and Dec 9, 2026, to 4%-4.25%. Its December meeting minutes come out Wednesday, Dec 30, at 2 PM ET.\nSources: Freddie Mac PMMS (Dec 24, 2026), FRED, Federal Reserve (Sept 16 and Dec 9, 2026), CBS News, CNBC.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#mortgage #mortgagerates #federalreserve #moneynews #financeprostv",
+  "tiktok": "Same loan, $273 more a month than last year. Mortgage rates hit 7.21%. Not financial advice. #moneytok #personalfinance #mortgage #financeprostv",
+  "yt_desc": "Freddie Mac's average 30-year mortgage rate was 7.21% on December 24, 2026, up from 6.18% a year earlier, which adds about $273 a month on a $400,000 loan by our math. The Fed raised rates twice in 2026, to 4%-4.25%, and releases its December meeting minutes on Wednesday, December 30. Sources: Freddie Mac, FRED, Federal Reserve. News and education, not financial advice. #Shorts #mortgagerates #personalfinance",
+  "tags": [
+   "mortgage rates 2026",
+   "Freddie Mac mortgage rate",
+   "Fed rate hike",
+   "FOMC minutes",
+   "mortgage payment"
+  ]
+ }
+}
