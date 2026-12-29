@@ -1,0 +1,200 @@
+{
+ "id": "2027-02-27-explainer",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Commission pay:\ndraws and quotas",
+ "cover": {
+  "title": "The Paycheck IOU",
+  "prop": "paper",
+  "label": "IOU",
+  "value": "$1,200"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Your sales paycheck can come with a debt attached.",
+   "say": "Your sales paycheck can come with a debt attached.",
+   "scene": {
+    "t": "hook",
+    "title": "The [Draw]",
+    "prop": "paper",
+    "label": "IOU",
+    "value": "-$1,200",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It's a draw: an advance on commissions you haven't earned yet.",
+   "say": "It's a draw: an advance on commissions you haven't earned yet.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Draw = advance",
+     "on commission"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Sales can pay well: the median wholesale rep earned $66,780 in May 2024, up from $61,600 in May 2021.",
+   "say": "Sales can pay well: the median wholesale rep earned about sixty-seven thousand in May twenty twenty-four, up from about sixty-two thousand in twenty twenty-one.",
+   "scene": {
+    "t": "chart",
+    "title": "Wholesale rep median",
+    "points": [
+     [
+      2021,
+      61600
+     ],
+     [
+      2022,
+      63230
+     ],
+     [
+      2023,
+      65630
+     ],
+     [
+      2024,
+      66780
+     ]
+    ],
+    "prefix": "$",
+    "end": "$66,780",
+    "color": "up",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Hypothetical: your draw is $3,000 a month, but you earn just $1,800.",
+   "say": "Hypothetical: your draw is three thousand a month, but you earn just eighteen hundred.",
+   "scene": {
+    "t": "compare",
+    "title": "Example",
+    "left": {
+     "label": "Draw",
+     "value": "$3,000",
+     "tone": "neutral",
+     "sub": "paid to you"
+    },
+    "right": {
+     "label": "Earned",
+     "value": "$1,800",
+     "tone": "down",
+     "sub": "commission"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "If it's recoverable, the $1,200 gap rolls over, so a $5,000 month pays $3,800.",
+   "say": "If it's recoverable, that twelve hundred dollar gap rolls over, so a five thousand dollar month pays thirty-eight hundred.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Earned month 2",
+     "value": "$5,000"
+    },
+    "to": {
+     "label": "Paid after gap",
+     "value": "$3,800"
+    },
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Non-recoverable? The gap is forgiven, and you keep all $5,000.",
+   "say": "Non-recoverable? The gap is forgiven, and you keep all five thousand.",
+   "scene": {
+    "t": "split",
+    "title": "Two draws",
+    "left": {
+     "title": "Recover",
+     "items": [
+      "Gap rolls over",
+      "Paid $3,800"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Forgiven",
+     "items": [
+      "Gap erased",
+      "Paid $5,000"
+     ],
+     "tone": "up"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Surprise: covered inside sales reps must still average at least $7.25 an hour, every week.",
+   "say": "Surprise: covered inside sales reps must still average at least seven twenty-five an hour, every week.",
+   "scene": {
+    "t": "stat",
+    "label": "Federal pay floor",
+    "value": "$7.25/hr",
+    "tone": "up",
+    "sub": "Since July 2009",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Retail can skip overtime only if your rate tops $10.875 an hour, with over half from commission.",
+   "say": "Retail can skip overtime only if your rate tops about ten eighty-eight an hour, with over half from commission.",
+   "scene": {
+    "t": "list",
+    "title": "No-overtime test",
+    "items": [
+     "Retail or service",
+     "Over $10.875/hr",
+     "Commission over half"
+    ],
+    "reveal": 3,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Before signing, ask: is my draw recoverable, and what's the quota?",
+   "say": "Before signing, ask: is my draw recoverable, and what's the quota?",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Recoverable?",
+     "What quota?"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Not financial advice."
+   }
+  }
+ ],
+ "post": {
+  "title": "How a commission draw can turn into a debt",
+  "ig": "Your sales paycheck can come with a debt attached.\nA draw is cash advanced against commissions you haven't earned yet. Our hypothetical math: a $3,000 monthly draw with $1,800 earned leaves a $1,200 gap. With a recoverable draw, a $5,000 month then pays $3,800; with a non-recoverable draw, you keep the full $5,000.\nCommission jobs can pay well: the BLS median for wholesale and manufacturing sales reps (non-technical) was $66,780 in May 2024, up from $61,600 in May 2021.\nUnder federal law, covered nonexempt workers must still get at least $7.25 an hour each workweek, and the retail overtime exemption for commissioned staff (Section 7(i)) only applies if the regular rate tops 1.5 times minimum wage ($10.875) and commissions are over half of pay. State rules can be stricter.\nSources: US Department of Labor Fact Sheets #20 and #17F, DOL minimum wage FAQ, BLS Occupational Employment and Wage Statistics.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#commission #salesjobs #paycheck #personalfinance #financeprostv",
+  "tiktok": "A commission draw can turn into a debt. Recoverable vs non-recoverable. Not financial advice. #moneytok #personalfinance #salesjobs #financeprostv",
+  "yt_desc": "A draw is an advance against commissions you haven't earned yet: with a recoverable draw, a $1,200 shortfall on a hypothetical $3,000 monthly draw comes out of the next $5,000 month, leaving $3,800, while a non-recoverable draw forgives it. BLS puts the May 2024 median for non-technical wholesale and manufacturing sales reps at $66,780, up from $61,600 in May 2021. Per the US Department of Labor, covered nonexempt workers still get at least $7.25 an hour each workweek, and the Section 7(i) retail overtime exemption requires a regular rate above 1.5 times minimum wage and more than half of pay from commissions. News and education, not financial advice. #Shorts #personalfinance #salesjobs",
+  "tags": [
+   "commission pay",
+   "draw against commission",
+   "recoverable draw",
+   "sales quota",
+   "commission overtime rules"
+  ]
+ }
+}
