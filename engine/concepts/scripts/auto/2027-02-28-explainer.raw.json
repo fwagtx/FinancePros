@@ -1,0 +1,176 @@
+{
+ "series": "ticker",
+ "header": "Track one month:\nwhat changes",
+ "cover": {
+  "title": "Your Money Guess",
+  "prop": "tag",
+  "label": "$?",
+  "value": "$100"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "One study: people lowballed their weekly spending by about $100.",
+   "say": "One study: people lowballed their weekly spending by about a hundred dollars.",
+   "scene": {
+    "t": "hook",
+    "title": "Your [Guess]",
+    "prop": "tag",
+    "label": "$?",
+    "value": "$100/wk",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Canadian credit union members guessed, then tracked, and missed by about C$400 a month.",
+   "say": "Canadian credit union members guessed, then tracked, and missed by about four hundred Canadian dollars a month.",
+   "scene": {
+    "t": "stat",
+    "label": "Underpredicted",
+    "value": "C$400",
+    "tone": "down",
+    "sub": "Over 4 weeks",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And there's a lot to track: the average US household spent $81,905 in 2025, up from $72,973 in 2022.",
+   "say": "And there's a lot to track: the average US household spent about eighty-two thousand dollars in twenty twenty-five, up from about seventy-three thousand in twenty twenty-two.",
+   "scene": {
+    "t": "chart",
+    "title": "Avg yearly spending",
+    "points": [
+     [
+      2022,
+      72973
+     ],
+     [
+      2023,
+      77158
+     ],
+     [
+      2024,
+      78527
+     ],
+     [
+      2025,
+      81905
+     ]
+    ],
+    "prefix": "$",
+    "end": "$81,905",
+    "color": "up",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's about $6,825 a month, much of it on autopilot.",
+   "say": "That's about sixty-eight twenty-five a month, much of it on autopilot.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "$81,905 / 12",
+     "= $6,825/mo"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Hypothetically, a $6 daily habit is $180 a month and $2,190 a year.",
+   "say": "Hypothetically, a six dollar daily habit is a hundred eighty a month, and twenty-one ninety a year.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Per day",
+     "value": "$6"
+    },
+    "to": {
+     "label": "Per year",
+     "value": "$2,190"
+    },
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Why guess low? We picture a typical week and forget gifts, repairs and one-offs.",
+   "say": "Why guess low? We picture a typical week and forget gifts, repairs and one-offs.",
+   "scene": {
+    "t": "split",
+    "title": "Guess vs real",
+    "left": {
+     "title": "Guess",
+     "items": [
+      "Typical week",
+      "Misses one-offs"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Tracked",
+     "items": [
+      "Every purchase",
+      "Real total"
+     ],
+     "tone": "up"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A review of 138 experiments found tracking progress helps people reach goals, especially when it's written down.",
+   "say": "A review of one hundred thirty-eight experiments found tracking progress helps people reach goals, especially when it's written down.",
+   "scene": {
+    "t": "stat",
+    "label": "Experiments",
+    "value": "138",
+    "tone": "up",
+    "sub": "Mostly health",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So try one month: log every purchase, sort it, then compare it to your guess.",
+   "say": "So try one month: log every purchase, sort it, then compare the total to your guess.",
+   "scene": {
+    "t": "list",
+    "title": "One-month test",
+    "items": [
+     "Log every purchase",
+     "Sort by category",
+     "Compare to guess"
+    ],
+    "reveal": 3,
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Not financial advice."
+   }
+  }
+ ],
+ "post": {
+  "title": "Why you probably guess your spending too low",
+  "ig": "In one study, people lowballed their weekly spending by about $100.\nIn a field study published in the Journal of Marketing Research (2022), 187 Canadian credit union members underpredicted their weekly spending by about C$100 a week, roughly C$400 a month.\nBLS: the average US household spent $81,905 in 2025, up from $72,973 in 2022. That's about $6,825 a month.\nOur hypothetical math: a $6 daily habit is $180 a month and $2,190 a year.\nA meta-analysis of 138 experiments (Psychological Bulletin, 2016, mostly health goals) found monitoring progress helps people reach goals, more so when it's written down.\nSources: BLS Consumer Expenditures 2024 and 2025 releases, Journal of Marketing Research, Psychological Bulletin.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#budgeting #spending #moneyhabits #personalfinance #financeprostv",
+  "tiktok": "You likely guess your spending too low. One month of tracking shows the real number. Not financial advice. #moneytok #personalfinance #financeprostv",
+  "yt_desc": "In a field study published in the Journal of Marketing Research (2022), Canadian credit union members underpredicted their weekly spending by about C$100 a week. BLS data show the average US household spent $81,905 in 2025, about $6,825 a month, up from $72,973 in 2022, and a 2016 Psychological Bulletin meta-analysis of 138 experiments found monitoring progress helps people reach goals. Our hypothetical: a $6 daily habit is $2,190 a year. News and education, not financial advice. #Shorts #budgeting #personalfinance",
+  "tags": [
+   "track spending",
+   "budgeting tips",
+   "expense tracking",
+   "spending habits",
+   "how to budget"
+  ]
+ }
+}
