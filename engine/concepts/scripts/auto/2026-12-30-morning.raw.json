@@ -1,0 +1,191 @@
+{
+ "series": "ticker",
+ "header": "Home Prices Rose,\nThen Inflation Hit",
+ "cover": {
+  "title": "Up, Or Down?",
+  "prop": "house",
+  "label": "US",
+  "value": "+1.9%"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Home prices rose over the past year. After inflation, they fell.",
+   "say": "Home prices rose over the past year. After inflation, they fell.",
+   "scene": {
+    "t": "hook",
+    "title": "Up, or [Down]?",
+    "prop": "house",
+    "label": "US",
+    "value": "+1.9%",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Yesterday's Case-Shiller report: home prices rose 1.9% in the year to October.",
+   "say": "Yesterday's Case-Shiller report: home prices rose about one point nine percent in the year to October.",
+   "scene": {
+    "t": "stat",
+    "label": "Home prices, 1 yr",
+    "value": "+1.9%",
+    "tone": "up",
+    "sub": "Case-Shiller, Oct",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "But consumer prices rose about 3.7%, so everything else got pricier faster.",
+   "say": "But consumer prices rose about three point seven percent, so everything else got pricier faster.",
+   "scene": {
+    "t": "compare",
+    "title": "1-yr rise",
+    "left": {
+     "label": "Homes",
+     "value": "+1.9%",
+     "tone": "neutral",
+     "sub": "Case-Shiller"
+    },
+    "right": {
+     "label": "Prices",
+     "value": "+3.7%",
+     "tone": "down",
+     "sub": "S&P, BLS"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "S&P says that's 17 straight months of home prices falling after inflation.",
+   "say": "S and P says that's seventeen straight months of home prices falling after inflation.",
+   "scene": {
+    "t": "stat",
+    "label": "Real price drops",
+    "value": "17 months",
+    "tone": "down",
+    "sub": "in a row, S&P",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Each October's yearly gain: 9.2% in 2022, then 4.8%, 3.6%, 1.4%, and now 1.9%.",
+   "say": "Look at each October: prices rose nine point two percent in twenty twenty-two, then four point eight, three point six, one point four, now one point nine.",
+   "scene": {
+    "t": "chart",
+    "title": "Yearly gain, Oct",
+    "points": [
+     [
+      2022,
+      9.2
+     ],
+     [
+      2023,
+      4.8
+     ],
+     [
+      2024,
+      3.6
+     ],
+     [
+      2025,
+      1.4
+     ],
+     [
+      2026,
+      1.9
+     ]
+    ],
+    "suffix": "%",
+    "end": "1.9%",
+    "color": "down",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It depends on the city: Chicago rose 6.5%, but Seattle fell 2.8%.",
+   "say": "It depends on the city: Chicago rose six and a half percent, but Seattle fell two point eight.",
+   "scene": {
+    "t": "compare",
+    "title": "By city",
+    "left": {
+     "label": "Chicago",
+     "value": "+6.5%",
+     "tone": "up",
+     "sub": "1 yr, Oct"
+    },
+    "right": {
+     "label": "Seattle",
+     "value": "-2.8%",
+     "tone": "down",
+     "sub": "1 yr, Oct"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Owners have more dollars that buy less; for buyers, prices rise slower than everything else.",
+   "say": "So owners have more dollars that buy less, and for buyers, prices rise slower than everything else.",
+   "scene": {
+    "t": "split",
+    "title": "What it means",
+    "left": {
+     "title": "Owners",
+     "items": [
+      "More dollars",
+      "Less buying power"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Buyers",
+     "items": [
+      "Prices rise slower",
+      "Loans still pricey"
+     ],
+     "tone": "neutral"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The takeaway: a rising price isn't rising value, so check it against inflation.",
+   "say": "The takeaway: a rising price isn't rising value, so check it against inflation.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Rising price",
+     "vs. inflation"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Not financial advice. Follow for more.",
+   "say": "That's the money. Not financial advice. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "mood": "happy"
+   }
+  }
+ ],
+ "post": {
+  "title": "Home prices rose 1.9%, but fell again after inflation",
+  "ig": "Home prices rose over the past year. After inflation, they fell.\nThe S&P Cotality Case-Shiller US index rose 1.9% in the year through October 2026 (released Dec 29, 2026).\nConsumer inflation ran about 3.7%, so S&P says real home prices have now fallen 17 months in a row.\nChicago led at +6.5%; Seattle fell 2.8%.\nSources: S&P Dow Jones Indices (Case-Shiller, Dec 29, 2026), BLS.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#homeprices #housingmarket #inflation #realestate #financeprostv",
+  "tiktok": "Home prices rose 1.9%. After 3.7% inflation, they fell, for a 17th month. Not financial advice. #moneytok #personalfinance #housing #financeprostv",
+  "yt_desc": "The S&P Cotality Case-Shiller US National Home Price Index rose 1.9% in the year through October 2026, but with consumer inflation around 3.7%, S&P says inflation-adjusted home prices fell for a 17th straight month. Chicago led with a 6.5% gain while Seattle fell 2.8%. Sources: S&P Dow Jones Indices (Dec 29, 2026), BLS. News and education, not financial advice. #Shorts #homeprices #personalfinance",
+  "tags": [
+   "Case-Shiller October 2026",
+   "home prices 2026",
+   "real home prices",
+   "inflation adjusted home prices",
+   "housing market"
+  ]
+ }
+}
