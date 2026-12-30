@@ -1,0 +1,200 @@
+{
+ "id": "2027-02-28-hot",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Mortgage broker\nvs bank lender",
+ "cover": {
+  "title": "Broker or Bank?",
+  "prop": "house",
+  "label": "1/4",
+  "value": "$21K"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "A quarter point on a $350K mortgage can add $21,262.",
+   "say": "A quarter point on a mortgage can add about twenty-one thousand dollars.",
+   "scene": {
+    "t": "hook",
+    "title": "A [$21K] Gap",
+    "prop": "house",
+    "label": "1/4",
+    "value": "$21,262",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Hypothetical math: on a $350K, 30-year loan, 7.25% versus 7.00% is $59.06 more a month, or $21,262 over 360 payments.",
+   "say": "Hypothetically, on a three hundred fifty thousand dollar loan, that's fifty-nine more a month for thirty years.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "7.25% vs 7.00%",
+     "+$59.06/mo",
+     "x360 = $21,262"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Who wins? Brokers shop many lenders. Banks sell their own loans.",
+   "say": "Who wins? Brokers shop many lenders. Banks sell their own loans.",
+   "scene": {
+    "t": "compare",
+    "title": "Face-off",
+    "left": {
+     "label": "Broker",
+     "value": "Many",
+     "tone": "neutral",
+     "sub": "lenders shopped"
+    },
+    "right": {
+     "label": "Bank",
+     "value": "One",
+     "tone": "neutral",
+     "sub": "its own loans"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Brokers get paid by you or the lender, never both on one loan.",
+   "say": "Brokers get paid by you or the lender, never both on one loan.",
+   "scene": {
+    "t": "split",
+    "title": "Who pays the broker",
+    "left": {
+     "title": "You pay",
+     "items": [
+      "You pay broker",
+      "Lender can't"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Lender",
+     "items": [
+      "Lender pays",
+      "You can't"
+     ],
+     "tone": "neutral"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Pay can't depend on your rate, and steering is banned. Bank loan officers too.",
+   "say": "Pay can't depend on your rate, and steering's banned. Bank loan officers too.",
+   "scene": {
+    "t": "list",
+    "title": "The rules",
+    "items": [
+     "No pay by rate",
+     "No steering",
+     "Banks too"
+    ],
+    "reveal": 3,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Rates raise the stakes. Freddie Mac's 30-year average climbed from 2.96% in 2021 to about 6.6% in 2025.",
+   "say": "Rates raise the stakes. Freddie Mac's thirty-year average climbed from about three percent in twenty twenty-one to six point six in twenty twenty-five.",
+   "scene": {
+    "t": "chart",
+    "title": "30-yr avg rate",
+    "points": [
+     [
+      2021,
+      2.96
+     ],
+     [
+      2022,
+      5.34
+     ],
+     [
+      2023,
+      6.81
+     ],
+     [
+      2024,
+      6.72
+     ],
+     [
+      2025,
+      6.6
+     ]
+    ],
+    "suffix": "%",
+    "end": "6.6%",
+    "color": "up",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The surprise? In a CFPB survey, almost half of borrowers seriously considered just one lender or broker.",
+   "say": "The surprise? In a federal survey, almost half of borrowers seriously considered just one lender or broker.",
+   "scene": {
+    "t": "stat",
+    "label": "Weighed 1 lender",
+    "value": "~Half",
+    "tone": "down",
+    "sub": "CFPB, 2015 report",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In late 2022, Freddie Mac estimated four or more quotes could have saved over $1,200 a year.",
+   "say": "In late twenty twenty-two, Freddie Mac found four-plus quotes could have saved over twelve hundred a year.",
+   "scene": {
+    "t": "news",
+    "headline": "Freddie Mac: 4+ quotes could have saved $1,200+ a year",
+    "source": "Freddie Mac, Feb 2023 (Oct-Nov 2022 data)",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Broker or bank, each Loan Estimate lists rate, points and fees.",
+   "say": "Broker or bank, each Loan Estimate lists rate, points and fees.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Loan Estimate",
+     "Rate + points",
+     "+ lender fees"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Same form, any lender."
+   }
+  }
+ ],
+ "post": {
+  "title": "Mortgage broker vs bank: why a quarter point is worth $21K",
+  "ig": "A quarter point on a $350K mortgage can add $21,262 (our hypothetical math: 7.25% vs 7.00%, 30 years, $59.06 a month).\nA broker shops your loan to several lenders; a bank offers its own loans. Brokers are paid by you or by the lender, and federal rules (Regulation Z) bar both on one loan, bar pay based on your rate, and bar steering. The rules cover bank loan officers too.\nA CFPB survey (2015 report) found almost half of borrowers seriously considered only one lender or broker. Freddie Mac estimated four or more quotes could have saved over $1,200 a year in late 2022.\nSources: CFPB, Regulation Z, Freddie Mac PMMS and research.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#mortgage #homebuying #mortgagerates #firsttimehomebuyer #financeprostv",
+  "tiktok": "Broker vs bank: a quarter point can add $21K to a mortgage. Not financial advice. #moneytok #personalfinance #mortgage #homebuying #financeprostv",
+  "yt_desc": "Mortgage broker or bank lender? Our hypothetical math shows a quarter point on a $350,000, 30-year loan adds $59.06 a month, or $21,262 over the full term. Federal Regulation Z rules bar brokers and loan officers from being paid by both you and the lender, from pay tied to your rate, and from steering; a CFPB survey found almost half of borrowers seriously considered only one lender or broker, and Freddie Mac estimated four or more quotes could have saved over $1,200 a year in late 2022 (sources: CFPB, Freddie Mac). News and education, not financial advice. #Shorts #mortgage #homebuying",
+  "tags": [
+   "mortgage broker vs bank",
+   "mortgage broker",
+   "how mortgage brokers get paid",
+   "shopping for a mortgage",
+   "mortgage rates"
+  ]
+ }
+}
