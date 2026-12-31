@@ -1,0 +1,203 @@
+{
+ "series": "ticker",
+ "header": "Vanguard is owned by\nits own funds",
+ "cover": {
+  "title": "Vanguard's Owner",
+  "prop": "paper",
+  "label": "V",
+  "value": "0.07%"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Vanguard has no outside owners. Its own funds own it.",
+   "say": "Vanguard has no outside owners. Its own funds own it.",
+   "scene": {
+    "t": "hook",
+    "title": "Who [Owns] It?",
+    "prop": "paper",
+    "label": "V",
+    "value": "No stock",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "You own the funds, the funds own Vanguard, so no one else wants a profit.",
+   "say": "You own the funds, the funds own Vanguard, so no one else wants a profit.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "You own funds",
+     "Funds own it"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Vanguard says that means lower fees: 0.07% a year, as of Dec 2025.",
+   "say": "Vanguard says that means lower fees: point oh seven percent a year, as of December twenty twenty-five.",
+   "scene": {
+    "t": "stat",
+    "label": "Vanguard avg fee",
+    "value": "0.07%",
+    "tone": "up",
+    "sub": "Vanguard, 12/31/25",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The industry average, per Morningstar data, was 0.44%.",
+   "say": "The industry average, per Morningstar data, was point four four percent.",
+   "scene": {
+    "t": "compare",
+    "title": "Avg fee",
+    "left": {
+     "label": "Vanguard",
+     "value": "0.07%",
+     "tone": "up",
+     "sub": "asset-weighted"
+    },
+    "right": {
+     "label": "Industry",
+     "value": "0.44%",
+     "tone": "down",
+     "sub": "Morningstar"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "On $10,000, that's $7 a year versus $44.",
+   "say": "On ten thousand dollars, that's seven dollars a year versus forty-four.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "0.07%: $7/yr",
+     "0.44%: $44/yr"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our hypothetical: 30 years at 6% before fees, and the gap grows to $5,611.",
+   "say": "Our hypothetical: thirty years at six percent before fees, and the gap grows to about fifty-six hundred dollars.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "At 0.44%",
+     "value": "$50,697"
+    },
+    "to": {
+     "label": "At 0.07%",
+     "value": "$56,308"
+    },
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Fees fell industry-wide: ICI says stock funds averaged 0.99% in 2000, and 0.40% in 2025.",
+   "say": "Fees fell industry-wide: I C I says stock funds averaged point nine nine percent in two thousand, and point four in twenty twenty-five.",
+   "scene": {
+    "t": "chart",
+    "title": "Stock fund fee %",
+    "points": [
+     [
+      2000,
+      0.99
+     ],
+     [
+      2005,
+      0.91
+     ],
+     [
+      2010,
+      0.83
+     ],
+     [
+      2015,
+      0.68
+     ],
+     [
+      2020,
+      0.5
+     ],
+     [
+      2025,
+      0.4
+     ]
+    ],
+    "suffix": "%",
+    "end": "0.40%",
+    "color": "down",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Vanguard cut fees on 87 funds in 2025, then 53 in 2026.",
+   "say": "Vanguard cut fees on eighty-seven funds in twenty twenty-five, then fifty-three in twenty twenty-six.",
+   "scene": {
+    "t": "list",
+    "title": "Fee cuts",
+    "items": [
+     "Feb 2025: 87 funds",
+     "Feb 2026: 53 funds"
+    ],
+    "reveal": 2,
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Other low-cost providers exist too; either way, the expense ratio is the number to compare.",
+   "say": "Other low-cost providers exist too; either way, the expense ratio is the number to compare.",
+   "scene": {
+    "t": "split",
+    "title": "The fee",
+    "left": {
+     "title": "Low fee",
+     "items": [
+      "More stays yours"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "High fee",
+     "items": [
+      "Paid every year"
+     ],
+     "tone": "down"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "News and education, not financial advice."
+   }
+  }
+ ],
+ "post": {
+  "title": "Vanguard is owned by its own funds. What it means for fees",
+  "ig": "Vanguard has no outside owners: its funds own the company, and fund shareholders own the funds.\nVanguard says it returns what would be profit as lower fees: its asset-weighted average expense ratio was 0.07% vs a 0.44% industry average (Vanguard and Morningstar, as of Dec 31, 2025).\nOn $10,000 that's $7 a year vs $44. Our hypothetical math: 30 years at 6% before fees grows to $56,308 vs $50,697, a $5,611 gap.\nIndustry fees fell too: ICI's asset-weighted average for equity mutual funds dropped from 0.99% in 2000 to 0.40% in 2025. Vanguard cut fees on 87 funds in Feb 2025 and 53 funds in Feb 2026, with expected savings of more than half a billion dollars.\nSources: Vanguard, Morningstar, Investment Company Institute.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#vanguard #howtheymakemoney #expenseratio #investingbasics #financeprostv",
+  "tiktok": "Vanguard has no outside owners. Its funds own it. What that means for fees. Not financial advice. #moneytok #personalfinance #vanguard #financeprostv",
+  "yt_desc": "Vanguard is owned by its funds, which are owned by fund shareholders, so there are no outside owners. Its average expense ratio was 0.07% vs a 0.44% industry average as of Dec 31, 2025 (Vanguard, Morningstar), and ICI data show the average equity mutual fund fee fell from 0.99% in 2000 to 0.40% in 2025. Our hypothetical: $10,000 over 30 years at 6% before fees ends about $5,611 apart. News and education, not financial advice. #Shorts #vanguard #howtheymakemoney",
+  "tags": [
+   "how vanguard makes money",
+   "who owns vanguard",
+   "expense ratio explained",
+   "how they make money",
+   "mutual fund fees"
+  ]
+ }
+}
