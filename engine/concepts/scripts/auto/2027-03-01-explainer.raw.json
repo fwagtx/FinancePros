@@ -1,0 +1,198 @@
+{
+ "series": "acorn",
+ "header": "Acorn Economics\nRefunds aren't free",
+ "cover": {
+  "title": "Free Acorns?",
+  "prop": "acorns",
+  "label": "IRS",
+  "value": "$0"
+ },
+ "lines": [
+  {
+   "who": "nutty",
+   "text": "Squirrel's big tax refund? Its own acorns, with zero interest.",
+   "say": "Squirrel's big tax refund? Its own acorns, with zero interest.",
+   "scene": {
+    "t": "hook",
+    "title": "Free [acorns]?",
+    "prop": "acorns",
+    "label": "IRS",
+    "value": "0%",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "The average refund hit $3,366 in 2026, through mid-October.",
+   "say": "The average refund hit three thousand three hundred sixty-six dollars in twenty twenty-six, through mid-October.",
+   "scene": {
+    "t": "stat",
+    "label": "Avg refund, 2026",
+    "value": "$3,366",
+    "tone": "up",
+    "sub": "IRS, thru Oct 16",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "That's up 10.3% from 2025, after several years near $3,000.",
+   "say": "That's up about ten percent from twenty twenty-five, after several years near three thousand dollars.",
+   "scene": {
+    "t": "chart",
+    "title": "Avg refund, thru Oct",
+    "points": [
+     [
+      2022,
+      3129
+     ],
+     [
+      2023,
+      2977
+     ],
+     [
+      2024,
+      3004
+     ],
+     [
+      2025,
+      3052
+     ],
+     [
+      2026,
+      3366
+     ]
+    ],
+    "prefix": "$",
+    "end": "$3,366",
+    "color": "up",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "But a refund is mostly your own pay, withheld too much.",
+   "say": "But a refund is mostly your own pay, withheld too much.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Refund =",
+     "overwithheld"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Squirrel lent the IRS acorns all year. Refunded on time? Zero interest.",
+   "say": "Squirrel lent the I R S acorns all year. Refunded on time? Zero interest.",
+   "scene": {
+    "t": "squirrel",
+    "kind": "bank",
+    "caption": "Interest: $0",
+    "label": "IRS",
+    "mood": "sad"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Our math: $3,366 / 12 = $280.50 a month.",
+   "say": "Our math: divided by twelve, that's two hundred eighty dollars and fifty cents a month.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Refund",
+     "value": "$3,366"
+    },
+    "to": {
+     "label": "Per month",
+     "value": "$280.50"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Hypothetically, saved monthly at 4%, that earns about $62 in a year. The IRS pays $0.",
+   "say": "Hypothetically, saved monthly at four percent, that earns about sixty-two dollars in a year. The I R S pays zero.",
+   "scene": {
+    "t": "compare",
+    "title": "One year",
+    "left": {
+     "label": "IRS",
+     "value": "$0",
+     "tone": "down",
+     "sub": "no interest"
+    },
+    "right": {
+     "label": "Savings",
+     "value": "$62",
+     "tone": "up",
+     "sub": "hypothetical 4%"
+    },
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Withholding can be changed with a new W-4. It's a tradeoff either way.",
+   "say": "Withholding can be changed with a new W four. It's a tradeoff either way.",
+   "scene": {
+    "t": "split",
+    "title": "The tradeoff",
+    "left": {
+     "title": "More held",
+     "items": [
+      "Smaller checks",
+      "Bigger refund"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Less held",
+     "items": [
+      "Bigger checks",
+      "Smaller refund",
+      "Maybe a bill"
+     ],
+     "tone": "neutral"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Some squirrels like the refund as forced savings. Just know whose acorns they are.",
+   "say": "Some squirrels like the refund as forced savings. Just know whose acorns they are.",
+   "scene": {
+    "t": "squirrel",
+    "kind": "pile",
+    "caption": "Your acorns",
+    "label": "W-4",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "nutty",
+   "text": "Squirrel explained tax refunds. Squirrel would like one follow.",
+   "say": "Squirrel explained tax refunds. Squirrel would like one follow.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Not financial advice."
+   }
+  }
+ ],
+ "post": {
+  "title": "Why a bigger tax refund isn't free money",
+  "ig": "Your big tax refund is your own money, returned with zero interest.\nThe average IRS refund was $3,366 in 2026 (cumulative through Oct 16, 2026), up 10.3% from $3,052 at the same point in 2025; about 2 in 3 returns got one.\nA refund is mostly pay that was withheld beyond what you owed. The IRS generally pays no interest if it refunds within 45 days of the due date.\nOur hypothetical math: $3,366 / 12 = $280.50 a month; saved monthly at a hypothetical 4% APY, that would earn about $62 in a year.\nWithholding can be changed with a new Form W-4; less withholding means bigger paychecks but a smaller refund or a possible bill.\nSources: IRS Filing Season Statistics (2022-2026), 26 U.S.C. 6611, IRS Tax Withholding Estimator.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#acorneconomics #taxrefund #taxes #personalfinance #financeprostv",
+  "tiktok": "Your tax refund is your own money back, with zero interest. Not financial advice. #moneytok #personalfinance #taxrefund #financeprostv",
+  "yt_desc": "The average IRS refund was $3,366 in 2026 (cumulative through Oct 16, 2026), up 10.3% from 2025, but a refund is mostly overwithheld pay, and the IRS generally pays no interest on refunds issued within 45 days. Our hypothetical math: $280.50 a month saved at a hypothetical 4% would earn about $62 in a year. Sources: IRS Filing Season Statistics, 26 U.S.C. 6611, IRS Tax Withholding Estimator. News and education, not financial advice. #Shorts #taxes #personalfinance",
+  "tags": [
+   "tax refund explained",
+   "tax withholding W-4",
+   "average tax refund 2026",
+   "interest free loan to IRS",
+   "acorn economics"
+  ]
+ }
+}
