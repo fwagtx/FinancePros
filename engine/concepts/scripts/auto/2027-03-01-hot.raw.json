@@ -1,0 +1,180 @@
+{
+ "series": "ticker",
+ "header": "Scam alert: fake\nAirbnb messages",
+ "cover": {
+  "title": "The 10% Off Trap",
+  "prop": "tag",
+  "label": "10%",
+  "value": "SCAM"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "10% off if you pay outside Airbnb? That's the scam.",
+   "say": "Ten percent off if you pay outside Airbnb? That's the scam.",
+   "scene": {
+    "t": "hook",
+    "title": "The [10%] Trap",
+    "prop": "tag",
+    "label": "10%",
+    "value": "SCAM",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It starts with a friendly message asking to chat by text instead.",
+   "say": "It starts with a friendly message asking to chat by text instead.",
+   "scene": {
+    "t": "list",
+    "title": "The playbook",
+    "items": [
+     "Chat off the app",
+     "Fake payment link",
+     "Wire, Zelle, gift card"
+    ],
+    "reveal": 1,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then a lookalike payment link, or a wire, Zelle or gift card request.",
+   "say": "Then a lookalike payment link, or a wire, Zelle or gift card request.",
+   "scene": {
+    "t": "list",
+    "keep": true,
+    "reveal": 3,
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Hypothetical: 5 nights x $180 + $200 fees = $1,100 on Airbnb.",
+   "say": "Say five nights at one eighty, plus two hundred in fees: eleven hundred.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "5 x $180 = $900",
+     "+ $200 fees",
+     "= $1,100"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Pay outside for 10% off: save $110, risk $990.",
+   "say": "Pay outside for ten percent off: save a hundred ten, risk nine ninety.",
+   "scene": {
+    "t": "compare",
+    "title": "Same stay",
+    "left": {
+     "label": "On Airbnb",
+     "value": "$1,100",
+     "tone": "up",
+     "sub": "AirCover"
+    },
+    "right": {
+     "label": "Off-app",
+     "value": "$990",
+     "tone": "down",
+     "sub": "10% off, no cover"
+    },
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Airbnb says paying for your booking outside it means losing AirCover protection.",
+   "say": "Airbnb says paying outside it means losing its AirCover protection.",
+   "scene": {
+    "t": "quote",
+    "text": "If you pay for your booking outside of Airbnb, you will lose the AirCover protection that comes with booking through our platform.",
+    "source": "Airbnb Help Center",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Fraud losses reported to the FTC climbed from $8.8B in 2022 to $15.9B in 2025.",
+   "say": "Reported fraud losses to the F T C climbed from eight point eight billion in twenty twenty-two to fifteen point nine billion in twenty twenty-five.",
+   "scene": {
+    "t": "chart",
+    "title": "Reported fraud loss",
+    "points": [
+     [
+      2022,
+      8.8
+     ],
+     [
+      2023,
+      10.0
+     ],
+     [
+      2024,
+      12.5
+     ],
+     [
+      2025,
+      15.9
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$15.9B",
+    "color": "up",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The surprise? In 2025 FTC data, bank transfers beat even crypto for losses.",
+   "say": "The surprise? In twenty twenty-five, bank transfers beat even crypto for losses.",
+   "scene": {
+    "t": "stat",
+    "label": "Top loss method",
+    "value": "Bank pay",
+    "tone": "down",
+    "sub": "FTC, 2025 data",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Pushed off the app? Report it to Airbnb and ReportFraud.ftc.gov.",
+   "say": "Pushed off the app? Report it to Airbnb and Report Fraud dot F T C dot gov.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Report to Airbnb",
+     "+ ReportFraud",
+     ".ftc.gov"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Stay and pay in the app."
+   }
+  }
+ ],
+ "post": {
+  "title": "Airbnb scam alert: the 10% off deal to pay outside the app",
+  "ig": "10% off if you pay outside Airbnb? That's the scam.\nFake hosts and lookalike pages move you to text or email, then ask for a wire, Zelle, gift cards or a fake payment link.\nOur hypothetical math: a $1,100 stay drops to $990 off-app. You save $110 and risk $990, and Airbnb says paying outside the platform means losing AirCover protection.\nFraud losses reported to the FTC rose from $8.8B in 2022 to $15.9B in 2025; in 2025 bank transfers led all payment methods in losses. Report scams to Airbnb and ReportFraud.ftc.gov.\nSources: Airbnb Help Center, FTC Consumer Sentinel data and consumer advice.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#scamalert #airbnb #travelscams #fraud #financeprostv",
+  "tiktok": "10% off to pay outside Airbnb? That's the scam. Not financial advice. #moneytok #personalfinance #scamalert #airbnb #financeprostv",
+  "yt_desc": "Fake Airbnb messages try to move you off the app, then ask for a wire, Zelle, gift cards or a lookalike payment link. In our hypothetical, 10% off a $1,100 stay saves $110 but risks $990, and Airbnb's help center says paying outside the platform means losing AirCover; FTC data show reported fraud losses rose from $8.8 billion in 2022 to $15.9 billion in 2025 (sources: Airbnb Help Center, FTC). Report scams to Airbnb and ReportFraud.ftc.gov. News and education, not financial advice. #Shorts #scamalert #airbnb",
+  "tags": [
+   "airbnb scam",
+   "airbnb scam alert",
+   "vacation rental scam",
+   "pay outside airbnb",
+   "travel scams"
+  ]
+ }
+}
