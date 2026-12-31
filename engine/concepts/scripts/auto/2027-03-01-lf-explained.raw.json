@@ -1,1660 +1,1660 @@
 {
- "series": "ticker",
- "header": "EXPLAINED",
- "cover": {
-  "title": "Who Really Pays?",
-  "prop": "customs",
-  "label": "CBP",
-  "value": "$130B"
- },
- "lines": [
-  {
-   "who": "ticker",
-   "text": "Roughly $130 billion in tariffs got refunded. Not to shoppers.",
-   "say": "Roughly a hundred thirty billion in tariffs got refunded. Not to shoppers.",
-   "scene": {
-    "t": "hook",
-    "title": "$130B [back]",
+  "series": "ticker",
+  "header": "EXPLAINED",
+  "cover": {
+    "title": "Who Really Pays?",
     "prop": "customs",
     "label": "CBP",
-    "value": "$130B",
-    "mood": "shock"
-   }
+    "value": "$130B"
   },
-  {
-   "who": "ticker",
-   "text": "That's the CBO's estimate for fiscal 2026, after the Supreme Court struck down one set of tariffs in February 2026.",
-   "say": "That's the Congressional Budget Office's estimate for fiscal twenty twenty-six, after the Supreme Court struck down one set of tariffs in February twenty twenty-six.",
-   "scene": {
-    "t": "stat",
-    "label": "Tariff refunds",
-    "value": "~$130B",
-    "tone": "neutral",
-    "sub": "CBO, fiscal 2026"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "The money went back to US importers, the companies that legally paid those tariffs at the border.",
-   "say": "The money went back to US importers, the companies that legally paid those tariffs at the border.",
-   "scene": {
-    "t": "building",
-    "kind": "customs",
-    "name": "US CUSTOMS",
-    "label": "Refunds",
-    "caption": "Paid back to importers"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Not the foreign country, not the shopper at the register. That one detail explains a lot about how tariffs really work.",
-   "say": "Not the foreign country, and not the shopper at the register. That one detail explains a lot about how tariffs really work.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "The importer pays",
-     "at the border"
-    ],
-    "mood": "think"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Because when people argue about tariffs, they're usually arguing about one question: who actually ends up paying?",
-   "say": "Because when people argue about tariffs, they're usually arguing about one question: who actually ends up paying?",
-   "scene": {
-    "t": "countries",
-    "cast": [
-     {
-      "name": "us",
-      "mood": "worried",
-      "says": "Who pays?"
-     },
-     {
-      "name": "china",
-      "mood": "happy",
-      "says": "Not us, legally."
-     }
-    ],
-    "caption": "Who pays the toll?"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "By the end, you'll know who pays, how the math works, who really bears the cost, and why governments use tariffs anyway.",
-   "say": "By the end, you'll know who pays, how the math works, who really bears the cost, and why governments use tariffs anyway.",
-   "scene": {
-    "t": "list",
-    "title": "Coming up",
-    "items": [
-     "Who pays, legally",
-     "How the math works",
-     "Who really pays",
-     "Why countries use them"
-    ],
-    "reveal": 4
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Quick note: this is education, not advice, and we don't take sides. Let's go.",
-   "say": "Quick note: this is education, not advice, and we don't take sides. Let's go.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "Education,",
-     "not advice"
-    ],
-    "mood": "happy"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Chapter 1. What a tariff actually is.",
-   "say": "Chapter one. What a tariff actually is.",
-   "scene": {
-    "t": "chapter",
-    "n": 1,
-    "title": "What a tariff is"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "A tariff, or customs duty, is simply a tax on goods coming into a country.",
-   "say": "A tariff, or customs duty, is simply a tax on goods coming into a country.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "Tariff =",
-     "a tax on imports"
-    ],
-    "mood": "think"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "In the US, it's collected by US Customs and Border Protection, or CBP, when the goods enter the country.",
-   "say": "In the US, it's collected by US Customs and Border Protection, or C B P, when the goods enter the country.",
-   "scene": {
-    "t": "building",
-    "kind": "customs",
-    "name": "US CUSTOMS",
-    "label": "CBP",
-    "caption": "Collected at entry"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "So who actually writes the check? A party called the importer of record.",
-   "say": "So who actually writes the check? A party called the importer of record.",
-   "scene": {
-    "t": "hook",
-    "title": "Who [pays]?",
-    "prop": "box",
-    "label": "IOR",
-    "value": "Importer",
-    "mood": "think"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Customs rules define the importer as the party primarily liable for the duties, usually the US company bringing the goods in.",
-   "say": "Customs rules define the importer as the party primarily liable for the duties, usually the US company bringing the goods in.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "Importer of record",
-     "= owes the duty"
-    ]
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "The importer of record files the entry, classifies the goods, and pays the duty, often with help from a customs broker.",
-   "say": "The importer of record files the entry, classifies the goods, and pays the duty, often with help from a customs broker.",
-   "scene": {
-    "t": "list",
-    "title": "Importer's job",
-    "items": [
-     "File the entry",
-     "Classify the goods",
-     "Pay the duty"
-    ],
-    "reveal": 3
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "But hiring a broker doesn't shift the legal duty. If the broker doesn't pay Customs, the importer still owes it.",
-   "say": "But hiring a broker doesn't shift the legal duty. If the broker doesn't pay Customs, the importer still owes it.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "Broker didn't pay?",
-     "Importer owes"
-    ],
-    "mood": "worried"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Notice who's missing: the foreign seller. Customs doesn't send the exporter, or its government, a bill.",
-   "say": "Notice who's missing: the foreign seller. Customs doesn't send the exporter, or its government, a bill.",
-   "scene": {
-    "t": "countries",
-    "cast": [
-     {
-      "name": "mexico",
-      "mood": "happy",
-      "says": "Here's your order."
-     },
-     {
-      "name": "us",
-      "mood": "worried",
-      "says": "Plus the duty..."
-     }
-    ],
-    "caption": "The seller isn't billed"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "That's who pays legally. Who bears the cost in the end is what economists call incidence. We'll get there.",
-   "say": "That's who pays legally. Who bears the cost in the end is what economists call incidence. We'll get there.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "Who pays legally",
-     "vs who bears it"
-    ],
-    "mood": "think"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Economically, the cost can be split among importers, stores, shoppers, and sometimes foreign sellers.",
-   "say": "Economically, the cost can be split among importers, stores, shoppers, and sometimes foreign sellers.",
-   "scene": {
-    "t": "split",
-    "title": "Two questions",
-    "left": {
-     "title": "Legally",
-     "items": [
-      "Importer of record"
-     ],
-     "tone": "neutral"
+  "lines": [
+    {
+      "who": "ticker",
+      "text": "Roughly $130 billion in tariffs got refunded. Not to shoppers.",
+      "say": "Roughly a hundred thirty billion in tariffs got refunded. Not to shoppers.",
+      "scene": {
+        "t": "hook",
+        "title": "$130B [back]",
+        "prop": "customs",
+        "label": "CBP",
+        "value": "$130B",
+        "mood": "shock"
+      }
     },
-    "right": {
-     "title": "Who bears",
-     "items": [
-      "Firms, shoppers",
-      "Some sellers"
-     ],
-     "tone": "neutral"
+    {
+      "who": "ticker",
+      "text": "That's the CBO's estimate for fiscal 2026, after a February 2026 Supreme Court ruling struck down tariffs imposed under an emergency-powers law.",
+      "say": "That's the Congressional Budget Office's estimate for fiscal twenty twenty-six, after a February twenty twenty-six Supreme Court ruling struck down tariffs imposed under an emergency-powers law.",
+      "scene": {
+        "t": "stat",
+        "label": "Tariff refunds",
+        "value": "~$130B",
+        "tone": "neutral",
+        "sub": "CBO, fiscal 2026"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "The money went back to US importers, the companies that legally paid those tariffs at the border.",
+      "say": "The money went back to US importers, the companies that legally paid those tariffs at the border.",
+      "scene": {
+        "t": "building",
+        "kind": "customs",
+        "name": "US CUSTOMS",
+        "label": "Refunds",
+        "caption": "Paid back to importers"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Not the foreign country, not the shopper. That one detail explains a lot about tariffs.",
+      "say": "Not the foreign country, and not the shopper. That one detail explains a lot about tariffs.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "The importer pays",
+          "at the border"
+        ],
+        "mood": "think"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Because when people argue about tariffs, they're usually arguing about one question: who actually ends up paying?",
+      "say": "Because when people argue about tariffs, they're usually arguing about one question: who actually ends up paying?",
+      "scene": {
+        "t": "countries",
+        "cast": [
+          {
+            "name": "us",
+            "mood": "worried",
+            "says": "Who pays?"
+          },
+          {
+            "name": "china",
+            "mood": "happy",
+            "says": "Not us, legally."
+          }
+        ],
+        "caption": "Who pays the toll?"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "By the end, you'll know who pays, how the math works, who really bears the cost, and why governments use tariffs anyway.",
+      "say": "By the end, you'll know who pays, how the math works, who really bears the cost, and why governments use tariffs anyway.",
+      "scene": {
+        "t": "list",
+        "title": "Coming up",
+        "items": [
+          "Who pays, legally",
+          "How the math works",
+          "Who really pays",
+          "Why countries use them"
+        ],
+        "reveal": 4
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Quick note: this is education, not advice, and we don't take sides. Let's go.",
+      "say": "Quick note: this is education, not advice, and we don't take sides. Let's go.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Education,",
+          "not advice"
+        ],
+        "mood": "happy"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Chapter 1. What a tariff actually is.",
+      "say": "Chapter one. What a tariff actually is.",
+      "scene": {
+        "t": "chapter",
+        "n": 1,
+        "title": "What a tariff is"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "A tariff, or customs duty, is simply a tax on goods coming into a country.",
+      "say": "A tariff, or customs duty, is simply a tax on goods coming into a country.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Tariff =",
+          "a tax on imports"
+        ],
+        "mood": "think"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "In the US, it's collected by US Customs and Border Protection, or CBP, when the goods enter the country.",
+      "say": "In the US, it's collected by US Customs and Border Protection, or C B P, when the goods enter the country.",
+      "scene": {
+        "t": "building",
+        "kind": "customs",
+        "name": "US CUSTOMS",
+        "label": "CBP",
+        "caption": "Collected at entry"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "So who actually writes the check? A party called the importer of record.",
+      "say": "So who actually writes the check? A party called the importer of record.",
+      "scene": {
+        "t": "hook",
+        "title": "Who [pays]?",
+        "prop": "box",
+        "label": "IOR",
+        "value": "Importer",
+        "mood": "think"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Customs rules define the importer as the party primarily liable for the duties, usually the US company bringing the goods in.",
+      "say": "Customs rules define the importer as the party primarily liable for the duties, usually the US company bringing the goods in.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Importer of record",
+          "= owes the duty"
+        ]
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "The importer of record files the entry, classifies the goods, and pays the duty, often with help from a customs broker.",
+      "say": "The importer of record files the entry, classifies the goods, and pays the duty, often with help from a customs broker.",
+      "scene": {
+        "t": "list",
+        "title": "Importer's job",
+        "items": [
+          "File the entry",
+          "Classify the goods",
+          "Pay the duty"
+        ],
+        "reveal": 3
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "But hiring a broker doesn't shift the legal duty. If the broker doesn't pay Customs, the importer still owes it.",
+      "say": "But hiring a broker doesn't shift the legal duty. If the broker doesn't pay Customs, the importer still owes it.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Broker didn't pay?",
+          "Importer owes"
+        ],
+        "mood": "worried"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Notice who's missing: the foreign seller. Customs doesn't send the exporter, or its government, a bill.",
+      "say": "Notice who's missing: the foreign seller. Customs doesn't send the exporter, or its government, a bill.",
+      "scene": {
+        "t": "countries",
+        "cast": [
+          {
+            "name": "mexico",
+            "mood": "happy",
+            "says": "Here's your order."
+          },
+          {
+            "name": "us",
+            "mood": "worried",
+            "says": "Plus the duty..."
+          }
+        ],
+        "caption": "The seller isn't billed"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "That's who pays legally. Who bears the cost is what economists call incidence.",
+      "say": "That's who pays legally. Who bears the cost is what economists call incidence.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Who pays legally",
+          "vs who bears it"
+        ],
+        "mood": "think"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Economically, the cost can be split among importers, stores, shoppers, and sometimes foreign sellers.",
+      "say": "Economically, the cost can be split among importers, stores, shoppers, and sometimes foreign sellers.",
+      "scene": {
+        "t": "split",
+        "title": "Two questions",
+        "left": {
+          "title": "Legally",
+          "items": [
+            "Importer of record"
+          ],
+          "tone": "neutral"
+        },
+        "right": {
+          "title": "Who bears",
+          "items": [
+            "Firms, shoppers",
+            "Some sellers"
+          ],
+          "tone": "neutral"
+        }
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Also, packages worth $800 or less used to enter duty-free. That rule was suspended in August 2025.",
+      "say": "Also, packages worth eight hundred dollars or less used to enter duty-free. That rule was suspended in August twenty twenty-five.",
+      "scene": {
+        "t": "stat",
+        "label": "Duty-free limit",
+        "value": "$800",
+        "tone": "down",
+        "sub": "Suspended Aug 2025"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "So even small orders from abroad can owe duty. How much? That depends on a very long list.",
+      "say": "So even small orders from abroad can owe duty. How much? That depends on a very long list.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Small parcels",
+          "now owe duty too"
+        ]
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Chapter 2. How the math works.",
+      "say": "Chapter two. How the math works.",
+      "scene": {
+        "t": "chapter",
+        "n": 2,
+        "title": "How the math works"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Every product entering the US gets a code from the Harmonized Tariff Schedule, or HTS, maintained by the US International Trade Commission.",
+      "say": "Every product entering the US gets a code from the Harmonized Tariff Schedule, or H T S, maintained by the US International Trade Commission.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Harmonized Tariff",
+          "Schedule (HTS)"
+        ]
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Each code has 10 digits. The first 6 are shared worldwide through the World Customs Organization, and the US adds 4 more.",
+      "say": "Each code has ten digits. The first six are shared worldwide through the World Customs Organization, and the US adds four more.",
+      "scene": {
+        "t": "stat",
+        "label": "HTS code length",
+        "value": "10 digits",
+        "tone": "neutral",
+        "sub": "USITC"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "2 digits give the chapter, 4 the heading, 6 the global subheading, and the rest is US detail.",
+      "say": "Two digits give the chapter, four the heading, six the global subheading, and the rest is US detail.",
+      "scene": {
+        "t": "list",
+        "title": "Reading a code",
+        "items": [
+          "2: chapter",
+          "4: heading",
+          "6: global subheading",
+          "10: US detail"
+        ],
+        "reveal": 4
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "There are well over 10,000 codes, and rates vary from line to line.",
+      "say": "There are well over ten thousand codes, and rates vary from line to line.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Over 10,000 codes",
+          "rates vary by line"
+        ]
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "A famous example: in the base schedule, a passenger car carries 2.5%, but a light truck carries 25%.",
+      "say": "A famous example: in the base schedule, a passenger car carries two and a half percent, but a light truck carries twenty-five.",
+      "scene": {
+        "t": "compare",
+        "title": "Base rate",
+        "left": {
+          "label": "Car",
+          "value": "2.5%",
+          "tone": "neutral",
+          "sub": "HTS 8703"
+        },
+        "right": {
+          "label": "Light truck",
+          "value": "25%",
+          "tone": "down",
+          "sub": "Since 1964"
+        }
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "That truck rate dates to January 1964, retaliation in a trade fight over chicken. People still call it the chicken tax.",
+      "say": "That truck rate dates to January nineteen sixty-four, retaliation in a trade fight over chicken. People still call it the chicken tax.",
+      "scene": {
+        "t": "compare",
+        "keep": true,
+        "title": "Base rate",
+        "left": {
+          "label": "Car",
+          "value": "2.5%",
+          "tone": "neutral",
+          "sub": "HTS 8703"
+        },
+        "right": {
+          "label": "Light truck",
+          "value": "25%",
+          "tone": "down",
+          "sub": "Since 1964"
+        },
+        "winner": "right",
+        "mood": "shock"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Those are base rates. Extra tariffs can stack on top.",
+      "say": "Those are base rates. Extra tariffs can stack on top.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Base rate",
+          "+ any extras"
+        ]
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Rates come in three kinds. Ad valorem, Latin for 'according to value,' is a percentage of the goods' value.",
+      "say": "Rates come in three kinds. Ad valorem, Latin for according to value, is a percentage of the goods' value.",
+      "scene": {
+        "t": "list",
+        "title": "3 kinds of duty",
+        "items": [
+          "Ad valorem: %",
+          "Specific: per unit",
+          "Compound: both"
+        ],
+        "reveal": 1
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Second, a specific duty is a fixed amount per unit, like cents per kilogram or per liter, no matter the price.",
+      "say": "Second, a specific duty is a fixed amount per unit, like cents per kilogram or per liter, no matter the price.",
+      "scene": {
+        "t": "list",
+        "keep": true,
+        "title": "3 kinds of duty",
+        "items": [
+          "Ad valorem: %",
+          "Specific: per unit",
+          "Compound: both"
+        ],
+        "reveal": 2
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Third, a compound duty is both, added together.",
+      "say": "Third, a compound duty is both, added together.",
+      "scene": {
+        "t": "list",
+        "keep": true,
+        "title": "3 kinds of duty",
+        "items": [
+          "Ad valorem: %",
+          "Specific: per unit",
+          "Compound: both"
+        ],
+        "reveal": 3
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "For percentages, you need the customs value: in the US, generally the price actually paid.",
+      "say": "For percentages, you need the customs value: in the US, generally the price actually paid.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Customs value =",
+          "price paid"
+        ]
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "International freight and insurance are generally left out if they're billed separately.",
+      "say": "International freight and insurance are generally left out if they're billed separately.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Shipping excluded",
+          "if billed apart"
+        ]
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Let's do a worked example. Our math, hypothetical rates.",
+      "say": "Let's do a worked example. Our math, hypothetical rates.",
+      "scene": {
+        "t": "hook",
+        "title": "Do the [math]",
+        "prop": "box",
+        "label": "10%",
+        "value": "$3,000",
+        "mood": "think"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "An importer buys 1,000 jackets at $30 each, so it pays the supplier $30,000.",
+      "say": "An importer buys one thousand jackets at thirty dollars each, so it pays the supplier thirty thousand dollars.",
+      "scene": {
+        "t": "money",
+        "from": {
+          "label": "1,000 jackets",
+          "value": "$30 each"
+        },
+        "to": {
+          "label": "Paid",
+          "value": "$30,000"
+        }
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Shipping and insurance cost another $2,000, billed separately, so the customs value stays $30,000.",
+      "say": "Shipping and insurance cost another two thousand, billed separately, so the customs value stays thirty thousand.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Freight: $2,000",
+          "Value: $30,000"
+        ]
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Say the code carries a 10% rate. $30,000 times 10% is $3,000 of duty.",
+      "say": "Say the code carries a ten percent rate. Thirty thousand times ten percent is three thousand dollars of duty.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "$30,000 x 10%",
+          "= $3,000"
+        ]
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "That's $3 a jacket, owed to Customs on top of the supplier's price.",
+      "say": "That's three dollars a jacket, owed to Customs on top of the supplier's price.",
+      "scene": {
+        "t": "stat",
+        "label": "Duty per jacket",
+        "value": "$3.00",
+        "tone": "down",
+        "sub": "Our math"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "With a specific duty instead, say $1.50 per kilogram on 1,000 one-kilogram jackets, it's $1,500.",
+      "say": "With a specific duty instead, say a dollar fifty per kilogram on one thousand one-kilogram jackets, it's fifteen hundred dollars.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "1,000 kg x $1.50",
+          "= $1,500"
+        ]
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "A compound rate charges both. $3,000 plus $1,500 is $4,500, or $4.50 per jacket.",
+      "say": "And a compound rate charges both. Three thousand plus fifteen hundred is four thousand five hundred dollars, or four fifty per jacket.",
+      "scene": {
+        "t": "compare",
+        "title": "Compound",
+        "left": {
+          "label": "Ad valorem",
+          "value": "$3,000",
+          "tone": "down",
+          "sub": "10% of value"
+        },
+        "right": {
+          "label": "Specific",
+          "value": "$1,500",
+          "tone": "down",
+          "sub": "$1.50 per kg"
+        }
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Same jackets, three very different bills. The code really matters.",
+      "say": "Same jackets, three very different bills. The code really matters.",
+      "scene": {
+        "t": "stat",
+        "label": "Compound total",
+        "value": "$4,500",
+        "tone": "down",
+        "sub": "Our math, $4.50 ea"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Chapter 3. Who really pays.",
+      "say": "Chapter three. Who really pays.",
+      "scene": {
+        "t": "chapter",
+        "n": 3,
+        "title": "Who really pays"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "The importer can then raise prices, absorb the cost, or push its foreign supplier to cut its price.",
+      "say": "The importer can then raise prices, absorb the cost, or push its foreign supplier to cut its price.",
+      "scene": {
+        "t": "list",
+        "title": "Importer can",
+        "items": [
+          "Raise prices",
+          "Eat the cost",
+          "Push the supplier"
+        ],
+        "reveal": 3,
+        "mood": "think"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Economists measure this with pass-through: how much of the tariff shows up in the prices US buyers pay.",
+      "say": "Economists measure this with pass-through: how much of the tariff shows up in the prices US buyers pay.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Pass-through =",
+          "share passed on"
+        ]
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Researchers at the New York Fed, Princeton and Columbia studied the 2018 tariffs and found near-complete pass-through into US import prices.",
+      "say": "Researchers at the New York Fed, Princeton and Columbia studied the twenty eighteen tariffs and found near-complete pass-through into US import prices.",
+      "scene": {
+        "t": "news",
+        "headline": "2018 tariffs: near-full pass-through to US prices",
+        "source": "Journal of Economic Perspectives, Fall 2019"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "A second study, in the Quarterly Journal of Economics, agreed: foreign sellers didn't cut their prices, so US buyers paid.",
+      "say": "A second study, in the Quarterly Journal of Economics, agreed: foreign sellers didn't cut their prices, so US buyers paid.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Foreign prices",
+          "didn't drop"
+        ],
+        "mood": "worried"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "But the border isn't the store. Researchers at Harvard, the IMF, the University of Chicago and the Boston Fed found retail prices rose much less, as retailers absorbed part of it.",
+      "say": "But the border isn't the store. Researchers at Harvard, the I M F, the University of Chicago and the Boston Fed found retail prices rose much less, as retailers absorbed part of it.",
+      "scene": {
+        "t": "split",
+        "title": "2018",
+        "left": {
+          "title": "Border",
+          "items": [
+            "Nearly full"
+          ],
+          "tone": "down"
+        },
+        "right": {
+          "title": "Store",
+          "items": [
+            "Much smaller"
+          ],
+          "tone": "neutral"
+        }
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Then there's a case study economists still cite: washing machines.",
+      "say": "Then there's a case study that economists still cite: washing machines.",
+      "scene": {
+        "t": "hook",
+        "title": "Washer [test]",
+        "prop": "store",
+        "label": "12%",
+        "value": "+12%",
+        "mood": "think"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Researchers from the Federal Reserve Board and the University of Chicago found the 2018 washer tariffs raised washer prices about 12%.",
+      "say": "Researchers from the Federal Reserve Board and the University of Chicago found the twenty eighteen washer tariffs raised washer prices about twelve percent.",
+      "scene": {
+        "t": "stat",
+        "label": "Washer prices",
+        "value": "+12%",
+        "tone": "down",
+        "sub": "2018 tariffs"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "That was about $86 per washer. And dryers, which weren't tariffed at all, rose about $92.",
+      "say": "That was about eighty-six dollars per washer. And dryers, which weren't tariffed at all, rose about ninety-two dollars.",
+      "scene": {
+        "t": "compare",
+        "title": "Per unit",
+        "left": {
+          "label": "Washers",
+          "value": "+$86",
+          "tone": "down",
+          "sub": "Tariffed"
+        },
+        "right": {
+          "label": "Dryers",
+          "value": "+$92",
+          "tone": "down",
+          "sub": "Not tariffed"
+        },
+        "mood": "shock"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Why? People buy them as a pair, so stores price them as a pair. Even US-made brands raised prices. Tariffs ripple.",
+      "say": "Why? People buy them as a pair, so stores price them as a pair. Even US-made brands raised prices. Tariffs ripple.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Sold as a pair,",
+          "priced as a pair"
+        ]
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "So what about the much bigger tariffs of 2025?",
+      "say": "So what about the much bigger tariffs of twenty twenty-five?",
+      "scene": {
+        "t": "hook",
+        "title": "And [2025]?",
+        "prop": "chart-up",
+        "label": "US",
+        "value": "~90%",
+        "mood": "think"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "The New York Fed estimated nearly 90% of the burden fell on US firms and consumers, using import data through November 2025.",
+      "say": "The New York Fed estimated that nearly ninety percent of the burden fell on US firms and consumers, using import data through November twenty twenty-five.",
+      "scene": {
+        "t": "stat",
+        "label": "Cost on US buyers",
+        "value": "~90%",
+        "tone": "down",
+        "sub": "NY Fed, Feb 2026"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Germany's Kiel Institute, looking at over 25 million shipments, found foreign exporters absorbed only about 4%. US buyers covered about 96%.",
+      "say": "Germany's Kiel Institute, looking at over twenty-five million shipments, found foreign exporters absorbed only about four percent. US buyers covered about ninety-six.",
+      "scene": {
+        "t": "compare",
+        "title": "Who bore",
+        "left": {
+          "label": "US buyers",
+          "value": "96%",
+          "tone": "down",
+          "sub": "Kiel, Jan 2026"
+        },
+        "right": {
+          "label": "Exporters",
+          "value": "4%",
+          "tone": "neutral",
+          "sub": "Kiel, Jan 2026"
+        }
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "At the store, Harvard Business School's Pricing Lab found imported goods rose about 5.4% above trend from March to September 2025, and domestic goods about 3%.",
+      "say": "At the store, Harvard Business School's Pricing Lab found imported goods rose about five point four percent above trend from March to September twenty twenty-five, and domestic goods about three.",
+      "scene": {
+        "t": "compare",
+        "title": "Store 2025",
+        "left": {
+          "label": "Imported",
+          "value": "+5.4%",
+          "tone": "down",
+          "sub": "vs trend"
+        },
+        "right": {
+          "label": "Domestic",
+          "value": "+3%",
+          "tone": "down",
+          "sub": "vs trend"
+        }
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "And Federal Reserve staff found retail price effects built up gradually through 2025, not all at once.",
+      "say": "And Federal Reserve staff found retail price effects built up gradually through twenty twenty-five, not all at once.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "A slow climb,",
+          "not a jump"
+        ]
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "One more hypothetical. A store pricing at double its cost sells a $30 jacket for $60. Add a $3 duty, and it's $66.",
+      "say": "One more hypothetical. A store pricing at double its cost sells a thirty-dollar jacket for sixty. Add a three-dollar duty, and it's sixty-six.",
+      "scene": {
+        "t": "money",
+        "from": {
+          "label": "Cost $30",
+          "value": "$60"
+        },
+        "to": {
+          "label": "Cost $33",
+          "value": "$66"
+        }
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Same markup, and a $3 tariff becomes a $6 price hike. Or the store eats part of it, as many did after 2018.",
+      "say": "Same markup, and a three-dollar tariff becomes a six-dollar price hike. Or the store eats part of it, as many did after twenty eighteen.",
+      "scene": {
+        "t": "stat",
+        "label": "Shelf increase",
+        "value": "+$6",
+        "tone": "down",
+        "sub": "Hypothetical",
+        "mood": "shock"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Chapter 4. The money it raises.",
+      "say": "Chapter four. The money it raises.",
+      "scene": {
+        "t": "chapter",
+        "n": 4,
+        "title": "The money it raises"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Here's what the US collected in customs duties each fiscal year since 2018, per Treasury and the Congressional Budget Office.",
+      "say": "Here's what the US collected in customs duties each fiscal year since twenty eighteen, per Treasury and the Congressional Budget Office.",
+      "scene": {
+        "t": "chart",
+        "title": "Customs duties ($B)",
+        "points": [
+          [
+            2018,
+            41.3
+          ],
+          [
+            2019,
+            70.8
+          ],
+          [
+            2020,
+            68.6
+          ],
+          [
+            2021,
+            80.0
+          ],
+          [
+            2022,
+            99.9
+          ],
+          [
+            2023,
+            80.3
+          ],
+          [
+            2024,
+            77.0
+          ],
+          [
+            2025,
+            194.9
+          ],
+          [
+            2026,
+            173.2
+          ]
+        ],
+        "prefix": "$",
+        "suffix": "B",
+        "end": "$173B net",
+        "color": "up"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "In fiscal 2019, after the 2018 tariffs, collections jumped to about $71 billion, up from about $41 billion the year before.",
+      "say": "In fiscal twenty nineteen, after the twenty eighteen tariffs, collections jumped to about seventy-one billion dollars, up from about forty-one billion the year before.",
+      "scene": {
+        "t": "chart",
+        "title": "Customs duties ($B)",
+        "points": [
+          [
+            2018,
+            41.3
+          ],
+          [
+            2019,
+            70.8
+          ],
+          [
+            2020,
+            68.6
+          ],
+          [
+            2021,
+            80.0
+          ],
+          [
+            2022,
+            99.9
+          ],
+          [
+            2023,
+            80.3
+          ],
+          [
+            2024,
+            77.0
+          ],
+          [
+            2025,
+            194.9
+          ],
+          [
+            2026,
+            173.2
+          ]
+        ],
+        "prefix": "$",
+        "suffix": "B",
+        "end": "$173B net",
+        "color": "up",
+        "keep": true,
+        "chart_note": {
+          "x": 2019,
+          "text": "$70.8B"
+        }
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Fiscal 2025 hit about $195 billion, more than two and a half times the year before, according to Treasury.",
+      "say": "Then fiscal twenty twenty-five hit about one hundred ninety-five billion dollars, more than two and a half times the year before, according to Treasury.",
+      "scene": {
+        "t": "chart",
+        "title": "Customs duties ($B)",
+        "points": [
+          [
+            2018,
+            41.3
+          ],
+          [
+            2019,
+            70.8
+          ],
+          [
+            2020,
+            68.6
+          ],
+          [
+            2021,
+            80.0
+          ],
+          [
+            2022,
+            99.9
+          ],
+          [
+            2023,
+            80.3
+          ],
+          [
+            2024,
+            77.0
+          ],
+          [
+            2025,
+            194.9
+          ],
+          [
+            2026,
+            173.2
+          ]
+        ],
+        "prefix": "$",
+        "suffix": "B",
+        "end": "$173B net",
+        "color": "up",
+        "keep": true,
+        "chart_note": {
+          "x": 2025,
+          "text": "$194.9B"
+        },
+        "mood": "shock"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "In fiscal 2026 it fell to about $173 billion, net of refunds, the CBO says, because roughly $130 billion went back out to importers.",
+      "say": "In fiscal twenty twenty-six it fell to about one hundred seventy-three billion, net of refunds, the C B O says, because roughly one hundred thirty billion went back out to importers.",
+      "scene": {
+        "t": "chart",
+        "title": "Customs duties ($B)",
+        "points": [
+          [
+            2018,
+            41.3
+          ],
+          [
+            2019,
+            70.8
+          ],
+          [
+            2020,
+            68.6
+          ],
+          [
+            2021,
+            80.0
+          ],
+          [
+            2022,
+            99.9
+          ],
+          [
+            2023,
+            80.3
+          ],
+          [
+            2024,
+            77.0
+          ],
+          [
+            2025,
+            194.9
+          ],
+          [
+            2026,
+            173.2
+          ]
+        ],
+        "prefix": "$",
+        "suffix": "B",
+        "end": "$173B net",
+        "color": "up",
+        "keep": true
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Even at that record, it was about 3.7% of federal revenue in fiscal 2025.",
+      "say": "Even at that record, it was about three point seven percent of federal revenue in fiscal twenty twenty-five.",
+      "scene": {
+        "t": "stat",
+        "label": "Share of revenue",
+        "value": "3.7%",
+        "tone": "neutral",
+        "sub": "FY2025, USAFacts"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "But tariffs weren't always small. For much of the 1800s, they were the federal government's main paycheck.",
+      "say": "But tariffs weren't always small. For much of the eighteen hundreds, they were the federal government's main paycheck.",
+      "scene": {
+        "t": "hook",
+        "title": "Once [huge]",
+        "prop": "coins",
+        "label": "Old",
+        "value": "85%",
+        "mood": "shock"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "A Congressional Research Service report found customs made up about 85% of federal revenue from 1820 to 1862, and under 5% from 1914 to 2006.",
+      "say": "A Congressional Research Service report found customs made up about eighty-five percent of federal revenue from eighteen twenty to eighteen sixty-two, and under five percent from nineteen fourteen to two thousand six.",
+      "scene": {
+        "t": "compare",
+        "title": "Customs %",
+        "left": {
+          "label": "1820-1862",
+          "value": "85.2%",
+          "tone": "up",
+          "sub": "CRS"
+        },
+        "right": {
+          "label": "1914-2006",
+          "value": "4.8%",
+          "tone": "down",
+          "sub": "CRS"
+        }
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "That shifted after the modern income tax arrived in 1913.",
+      "say": "That shifted after the modern income tax arrived in nineteen thirteen.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "1913:",
+          "the income tax"
+        ]
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Another measure is the effective rate: duties collected divided by the value of all imports.",
+      "say": "Another measure is the effective rate: duties collected divided by the value of all imports.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Effective rate =",
+          "duties / imports"
+        ],
+        "mood": "think"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "In the early 1930s, during the Smoot-Hawley era, that rate reached about 20% of all imports.",
+      "say": "In the early nineteen thirties, during the Smoot-Hawley era, that rate reached about twenty percent of all imports.",
+      "scene": {
+        "t": "timeline",
+        "events": [
+          {
+            "when": "1930s",
+            "what": "About 20%"
+          },
+          {
+            "when": "1/2025",
+            "what": "2.3%"
+          },
+          {
+            "when": "2025",
+            "what": "7.7% for year"
+          },
+          {
+            "when": "9/2026",
+            "what": "6.8%"
+          }
+        ],
+        "reveal": 1
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "By January 2025, after decades of trade deals, it was about 2.3%, according to the Penn Wharton Budget Model.",
+      "say": "By January twenty twenty-five, after decades of trade deals, it was about two point three percent, according to the Penn Wharton Budget Model.",
+      "scene": {
+        "t": "timeline",
+        "keep": true,
+        "events": [
+          {
+            "when": "1930s",
+            "what": "About 20%"
+          },
+          {
+            "when": "1/2025",
+            "what": "2.3%"
+          },
+          {
+            "when": "2025",
+            "what": "7.7% for year"
+          },
+          {
+            "when": "9/2026",
+            "what": "6.8%"
+          }
+        ],
+        "reveal": 2
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "For all of 2025, the Tax Foundation puts it at about 7.7%, the highest since 1947.",
+      "say": "For all of twenty twenty-five, the Tax Foundation puts it at about seven point seven percent, the highest since nineteen forty-seven.",
+      "scene": {
+        "t": "timeline",
+        "keep": true,
+        "events": [
+          {
+            "when": "1930s",
+            "what": "About 20%"
+          },
+          {
+            "when": "1/2025",
+            "what": "2.3%"
+          },
+          {
+            "when": "2025",
+            "what": "7.7% for year"
+          },
+          {
+            "when": "9/2026",
+            "what": "6.8%"
+          }
+        ],
+        "reveal": 3
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "And as of September 2026, Penn Wharton measured about 6.8%.",
+      "say": "And as of September twenty twenty-six, Penn Wharton measured it at about six point eight percent.",
+      "scene": {
+        "t": "timeline",
+        "keep": true,
+        "events": [
+          {
+            "when": "1930s",
+            "what": "About 20%"
+          },
+          {
+            "when": "1/2025",
+            "what": "2.3%"
+          },
+          {
+            "when": "2025",
+            "what": "7.7% for year"
+          },
+          {
+            "when": "9/2026",
+            "what": "6.8%"
+          }
+        ],
+        "reveal": 4
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Bigger numbers you may have seen in late 2025, around 17%, measured announced rates, not what was collected.",
+      "say": "Bigger numbers you may have seen in late twenty twenty-five, around seventeen percent, measured announced rates, not what was collected.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Announced rates",
+          "run higher"
+        ]
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Chapter 5. Why governments use them.",
+      "say": "Chapter five. Why governments use them.",
+      "scene": {
+        "t": "chapter",
+        "n": 5,
+        "title": "Why governments use them"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Why use tariffs at all? Governments point to three goals: protecting industries, raising revenue, and gaining leverage.",
+      "say": "Why use tariffs at all? Governments point to three goals: protecting industries, raising revenue, and gaining leverage.",
+      "scene": {
+        "t": "list",
+        "title": "Three goals",
+        "items": [
+          "Protect industries",
+          "Raise revenue",
+          "Gain leverage"
+        ],
+        "reveal": 3
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "In the US, Section 232 lets the Commerce Department investigate whether imports threaten national security.",
+      "say": "In the US, Section two thirty-two lets the Commerce Department investigate whether imports threaten national security.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Section 232:",
+          "national security"
+        ]
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Section 301 lets the US Trade Representative respond when another country's trade practices are found unfair or unreasonable.",
+      "say": "Section three oh one lets the US Trade Representative respond when another country's trade practices are found unfair or unreasonable.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Section 301:",
+          "unfair practices"
+        ]
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Anti-dumping and countervailing duties target goods sold below fair value or backed by foreign subsidies, when a US industry is injured.",
+      "say": "Anti-dumping and countervailing duties target goods sold below fair value or backed by foreign subsidies, when a US industry is injured.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Anti-dumping +",
+          "anti-subsidy"
+        ]
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Backers say tariffs can revive factories, protect supply chains and give leverage. Critics point to higher prices, costlier inputs, and retaliation.",
+      "say": "Backers say tariffs can revive factories, protect supply chains and give leverage. Critics point to higher prices, costlier inputs, and retaliation.",
+      "scene": {
+        "t": "split",
+        "title": "The debate",
+        "left": {
+          "title": "Backers",
+          "items": [
+            "Factories, jobs",
+            "Supply chains",
+            "Leverage"
+          ],
+          "tone": "up"
+        },
+        "right": {
+          "title": "Critics",
+          "items": [
+            "Higher prices",
+            "Costlier inputs",
+            "Retaliation"
+          ],
+          "tone": "down"
+        },
+        "mood": "think"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "The washing machine study shows both sides of that trade-off in one place.",
+      "say": "The washing machine study shows both sides of that trade-off in one place.",
+      "scene": {
+        "t": "hook",
+        "title": "[Jobs] vs cost",
+        "prop": "store",
+        "label": "Job",
+        "value": "1,800",
+        "mood": "think"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "The tariffs did create jobs. Producers shifted work to the US, adding about 1,800, the researchers estimated.",
+      "say": "The tariffs did create jobs. Producers shifted work to the US, adding about eighteen hundred, the researchers estimated.",
+      "scene": {
+        "t": "stat",
+        "label": "New US jobs",
+        "value": "~1,800",
+        "tone": "up",
+        "sub": "Washer tariffs",
+        "mood": "up"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "But shoppers paid about $1.5 billion a year more, which works out to roughly $815,000 per job.",
+      "say": "But shoppers paid about one point five billion dollars a year more, which works out to roughly eight hundred fifteen thousand dollars per job.",
+      "scene": {
+        "t": "stat",
+        "label": "Consumer cost/job",
+        "value": "~$815K",
+        "tone": "down",
+        "sub": "Per year, study",
+        "mood": "shock"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Then there's retaliation. When the US raised tariffs in 2018, trading partners answered with tariffs on American goods.",
+      "say": "Then there's retaliation. When the US raised tariffs in twenty eighteen, trading partners answered with tariffs on American goods.",
+      "scene": {
+        "t": "countries",
+        "cast": [
+          {
+            "name": "us",
+            "mood": "worried",
+            "says": "Our soybeans!"
+          },
+          {
+            "name": "china",
+            "mood": "angry",
+            "says": "Tariffs back."
+          }
+        ],
+        "caption": "Retaliation, 2018-19"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "The Agriculture Department estimated those retaliatory tariffs cut US farm exports by more than $27 billion from mid-2018 through 2019.",
+      "say": "The Agriculture Department estimated those retaliatory tariffs cut US farm exports by more than twenty-seven billion dollars from mid twenty eighteen through twenty nineteen.",
+      "scene": {
+        "t": "stat",
+        "label": "Lost farm exports",
+        "value": "$27B+",
+        "tone": "down",
+        "sub": "USDA, 2018-19"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "About 95% of that loss came from China, and for soybeans, Brazil picked up much of the trade the US lost.",
+      "say": "About ninety-five percent of that loss came from China, and for soybeans, Brazil picked up much of the trade the US lost.",
+      "scene": {
+        "t": "stat",
+        "label": "Share from China",
+        "value": "~95%",
+        "tone": "down",
+        "sub": "USDA ERS, 2022"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "It's a real trade-off: some workers and industries gain, while buyers and exporters can lose. How to weigh that is a political choice.",
+      "say": "It's a real trade-off: some workers and industries gain, while buyers and exporters can lose. How to weigh that is a political choice.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "A trade-off,",
+          "not a free lunch"
+        ],
+        "mood": "think"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Chapter 6. What it means for you.",
+      "say": "Chapter six. What it means for you.",
+      "scene": {
+        "t": "chapter",
+        "n": 6,
+        "title": "What it means for you"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "First, you never see a tariff line on your receipt. It's baked into the price.",
+      "say": "First, you never see a tariff line on your receipt. It's baked into the price.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "No tariff line",
+          "on your receipt"
+        ]
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Second, buying domestic doesn't always dodge it. Like those dryers, competing US-made goods can rise when imports get pricier.",
+      "say": "Second, buying domestic doesn't always dodge it. Like those dryers, competing US-made goods can rise when imports get pricier.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "US-made goods",
+          "can rise too"
+        ],
+        "mood": "worried"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Third, Federal Reserve staff found the price effects of the 2025 tariffs were larger for the shopping baskets of lower-income households.",
+      "say": "Third, Federal Reserve staff found the price effects of the twenty twenty-five tariffs were larger for the shopping baskets of lower-income households.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Bigger hit on",
+          "tighter budgets"
+        ],
+        "mood": "sad"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Fourth, small online orders. With the $800 duty-free rule suspended since August 2025, cheap parcels from abroad can come with duties.",
+      "say": "Fourth, small online orders. With the eight hundred dollar duty-free rule suspended since August twenty twenty-five, cheap parcels from abroad can come with duties.",
+      "scene": {
+        "t": "building",
+        "kind": "customs",
+        "name": "US CUSTOMS",
+        "label": "$800",
+        "caption": "Small parcels owe duty"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Fifth, refunds go to the importer of record. Whether any reaches customers is up to each company.",
+      "say": "Fifth, refunds go to the importer of record. Whether any reaches customers is up to each company.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Refunds go to",
+          "the importer"
+        ]
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Tariffs can also change quickly, by law, court ruling or trade deal.",
+      "say": "Tariffs can also change quickly, by law, court ruling or trade deal.",
+      "scene": {
+        "t": "board",
+        "lines": [
+          "Rates can change",
+          "quickly"
+        ],
+        "mood": "think"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Chapter 7. The recap.",
+      "say": "Chapter seven. The recap.",
+      "scene": {
+        "t": "chapter",
+        "n": 7,
+        "title": "The recap"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Let's recap. A tariff is a tax on imports, and legally, the US importer of record pays it to Customs at the border.",
+      "say": "Let's recap. A tariff is a tax on imports, and legally, the US importer of record pays it to Customs at the border.",
+      "scene": {
+        "t": "list",
+        "title": "Recap",
+        "items": [
+          "Tax on imports",
+          "Code x value",
+          "Cost stays in US",
+          "Real trade-offs"
+        ],
+        "reveal": 1
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "The amount comes from the product's 10-digit HTS code: a percentage of the price paid, a fixed amount per unit, or both.",
+      "say": "The amount comes from the product's ten-digit H T S code: a percentage of the price paid, a fixed amount per unit, or both.",
+      "scene": {
+        "t": "list",
+        "keep": true,
+        "title": "Recap",
+        "items": [
+          "Tax on imports",
+          "Code x value",
+          "Cost stays in US",
+          "Real trade-offs"
+        ],
+        "reveal": 2
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Studies find most of the cost stays in the US, split between businesses and shoppers.",
+      "say": "Studies find most of the cost stays in the US, split between businesses and shoppers.",
+      "scene": {
+        "t": "list",
+        "keep": true,
+        "title": "Recap",
+        "items": [
+          "Tax on imports",
+          "Code x value",
+          "Cost stays in US",
+          "Real trade-offs"
+        ],
+        "reveal": 3
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Governments use tariffs for protection, revenue and leverage, and the costs include higher prices and retaliation.",
+      "say": "Governments use tariffs for protection, revenue and leverage, and the costs include higher prices and retaliation.",
+      "scene": {
+        "t": "list",
+        "keep": true,
+        "title": "Recap",
+        "items": [
+          "Tax on imports",
+          "Code x value",
+          "Cost stays in US",
+          "Real trade-offs"
+        ],
+        "reveal": 4
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "Customs duties hit about $195 billion in fiscal 2025, and about $173 billion in fiscal 2026 after refunds.",
+      "say": "Customs duties hit about one hundred ninety-five billion dollars in fiscal twenty twenty-five, and about one hundred seventy-three billion in fiscal twenty twenty-six, after refunds.",
+      "scene": {
+        "t": "compare",
+        "title": "Customs $",
+        "left": {
+          "label": "FY2025",
+          "value": "$195B",
+          "tone": "up",
+          "sub": "Treasury"
+        },
+        "right": {
+          "label": "FY2026",
+          "value": "$173B",
+          "tone": "down",
+          "sub": "CBO, after refunds"
+        }
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "So next time tariffs come up, remember where that $130 billion in refunds went: to US importers.",
+      "say": "So next time tariffs come up, remember where that hundred thirty billion in refunds went: to US importers.",
+      "scene": {
+        "t": "hook",
+        "title": "Who [pays]?",
+        "prop": "customs",
+        "label": "CBP",
+        "value": "$130B",
+        "mood": "happy"
+      }
+    },
+    {
+      "who": "ticker",
+      "text": "That's the money. Follow for more.",
+      "say": "That's the money. Follow for more.",
+      "scene": {
+        "t": "cta"
+      }
     }
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Also, packages worth $800 or less used to enter duty-free. That rule was suspended in August 2025.",
-   "say": "Also, packages worth eight hundred dollars or less used to enter duty-free. That rule was suspended in August twenty twenty-five.",
-   "scene": {
-    "t": "stat",
-    "label": "Duty-free limit",
-    "value": "$800",
-    "tone": "down",
-    "sub": "Suspended Aug 2025"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "So even small orders from abroad can owe duty. How much? That depends on a very long list.",
-   "say": "So even small orders from abroad can owe duty. How much? That depends on a very long list.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "Small parcels",
-     "now owe duty too"
+  ],
+  "post": {
+    "title": "How tariffs actually work: who legally pays, the HTS math, and where $130B in refunds went",
+    "ig": "About $130 billion in tariffs got refunded in fiscal 2026. Not to shoppers. Here's how tariffs actually work. News and education, not financial advice.",
+    "tiktok": "$130B in tariffs got refunded. Not to shoppers. Here's why. Not financial advice. #moneytok #personalfinance #financeprostv",
+    "yt_desc": "About $130 billion in tariffs was refunded in fiscal 2026 (CBO estimate), and it went to US importers of record, not shoppers or foreign countries. This video explains, from zero, what a tariff is and who legally pays it, how duties are calculated from 10-digit HTS codes and customs value (with a worked example, our math and hypothetical rates), what studies of the 2018 and 2025 tariffs found about who bears the cost, how much customs duties raise (fiscal 2018 to 2026) and how the effective tariff rate has moved, and the trade-offs governments weigh: protection, revenue and leverage versus higher prices and retaliation. Neutral and non-partisan.\n\nCHAPTERS\n\nSources: CBO Monthly Budget Review (Oct 2026); US Treasury Combined Statements, fiscal 2019-2025; USAFacts (2025); Tax Foundation tariff tracker (2026); Penn Wharton Budget Model (Nov 2026); USITC Harmonized Tariff Schedule; 19 CFR 101.1 and 152.103; Congressional Research Service RL33665; New York Fed Liberty Street Economics (Feb 2026); Kiel Institute (Jan 2026); Journal of Economic Perspectives (2019); Quarterly Journal of Economics (2020); AER: Insights (2021); NBER working paper 25767 (2019); Harvard Business School Pricing Lab (2026); Federal Reserve FEDS Notes (Mar and Dec 2026); USDA ERS ERR-304 (Jan 2022); CBP and Federal Register notices on de minimis (2025-2026). Worked examples are our math and hypothetical.\n\nNews and education, not financial advice.\n\n#tariffs #economics #personalfinance",
+    "tags": [
+      "tariffs",
+      "how tariffs work",
+      "who pays tariffs",
+      "customs duties",
+      "HTS code",
+      "importer of record",
+      "tariff refunds",
+      "pass-through",
+      "economics explained"
     ]
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Chapter 2. How the math works.",
-   "say": "Chapter two. How the math works.",
-   "scene": {
-    "t": "chapter",
-    "n": 2,
-    "title": "How the math works"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Every product entering the US gets a code from the Harmonized Tariff Schedule, or HTS, maintained by the US International Trade Commission.",
-   "say": "Every product entering the US gets a code from the Harmonized Tariff Schedule, or H T S, maintained by the US International Trade Commission.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "Harmonized Tariff",
-     "Schedule (HTS)"
-    ]
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Each code has 10 digits. The first 6 are shared worldwide through the World Customs Organization, and the US adds 4 more.",
-   "say": "Each code has ten digits. The first six are shared worldwide through the World Customs Organization, and the US adds four more.",
-   "scene": {
-    "t": "stat",
-    "label": "HTS code length",
-    "value": "10 digits",
-    "tone": "neutral",
-    "sub": "USITC"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "2 digits give the chapter, 4 the heading, 6 the global subheading, and the rest is US detail.",
-   "say": "Two digits give the chapter, four the heading, six the global subheading, and the rest is US detail.",
-   "scene": {
-    "t": "list",
-    "title": "Reading a code",
-    "items": [
-     "2: chapter",
-     "4: heading",
-     "6: global subheading",
-     "10: US detail"
-    ],
-    "reveal": 4
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "There are well over 10,000 codes, each with its own rate.",
-   "say": "There are well over ten thousand codes, each with its own rate.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "Over 10,000 codes",
-     "each with a rate"
-    ]
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "A famous example: in the base schedule, a passenger car carries 2.5%, but a light truck carries 25%.",
-   "say": "A famous example: in the base schedule, a passenger car carries two and a half percent, but a light truck carries twenty-five.",
-   "scene": {
-    "t": "compare",
-    "title": "Base rate",
-    "left": {
-     "label": "Car",
-     "value": "2.5%",
-     "tone": "neutral",
-     "sub": "HTS 8703"
-    },
-    "right": {
-     "label": "Light truck",
-     "value": "25%",
-     "tone": "down",
-     "sub": "Since 1964"
-    }
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "That truck rate dates to January 1964, retaliation in a trade fight over chicken. People still call it the chicken tax.",
-   "say": "That truck rate dates to January nineteen sixty-four, retaliation in a trade fight over chicken. People still call it the chicken tax.",
-   "scene": {
-    "t": "compare",
-    "keep": true,
-    "title": "Base rate",
-    "left": {
-     "label": "Car",
-     "value": "2.5%",
-     "tone": "neutral",
-     "sub": "HTS 8703"
-    },
-    "right": {
-     "label": "Light truck",
-     "value": "25%",
-     "tone": "down",
-     "sub": "Since 1964"
-    },
-    "winner": "right",
-    "mood": "shock"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Those are base rates. Extra tariffs added in recent years can stack on top.",
-   "say": "Those are base rates. Extra tariffs added in recent years can stack on top.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "Base rate",
-     "+ any extras"
-    ]
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Rates come in three kinds. Ad valorem, Latin for 'according to value,' is a percentage of the goods' value.",
-   "say": "Rates come in three kinds. Ad valorem, Latin for according to value, is a percentage of the goods' value.",
-   "scene": {
-    "t": "list",
-    "title": "3 kinds of duty",
-    "items": [
-     "Ad valorem: %",
-     "Specific: per unit",
-     "Compound: both"
-    ],
-    "reveal": 1
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Second, a specific duty is a fixed amount per unit, like cents per kilogram or per liter, no matter the price.",
-   "say": "Second, a specific duty is a fixed amount per unit, like cents per kilogram or per liter, no matter the price.",
-   "scene": {
-    "t": "list",
-    "keep": true,
-    "title": "3 kinds of duty",
-    "items": [
-     "Ad valorem: %",
-     "Specific: per unit",
-     "Compound: both"
-    ],
-    "reveal": 2
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Third, a compound duty is both, added together.",
-   "say": "Third, a compound duty is both, added together.",
-   "scene": {
-    "t": "list",
-    "keep": true,
-    "title": "3 kinds of duty",
-    "items": [
-     "Ad valorem: %",
-     "Specific: per unit",
-     "Compound: both"
-    ],
-    "reveal": 3
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "For percentages, you need the customs value: in the US, generally the price actually paid.",
-   "say": "For percentages, you need the customs value: in the US, generally the price actually paid.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "Customs value =",
-     "price paid"
-    ]
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "International freight and insurance are generally left out if they're billed separately.",
-   "say": "International freight and insurance are generally left out if they're billed separately.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "Shipping excluded",
-     "if billed apart"
-    ]
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Let's do a worked example. Our math, hypothetical rates.",
-   "say": "Let's do a worked example. Our math, hypothetical rates.",
-   "scene": {
-    "t": "hook",
-    "title": "Do the [math]",
-    "prop": "box",
-    "label": "10%",
-    "value": "$3,000",
-    "mood": "think"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "An importer buys 1,000 jackets at $30 each, so it pays the supplier $30,000.",
-   "say": "An importer buys one thousand jackets at thirty dollars each, so it pays the supplier thirty thousand dollars.",
-   "scene": {
-    "t": "money",
-    "from": {
-     "label": "1,000 jackets",
-     "value": "$30 each"
-    },
-    "to": {
-     "label": "Paid",
-     "value": "$30,000"
-    }
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Shipping and insurance cost another $2,000, billed separately, so the customs value stays $30,000.",
-   "say": "Shipping and insurance cost another two thousand, billed separately, so the customs value stays thirty thousand.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "Freight: $2,000",
-     "Value: $30,000"
-    ]
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Say the code carries a 10% rate. $30,000 times 10% is $3,000 of duty.",
-   "say": "Say the code carries a ten percent rate. Thirty thousand times ten percent is three thousand dollars of duty.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "$30,000 x 10%",
-     "= $3,000"
-    ]
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "That's $3 a jacket, owed to Customs on top of the supplier's price.",
-   "say": "That's three dollars a jacket, owed to Customs on top of the supplier's price.",
-   "scene": {
-    "t": "stat",
-    "label": "Duty per jacket",
-    "value": "$3.00",
-    "tone": "down",
-    "sub": "Our math"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "With a specific duty instead, say $1.50 per kilogram on 1,000 one-kilogram jackets, it's $1,500.",
-   "say": "With a specific duty instead, say a dollar fifty per kilogram on one thousand one-kilogram jackets, it's fifteen hundred dollars.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "1,000 kg x $1.50",
-     "= $1,500"
-    ]
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "A compound rate charges both. $3,000 plus $1,500 is $4,500, or $4.50 per jacket.",
-   "say": "And a compound rate charges both. Three thousand plus fifteen hundred is four thousand five hundred dollars, or four fifty per jacket.",
-   "scene": {
-    "t": "compare",
-    "title": "Compound",
-    "left": {
-     "label": "Ad valorem",
-     "value": "$3,000",
-     "tone": "down",
-     "sub": "10% of value"
-    },
-    "right": {
-     "label": "Specific",
-     "value": "$1,500",
-     "tone": "down",
-     "sub": "$1.50 per kg"
-    }
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Same jackets, three very different bills. The code really matters.",
-   "say": "Same jackets, three very different bills. The code really matters.",
-   "scene": {
-    "t": "stat",
-    "label": "Compound total",
-    "value": "$4,500",
-    "tone": "down",
-    "sub": "Our math, $4.50 ea"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Chapter 3. Who really pays.",
-   "say": "Chapter three. Who really pays.",
-   "scene": {
-    "t": "chapter",
-    "n": 3,
-    "title": "Who really pays"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "The importer can then raise prices, absorb the cost, or push its foreign supplier to cut its price.",
-   "say": "The importer can then raise prices, absorb the cost, or push its foreign supplier to cut its price.",
-   "scene": {
-    "t": "list",
-    "title": "Importer can",
-    "items": [
-     "Raise prices",
-     "Eat the cost",
-     "Push the supplier"
-    ],
-    "reveal": 3,
-    "mood": "think"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Economists measure this with pass-through: how much of the tariff shows up in the prices US buyers pay.",
-   "say": "Economists measure this with pass-through: how much of the tariff shows up in the prices US buyers pay.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "Pass-through =",
-     "share passed on"
-    ]
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Researchers at the New York Fed, Princeton and Columbia studied the 2018 tariffs and found near-complete pass-through into US import prices.",
-   "say": "Researchers at the New York Fed, Princeton and Columbia studied the twenty eighteen tariffs and found near-complete pass-through into US import prices.",
-   "scene": {
-    "t": "news",
-    "headline": "2018 tariffs: near-full pass-through to US prices",
-    "source": "Journal of Economic Perspectives, Fall 2019"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "A second study agreed: foreign sellers didn't cut their own prices, so US buyers paid.",
-   "say": "A second study agreed: foreign sellers didn't cut their own prices, so US buyers paid.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "Foreign prices",
-     "didn't drop"
-    ],
-    "mood": "worried"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "But the border isn't the store. A Harvard and IMF study found retail prices rose much less, because many retailers absorbed part of it.",
-   "say": "But the border isn't the store. A Harvard and I M F study found retail prices rose much less, because many retailers absorbed part of it.",
-   "scene": {
-    "t": "split",
-    "title": "2018",
-    "left": {
-     "title": "Border",
-     "items": [
-      "Nearly full"
-     ],
-     "tone": "down"
-    },
-    "right": {
-     "title": "Store",
-     "items": [
-      "Much smaller"
-     ],
-     "tone": "neutral"
-    }
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Then there's a case study economists still cite: washing machines.",
-   "say": "Then there's a case study that economists still cite: washing machines.",
-   "scene": {
-    "t": "hook",
-    "title": "Washer [test]",
-    "prop": "store",
-    "label": "12%",
-    "value": "+12%",
-    "mood": "think"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Researchers from the Federal Reserve Board and the University of Chicago found the 2018 washer tariffs raised washer prices about 12%.",
-   "say": "Researchers from the Federal Reserve Board and the University of Chicago found the twenty eighteen washer tariffs raised washer prices about twelve percent.",
-   "scene": {
-    "t": "stat",
-    "label": "Washer prices",
-    "value": "+12%",
-    "tone": "down",
-    "sub": "2018 tariffs"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "That was about $86 per washer. And dryers, which weren't tariffed at all, rose about $92.",
-   "say": "That was about eighty-six dollars per washer. And dryers, which weren't tariffed at all, rose about ninety-two dollars.",
-   "scene": {
-    "t": "compare",
-    "title": "Per unit",
-    "left": {
-     "label": "Washers",
-     "value": "+$86",
-     "tone": "down",
-     "sub": "Tariffed"
-    },
-    "right": {
-     "label": "Dryers",
-     "value": "+$92",
-     "tone": "down",
-     "sub": "Not tariffed"
-    },
-    "mood": "shock"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Why? People buy them as a pair, so stores price them as a pair. Even US-made brands raised prices. Tariffs ripple.",
-   "say": "Why? People buy them as a pair, so stores price them as a pair. Even US-made brands raised prices. Tariffs ripple.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "Sold as a pair,",
-     "priced as a pair"
-    ]
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "So what about the much bigger tariffs of 2025?",
-   "say": "So what about the much bigger tariffs of twenty twenty-five?",
-   "scene": {
-    "t": "hook",
-    "title": "And [2025]?",
-    "prop": "chart-up",
-    "label": "US",
-    "value": "~90%",
-    "mood": "think"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "The New York Fed estimated nearly 90% of the burden fell on US firms and consumers, using import data through November 2025.",
-   "say": "The New York Fed estimated that nearly ninety percent of the burden fell on US firms and consumers, using import data through November twenty twenty-five.",
-   "scene": {
-    "t": "stat",
-    "label": "Cost on US buyers",
-    "value": "~90%",
-    "tone": "down",
-    "sub": "NY Fed, Feb 2026"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Germany's Kiel Institute, looking at over 25 million shipments, found foreign exporters absorbed only about 4%. US buyers covered about 96%.",
-   "say": "Germany's Kiel Institute, looking at over twenty-five million shipments, found foreign exporters absorbed only about four percent. US buyers covered about ninety-six.",
-   "scene": {
-    "t": "compare",
-    "title": "Who bore",
-    "left": {
-     "label": "US buyers",
-     "value": "96%",
-     "tone": "down",
-     "sub": "Kiel, Jan 2026"
-    },
-    "right": {
-     "label": "Exporters",
-     "value": "4%",
-     "tone": "neutral",
-     "sub": "Kiel, Jan 2026"
-    }
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "At the store, Harvard Business School's Pricing Lab found imported goods rose about 5.4% above trend from March to September 2025, and domestic goods about 3%.",
-   "say": "At the store, Harvard Business School's Pricing Lab found imported goods rose about five point four percent above trend from March to September twenty twenty-five, and domestic goods about three.",
-   "scene": {
-    "t": "compare",
-    "title": "Store 2025",
-    "left": {
-     "label": "Imported",
-     "value": "+5.4%",
-     "tone": "down",
-     "sub": "vs trend"
-    },
-    "right": {
-     "label": "Domestic",
-     "value": "+3%",
-     "tone": "down",
-     "sub": "vs trend"
-    }
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "And Federal Reserve staff found the price effects at the store built up gradually through 2025, not all at once.",
-   "say": "And Federal Reserve staff found the price effects at the store built up gradually through twenty twenty-five, not all at once.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "A slow climb,",
-     "not a jump"
-    ]
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "One more hypothetical. A store pricing at double its cost sells a $30 jacket for $60. Add a $3 duty, and it's $66.",
-   "say": "One more hypothetical. A store pricing at double its cost sells a thirty-dollar jacket for sixty. Add a three-dollar duty, and it's sixty-six.",
-   "scene": {
-    "t": "money",
-    "from": {
-     "label": "Cost $30",
-     "value": "$60"
-    },
-    "to": {
-     "label": "Cost $33",
-     "value": "$66"
-    }
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Same markup, and a $3 tariff becomes a $6 price hike. Or the store eats part of it, as many did after 2018.",
-   "say": "Same markup, and a three-dollar tariff becomes a six-dollar price hike. Or the store eats part of it, as many did after twenty eighteen.",
-   "scene": {
-    "t": "stat",
-    "label": "Shelf increase",
-    "value": "+$6",
-    "tone": "down",
-    "sub": "From a $3 duty",
-    "mood": "shock"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Chapter 4. The money it raises.",
-   "say": "Chapter four. The money it raises.",
-   "scene": {
-    "t": "chapter",
-    "n": 4,
-    "title": "The money it raises"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Here's what the US collected in customs duties each fiscal year since 2018, per Treasury and the Congressional Budget Office.",
-   "say": "Here's what the US collected in customs duties each fiscal year since twenty eighteen, per Treasury and the Congressional Budget Office.",
-   "scene": {
-    "t": "chart",
-    "title": "Customs duties ($B)",
-    "points": [
-     [
-      2018,
-      41.3
-     ],
-     [
-      2019,
-      70.8
-     ],
-     [
-      2020,
-      68.6
-     ],
-     [
-      2021,
-      80.0
-     ],
-     [
-      2022,
-      99.9
-     ],
-     [
-      2023,
-      80.3
-     ],
-     [
-      2024,
-      77.0
-     ],
-     [
-      2025,
-      194.9
-     ],
-     [
-      2026,
-      172
-     ]
-    ],
-    "prefix": "$",
-    "suffix": "B",
-    "end": "$172B",
-    "color": "up"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "In fiscal 2019, after the 2018 tariffs, collections jumped to about $71 billion, up from about $41 billion the year before.",
-   "say": "In fiscal twenty nineteen, after the twenty eighteen tariffs, collections jumped to about seventy-one billion dollars, up from about forty-one billion the year before.",
-   "scene": {
-    "t": "chart",
-    "title": "Customs duties ($B)",
-    "points": [
-     [
-      2018,
-      41.3
-     ],
-     [
-      2019,
-      70.8
-     ],
-     [
-      2020,
-      68.6
-     ],
-     [
-      2021,
-      80.0
-     ],
-     [
-      2022,
-      99.9
-     ],
-     [
-      2023,
-      80.3
-     ],
-     [
-      2024,
-      77.0
-     ],
-     [
-      2025,
-      194.9
-     ],
-     [
-      2026,
-      172
-     ]
-    ],
-    "prefix": "$",
-    "suffix": "B",
-    "end": "$172B",
-    "color": "up",
-    "keep": true,
-    "chart_note": {
-     "x": 2019,
-     "text": "$70.8B"
-    }
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Fiscal 2025 hit about $195 billion, more than two and a half times the year before, according to Treasury.",
-   "say": "Then fiscal twenty twenty-five hit about one hundred ninety-five billion dollars, more than two and a half times the year before, according to Treasury.",
-   "scene": {
-    "t": "chart",
-    "title": "Customs duties ($B)",
-    "points": [
-     [
-      2018,
-      41.3
-     ],
-     [
-      2019,
-      70.8
-     ],
-     [
-      2020,
-      68.6
-     ],
-     [
-      2021,
-      80.0
-     ],
-     [
-      2022,
-      99.9
-     ],
-     [
-      2023,
-      80.3
-     ],
-     [
-      2024,
-      77.0
-     ],
-     [
-      2025,
-      194.9
-     ],
-     [
-      2026,
-      172
-     ]
-    ],
-    "prefix": "$",
-    "suffix": "B",
-    "end": "$172B",
-    "color": "up",
-    "keep": true,
-    "chart_note": {
-     "x": 2025,
-     "text": "$194.9B"
-    },
-    "mood": "shock"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "In fiscal 2026 it fell to about $172 billion, the CBO says, because roughly $130 billion went back out as refunds.",
-   "say": "In fiscal twenty twenty-six, it fell to about one hundred seventy-two billion, the C B O says, because roughly one hundred thirty billion went back out as refunds.",
-   "scene": {
-    "t": "chart",
-    "title": "Customs duties ($B)",
-    "points": [
-     [
-      2018,
-      41.3
-     ],
-     [
-      2019,
-      70.8
-     ],
-     [
-      2020,
-      68.6
-     ],
-     [
-      2021,
-      80.0
-     ],
-     [
-      2022,
-      99.9
-     ],
-     [
-      2023,
-      80.3
-     ],
-     [
-      2024,
-      77.0
-     ],
-     [
-      2025,
-      194.9
-     ],
-     [
-      2026,
-      172
-     ]
-    ],
-    "prefix": "$",
-    "suffix": "B",
-    "end": "$172B",
-    "color": "up",
-    "keep": true
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Even at that record, it was about 3.7% of federal revenue in fiscal 2025.",
-   "say": "Even at that record, it was about three point seven percent of federal revenue in fiscal twenty twenty-five.",
-   "scene": {
-    "t": "stat",
-    "label": "Share of revenue",
-    "value": "3.7%",
-    "tone": "neutral",
-    "sub": "FY2025, USAFacts"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "But tariffs weren't always small. For much of the 1800s, they were the federal government's main paycheck.",
-   "say": "But tariffs weren't always small. For much of the eighteen hundreds, they were the federal government's main paycheck.",
-   "scene": {
-    "t": "hook",
-    "title": "Once [huge]",
-    "prop": "coins",
-    "label": "Old",
-    "value": "85%",
-    "mood": "shock"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "A Congressional Research Service report found customs made up about 85% of federal revenue from 1820 to 1862, and under 5% from 1914 on.",
-   "say": "A Congressional Research Service report found customs made up about eighty-five percent of federal revenue from eighteen twenty to eighteen sixty-two, and under five percent from nineteen fourteen on.",
-   "scene": {
-    "t": "compare",
-    "title": "Customs %",
-    "left": {
-     "label": "1820-1862",
-     "value": "85.2%",
-     "tone": "up",
-     "sub": "CRS"
-    },
-    "right": {
-     "label": "1914 on",
-     "value": "4.8%",
-     "tone": "down",
-     "sub": "CRS"
-    }
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "That shifted after the modern income tax arrived in 1913.",
-   "say": "That shifted after the modern income tax arrived in nineteen thirteen.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "1913:",
-     "the income tax"
-    ]
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Another measure is the effective rate: duties collected divided by the value of all imports.",
-   "say": "Another measure is the effective rate: duties collected divided by the value of all imports.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "Effective rate =",
-     "duties / imports"
-    ],
-    "mood": "think"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "In the early 1930s, during the Smoot-Hawley era, that rate reached about 20% of all imports.",
-   "say": "In the early nineteen thirties, during the Smoot-Hawley era, that rate reached about twenty percent of all imports.",
-   "scene": {
-    "t": "timeline",
-    "events": [
-     {
-      "when": "1930s",
-      "what": "About 20%"
-     },
-     {
-      "when": "1/2025",
-      "what": "2.3%"
-     },
-     {
-      "when": "2025",
-      "what": "7.7% for year"
-     },
-     {
-      "when": "9/2026",
-      "what": "6.8%"
-     }
-    ],
-    "reveal": 1
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "By January 2025, after decades of trade deals, it was about 2.3%, according to the Penn Wharton Budget Model.",
-   "say": "By January twenty twenty-five, after decades of trade deals, it was about two point three percent, according to the Penn Wharton Budget Model.",
-   "scene": {
-    "t": "timeline",
-    "keep": true,
-    "events": [
-     {
-      "when": "1930s",
-      "what": "About 20%"
-     },
-     {
-      "when": "1/2025",
-      "what": "2.3%"
-     },
-     {
-      "when": "2025",
-      "what": "7.7% for year"
-     },
-     {
-      "when": "9/2026",
-      "what": "6.8%"
-     }
-    ],
-    "reveal": 2
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "For all of 2025, the Tax Foundation puts it at about 7.7%, the highest since 1947.",
-   "say": "For all of twenty twenty-five, the Tax Foundation puts it at about seven point seven percent, the highest since nineteen forty-seven.",
-   "scene": {
-    "t": "timeline",
-    "keep": true,
-    "events": [
-     {
-      "when": "1930s",
-      "what": "About 20%"
-     },
-     {
-      "when": "1/2025",
-      "what": "2.3%"
-     },
-     {
-      "when": "2025",
-      "what": "7.7% for year"
-     },
-     {
-      "when": "9/2026",
-      "what": "6.8%"
-     }
-    ],
-    "reveal": 3
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "And as of September 2026, Penn Wharton measured about 6.8%.",
-   "say": "And as of September twenty twenty-six, Penn Wharton measured it at about six point eight percent.",
-   "scene": {
-    "t": "timeline",
-    "keep": true,
-    "events": [
-     {
-      "when": "1930s",
-      "what": "About 20%"
-     },
-     {
-      "when": "1/2025",
-      "what": "2.3%"
-     },
-     {
-      "when": "2025",
-      "what": "7.7% for year"
-     },
-     {
-      "when": "9/2026",
-      "what": "6.8%"
-     }
-    ],
-    "reveal": 4
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Bigger numbers you may see, like 17%, usually measure announced rates, not what was collected.",
-   "say": "Bigger numbers you may see, like seventeen percent, usually measure announced rates, not what was collected.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "Announced rates",
-     "run higher"
-    ]
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Chapter 5. Why governments use them.",
-   "say": "Chapter five. Why governments use them.",
-   "scene": {
-    "t": "chapter",
-    "n": 5,
-    "title": "Why governments use them"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Why use tariffs at all? Governments point to three goals: protecting industries, raising revenue, and gaining leverage.",
-   "say": "Why use tariffs at all? Governments point to three goals: protecting industries, raising revenue, and gaining leverage.",
-   "scene": {
-    "t": "list",
-    "title": "Three goals",
-    "items": [
-     "Protect industries",
-     "Raise revenue",
-     "Gain leverage"
-    ],
-    "reveal": 3
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "In the US, Section 232 lets the Commerce Department investigate whether imports threaten national security.",
-   "say": "In the US, Section two thirty-two lets the Commerce Department investigate whether imports threaten national security.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "Section 232:",
-     "national security"
-    ]
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Section 301 lets the US Trade Representative respond when another country's trade practices are found unfair or unreasonable.",
-   "say": "Section three oh one lets the US Trade Representative respond when another country's trade practices are found unfair or unreasonable.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "Section 301:",
-     "unfair practices"
-    ]
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Anti-dumping and countervailing duties target goods sold below fair value or backed by foreign subsidies, when a US industry is injured.",
-   "say": "Anti-dumping and countervailing duties target goods sold below fair value or backed by foreign subsidies, when a US industry is injured.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "Anti-dumping +",
-     "anti-subsidy"
-    ]
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Backers say tariffs can revive factories, protect supply chains and give leverage. Critics point to higher prices, costlier inputs, and retaliation.",
-   "say": "Backers say tariffs can revive factories, protect supply chains and give leverage. Critics point to higher prices, costlier inputs, and retaliation.",
-   "scene": {
-    "t": "split",
-    "title": "The debate",
-    "left": {
-     "title": "Backers",
-     "items": [
-      "Factories, jobs",
-      "Supply chains",
-      "Leverage"
-     ],
-     "tone": "up"
-    },
-    "right": {
-     "title": "Critics",
-     "items": [
-      "Higher prices",
-      "Costlier inputs",
-      "Retaliation"
-     ],
-     "tone": "down"
-    },
-    "mood": "think"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "The washing machine study shows both sides of that trade-off in one place.",
-   "say": "The washing machine study shows both sides of that trade-off in one place.",
-   "scene": {
-    "t": "hook",
-    "title": "[Jobs] vs cost",
-    "prop": "store",
-    "label": "Job",
-    "value": "1,800",
-    "mood": "think"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "The tariffs did create jobs. Producers shifted work to the US, adding about 1,800, the researchers estimated.",
-   "say": "The tariffs did create jobs. Producers shifted work to the US, adding about eighteen hundred, the researchers estimated.",
-   "scene": {
-    "t": "stat",
-    "label": "New US jobs",
-    "value": "~1,800",
-    "tone": "up",
-    "sub": "Washer tariffs",
-    "mood": "up"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "But shoppers paid about $1.5 billion a year more, which works out to roughly $815,000 per job.",
-   "say": "But shoppers paid about one point five billion dollars a year more, which works out to roughly eight hundred fifteen thousand dollars per job.",
-   "scene": {
-    "t": "stat",
-    "label": "Consumer cost/job",
-    "value": "~$815K",
-    "tone": "down",
-    "sub": "Per year, study",
-    "mood": "shock"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Then there's retaliation. When the US raised tariffs in 2018, trading partners answered with tariffs on American goods.",
-   "say": "Then there's retaliation. When the US raised tariffs in twenty eighteen, trading partners answered with tariffs on American goods.",
-   "scene": {
-    "t": "countries",
-    "cast": [
-     {
-      "name": "us",
-      "mood": "worried",
-      "says": "Our soybeans!"
-     },
-     {
-      "name": "china",
-      "mood": "angry",
-      "says": "Tariffs back."
-     }
-    ],
-    "caption": "Retaliation, 2018-19"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "The Agriculture Department estimated those retaliatory tariffs cut US farm exports by more than $27 billion from mid-2018 through 2019.",
-   "say": "The Agriculture Department estimated those retaliatory tariffs cut US farm exports by more than twenty-seven billion dollars from mid twenty eighteen through twenty nineteen.",
-   "scene": {
-    "t": "stat",
-    "label": "Lost farm exports",
-    "value": "$27B+",
-    "tone": "down",
-    "sub": "USDA, 2018-19"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "About 95% of that loss came from China, and for soybeans, Brazil picked up much of the trade the US lost.",
-   "say": "About ninety-five percent of that loss came from China, and for soybeans, Brazil picked up much of the trade the US lost.",
-   "scene": {
-    "t": "stat",
-    "label": "Share from China",
-    "value": "~95%",
-    "tone": "down",
-    "sub": "USDA ERS, 2022"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "It's a real trade-off: some workers and industries gain, while buyers and exporters can lose. How to weigh that is a political choice.",
-   "say": "It's a real trade-off: some workers and industries gain, while buyers and exporters can lose. How to weigh that is a political choice.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "A trade-off,",
-     "not a free lunch"
-    ],
-    "mood": "think"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Chapter 6. What it means for you.",
-   "say": "Chapter six. What it means for you.",
-   "scene": {
-    "t": "chapter",
-    "n": 6,
-    "title": "What it means for you"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "First, at the checkout, you never see a tariff line on your receipt. It's baked into the price.",
-   "say": "First, at the checkout, you never see a tariff line on your receipt. It's baked into the price.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "No tariff line",
-     "on your receipt"
-    ]
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Second, buying domestic doesn't always dodge it. Like those dryers, competing US-made goods can rise when imports get pricier.",
-   "say": "Second, buying domestic doesn't always dodge it. Like those dryers, competing US-made goods can rise when imports get pricier.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "US-made goods",
-     "can rise too"
-    ],
-    "mood": "worried"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Third, Federal Reserve staff found the price effects of the 2025 tariffs were larger for the shopping baskets of lower-income households.",
-   "say": "Third, Federal Reserve staff found the price effects of the twenty twenty-five tariffs were larger for the shopping baskets of lower-income households.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "Bigger hit on",
-     "tighter budgets"
-    ],
-    "mood": "sad"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Fourth, small online orders. With the $800 duty-free rule suspended since August 2025, cheap parcels from abroad can come with duties.",
-   "say": "Fourth, small online orders. With the eight hundred dollar duty-free rule suspended since August twenty twenty-five, cheap parcels from abroad can come with duties.",
-   "scene": {
-    "t": "building",
-    "kind": "customs",
-    "name": "US CUSTOMS",
-    "label": "$800",
-    "caption": "Small parcels owe duty"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Fifth, refunds go to the importer of record. Whether any reaches customers is up to each company.",
-   "say": "Fifth, refunds go to the importer of record. Whether any reaches customers is up to each company.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "Refunds go to",
-     "the importer"
-    ]
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Tariffs can also change quickly, by law, court ruling or trade deal.",
-   "say": "Tariffs can also change quickly, by law, court ruling or trade deal.",
-   "scene": {
-    "t": "board",
-    "lines": [
-     "Rates can change",
-     "quickly"
-    ],
-    "mood": "think"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Chapter 7. The recap.",
-   "say": "Chapter seven. The recap.",
-   "scene": {
-    "t": "chapter",
-    "n": 7,
-    "title": "The recap"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Let's recap. A tariff is a tax on imports, and legally, the US importer of record pays it to Customs at the border.",
-   "say": "Let's recap. A tariff is a tax on imports, and legally, the US importer of record pays it to Customs at the border.",
-   "scene": {
-    "t": "list",
-    "title": "Recap",
-    "items": [
-     "Tax on imports",
-     "Code x value",
-     "Cost stays in US",
-     "Real trade-offs"
-    ],
-    "reveal": 1
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "The amount comes from the product's 10-digit HTS code: a percentage of the price paid, a fixed amount per unit, or both.",
-   "say": "The amount comes from the product's ten-digit H T S code: a percentage of the price paid, a fixed amount per unit, or both.",
-   "scene": {
-    "t": "list",
-    "keep": true,
-    "title": "Recap",
-    "items": [
-     "Tax on imports",
-     "Code x value",
-     "Cost stays in US",
-     "Real trade-offs"
-    ],
-    "reveal": 2
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Studies find most of the cost stays in the US, split between businesses and shoppers.",
-   "say": "Studies find most of the cost stays in the US, split between businesses and shoppers.",
-   "scene": {
-    "t": "list",
-    "keep": true,
-    "title": "Recap",
-    "items": [
-     "Tax on imports",
-     "Code x value",
-     "Cost stays in US",
-     "Real trade-offs"
-    ],
-    "reveal": 3
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Governments use tariffs for protection, revenue and leverage, and the costs include higher prices and retaliation.",
-   "say": "Governments use tariffs for protection, revenue and leverage, and the costs include higher prices and retaliation.",
-   "scene": {
-    "t": "list",
-    "keep": true,
-    "title": "Recap",
-    "items": [
-     "Tax on imports",
-     "Code x value",
-     "Cost stays in US",
-     "Real trade-offs"
-    ],
-    "reveal": 4
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "Customs duties hit about $195 billion in fiscal 2025, and about $172 billion in fiscal 2026 after refunds.",
-   "say": "Customs duties hit about one hundred ninety-five billion dollars in fiscal twenty twenty-five, and about one hundred seventy-two billion in fiscal twenty twenty-six, after refunds.",
-   "scene": {
-    "t": "compare",
-    "title": "Customs $",
-    "left": {
-     "label": "FY2025",
-     "value": "$195B",
-     "tone": "up",
-     "sub": "Treasury"
-    },
-    "right": {
-     "label": "FY2026",
-     "value": "$172B",
-     "tone": "down",
-     "sub": "CBO, after refunds"
-    }
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "So when someone says another country pays the tariff, remember where those $130 billion in refunds went: to importers.",
-   "say": "So when someone says another country pays the tariff, remember where those hundred thirty billion in refunds went: to importers.",
-   "scene": {
-    "t": "hook",
-    "title": "Who [pays]?",
-    "prop": "customs",
-    "label": "CBP",
-    "value": "$130B",
-    "mood": "happy"
-   }
-  },
-  {
-   "who": "ticker",
-   "text": "That's the money. Follow for more.",
-   "say": "That's the money. Follow for more.",
-   "scene": {
-    "t": "cta"
-   }
   }
- ],
- "post": {
-  "title": "How tariffs actually work: who legally pays, the HTS math, and where $130B in refunds went",
-  "ig": "About $130 billion in tariffs got refunded in fiscal 2026. Not to shoppers. Here's how tariffs actually work. News and education, not financial advice.",
-  "tiktok": "$130B in tariffs got refunded. Not to shoppers. Here's why. Not financial advice. #moneytok #personalfinance #financeprostv",
-  "yt_desc": "About $130 billion in tariffs was refunded in fiscal 2026 (CBO estimate), and it went to US importers of record, not shoppers or foreign countries. This video explains, from zero, what a tariff is and who legally pays it, how duties are calculated from 10-digit HTS codes and customs value (with a worked example, our math and hypothetical rates), what studies of the 2018 and 2025 tariffs found about who bears the cost, how much customs duties raise (fiscal 2018 to 2026) and how the effective tariff rate has moved, and the trade-offs governments weigh: protection, revenue and leverage versus higher prices and retaliation. Neutral and non-partisan.\n\nCHAPTERS\n\nSources: CBO Monthly Budget Review (Oct 2026); US Treasury Combined Statements, fiscal 2019-2025; USAFacts (2025); Tax Foundation tariff tracker (2026); Penn Wharton Budget Model (Nov 2026); USITC Harmonized Tariff Schedule; 19 CFR 101.1 and 152.103; Congressional Research Service RL33665; New York Fed Liberty Street Economics (Feb 2026); Kiel Institute (Jan 2026); Journal of Economic Perspectives (2019); Quarterly Journal of Economics (2020); AER: Insights (2021); NBER working paper 25767 (2019); Harvard Business School Pricing Lab (2026); Federal Reserve FEDS Notes (Mar and Dec 2026); USDA ERS ERR-304 (Jan 2022); CBP and Federal Register notices on de minimis (2025-2026). Worked examples are our math and hypothetical.\n\nNews and education, not financial advice.\n\n#tariffs #economics #personalfinance",
-  "tags": [
-   "tariffs",
-   "how tariffs work",
-   "who pays tariffs",
-   "customs duties",
-   "HTS code",
-   "importer of record",
-   "tariff refunds",
-   "pass-through",
-   "economics explained"
-  ]
- }
 }
