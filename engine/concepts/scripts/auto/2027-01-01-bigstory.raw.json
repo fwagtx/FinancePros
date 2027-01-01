@@ -1,0 +1,162 @@
+{
+ "series": "ticker",
+ "header": "The $1,000\nRetirement Match",
+ "cover": {
+  "title": "Saver's Match",
+  "prop": "pot",
+  "label": "50%",
+  "value": "$1,000"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Starting today, the government can match your retirement savings.",
+   "say": "Starting today, the government can match your retirement savings.",
+   "scene": {
+    "t": "hook",
+    "title": "New [Match]",
+    "prop": "pot",
+    "label": "50%",
+    "value": "$1,000",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It's the Saver's Match: 50 cents per dollar you save, on up to $2,000 a year.",
+   "say": "It's called the Saver's Match: fifty cents per dollar you save, on up to two thousand a year.",
+   "scene": {
+    "t": "stat",
+    "label": "Max match per year",
+    "value": "$1,000",
+    "tone": "up",
+    "sub": "IRS, starts 2027",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Save $2,000, and up to $1,000 more lands in a retirement account.",
+   "say": "Save two thousand, and up to another thousand lands in a retirement account.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "You save",
+     "value": "$2,000"
+    },
+    "to": {
+     "label": "Match adds",
+     "value": "$1,000"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "It replaces the old Saver's Credit, which only cut a tax bill, so owing no tax meant no help.",
+   "say": "It replaces the old Saver's Credit, which only cut a tax bill, so owing no tax meant no help.",
+   "scene": {
+    "t": "compare",
+    "title": "Old vs new",
+    "left": {
+     "label": "Credit",
+     "value": "Tax cut",
+     "tone": "down",
+     "sub": "needed a tax bill"
+    },
+    "right": {
+     "label": "Match",
+     "value": "Deposit",
+     "tone": "up",
+     "sub": "into your account"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The catch is income: single filers get the full match up to $20,500, and it's gone at $35,500.",
+   "say": "The catch is income: single filers get the full match up to twenty thousand five hundred, and it's gone at thirty-five thousand five hundred.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Single: $20,500",
+     "Gone: $35,500"
+    ],
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Married couples filing jointly get the full match up to $41,000, and zero at $71,000.",
+   "say": "Married couples filing jointly get the full match up to forty-one thousand, and zero at seventy-one thousand.",
+   "scene": {
+    "t": "stat",
+    "label": "Married cutoff",
+    "value": "$71,000",
+    "tone": "neutral",
+    "sub": "full match to $41K",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Saving from today counts, and you claim it on your 2027 return, filed in 2028.",
+   "say": "Saving from today counts, and you claim it on your twenty twenty-seven return, filed in twenty twenty-eight.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "Jan 1",
+      "what": "Saving counts"
+     },
+     {
+      "when": "2028",
+      "what": "File 2027 return"
+     },
+     {
+      "when": "Later",
+      "what": "Match deposited"
+     }
+    ],
+    "reveal": 3,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Just know it's retirement money, not a cash refund, and it lands in a non-Roth account.",
+   "say": "Just know it's retirement money, not a cash refund, and it lands in a non-Roth account.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Not a refund",
+     "Non-Roth acct"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "mood": "happy"
+   }
+  }
+ ],
+ "post": {
+  "title": "Starting today, the government can match your savings",
+  "ig": "Starting today, the government can match your retirement savings, up to $1,000 a year.\nThe new Saver's Match pays 50% of up to $2,000 you put into a 401(k), IRA or similar plan in 2027. It replaces the old Saver's Credit, which only cut a tax bill.\nIncome limits for 2027: single filers get the full match up to $20,500 and none at $35,500; married filing jointly, full up to $41,000 and none at $71,000.\nYou claim it on your 2027 return in 2028 with Form 8880-A, and the match goes into a non-Roth retirement account.\nSources: IRS Saver's Match page and IRS Notice 2026-48; CNBC, Dec 29, 2026.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#retirement #401k #taxes #saversmatch #financeprostv",
+  "tiktok": "The new Saver's Match starts today: up to $1,000 a year. Not financial advice. #moneytok #personalfinance #retirement #taxes #financeprostv",
+  "yt_desc": "The Saver's Match starts Jan 1, 2027: the federal government matches 50% of up to $2,000 in retirement savings, a maximum of $1,000 a year, replacing the old Saver's Credit. Full match for single filers up to $20,500 and married couples up to $41,000, phasing out at $35,500 and $71,000; you claim it with Form 8880-A on your 2027 return (IRS; CNBC, Dec 29, 2026). News and education, not financial advice. #Shorts #retirement #taxes",
+  "tags": [
+   "savers match",
+   "saver's credit",
+   "retirement savings",
+   "401k",
+   "IRA"
+  ]
+ }
+}
