@@ -1,0 +1,201 @@
+{
+ "id": "2027-03-02-hot",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "Money myth: hospital\nbills are final",
+ "cover": {
+  "title": "Final Price?",
+  "prop": "bill",
+  "label": "$$$",
+  "value": "MYTH"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Think a hospital bill's price is final? Federal rules say otherwise.",
+   "say": "Think a hospital bill's price is final? Federal rules say otherwise.",
+   "scene": {
+    "t": "hook",
+    "title": "Final [Price]?",
+    "prop": "bill",
+    "label": "$$$",
+    "value": "MYTH",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Since 2021, hospitals must post prices, including cash prices and negotiated rates.",
+   "say": "Since twenty twenty-one, hospitals must post prices, including cash prices and negotiated rates.",
+   "scene": {
+    "t": "list",
+    "title": "Not so final",
+    "items": [
+     "Posted cash prices",
+     "Nonprofit aid caps",
+     "$400 estimate rule"
+    ],
+    "reveal": 3,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "58% of community hospitals are nonprofits, which need written financial assistance policies.",
+   "say": "Fifty-eight percent of community hospitals are nonprofits, which need written financial assistance policies.",
+   "scene": {
+    "t": "stat",
+    "label": "Nonprofit share",
+    "value": "58%",
+    "tone": "neutral",
+    "sub": "AHA, FY2024",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "There, aid-eligible patients can't be charged more than insured patients are generally billed for needed care.",
+   "say": "There, aid-eligible patients can't be charged more than insured patients are generally billed for needed care.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Aid-eligible pay",
+     "no more than",
+     "insured billed"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Hypothetical: if that rate is 35%, a $10,000 bill caps at $3,500.",
+   "say": "Say that rate's thirty-five percent: a ten-thousand-dollar bill caps at thirty-five hundred.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Gross bill",
+     "value": "$10,000"
+    },
+    "to": {
+     "label": "Cap at 35%",
+     "value": "$3,500"
+    },
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The surprise? You can apply up to 240 days after the first bill.",
+   "say": "The surprise? You can apply up to two hundred forty days after the first bill.",
+   "scene": {
+    "t": "stat",
+    "label": "Aid application",
+    "value": "240 days",
+    "tone": "up",
+    "sub": "IRS 501(r) rule",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Uninsured or self-pay? Since 2022, you can dispute a provider's bill $400+ over its good faith estimate.",
+   "say": "Uninsured or self-pay? Since twenty twenty-two, you can dispute a provider's bill four hundred dollars or more over its good faith estimate.",
+   "scene": {
+    "t": "compare",
+    "title": "Dispute?",
+    "left": {
+     "label": "Estimate",
+     "value": "$2,000",
+     "tone": "neutral",
+     "sub": "hypothetical"
+    },
+    "right": {
+     "label": "Bill",
+     "value": "$2,400",
+     "tone": "down",
+     "sub": "$400 over"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "After credit bureau changes, medical collections on credit files fell from 13.9% of people in 2021 to 4.1% in 2024.",
+   "say": "After credit bureau changes, medical collections on credit files fell from about fourteen percent of people in twenty twenty-one to about four percent in twenty twenty-four.",
+   "scene": {
+    "t": "chart",
+    "title": "Medical collections",
+    "points": [
+     [
+      2021,
+      13.9
+     ],
+     [
+      2022,
+      11.6
+     ],
+     [
+      2023,
+      5.0
+     ],
+     [
+      2024,
+      4.1
+     ]
+    ],
+    "suffix": "%",
+    "end": "4.1%",
+    "color": "down",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That first number isn't always final.",
+   "say": "That first number isn't always final.",
+   "scene": {
+    "t": "split",
+    "title": "Myth vs fact",
+    "left": {
+     "title": "Myth",
+     "items": [
+      "Price is final"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Fact",
+     "items": [
+      "Cash prices posted",
+      "Aid can cap it",
+      "Disputes exist"
+     ],
+     "tone": "up"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "The first number isn't always final."
+   }
+  }
+ ],
+ "post": {
+  "title": "Money myth: your hospital bill's price is always final",
+  "ig": "Think a hospital bill's price is final? Federal rules say otherwise.\nSince Jan 1, 2021, hospitals must post prices, including cash prices and negotiated rates.\n58% of community hospitals are nonprofits (AHA, FY2024). Under IRS 501(r) rules they need a written financial assistance policy, can't charge eligible patients more than amounts generally billed to insured patients for needed care, and accept aid applications up to 240 days after the first post-discharge bill.\nUninsured or self-pay? Since 2022, you can dispute a provider's bill $400+ over its good faith estimate, within 120 days of the bill. Our hypothetical: a 35% cap turns a $10,000 bill into $3,500.\nSources: CMS, IRS, AHA, CFPB, Urban Institute.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#medicalbills #hospitalbill #medicaldebt #healthcare #financeprostv",
+  "tiktok": "Hospital bill price final? Federal rules say otherwise. Not financial advice. #moneytok #personalfinance #medicalbills #financeprostv",
+  "yt_desc": "A hospital bill's first number isn't always final. Since 2021 hospitals must post prices including cash prices (CMS); nonprofit hospitals, 58% of community hospitals (AHA, FY2024), must have financial assistance policies that cap what eligible patients pay and accept applications up to 240 days after the first bill (IRS 501(r)); and since 2022 uninsured or self-pay patients can dispute bills $400 or more above a good faith estimate (CMS). The share of people with medical collections on credit files fell from 13.9% in Aug 2021 to 4.1% in Aug 2024 (Urban Institute), largely after credit bureau reporting changes. News and education, not financial advice. #Shorts #medicalbills #healthcare",
+  "tags": [
+   "hospital bill",
+   "medical bill myth",
+   "financial assistance policy",
+   "no surprises act",
+   "medical debt"
+  ]
+ }
+}
