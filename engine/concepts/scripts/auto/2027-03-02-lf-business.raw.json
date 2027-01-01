@@ -1,0 +1,1626 @@
+{
+ "series": "ticker",
+ "header": "How funerals\nmake money",
+ "cover": {
+  "title": "Death, Prepaid.",
+  "prop": "paper",
+  "label": "PRE",
+  "value": "$17B"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "This company has sold $17 billion of funerals nobody's had yet.",
+   "say": "This company has sold seventeen billion dollars of funerals nobody's had yet.",
+   "scene": {
+    "t": "hook",
+    "title": "[Prepaid] $17B",
+    "prop": "paper",
+    "label": "PRE",
+    "value": "$17B",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "SCI's preneed backlog: about $17 billion at the end of 2025 (10-K FY2025).",
+   "say": "That's Service Corporation International. At the end of twenty twenty-five, it had about seventeen billion dollars of funerals and cemetery plans already sold.",
+   "scene": {
+    "t": "stat",
+    "label": "SCI backlog",
+    "value": "$17B",
+    "tone": "up",
+    "sub": "End of 2025, 10-K"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's about 4 years of revenue (our math: $17B / $4.31B).",
+   "say": "That's about four years of its entire revenue, already on the books, by our math.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "2025 revenue",
+     "value": "$4.31B"
+    },
+    "to": {
+     "label": "Already sold",
+     "value": "$17B"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The median US funeral with viewing and burial cost $8,300 in 2023 (NFDA).",
+   "say": "Meanwhile, a typical American funeral with a viewing and burial cost about eighty-three hundred dollars in twenty twenty-three.",
+   "scene": {
+    "t": "stat",
+    "label": "Median funeral",
+    "value": "$8,300",
+    "tone": "neutral",
+    "sub": "2023, NFDA"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A purchase most families make rarely, quickly, and while grieving.",
+   "say": "It's a purchase most families make rarely, quickly, and while grieving. That makes it an unusual business.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Rare, rushed,",
+     "and emotional"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Where does the money go, who collects it, and what rules apply?",
+   "say": "So where does that money go, who collects it, and what rules protect the family? Let's follow the money.",
+   "scene": {
+    "t": "list",
+    "title": "Coming up",
+    "items": [
+     "Where $8,300 goes",
+     "Fifty years of prices",
+     "The biggest player",
+     "Selling the future"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 1: The price of goodbye.",
+   "say": "Chapter one. The price of goodbye.",
+   "scene": {
+    "t": "chapter",
+    "n": 1,
+    "title": "The price of goodbye"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A funeral home sells two things: services and goods.",
+   "say": "A funeral home sells two kinds of things. Services, like staff, care and the ceremony, and goods, like the casket.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Services",
+     "+ goods"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Line 1: the basic services fee, $2,495 (2023 median, NFDA).",
+   "say": "First on the bill is the basic services fee, a median of about twenty-four hundred ninety-five dollars in twenty twenty-three, for planning, permits and overhead.",
+   "scene": {
+    "t": "stat",
+    "label": "Basic services fee",
+    "value": "$2,495",
+    "tone": "neutral",
+    "sub": "2023 median, NFDA"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Transfer to the funeral home $395, embalming $845.",
+   "say": "Then the care items. Bringing the person to the funeral home was a median of three hundred ninety-five dollars, and embalming eight hundred forty-five.",
+   "scene": {
+    "t": "list",
+    "title": "Care + transport",
+    "items": [
+     "Transfer $395",
+     "Embalming $845",
+     "Other prep $295",
+     "Hearse + van $550"
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Other preparation $295; hearse $375 plus service van $175.",
+   "say": "Other preparation, like dressing and cosmetics, added about two ninety-five, and the hearse and a service van five hundred fifty together.",
+   "scene": {
+    "t": "list",
+    "title": "Care + transport",
+    "items": [
+     "Transfer $395",
+     "Embalming $845",
+     "Other prep $295",
+     "Hearse + van $550"
+    ],
+    "reveal": 4,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Using the building and staff: $475 for a viewing, $550 for the ceremony.",
+   "say": "Using the building and its staff costs money too: about four hundred seventy-five dollars for a viewing, and five hundred fifty for the ceremony.",
+   "scene": {
+    "t": "compare",
+    "title": "The rooms",
+    "left": {
+     "label": "Viewing",
+     "value": "$475",
+     "tone": "neutral",
+     "sub": "2023 median"
+    },
+    "right": {
+     "label": "Ceremony",
+     "value": "$550",
+     "tone": "neutral",
+     "sub": "2023 median"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Printed programs $195, then the biggest single item: a metal casket, $2,500.",
+   "say": "Add printed programs for about a hundred ninety-five dollars, and then the biggest single item, a metal casket, at a median of twenty-five hundred.",
+   "scene": {
+    "t": "hook",
+    "title": "The [casket]",
+    "prop": "box",
+    "label": "BOX",
+    "value": "$2,500",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: $5,800 of services and small items + $2,500 casket = $8,300.",
+   "say": "Add it all up and you get fifty-eight hundred dollars of services and smaller items, plus the casket, for exactly eighty-three hundred dollars.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "$5,800 services",
+     "+ $2,500 casket",
+     "= $8,300"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "About 70% services, 30% casket (our math).",
+   "say": "So roughly seventy percent of the bill is services, and thirty percent is the casket, by our math.",
+   "scene": {
+    "t": "compare",
+    "title": "The bill",
+    "left": {
+     "label": "Services",
+     "value": "70%",
+     "tone": "up",
+     "sub": "$5,800"
+    },
+    "right": {
+     "label": "Casket",
+     "value": "30%",
+     "tone": "neutral",
+     "sub": "$2,500"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The people and the building are the real product.",
+   "say": "In other words, the people and the building, not the box, are the real product.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "left",
+    "title": "The bill",
+    "left": {
+     "label": "Services",
+     "value": "70%",
+     "tone": "up",
+     "sub": "$5,800"
+    },
+    "right": {
+     "label": "Casket",
+     "value": "30%",
+     "tone": "neutral",
+     "sub": "$2,500"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The basic services fee alone is about 30% of the total (our math: $2,495 / $8,300).",
+   "say": "And that basic services fee alone is about thirty percent of the total. Under federal rules, it's the one charge a family can't decline.",
+   "scene": {
+    "t": "stat",
+    "label": "Basic fee share",
+    "value": "30%",
+    "tone": "neutral",
+    "sub": "$2,495 / $8,300"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And $8,300 leaves out the cemetery: plot, opening the grave, headstone.",
+   "say": "And that eighty-three hundred dollars doesn't even include the cemetery: the plot, opening the grave, or a headstone.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Not included:",
+     "the cemetery"
+    ],
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Add a burial vault ($1,695 median) and it's $9,995 (2023, NFDA).",
+   "say": "If the family adds a burial vault, a liner that goes in the grave, the median rises to ninety-nine hundred ninety-five dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "With a vault",
+    "value": "$9,995",
+    "tone": "down",
+    "sub": "2023 median, NFDA"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 2: Fifty years of prices.",
+   "say": "Chapter two. Fifty years of prices.",
+   "scene": {
+    "t": "chapter",
+    "n": 2,
+    "title": "Fifty years of prices"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In 1964, the median funeral cost $757 (NFDA historical data).",
+   "say": "In nineteen sixty-four, the median funeral cost about seven hundred fifty-seven dollars, according to the funeral directors' own historical data.",
+   "scene": {
+    "t": "chart",
+    "title": "Median funeral, $",
+    "points": [
+     [
+      1964,
+      757
+     ],
+     [
+      1974,
+      1207
+     ],
+     [
+      1984,
+      2457
+     ],
+     [
+      1994,
+      4456
+     ],
+     [
+      2004,
+      5582
+     ],
+     [
+      2014,
+      7180
+     ]
+    ],
+    "prefix": "$",
+    "end": "$7,180",
+    "color": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By 1984: $2,457, the year the FTC's Funeral Rule took effect.",
+   "say": "By nineteen eighty-four it was about twenty-four hundred fifty-seven dollars, the year a federal funeral rule took effect.",
+   "scene": {
+    "t": "chart",
+    "title": "Median funeral, $",
+    "points": [
+     [
+      1964,
+      757
+     ],
+     [
+      1974,
+      1207
+     ],
+     [
+      1984,
+      2457
+     ],
+     [
+      1994,
+      4456
+     ],
+     [
+      2004,
+      5582
+     ],
+     [
+      2014,
+      7180
+     ]
+    ],
+    "prefix": "$",
+    "end": "$7,180",
+    "color": "up",
+    "keep": true,
+    "chart_note": {
+     "x": 1984,
+     "text": "FTC rule"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "1994: $4,456, almost double in a decade.",
+   "say": "Ten years later, in nineteen ninety-four, it had climbed to about forty-four hundred fifty-six dollars, almost double in a single decade.",
+   "scene": {
+    "t": "chart",
+    "title": "Median funeral, $",
+    "points": [
+     [
+      1964,
+      757
+     ],
+     [
+      1974,
+      1207
+     ],
+     [
+      1984,
+      2457
+     ],
+     [
+      1994,
+      4456
+     ],
+     [
+      2004,
+      5582
+     ],
+     [
+      2014,
+      7180
+     ]
+    ],
+    "prefix": "$",
+    "end": "$7,180",
+    "color": "up",
+    "keep": true,
+    "chart_note": {
+     "x": 1994,
+     "text": "$4,456"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "2014: $7,180, about 9.5 times 1964 (our math).",
+   "say": "And by twenty fourteen it reached about seventy-one hundred eighty dollars, roughly nine and a half times the nineteen sixty-four price, by our math.",
+   "scene": {
+    "t": "chart",
+    "title": "Median funeral, $",
+    "points": [
+     [
+      1964,
+      757
+     ],
+     [
+      1974,
+      1207
+     ],
+     [
+      1984,
+      2457
+     ],
+     [
+      1994,
+      4456
+     ],
+     [
+      2004,
+      5582
+     ],
+     [
+      2014,
+      7180
+     ]
+    ],
+    "prefix": "$",
+    "end": "$7,180",
+    "color": "up",
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: funerals rose 9.5x from 1964 to 2014; consumer prices (CPI-U) 7.6x.",
+   "say": "Compare that with prices in general. Over the same fifty years, consumer prices rose about seven point six times, by our math.",
+   "scene": {
+    "t": "compare",
+    "title": "1964-2014",
+    "left": {
+     "label": "Funeral",
+     "value": "x9.5",
+     "tone": "down",
+     "sub": "NFDA median"
+    },
+    "right": {
+     "label": "All prices",
+     "value": "x7.6",
+     "tone": "neutral",
+     "sub": "CPI-U, BLS"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Funeral prices outran inflation over those 50 years.",
+   "say": "So over those fifty years, the funeral bill grew faster than the cost of living overall.",
+   "scene": {
+    "t": "compare",
+    "keep": true,
+    "winner": "left",
+    "title": "1964-2014",
+    "left": {
+     "label": "Funeral",
+     "value": "x9.5",
+     "tone": "down",
+     "sub": "NFDA median"
+    },
+    "right": {
+     "label": "All prices",
+     "value": "x7.6",
+     "tone": "neutral",
+     "sub": "CPI-U, BLS"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Lately it's slowed: $7,848 in 2021 to $8,300 in 2023, up 5.8% (NFDA).",
+   "say": "Lately, though, it's slowed down. From twenty twenty-one to twenty twenty-three, the median rose only about five point eight percent, to eighty-three hundred dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "Median, 2021-2023",
+    "value": "+5.8%",
+    "tone": "neutral",
+    "sub": "$7,848 to $8,300"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Consumer prices rose about 12% over the same two years (our math, CPI-U).",
+   "say": "Consumer prices overall rose about twelve percent in those two years, by our math.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Funerals +5.8%,",
+     "prices about +12%"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 3: The biggest player.",
+   "say": "Chapter three. The biggest player.",
+   "scene": {
+    "t": "chapter",
+    "n": 3,
+    "title": "The biggest player"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "SCI, founded in Houston in 1962, ran 1,485 funeral homes at the end of 2025 (10-K).",
+   "say": "Service Corporation International, or S C I, started in Houston in nineteen sixty-two. At the end of twenty twenty-five, it ran fourteen hundred eighty-five funeral homes.",
+   "scene": {
+    "t": "building",
+    "kind": "store",
+    "name": "SCI",
+    "label": "1,485",
+    "caption": "Funeral homes, 2025"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Plus 500 cemeteries; 312 locations combine a funeral home and a cemetery.",
+   "say": "It also ran five hundred cemeteries, and three hundred twelve of its locations combine a funeral home and a cemetery in one place.",
+   "scene": {
+    "t": "stat",
+    "label": "Cemeteries, 2025",
+    "value": "500",
+    "tone": "neutral",
+    "sub": "10-K FY2025"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Across 44 states, 8 Canadian provinces, DC and Puerto Rico.",
+   "say": "That footprint stretches across forty-four states, eight Canadian provinces, Washington D C and Puerto Rico.",
+   "scene": {
+    "t": "countries",
+    "cast": [
+     {
+      "name": "us",
+      "mood": "happy",
+      "says": "44 states"
+     },
+     {
+      "name": "canada",
+      "mood": "happy",
+      "says": "8 provinces"
+     }
+    ],
+    "caption": "Plus DC and Puerto Rico"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Many locations share one brand: Dignity Memorial.",
+   "say": "Many of those locations share one brand, Dignity Memorial, which S C I calls North America's first coast-to-coast brand of deathcare.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Shared brand:",
+     "Dignity Memorial"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "SCI grew by buying funeral homes and cemeteries.",
+   "say": "It grew a lot by buying other funeral homes and cemeteries over the decades.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "1962",
+      "what": "Houston start"
+     },
+     {
+      "when": "2006",
+      "what": "Buys Alderwoods"
+     },
+     {
+      "when": "2013",
+      "what": "Buys Stewart"
+     },
+     {
+      "when": "2025",
+      "what": "1,985 locations"
+     }
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "2006: it bought Alderwoods Group, then a major rival, for about $1.2 billion.",
+   "say": "In two thousand six it bought Alderwoods Group, then a major competitor, in a deal worth about one point two billion dollars.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "1962",
+      "what": "Houston start"
+     },
+     {
+      "when": "2006",
+      "what": "Buys Alderwoods"
+     },
+     {
+      "when": "2013",
+      "what": "Buys Stewart"
+     },
+     {
+      "when": "2025",
+      "what": "1,985 locations"
+     }
+    ],
+    "reveal": 2,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "2013: it agreed to buy Stewart Enterprises, then No. 2, for about $1.4 billion.",
+   "say": "In twenty thirteen it agreed to buy Stewart Enterprises, then the number two, for about one point four billion, and regulators required some sales.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "1962",
+      "what": "Houston start"
+     },
+     {
+      "when": "2006",
+      "what": "Buys Alderwoods"
+     },
+     {
+      "when": "2013",
+      "what": "Buys Stewart"
+     },
+     {
+      "when": "2025",
+      "what": "1,985 locations"
+     }
+    ],
+    "reveal": 3,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "End of 2025: 1,485 funeral homes + 500 cemeteries = 1,985 locations (our math).",
+   "say": "By the end of twenty twenty-five, that added up to about nineteen hundred eighty-five funeral homes and cemeteries combined.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "1962",
+      "what": "Houston start"
+     },
+     {
+      "when": "2006",
+      "what": "Buys Alderwoods"
+     },
+     {
+      "when": "2013",
+      "what": "Buys Stewart"
+     },
+     {
+      "when": "2025",
+      "what": "1,985 locations"
+     }
+    ],
+    "reveal": 4,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "SCI revenue: $4.11 billion in 2022 (FY2022).",
+   "say": "Here's the money. S C I brought in about four point one one billion dollars of revenue in twenty twenty-two, from funerals and cemeteries together.",
+   "scene": {
+    "t": "chart",
+    "title": "SCI revenue, $B",
+    "points": [
+     [
+      2022,
+      4.11
+     ],
+     [
+      2023,
+      4.1
+     ],
+     [
+      2024,
+      4.19
+     ],
+     [
+      2025,
+      4.31
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$4.31B",
+    "color": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "2023: $4.10 billion, basically flat.",
+   "say": "In twenty twenty-three it was about four point one billion, basically flat for the year.",
+   "scene": {
+    "t": "chart",
+    "title": "SCI revenue, $B",
+    "points": [
+     [
+      2022,
+      4.11
+     ],
+     [
+      2023,
+      4.1
+     ],
+     [
+      2024,
+      4.19
+     ],
+     [
+      2025,
+      4.31
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$4.31B",
+    "color": "up",
+    "keep": true,
+    "chart_note": {
+     "x": 2023,
+     "text": "Flat"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Then $4.19B in 2024 and $4.31B in 2025, up 3%.",
+   "say": "Then about four point one nine billion in twenty twenty-four, and four point three one billion in twenty twenty-five. Steady, not flashy.",
+   "scene": {
+    "t": "chart",
+    "title": "SCI revenue, $B",
+    "points": [
+     [
+      2022,
+      4.11
+     ],
+     [
+      2023,
+      4.1
+     ],
+     [
+      2024,
+      4.19
+     ],
+     [
+      2025,
+      4.31
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "end": "$4.31B",
+    "color": "up",
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "2025: funeral $2.41B (56%), cemetery $1.90B (44%) (our math from the 10-K).",
+   "say": "That revenue comes from two businesses. In twenty twenty-five, funerals brought in about two point four one billion dollars, and cemeteries about one point nine billion.",
+   "scene": {
+    "t": "compare",
+    "title": "2025 split",
+    "left": {
+     "label": "Funeral",
+     "value": "$2.41B",
+     "tone": "up",
+     "sub": "56%"
+    },
+    "right": {
+     "label": "Cemetery",
+     "value": "$1.90B",
+     "tone": "up",
+     "sub": "44%"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Cemeteries sell plots, opening and closing graves, and markers.",
+   "say": "Cemeteries are their own business: burial plots, opening and closing graves, and markers, often sold years ahead.",
+   "scene": {
+    "t": "split",
+    "title": "Two businesses",
+    "left": {
+     "title": "Funeral",
+     "items": [
+      "Staff + care",
+      "Ceremony",
+      "Caskets, urns"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Cemetery",
+     "items": [
+      "Plots",
+      "Open + close",
+      "Markers"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "2025 net income: $542.6M, about 12.6 cents per revenue dollar (our math).",
+   "say": "After all costs, S C I kept about five hundred forty-three million dollars in twenty twenty-five, roughly twelve point six cents per revenue dollar.",
+   "scene": {
+    "t": "stat",
+    "label": "Net income 2025",
+    "value": "$542.6M",
+    "tone": "up",
+    "sub": "12.6% of revenue"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Part of that steadiness: much of the revenue is sold years in advance.",
+   "say": "And part of that steadiness comes from a clever habit: selling a lot of it years in advance.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Sold today,",
+     "delivered later"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 4: Selling the future.",
+   "say": "Chapter four. Selling the future.",
+   "scene": {
+    "t": "chapter",
+    "n": 4,
+    "title": "Selling the future"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Preneed: arranging and paying for a funeral or plot before it's needed.",
+   "say": "The industry calls it preneed. You arrange, and often pay for, a funeral or a cemetery plot years before it's needed.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Preneed:",
+     "plan + pay now"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Way 1: a trust. The seller deposits the money in a trust account.",
+   "say": "There are two main ways to fund it. The first is a trust, where the seller deposits the money.",
+   "scene": {
+    "t": "split",
+    "title": "Two ways",
+    "left": {
+     "title": "Trust",
+     "items": [
+      "Money in trust",
+      "State sets share"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Insurance",
+     "items": [
+      "A life policy",
+      "Pays the home"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "State laws set how much goes in; reported requirements range from 30% to 100%.",
+   "say": "State laws set how much goes in, reported from about thirty percent to all of it.",
+   "scene": {
+    "t": "split",
+    "title": "Two ways",
+    "left": {
+     "title": "Trust",
+     "items": [
+      "Money in trust",
+      "State sets share"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Insurance",
+     "items": [
+      "A life policy",
+      "Pays the home"
+     ],
+     "tone": "neutral"
+    },
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Insurance: the buyer takes out a life policy that later pays the funeral home.",
+   "say": "In the other, the buyer takes out a special life insurance policy, and when the time comes, the policy pays the funeral home.",
+   "scene": {
+    "t": "split",
+    "title": "Two ways",
+    "left": {
+     "title": "Trust",
+     "items": [
+      "Money in trust",
+      "State sets share"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Insurance",
+     "items": [
+      "A life policy",
+      "Pays the home"
+     ],
+     "tone": "neutral"
+    },
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "SCI trust-funded backlog assets: $2.98B funeral + $5.10B cemetery = $8.08B (10-K FY2025).",
+   "say": "At S C I, trust-funded contracts were backed by about eight point oh eight billion dollars at the end of twenty twenty-five.",
+   "scene": {
+    "t": "stat",
+    "label": "Trust assets, 2025",
+    "value": "$8.08B",
+    "tone": "up",
+    "sub": "Funeral + cemetery"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Total preneed backlog: about $17B, trust plus insurance (FY2025).",
+   "say": "Add the insurance-funded contracts, and you reach that seventeen billion dollar backlog: future revenue already sold.",
+   "scene": {
+    "t": "hook",
+    "title": "[Backlog] $17B",
+    "prop": "paper",
+    "label": "PRE",
+    "value": "$17B",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Why sell early? 1: it locks in a future customer.",
+   "say": "So why sell this early? First, it locks in a customer years before any competitor gets a chance.",
+   "scene": {
+    "t": "list",
+    "title": "Why sell early",
+    "items": [
+     "Locks in customers",
+     "Money to invest",
+     "Steadier revenue"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "2: the money can be invested while it waits, within state rules.",
+   "say": "Second, the money in trust can be invested while it waits, within each state's rules.",
+   "scene": {
+    "t": "list",
+    "title": "Why sell early",
+    "items": [
+     "Locks in customers",
+     "Money to invest",
+     "Steadier revenue"
+    ],
+    "reveal": 2,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "3: future revenue becomes more predictable.",
+   "say": "And third, it makes the future more predictable. A big backlog means a lot of later revenue is already spoken for.",
+   "scene": {
+    "t": "list",
+    "title": "Why sell early",
+    "items": [
+     "Locks in customers",
+     "Money to invest",
+     "Steadier revenue"
+    ],
+    "reveal": 3,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Hypothetical: a family prepays $8,300 with a guaranteed price.",
+   "say": "But there's a catch for the seller. Hypothetically, say a family prepays eighty-three hundred dollars, with the price guaranteed.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Hypothetical:",
+     "prepay $8,300"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Hypothetical: prices rise 3% a year for 20 years. $8,300 x 1.03^20 = $14,991.",
+   "say": "If funeral prices then rose three percent a year for twenty years, that funeral would cost about fourteen thousand nine hundred ninety-one dollars.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "Prepaid today",
+     "value": "$8,300"
+    },
+    "to": {
+     "label": "Cost in 20 yrs",
+     "value": "$14,991"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Hypothetical: at 5% a year, the trust grows to $22,022.",
+   "say": "If the money in trust earned five percent a year, it would grow to about twenty-two thousand dollars, more than enough.",
+   "scene": {
+    "t": "compare",
+    "title": "Trust at..",
+    "left": {
+     "label": "5% a year",
+     "value": "$22,022",
+     "tone": "up",
+     "sub": "Covers it"
+    },
+    "right": {
+     "label": "2% a year",
+     "value": "$12,333",
+     "tone": "down",
+     "sub": "$2,658 short"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Hypothetical: at 2% a year, only $12,333, which is $2,658 short.",
+   "say": "At two percent, it would reach only about twelve thousand three hundred, roughly twenty-six hundred fifty dollars short.",
+   "scene": {
+    "t": "compare",
+    "title": "Trust at..",
+    "left": {
+     "label": "5% a year",
+     "value": "$22,022",
+     "tone": "up",
+     "sub": "Covers it"
+    },
+    "right": {
+     "label": "2% a year",
+     "value": "$12,333",
+     "tone": "down",
+     "sub": "$2,658 short"
+    },
+    "keep": true,
+    "winner": "left"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For the seller, preneed is a long bet: investment returns versus rising costs.",
+   "say": "So for the seller, preneed is a long bet: investment returns versus rising costs, spread across many thousands of contracts.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Returns versus",
+     "rising costs"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "State consumer guides flag: is the price guaranteed, who keeps the interest, can it be cancelled?",
+   "say": "State consumer guides flag the key contract details: is the price guaranteed, who keeps the interest, and can it be cancelled?",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Guaranteed price?",
+     "Who gets interest?",
+     "Can it be moved?"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 5: The cremation shift.",
+   "say": "Chapter five. The cremation shift.",
+   "scene": {
+    "t": "chapter",
+    "n": 5,
+    "title": "The cremation shift"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "NFDA projected 63.4% cremation vs 31.6% burial for 2025.",
+   "say": "Now the biggest change. For twenty twenty-five, the funeral directors' association projected sixty-three point four percent cremation, versus thirty-one point six percent burial.",
+   "scene": {
+    "t": "compare",
+    "title": "2025 proj.",
+    "left": {
+     "label": "Cremation",
+     "value": "63.4%",
+     "tone": "up",
+     "sub": "NFDA projection"
+    },
+    "right": {
+     "label": "Burial",
+     "value": "31.6%",
+     "tone": "down",
+     "sub": "NFDA projection"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "More than double the burial rate.",
+   "say": "That's more than double the burial rate. Burial used to be the default. Now cremation is chosen about twice as often.",
+   "scene": {
+    "t": "compare",
+    "title": "2025 proj.",
+    "left": {
+     "label": "Cremation",
+     "value": "63.4%",
+     "tone": "up",
+     "sub": "NFDA projection"
+    },
+    "right": {
+     "label": "Burial",
+     "value": "31.6%",
+     "tone": "down",
+     "sub": "NFDA projection"
+    },
+    "keep": true,
+    "winner": "left"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "NFDA projects cremation at 82.3% by 2045 (its projection, not ours).",
+   "say": "And the association projects cremation could reach about eighty-two percent by twenty forty-five. That's their projection, not ours.",
+   "scene": {
+    "t": "stat",
+    "label": "Cremation, 2045",
+    "value": "82.3%",
+    "tone": "up",
+    "sub": "NFDA projection"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "2023 medians with a viewing: burial $8,300 vs cremation $6,280 (NFDA).",
+   "say": "Why does that matter? In twenty twenty-three, a funeral with viewing and cremation had a median of sixty-two hundred eighty dollars, versus eighty-three hundred with burial.",
+   "scene": {
+    "t": "compare",
+    "title": "2023 costs",
+    "left": {
+     "label": "Burial",
+     "value": "$8,300",
+     "tone": "neutral",
+     "sub": "With viewing"
+    },
+    "right": {
+     "label": "Cremation",
+     "value": "$6,280",
+     "tone": "neutral",
+     "sub": "With viewing"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's $2,020 less per funeral (our math), before any cemetery costs.",
+   "say": "That's about two thousand twenty dollars less per funeral, by our math, and often far less spent at the cemetery too.",
+   "scene": {
+    "t": "hook",
+    "title": "$2,020 [less]",
+    "prop": "coins",
+    "label": "$",
+    "value": "-$2,020",
+    "mood": "worried"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The cremation median includes a $160 container and a $295 urn (2023, NFDA).",
+   "say": "The services mostly stay. The goods shrink: a cremation container at about a hundred sixty dollars, and an urn at about two ninety-five.",
+   "scene": {
+    "t": "stat",
+    "label": "Container + urn",
+    "value": "$455",
+    "tone": "neutral",
+    "sub": "2023 medians, NFDA"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Services were already about 70% of the bill (our math).",
+   "say": "That fits chapter one, where services were already about seventy percent of the bill.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Services stay,",
+     "goods shrink"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "More cremation: fewer caskets, vaults and graves sold.",
+   "say": "More cremation means fewer caskets, vaults and graves sold, which changes where the money comes from.",
+   "scene": {
+    "t": "split",
+    "title": "The shift",
+    "left": {
+     "title": "Burial",
+     "items": [
+      "Casket",
+      "Vault",
+      "Grave"
+     ],
+     "tone": "neutral"
+    },
+    "right": {
+     "title": "Cremation",
+     "items": [
+      "Container",
+      "Urn"
+     ],
+     "tone": "neutral"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 6: The Funeral Rule.",
+   "say": "Chapter six. The Funeral Rule.",
+   "scene": {
+    "t": "chapter",
+    "n": 6,
+    "title": "The Funeral Rule"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Families often buy under pressure, so this industry has its own federal rule.",
+   "say": "Because families often buy under pressure, this industry has its own federal rule.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Buying under",
+     "pressure"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The FTC's Funeral Rule took effect on April 30, 1984.",
+   "say": "The Federal Trade Commission's Funeral Rule took effect on April thirtieth, nineteen eighty-four.",
+   "scene": {
+    "t": "news",
+    "headline": "FTC Funeral Rule takes effect",
+    "source": "FTC, April 30, 1984"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Funeral homes must give an itemized General Price List to anyone who asks in person.",
+   "say": "Under it, a funeral home must give an itemized general price list to anyone who asks in person, and they can keep it.",
+   "scene": {
+    "t": "list",
+    "title": "The rule says",
+    "items": [
+     "Itemized price list",
+     "Prices by phone",
+     "Pick only what you want",
+     "Outside caskets OK"
+    ],
+    "reveal": 1
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "They must give price information over the phone.",
+   "say": "It also has to give price information over the phone when someone asks.",
+   "scene": {
+    "t": "list",
+    "title": "The rule says",
+    "items": [
+     "Itemized price list",
+     "Prices by phone",
+     "Pick only what you want",
+     "Outside caskets OK"
+    ],
+    "reveal": 2,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Families can choose only the items they want; only the basic fee can't be declined.",
+   "say": "Families can pick only what they want instead of a package. The basic services fee is the one charge they can't decline.",
+   "scene": {
+    "t": "list",
+    "title": "The rule says",
+    "items": [
+     "Itemized price list",
+     "Prices by phone",
+     "Pick only what you want",
+     "Outside caskets OK"
+    ],
+    "reveal": 3,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A home can't refuse a casket or urn bought elsewhere, or charge a fee to handle it.",
+   "say": "And a funeral home can't refuse a casket or urn bought somewhere else, online or at a store, or charge a fee to handle it.",
+   "scene": {
+    "t": "list",
+    "title": "The rule says",
+    "items": [
+     "Itemized price list",
+     "Prices by phone",
+     "Pick only what you want",
+     "Outside caskets OK"
+    ],
+    "reveal": 4,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "FTC: no state law requires routine embalming for every death.",
+   "say": "On embalming, the F T C says no state requires it routinely for every death.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Embalming:",
+     "not routinely",
+     "required by law"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A home may require it for a public viewing; direct cremation and immediate burial don't need it.",
+   "say": "A home may require it for a public viewing, but direct cremation and immediate burial don't need it.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Direct cremation:",
+     "no embalming"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Online prices aren't required: FTC staff found fewer than 40% of sites reviewed showed any prices (2022).",
+   "say": "The rule doesn't require online prices. In twenty twenty-two, F T C staff found fewer than forty percent of funeral home sites they checked showed any.",
+   "scene": {
+    "t": "stat",
+    "label": "Sites with prices",
+    "value": "<40%",
+    "tone": "down",
+    "sub": "FTC review, 2022"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Nov 2022: the FTC asked for public comment on updating the rule, including online prices.",
+   "say": "In November twenty twenty-two, the F T C asked for public comment on updating the rule for the internet age, including online prices.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "1984",
+      "what": "Rule in effect"
+     },
+     {
+      "when": "2022",
+      "what": "Review opens"
+     },
+     {
+      "when": "2023",
+      "what": "Public workshop"
+     }
+    ],
+    "reveal": 2
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Sept 2023: public workshop. As of when we made this video, no final rule on online prices.",
+   "say": "It held a public workshop in September twenty twenty-three. As of when we made this video, there was no final rule on online prices.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     {
+      "when": "1984",
+      "what": "Rule in effect"
+     },
+     {
+      "when": "2022",
+      "what": "Review opens"
+     },
+     {
+      "when": "2023",
+      "what": "Public workshop"
+     }
+    ],
+    "reveal": 3,
+    "keep": true
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "FTC undercover checks (announced 2018): 29 of 134 homes in 11 states failed required price disclosures.",
+   "say": "And the F T C checks. In undercover visits announced in twenty eighteen, twenty-nine of a hundred thirty-four homes in eleven states skipped required price information.",
+   "scene": {
+    "t": "stat",
+    "label": "Failed price check",
+    "value": "29 of 134",
+    "tone": "down",
+    "sub": "FTC, 11 states"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Chapter 7: The recap.",
+   "say": "Chapter seven. The recap.",
+   "scene": {
+    "t": "chapter",
+    "n": 7,
+    "title": "The recap"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The recipe: services, cemeteries, preneed, and scale.",
+   "say": "So let's recap. The funeral business mostly sells services, pairs them with cemeteries, sells years in advance, and its biggest player grew by buying.",
+   "scene": {
+    "t": "list",
+    "title": "The recipe",
+    "items": [
+     "Services, not boxes",
+     "Cemeteries",
+     "Sell years early",
+     "Scale"
+    ],
+    "reveal": 4
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "A 2023 median funeral: $8,300, about 70% services (our math).",
+   "say": "A typical funeral with a burial cost about eighty-three hundred dollars in twenty twenty-three, and about seventy percent of that was services.",
+   "scene": {
+    "t": "stat",
+    "label": "Median funeral",
+    "value": "$8,300",
+    "tone": "neutral",
+    "sub": "2023, NFDA"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "SCI 2025: $4.31B revenue, $542.6M net income (10-K FY2025).",
+   "say": "At S C I, that meant about four point three one billion dollars of revenue in twenty twenty-five, and about five hundred forty-three million of profit.",
+   "scene": {
+    "t": "money",
+    "from": {
+     "label": "2025 revenue",
+     "value": "$4.31B"
+    },
+    "to": {
+     "label": "Net income",
+     "value": "$542.6M"
+    }
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The pressures: cremation, locked-in preneed prices, and price transparency.",
+   "say": "The pressures are just as clear: cheaper cremation, preneed prices locked in years ahead, and a push to put prices online.",
+   "scene": {
+    "t": "list",
+    "title": "Pressures",
+    "items": [
+     "Cremation shift",
+     "Locked-in prices",
+     "Price rules"
+    ],
+    "reveal": 3
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "For families: the itemized price list is required under the FTC Funeral Rule.",
+   "say": "And for families, the simplest fact may be the most useful: that itemized price list is required under federal rules.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Itemized prices",
+     "are required"
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "And SCI's $17B backlog: funerals and cemetery plans sold, not yet delivered (FY2025).",
+   "say": "And remember the opening number: seventeen billion dollars of funerals and cemetery plans already sold, waiting for the day they're needed.",
+   "scene": {
+    "t": "hook",
+    "title": "[Prepaid] $17B",
+    "prop": "paper",
+    "label": "PRE",
+    "value": "$17B",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "News and education, not financial advice.",
+   "say": "None of this is about owning any stock. This is news and education, not financial advice.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "News + education,",
+     "not advice"
+    ]
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta"
+   }
+  }
+ ],
+ "post": {
+  "title": "How the Funeral Industry Makes Money: The $8,300 Bill and $17 Billion Sold in Advance",
+  "ig": "One funeral company had about $17 billion of funerals and cemetery plans sold in advance at the end of 2025. Here's how the business works.",
+  "tiktok": "The median funeral with burial cost $8,300 in 2023. About 70% of that is services, not the casket. Here's the business.",
+  "yt_desc": "The median US funeral with a viewing and burial cost $8,300 in 2023, and the largest company in the business, Service Corporation International (SCI), had about $17 billion of funerals and cemetery plans sold in advance at the end of 2025. This video follows the money: where each dollar of a funeral bill goes, how prices moved from $757 in 1964 to $7,180 in 2014, how SCI earned $4.31 billion of revenue and $542.6 million of net income in 2025, how preneed contracts and trusts work (with hypothetical math), why the shift to cremation matters, and what the FTC Funeral Rule requires.\n\nCHAPTERS\n\nSources: National Funeral Directors Association (NFDA) 2023 General Price List Study (Dec 2023), 2021 General Price List Study and historical medians (Nov 2021), and 2025 Cremation & Burial Report (Oct 6, 2025); Service Corporation International Form 10-K for fiscal 2025 (Feb 12, 2026) and Q4 2025 results (Feb 11, 2026), SEC EDGAR; SCI Q4 2023 results (Feb 12, 2024); FTC Funeral Rule consumer and business guidance; FTC press release on online funeral prices (Oct 2022) and Federal Register notice (Nov 2, 2022); FTC undercover inspection results (2018); state preneed consumer guides (Alabama, Kentucky); BLS CPI-U. Calculations labeled our math or hypothetical are ours.\n\nNews and education, not financial advice.\n\n#funeral #howtheymakemoney #business",
+  "tags": [
+   "funeral industry",
+   "how funeral homes make money",
+   "service corporation international",
+   "preneed",
+   "ftc funeral rule",
+   "cremation",
+   "business explained"
+  ]
+ }
+}
