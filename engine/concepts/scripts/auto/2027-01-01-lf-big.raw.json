@@ -4,7 +4,7 @@
  "cover": {
   "title": "Money Cost More.",
   "prop": "house",
-  "label": "30yr",
+  "label": "30Y",
   "value": "7.25%"
  },
  "lines": [
@@ -96,8 +96,8 @@
   },
   {
    "who": "ticker",
-   "text": "Today: every final number, from loans to prices to your 401(k), and what to watch this month.",
-   "say": "So today, we'll go through the final numbers, from loans to prices to your four oh one k, and then what to watch this month.",
+   "text": "Today: the key numbers, and what to watch this month.",
+   "say": "So today, we'll go through the key numbers, and then what to watch this month.",
    "scene": {
     "t": "list",
     "title": "Today",
@@ -289,7 +289,7 @@
     "points": [
      [
       2021,
-      1.51
+      1.52
      ],
      [
       2022,
@@ -301,7 +301,7 @@
      ],
      [
       2024,
-      4.57
+      4.58
      ],
      [
       2025,
@@ -319,7 +319,7 @@
   },
   {
    "who": "ticker",
-   "text": "It hit 4.57% at the end of 2024, dipped in 2025, then 2026 added about a full point.",
+   "text": "It hit 4.58% at the end of 2024, dipped in 2025, then 2026 added about a full point.",
    "say": "Look at the end of twenty twenty-four, at about four point six. It dipped in twenty twenty-five, and then twenty twenty-six added about a full point on top.",
    "scene": {
     "t": "chart",
@@ -327,7 +327,7 @@
     "points": [
      [
       2021,
-      1.51
+      1.52
      ],
      [
       2022,
@@ -339,7 +339,7 @@
      ],
      [
       2024,
-      4.57
+      4.58
      ],
      [
       2025,
@@ -356,14 +356,14 @@
     "keep": true,
     "chart_note": {
      "x": 2024,
-     "text": "4.57%"
+     "text": "4.58%"
     }
    }
   },
   {
    "who": "ticker",
-   "text": "Lenders price 30-year mortgages off that 10-year yield, plus a margin.",
-   "say": "Why does that matter? Lenders price thirty-year mortgages off that ten-year yield, plus a margin for their costs and risk.",
+   "text": "Mortgage rates tend to track that 10-year yield, plus a margin.",
+   "say": "Why does that matter? Thirty-year mortgage rates tend to track that ten-year yield, plus a margin for lenders' costs and risk.",
    "scene": {
     "t": "board",
     "lines": [
@@ -412,8 +412,8 @@
   },
   {
    "who": "ticker",
-   "text": "In 2022 alone, the rate more than doubled, to 6.42%. Many owners who locked in before then still hold cheap loans.",
-   "say": "In twenty twenty-two alone, the rate more than doubled, to six point four two. Lots of owners who locked in before that still hold much cheaper loans.",
+   "text": "In 2022 alone, the rate more than doubled, to 6.42%. Many who locked in earlier kept cheap loans.",
+   "say": "In twenty twenty-two alone, the rate more than doubled, to six point four two. Many who locked in earlier kept cheap loans.",
    "scene": {
     "t": "chart",
     "title": "30-yr at year-end",
@@ -512,123 +512,37 @@
   },
   {
    "who": "ticker",
-   "text": "The Fed's favorite gauge, PCE, was 2.7% in January. It climbed to 3.9% in October and 3.8% in November.",
-   "say": "The Fed's favorite gauge, called P C E, rose two point seven percent from a year earlier in January. By October it hit three point nine, and in November it was three point eight.",
+   "text": "The Fed's favorite gauge, PCE, was up 2.8% from a year earlier in January. By November, it was 3.8%.",
+   "say": "The Fed's favorite gauge, called P C E, was up two point eight percent from a year earlier in January. By November, it was up three point eight.",
    "scene": {
-    "t": "chart",
-    "title": "PCE inflation, 2026",
-    "points": [
-     [
-      1,
-      2.7
-     ],
-     [
-      2,
-      2.8
-     ],
-     [
-      3,
-      3.4
-     ],
-     [
-      4,
-      3.6
-     ],
-     [
-      5,
-      3.8
-     ],
-     [
-      6,
-      3.5
-     ],
-     [
-      7,
-      3.4
-     ],
-     [
-      8,
-      3.5
-     ],
-     [
-      9,
-      3.7
-     ],
-     [
-      10,
-      3.9
-     ],
-     [
-      11,
-      3.8
-     ]
-    ],
-    "suffix": "%",
-    "end": "3.8%",
-    "color": "up"
+    "t": "compare",
+    "title": "PCE",
+    "left": {
+     "label": "Jan 2026",
+     "value": "2.8%",
+     "tone": "neutral",
+     "sub": "BEA, 1 year"
+    },
+    "right": {
+     "label": "Nov 2026",
+     "value": "3.8%",
+     "tone": "down",
+     "sub": "BEA, 1 year"
+    },
+    "mood": "worried"
    }
   },
   {
    "who": "ticker",
-   "text": "The big jump came in March, and it never came back down.",
-   "say": "The big jump came in March, when it leapt to three point four percent, and it never really came back down after that.",
+   "text": "That's a full point hotter in ten months, and well above the Fed's goal all year.",
+   "say": "That's a full percentage point hotter in just ten months, and it stayed well above the Fed's goal all year long.",
    "scene": {
-    "t": "chart",
-    "title": "PCE inflation, 2026",
-    "points": [
-     [
-      1,
-      2.7
-     ],
-     [
-      2,
-      2.8
-     ],
-     [
-      3,
-      3.4
-     ],
-     [
-      4,
-      3.6
-     ],
-     [
-      5,
-      3.8
-     ],
-     [
-      6,
-      3.5
-     ],
-     [
-      7,
-      3.4
-     ],
-     [
-      8,
-      3.5
-     ],
-     [
-      9,
-      3.7
-     ],
-     [
-      10,
-      3.9
-     ],
-     [
-      11,
-      3.8
-     ]
+    "t": "board",
+    "lines": [
+     "+1 point",
+     "in ten months"
     ],
-    "suffix": "%",
-    "end": "3.8%",
-    "color": "up",
-    "keep": true,
-    "chart_note": {
-     "x": 3,
-     "text": "3.4%"
-    }
+    "mood": "shock"
    }
   },
   {
@@ -654,14 +568,14 @@
   },
   {
    "who": "ticker",
-   "text": "Core PCE, which skips food and energy, rose from 2.9% in January to 3.4% in November, a three-year high.",
-   "say": "The core number, which skips food and energy, rose from two point nine percent in January to three point four in November, a three-year high.",
+   "text": "Core PCE, which skips food and energy, rose from 3.1% in January to 3.4% in November, the highest since 2023.",
+   "say": "The core number, which skips food and energy, rose from three point one percent in January to three point four in November, the highest since twenty twenty-three.",
    "scene": {
     "t": "compare",
     "title": "Core PCE",
     "left": {
      "label": "January",
-     "value": "2.9%",
+     "value": "3.1%",
      "tone": "neutral",
      "sub": "1 year"
     },
@@ -700,8 +614,8 @@
   },
   {
    "who": "ticker",
-   "text": "Our math: a $100 basket from November 2025 cost about $103.80 by November 2026.",
-   "say": "Our math: a basket of stuff that cost a hundred dollars in November twenty twenty-five cost about a hundred and three eighty a year later.",
+   "text": "Our math: a $100 basket from November 2025 cost about $103.70 by November 2026.",
+   "say": "Our math: a basket of stuff that cost a hundred dollars in November twenty twenty-five cost about a hundred and three seventy a year later.",
    "scene": {
     "t": "money",
     "from": {
@@ -710,7 +624,7 @@
     },
     "to": {
      "label": "Nov 2026",
-     "value": "$103.80"
+     "value": "$103.70"
     }
    }
   },
@@ -752,29 +666,29 @@
   },
   {
    "who": "ticker",
-   "text": "Case-Shiller says home prices rose 1.9% in the year to October. Consumer prices rose 3.7%.",
-   "say": "The Case-Shiller index says national home prices rose one point nine percent in the year to October, while consumer prices rose three point seven.",
+   "text": "Case-Shiller says home prices rose 1.9% in the year to October. CPI rose 3.7% in the year to November.",
+   "say": "The Case-Shiller index says national home prices rose one point nine percent in the year to October, while consumer prices rose three point seven in the year to November.",
    "scene": {
     "t": "compare",
-    "title": "To Oct",
+    "title": "Homes, CPI",
     "left": {
      "label": "Homes",
      "value": "+1.9%",
      "tone": "neutral",
-     "sub": "Case-Shiller"
+     "sub": "yr to Oct"
     },
     "right": {
-     "label": "Prices",
+     "label": "CPI",
      "value": "+3.7%",
      "tone": "down",
-     "sub": "S&P, BLS"
+     "sub": "yr to Nov"
     }
    }
   },
   {
    "who": "ticker",
-   "text": "That makes 17 straight months of falling real home prices.",
-   "say": "So after inflation, that's seventeen straight months of falling real home prices.",
+   "text": "S&P Dow Jones says real home prices have now fallen 17 months in a row.",
+   "say": "And S and P Dow Jones Indices says that, after inflation, home prices have now fallen for seventeen straight months.",
    "scene": {
     "t": "stat",
     "label": "Real home prices",
@@ -832,8 +746,8 @@
   },
   {
    "who": "ticker",
-   "text": "Jobs held up, though. Unemployment was 4% in November, and layoff claims stayed low.",
-   "say": "Jobs held up, though. Unemployment was four percent in November, and new jobless claims stayed low, at one hundred eighty-eight thousand.",
+   "text": "Unemployment stayed low, though: 4% in November. New jobless claims were 188,000.",
+   "say": "Unemployment stayed fairly low, though, at four percent in November, even as payrolls barely moved. And new jobless claims were one hundred eighty-eight thousand.",
    "scene": {
     "t": "stat",
     "label": "Jobless claims",
@@ -874,7 +788,7 @@
     "label": "S&P 500, 2026",
     "value": "+6.14%",
     "tone": "up",
-    "sub": "Reuters, Dec 31"
+    "sub": "Dec 31 close"
    }
   },
   {
@@ -888,13 +802,13 @@
      "label": "Nasdaq",
      "value": "+5.38%",
      "tone": "up",
-     "sub": "Reuters"
+     "sub": "Dec 31 close"
     },
     "right": {
      "label": "Dow",
      "value": "+3.03%",
      "tone": "up",
-     "sub": "Reuters"
+     "sub": "Dec 31 close"
     }
    }
   },
@@ -1002,8 +916,8 @@
   },
   {
    "who": "ticker",
-   "text": "Gold is supposed to be a safe spot. Instead, 2026 was its worst year since 2013.",
-   "say": "Gold is supposed to be the safe spot when inflation runs hot. Instead, twenty twenty-six was its worst year since twenty thirteen.",
+   "text": "Gold is supposed to be a safe spot. Instead, it was on track for its worst year since 2013.",
+   "say": "Gold is supposed to be the safe spot when inflation runs hot. Instead, it was on track for its worst year since twenty thirteen.",
    "scene": {
     "t": "hook",
     "title": "Gold [slid]",
@@ -1015,16 +929,16 @@
   },
   {
    "who": "ticker",
-   "text": "The World Gold Council says gold fell 16.4% through November 30, after a 2025 gain of about 65%.",
-   "say": "The World Gold Council says gold was down sixteen point four percent through November thirtieth, right after a twenty twenty-five gain of about sixty-five percent.",
+   "text": "The World Gold Council says gold fell 16.4% through November 30, after a 2025 gain of 67%.",
+   "say": "The World Gold Council says gold was down sixteen point four percent through November thirtieth, right after a twenty twenty-five gain of sixty-seven percent.",
    "scene": {
     "t": "compare",
     "title": "Gold",
     "left": {
      "label": "2025",
-     "value": "+65%",
+     "value": "+67%",
      "tone": "up",
-     "sub": "about, WGC"
+     "sub": "WGC"
     },
     "right": {
      "label": "2026",
@@ -1036,8 +950,8 @@
   },
   {
    "who": "ticker",
-   "text": "Why? Gold pays no interest. When safe bonds pay 5%, holding gold costs you more. A stronger dollar hurt too.",
-   "say": "Why? Gold pays no interest. When safe bonds pay around five percent, holding gold means giving that up. And a stronger dollar hurt too.",
+   "text": "Why? Gold pays no interest. When safe bonds pay 5%, holding gold costs you more.",
+   "say": "Why? Gold pays no interest. When safe bonds pay around five percent, holding gold means giving that up.",
    "scene": {
     "t": "board",
     "lines": [
@@ -1049,8 +963,8 @@
   },
   {
    "who": "ticker",
-   "text": "The dollar had a big year. The euro lost about 9.5% against it, its worst year since 2015.",
-   "say": "Speaking of the dollar, it had a big year. The euro lost about nine and a half percent against it, its worst year since twenty fifteen.",
+   "text": "By late December, the euro was down more than 9% against the dollar, on track for its worst year since 2015.",
+   "say": "By late December, the euro was down more than nine percent against the dollar, on track for its worst year since twenty fifteen.",
    "scene": {
     "t": "countries",
     "cast": [
@@ -1062,10 +976,10 @@
      {
       "name": "germany",
       "mood": "sad",
-      "says": "Euro -9.5%"
+      "says": "Euro down 9%+"
      }
     ],
-    "caption": "Worst euro year since 2015"
+    "caption": "Euro area: worst since 2015"
    }
   },
   {
@@ -1108,8 +1022,8 @@
   },
   {
    "who": "ticker",
-   "text": "Our math: that beats 3.8% inflation by about two-thirds of a point. A 1% account loses about 2.8 points.",
-   "say": "Our math: that beats three point eight percent inflation by about two-thirds of a point. But a savings account paying one percent loses about two point eight points.",
+   "text": "Our math: that beats 3.8% PCE inflation by about two-thirds of a point. A 1% account trails it by about 2.8 points.",
+   "say": "Our math: that beats three point eight percent P C E inflation by about two-thirds of a point. But a savings account paying one percent trails it by about two point eight points.",
    "scene": {
     "t": "compare",
     "title": "Beat 3.8%?",
@@ -1252,8 +1166,8 @@
   },
   {
    "who": "ticker",
-   "text": "Carry a card balance? With prime at 7.25%, variable card rates tend to stay high while the Fed's rate is high.",
-   "say": "Carry a credit card balance? With prime at seven point two five percent, variable card rates tend to stay high for as long as the Fed's rate does.",
+   "text": "Carry a card balance? Card rates averaged 21.19% in August, and variable card rates move with prime.",
+   "say": "Carry a credit card balance? Card rates averaged about twenty-one percent in August, and variable card rates move with prime, which is now seven point two five percent.",
    "scene": {
     "t": "hook",
     "title": "Card [debt]?",
@@ -1291,8 +1205,8 @@
   },
   {
    "who": "ticker",
-   "text": "Workers landed in the middle: jobs held up, but prices rose 3.7% to 3.8%.",
-   "say": "Workers landed somewhere in the middle: jobs held up, but prices rose around three point seven to three point eight percent.",
+   "text": "Workers landed in the middle: unemployment stayed low, but prices rose 3.7% to 3.8%.",
+   "say": "Workers landed somewhere in the middle: unemployment stayed low, but prices rose around three point seven to three point eight percent.",
    "scene": {
     "t": "compare",
     "title": "Workers",
@@ -1416,7 +1330,7 @@
   {
    "who": "ticker",
    "text": "January is packed with data. On Friday, January 8, the December jobs report.",
-   "say": "January is packed with data. On Friday, January eighth, the December jobs report shows whether hiring stayed solid.",
+   "say": "January is packed with data. On Friday, January eighth, the December jobs report shows how hiring finished the year.",
    "scene": {
     "t": "list",
     "title": "Watch",
@@ -1431,7 +1345,7 @@
   },
   {
    "who": "ticker",
-   "text": "On January 13, December consumer prices.",
+   "text": "On Wednesday, January 13, December consumer prices.",
    "say": "On Wednesday, January thirteenth, the December consumer price index gives the next read on inflation.",
    "scene": {
     "t": "list",
@@ -1465,8 +1379,8 @@
   },
   {
    "who": "ticker",
-   "text": "And January 28, fourth-quarter growth plus December PCE inflation.",
-   "say": "And on January twenty-eighth, we get the first look at fourth-quarter growth, plus December's P C E inflation, on the same morning.",
+   "text": "And Thursday, January 28, fourth-quarter growth plus December PCE inflation.",
+   "say": "And on Thursday, January twenty-eighth, we get the first look at fourth-quarter growth, plus December's P C E inflation, on the same morning.",
    "scene": {
     "t": "list",
     "title": "Watch",
@@ -1655,10 +1569,10 @@
   }
  ],
  "post": {
-  "title": "2026 was the year money got expensive again. Here are the final numbers.",
-  "ig": "Two Fed hikes, a 7.25% mortgage rate and 3.8% inflation: 2026 in final numbers, and what to watch in January.",
+  "title": "2026 was the year money got expensive again. Here are the numbers that show it.",
+  "ig": "Two Fed hikes, a 7.25% mortgage rate and 3.8% PCE inflation: 2026 in numbers, and what to watch in January.",
   "tiktok": "Your mortgage rate jumped a full point in 2026. Here's the whole year in numbers.",
-  "yt_desc": "2026 was the year borrowing got expensive again. Instead of the rate cuts many expected a year earlier, the Fed raised rates twice (September 16 and December 9, 2026) to 4.00%-4.25%, the prime rate rose to 7.25%, the 10-year Treasury yield ended the year near 5.2% (its first year-end above 5% since 2001), and Freddie Mac's 30-year mortgage average finished at 7.25% on December 31, up from 6.15% a year earlier. We walk through the final numbers for loans, inflation (PCE 3.8% in November), home prices after inflation, stocks (S&P 500 +6.14%), gold and the dollar, what it all means for your money with our own example math, and the scheduled data to watch in January 2027.\n\nCHAPTERS\n\nSources: Freddie Mac Primary Mortgage Market Survey (Dec 31, 2026); Federal Reserve statements (Sept 16 and Dec 9, 2026) and FOMC minutes (Dec 30, 2025 and Dec 30, 2026); bank prime rate announcements (Dec 9, 2026); Seeking Alpha and Bloomberg/CNBC coverage of Treasury yields (Dec 29-31, 2026); FRED / Federal Reserve Bank of St. Louis (DGS10, MORTGAGE30US, TERMCBCCALLNS); BEA Personal Income and Outlays, November 2026 (Dec 23, 2026); BLS CPI (Nov 2026) and January 2027 release schedule; S&P Cotality Case-Shiller (Dec 29, 2026); US Department of Labor jobless claims (Dec 31, 2026); Reuters, CNN and CNBC (Dec 31, 2026); S&P Dow Jones Indices; World Gold Council (Dec 2026); Reuters currency reports (Dec 28-30, 2026); US Treasury (Dec 24, 2026); BEA release schedule. Mortgage, savings, inflation and investment examples are our math.\n\nNews and education, not financial advice.\n\n#economy #mortgagerates #personalfinance",
+  "yt_desc": "2026 was the year borrowing got expensive again. Instead of the rate cuts many expected a year earlier, the Fed raised rates twice (September 16 and December 9, 2026) to 4.00%-4.25%, the prime rate rose to 7.25%, the 10-year Treasury yield ended the year near 5.2% (its first year-end above 5% since 2001), and Freddie Mac's 30-year mortgage average finished at 7.25% on December 31, up from 6.15% a year earlier. We walk through the key numbers for loans, inflation (PCE 3.8% in November), home prices after inflation, stocks (S&P 500 +6.14%), gold and the dollar, what it all means for your money with our own example math, and the scheduled data to watch in January 2027.\n\nCHAPTERS\n\nSources: Freddie Mac Primary Mortgage Market Survey (Dec 31, 2026); Federal Reserve statements (Sept 16 and Dec 9, 2026) and FOMC minutes (Dec 30, 2025 and Dec 30, 2026); bank prime rate announcements (Dec 9, 2026); Seeking Alpha and Bloomberg/CNBC coverage of Treasury yields (Dec 29-31, 2026); FRED / Federal Reserve Bank of St. Louis (DGS10, MORTGAGE30US, TERMCBCCALLNS); BEA Personal Income and Outlays, November 2026 (Dec 23, 2026); BLS CPI (Nov 2026) and January 2027 release schedule; S&P Cotality Case-Shiller (Dec 29, 2026); US Department of Labor jobless claims (Dec 31, 2026); Reuters, CNN and CNBC (Dec 31, 2026); S&P Dow Jones Indices; World Gold Council (Dec 2026); Reuters currency reports (Dec 28-30, 2026); US Treasury (Dec 24, 2026); BEA release schedule. Mortgage, savings, inflation and investment examples are our math.\n\nNews and education, not financial advice.\n\n#economy #mortgagerates #personalfinance",
   "tags": [
    "2026 year in review",
    "interest rates",
