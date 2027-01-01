@@ -1,0 +1,191 @@
+{
+ "series": "ticker",
+ "header": "How a free zoo pays\nfor its elephants",
+ "cover": {
+  "title": "Who Pays Zoos?",
+  "prop": "tag",
+  "label": "$0",
+  "value": "$54.0M"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "This zoo has elephants, and getting in costs $0.",
+   "say": "This zoo has elephants, and getting in costs zero dollars.",
+   "scene": {
+    "t": "hook",
+    "title": "A [Free] Zoo?",
+    "prop": "tag",
+    "label": "$0",
+    "value": "$0",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So who pays for the Saint Louis Zoo's elephants? Mostly, taxpayers.",
+   "say": "So who pays for the Saint Louis Zoo's elephants? Mostly, taxpayers.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "Ticket: $0",
+     "Taxes: yes"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In 2024, property and sales taxes sent the zoo $53.98 million.",
+   "say": "In twenty twenty-four, property and sales taxes sent the zoo almost fifty-four million dollars.",
+   "scene": {
+    "t": "stat",
+    "label": "Zoo tax revenue",
+    "value": "$53.98M",
+    "tone": "up",
+    "sub": "2024 audit",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's up from $47.6 million in 2021 to $54.0 million in 2024, per the zoo's audits.",
+   "say": "That's up from about forty-seven point six million in twenty twenty-one to fifty-four million in twenty twenty-four.",
+   "scene": {
+    "t": "chart",
+    "title": "Zoo tax money",
+    "points": [
+     [
+      2021,
+      47.6
+     ],
+     [
+      2022,
+      51.8
+     ],
+     [
+      2023,
+      53.5
+     ],
+     [
+      2024,
+      54.0
+     ]
+    ],
+    "prefix": "$",
+    "suffix": "M",
+    "end": "$54.0M",
+    "color": "up",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Guests spend $15.32 a visit inside, or $44.6 million in 2024.",
+   "say": "Guests spend about fifteen dollars a visit inside, or forty-four point six million.",
+   "scene": {
+    "t": "compare",
+    "title": "2024",
+    "left": {
+     "label": "Taxes",
+     "value": "$54.0M",
+     "tone": "up",
+     "sub": "property + sales"
+    },
+    "right": {
+     "label": "Guests",
+     "value": "$44.6M",
+     "tone": "neutral",
+     "sub": "$15.32 a visit"
+    },
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Our math: $53.98M in taxes over 2.91M visits is $18.53 per visit.",
+   "say": "Our math: that's roughly eighteen fifty in tax money behind every visit.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "$53.98M / 2.91M",
+     "$18.53 a visit"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Donations add more: the zoo's fundraising nonprofit sent $5.2 million.",
+   "say": "Donations add more: the zoo's fundraising nonprofit sent about five point two million.",
+   "scene": {
+    "t": "list",
+    "title": "2024 money in",
+    "items": [
+     "Taxes: $54.0M",
+     "Guests: $44.6M",
+     "Donors: $5.2M"
+    ],
+    "reveal": 3,
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Portland-area voters approved a $125 million zoo bond in 2008, which helped build a bigger elephant habitat.",
+   "say": "And in two thousand eight, Portland-area voters approved a hundred twenty-five million dollar zoo bond that helped build a bigger elephant habitat.",
+   "scene": {
+    "t": "news",
+    "headline": "Voters OK $125M Oregon Zoo bond",
+    "source": "Oregon Metro, Nov 2008",
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "So a free zoo isn't free. You pay at tax time, not the gate.",
+   "say": "So a free zoo isn't really free. You just pay at tax time, not at the gate.",
+   "scene": {
+    "t": "split",
+    "title": "The bill",
+    "left": {
+     "title": "The gate",
+     "items": [
+      "$0 ticket"
+     ],
+     "tone": "up"
+    },
+    "right": {
+     "title": "Tax time",
+     "items": [
+      "Paid all year"
+     ],
+     "tone": "neutral"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "News and education, not financial advice."
+   }
+  }
+ ],
+ "post": {
+  "title": "This zoo has elephants and charges $0. Who pays?",
+  "ig": "This zoo has elephants, and getting in costs $0. So who pays?\nThe Saint Louis Zoo's 2024 audit shows $53.98 million in tax revenue: $27.8M from a Zoo-Museum District property tax plus $26.1M from a St. Louis County sales tax. That's up from $47.6M in 2021.\nGuests spent $15.32 per visit, $44.6M on grounds, and the zoo's fundraising nonprofit transferred $5.2M. Our math: about $18.53 of tax money per visit.\nOther zoos use taxes too: Portland-area voters approved a $125M Oregon Zoo bond in 2008 that helped build a bigger elephant habitat.\nSources: Saint Louis Zoo audited financial statements 2021-2024, Oregon Metro.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#zoo #howtheymakemoney #taxes #stlouis #financeprostv",
+  "tiktok": "This zoo has elephants and charges $0. Taxes pay $54M a year. Not financial advice. #moneytok #personalfinance #zoo #financeprostv",
+  "yt_desc": "The Saint Louis Zoo charges no general admission, yet its 2024 audit shows $53.98 million in property and sales tax revenue, up from $47.6 million in 2021, versus $44.6 million spent by guests on grounds and $5.2 million from its fundraising nonprofit. Our math: about $18.53 of tax money per visit. Portland-area voters also approved a $125 million Oregon Zoo bond in 2008. Sources: Saint Louis Zoo audited financial statements, Oregon Metro. News and education, not financial advice. #Shorts #zoo #howtheymakemoney",
+  "tags": [
+   "how zoos make money",
+   "saint louis zoo",
+   "zoo funding",
+   "how they make money",
+   "zoo museum district tax"
+  ]
+ }
+}
