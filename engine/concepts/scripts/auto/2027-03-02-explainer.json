@@ -1,0 +1,218 @@
+{
+ "id": "2027-03-02-explainer",
+ "format": "vertical",
+ "series": "ticker",
+ "header": "The ring rule\ncame from an ad",
+ "cover": {
+  "title": "The 3-Month Myth",
+  "prop": "tag",
+  "label": "AD",
+  "value": "3 mo"
+ },
+ "lines": [
+  {
+   "who": "ticker",
+   "text": "Three months' salary for a ring? That rule started as an ad.",
+   "say": "Three months' salary for a ring? That rule started as an ad.",
+   "scene": {
+    "t": "hook",
+    "title": "The [Ad] Rule",
+    "prop": "tag",
+    "label": "3mo",
+    "value": "3 months",
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In 1938, De Beers hired ad agency N.W. Ayer to sell Americans on diamonds.",
+   "say": "In nineteen thirty-eight, De Beers hired ad agency N W Ayer to sell Americans on diamonds.",
+   "scene": {
+    "t": "stat",
+    "label": "Ad agency hired",
+    "value": "1938",
+    "tone": "neutral",
+    "sub": "Agency: N.W. Ayer",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "In 1947 it wrote \"A Diamond Is Forever,\" later called the slogan of the century.",
+   "say": "In nineteen forty-seven it wrote \"A Diamond Is Forever,\" later called the slogan of the century.",
+   "scene": {
+    "t": "quote",
+    "text": "A Diamond Is Forever",
+    "source": "N.W. Ayer for De Beers, 1947",
+    "mood": "up"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Early ads pitched about one month's salary.",
+   "say": "Early ads pitched about one month's salary.",
+   "scene": {
+    "t": "timeline",
+    "events": [
+     [
+      "Early",
+      "1 month's salary"
+     ],
+     [
+      "1980s",
+      "2 months' salary"
+     ],
+     [
+      "Later",
+      "3 months' salary"
+     ]
+    ],
+    "reveal": 1,
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "By the 1980s, ads called two months' salary a small price; the benchmark later crept to three.",
+   "say": "By the nineteen eighties, ads called two months' salary a small price; the benchmark later crept to three.",
+   "scene": {
+    "t": "timeline",
+    "keep": true,
+    "events": [
+     [
+      "Early",
+      "1 month's salary"
+     ],
+     [
+      "1980s",
+      "2 months' salary"
+     ],
+     [
+      "Later",
+      "3 months' salary"
+     ]
+    ],
+    "reveal": 3,
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Real couples spend less: The Knot's average fell from $6,000 in 2021 to $4,600 in 2025.",
+   "say": "Real couples spend less: The Knot's average fell from six thousand dollars in twenty twenty-one to forty-six hundred in twenty twenty-five.",
+   "scene": {
+    "t": "chart",
+    "title": "Avg ring, The Knot",
+    "points": [
+     [
+      2021,
+      6000
+     ],
+     [
+      2022,
+      5800
+     ],
+     [
+      2023,
+      5500
+     ],
+     [
+      2024,
+      5200
+     ],
+     [
+      2025,
+      4600
+     ]
+    ],
+    "prefix": "$",
+    "end": "$4,600",
+    "color": "down",
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "Hypothetically, earning $60,000 a year, three months is $15,000.",
+   "say": "Hypothetically, earning sixty thousand dollars a year, three months is fifteen thousand.",
+   "scene": {
+    "t": "board",
+    "lines": [
+     "$60,000 / 12 x 3",
+     "= $15,000"
+    ],
+    "mood": "think"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's $10,400 above the 2025 average, itself under one month of that pay.",
+   "say": "That's ten thousand four hundred above the twenty twenty-five average, itself under one month of that pay.",
+   "scene": {
+    "t": "compare",
+    "title": "The gap",
+    "left": {
+     "label": "3-month rule",
+     "value": "$15,000",
+     "tone": "down",
+     "sub": "$60k salary"
+    },
+    "right": {
+     "label": "2025 average",
+     "value": "$4,600",
+     "tone": "neutral",
+     "sub": "The Knot"
+    },
+    "mood": "shock"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "The rule is a sales pitch, not a law. The budget is yours to set.",
+   "say": "The rule is a sales pitch, not a law. The budget is yours to set.",
+   "scene": {
+    "t": "split",
+    "title": "Rule vs real",
+    "left": {
+     "title": "The rule",
+     "items": [
+      "1 to 3 months",
+      "Born in ads"
+     ],
+     "tone": "down"
+    },
+    "right": {
+     "title": "Real",
+     "items": [
+      "$4,600 avg",
+      "Your own budget"
+     ],
+     "tone": "up"
+    },
+    "mood": "happy"
+   }
+  },
+  {
+   "who": "ticker",
+   "text": "That's the money. Follow for more.",
+   "say": "That's the money. Follow for more.",
+   "scene": {
+    "t": "cta",
+    "tagline": "Not financial advice."
+   }
+  }
+ ],
+ "post": {
+  "title": "Where the 'three months' salary' ring rule came from",
+  "ig": "Three months' salary for a ring? That rule started as an ad.\nDe Beers hired ad agency N.W. Ayer in 1938; the agency wrote \"A Diamond Is Forever\" in 1947, later named the 20th century's best slogan by Advertising Age (1999).\nEarly ads pitched about one month's salary; by the 1980s ads called two months' salary a small price to pay; the benchmark later crept to three.\nThe Knot's surveys: the average engagement ring cost $6,000 in 2021 and $4,600 in 2025.\nOur hypothetical math: three months of a $60,000 salary is $15,000, or $10,400 more than the 2025 average.\nSources: The Knot Real Weddings and Jewelry & Engagement studies, Rapaport, JCK, Al Jazeera, Sotheby's, The Marketing Society.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#engagementring #diamonds #weddingbudget #personalfinance #financeprostv",
+  "tiktok": "The 3-months'-salary ring rule came from diamond ads. 2025 average: $4,600. Not financial advice. #moneytok #personalfinance #weddings #financeprostv",
+  "yt_desc": "The engagement ring salary rule traces back to De Beers advertising: the company hired agency N.W. Ayer in 1938, early ads pitched about one month's salary, and by the 1980s ads called two months' salary a small price to pay. The Knot's surveys put the average ring at $6,000 in 2021 and $4,600 in 2025; our hypothetical: three months of a $60,000 salary is $15,000. Sources: The Knot, Rapaport, JCK, Al Jazeera, Sotheby's. News and education, not financial advice. #Shorts #engagementring #personalfinance",
+  "tags": [
+   "engagement ring cost",
+   "three months salary rule",
+   "de beers advertising",
+   "wedding budget",
+   "diamond history"
+  ]
+ }
+}
