@@ -1,6 +1,6 @@
 {
  "series": "ticker",
- "header": "Medicare drug prices:\nOzempic 71% below list",
+ "header": "Medicare drug prices:\nOzempic -71% vs 2024",
  "cover": {
   "title": "Medicare Rx Cuts",
   "prop": "tag",
@@ -10,8 +10,8 @@
  "lines": [
   {
    "who": "ticker",
-   "text": "Medicare now pays 71% less than list for Ozempic.",
-   "say": "Medicare now pays seventy-one percent less than list for Ozempic.",
+   "text": "Ozempic's Medicare price is 71% below its 2024 list price.",
+   "say": "Ozempic's Medicare price is seventy-one percent below its twenty twenty-four list price.",
    "scene": {
     "t": "hook",
     "title": "Ozempic [-71%]",
@@ -35,7 +35,7 @@
   {
    "who": "ticker",
    "text": "For a 30-day supply, the 2024 list price was $959. Medicare's price is $274.",
-   "say": "For a month's supply, the twenty twenty-four list price was nine hundred fifty-nine dollars. Medicare's price is two seventy-four.",
+   "say": "For a month's supply, the twenty twenty-four list price was nine hundred fifty-nine dollars. Medicare's price is two hundred seventy-four dollars.",
    "scene": {
     "t": "compare",
     "title": "30-day Rx",
@@ -56,8 +56,8 @@
   },
   {
    "who": "ticker",
-   "text": "Across all 15 drugs, discounts run from 38% to 85% off 2024 list prices.",
-   "say": "Across all fifteen drugs, discounts run from thirty-eight to eighty-five percent.",
+   "text": "Across those 15 drugs, discounts run from 38% to 85% off 2024 list prices.",
+   "say": "Across those fifteen drugs, discounts run from thirty-eight to eighty-five percent off list.",
    "scene": {
     "t": "compare",
     "keep": true,
@@ -67,38 +67,36 @@
   },
   {
    "who": "ticker",
-   "text": "Round two: 10 drugs got prices in 2026, 15 now, 15 in 2028, then up to 20 a year.",
-   "say": "It's round two. Ten drugs got prices last year, fifteen now, fifteen in twenty twenty-eight, then up to twenty a year.",
+   "text": "It's round two: 10 drugs got prices in 2026, 15 now, 13 are set for 2028, then up to 20 a year.",
+   "say": "It's round two. Ten drugs got prices last year, fifteen now, thirteen are set for twenty twenty-eight, then up to twenty a year.",
    "scene": {
-    "t": "chart",
-    "title": "Drugs negotiated",
-    "points": [
-     [
-      2026,
-      10
-     ],
-     [
-      2027,
-      15
-     ],
-     [
-      2028,
-      15
-     ],
-     [
-      2029,
-      20
-     ]
+    "t": "timeline",
+    "events": [
+     {
+      "when": "2026",
+      "what": "10 drugs"
+     },
+     {
+      "when": "2027",
+      "what": "15 drugs"
+     },
+     {
+      "when": "2028",
+      "what": "13 drugs set"
+     },
+     {
+      "when": "2029+",
+      "what": "up to 20 yearly"
+     }
     ],
-    "end": "up to 20",
-    "color": "up",
+    "reveal": 4,
     "mood": "think"
    }
   },
   {
    "who": "ticker",
-   "text": "The catch: that's what plans pay the drugmaker, not your copay.",
-   "say": "The catch: that's what plans pay the drugmaker, not your copay.",
+   "text": "The catch: that's what Medicare plans pay the drugmaker, not your copay.",
+   "say": "The catch: that's what Medicare plans pay the drugmaker, not your copay.",
    "scene": {
     "t": "board",
     "lines": [
@@ -145,9 +143,9 @@
   }
  ],
  "post": {
-  "title": "Medicare now pays $274 for Ozempic, 71% below list",
-  "ig": "Medicare now pays 71% less than list for Ozempic.\nSince Jan 1, 2027, Medicare's negotiated prices for 15 more Part D drugs are in effect, including Ozempic, Wegovy and Rybelsus: $274 per 30-day supply vs a $959 list price in 2024.\nDiscounts across the 15 drugs run from 38% to 85% off 2024 list prices. It's round two: 10 drugs in 2026, 15 in 2027, 15 in 2028, up to 20 a year after.\nThe negotiated price is what plans pay, not your copay. The Part D out-of-pocket cap on covered drugs is $2,400 in 2027, up from $2,100. Ask your doctor or pharmacist what you'll pay.\nSources: CMS, NPR, NBC News, KFF.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#medicare #ozempic #healthcosts #personalfinance #financeprostv",
-  "tiktok": "Medicare now pays $274 for Ozempic, 71% below list, from Jan 1. Not financial advice. #moneytok #personalfinance #medicare #financeprostv",
+  "title": "Medicare's Ozempic price: $274, 71% below 2024 list",
+  "ig": "Ozempic's Medicare price is now 71% below its 2024 list price.\nSince Jan 1, 2027, Medicare's negotiated prices for 15 more Part D drugs are in effect, including Ozempic, Wegovy and Rybelsus: $274 per 30-day supply vs a $959 list price in 2024.\nDiscounts across the 15 drugs run from 38% to 85% off 2024 list prices. It's round two: 10 drugs in 2026, 15 in 2027, 13 set for 2028, up to 20 a year from 2029.\nThe negotiated price is what Medicare plans pay the drugmaker, not your copay. The Part D out-of-pocket cap on covered drugs is $2,400 in 2027, up from $2,100. Ask your doctor or pharmacist what you'll pay.\nSources: CMS, NPR, NBC News, KFF.\nNews and education, not financial advice.\nFollow @financeprostv for money explained simply.\n#medicare #ozempic #healthcosts #personalfinance #financeprostv",
+  "tiktok": "Medicare's Ozempic price is $274 from Jan 1, 71% below its 2024 list. Not financial advice. #moneytok #personalfinance #medicare #financeprostv",
   "yt_desc": "Since Jan 1, 2027, Medicare's negotiated prices for 15 more Part D drugs are in effect, including Ozempic, Wegovy and Rybelsus at $274 per 30-day supply versus a $959 list price in 2024. The negotiated price is what plans pay, not a copay; the Part D out-of-pocket cap is $2,400 in 2027. Sources: CMS, NPR, KFF. News and education, not financial advice. #Shorts #medicare #healthcosts",
   "tags": [
    "Medicare drug prices 2027",
